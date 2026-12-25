@@ -3,7 +3,8 @@
     <button type="button" class="retrato" data-action="retrato" aria-label="Cambiar la imagen"><img src="{{item.img}}" alt=""></button>
     <div class="identidad"><input class="nombre" type="text" name="name" value="{{item.name}}" aria-label="Nombre"><div class="subtitulo"><span>{{nombreTipo}}</span><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button>{{#if propio}}<button type="button" class="enlace" data-action="eliminar">Eliminar</button>{{/if}}</div></div>
   </header>
-  <div class="cuerpo">
+  <div class="cuerpo{{#if lamina}} con-lamina{{/if}}">
+    {{#if lamina}}<figure class="lamina"><img src="{{lamina}}" alt="{{item.name}}" loading="lazy"></figure>{{/if}}
     <div class="datos">
     {{#if es.habilidad}}
       <label class="campo"><span>Atributo</span><select name="system.atributo">{{{sel.atributo}}}</select></label>

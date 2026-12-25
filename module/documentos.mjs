@@ -1,5 +1,6 @@
 import * as R from "./reglas.mjs";
 import { RUTA, soyArbitro, ajuste } from "./util.mjs";
+import { vestir, cambiosDe, lamina } from "./laminas.mjs";
 import { anunciar, lanzar, publicar } from "./tiradas.mjs";
 
 const IMG = {
@@ -16,9 +17,12 @@ export class ActorSW extends Actor {
 
   async _preCreate(data, options, user) {
     if ((await super._preCreate(data, options, user)) === false) return false;
-    const pj = this.type === "personaje";
+    const pj = this.type === "personaje", arte = cambiosDe(this);
+    if (arte) this.updateSource(arte);
     if (!data.prototypeToken) this.updateSource({ prototypeToken: { actorLink: pj, disposition: pj ? 1 : this.esVehiculo ? 0 : -1, displayBars: 20, displayName: 20, bar1: { attribute: "estado" }, sight: { enabled: pj } } });
   }
+
+  prepareBaseData() { super.prepareBaseData(); vestir(this); }
 
   /* ---------------- Daño ---------------- */
 
@@ -156,6 +160,8 @@ export class ActorSW extends Actor {
 export class ItemSW extends Item {
   static getDefaultArtwork(data) { return IMG[data.type] ? { img: imagen(data.type) } : super.getDefaultArtwork(data); }
 
+  prepareBaseData() { super.prepareBaseData(); vestir(this); }
+
   async publicar() {
     const s = this.system;
     const datos = {
@@ -164,7 +170,7 @@ export class ItemSW extends Item {
       poder: [["Habilidades", s.habilidades?.map(h => R.FUERZA[h]).join(", ")], ["Tiempo", s.tiempo], ["Requiere", s.requeridos]],
       habilidad: [["Atributo", R.ATRIBUTOS[s.atributo]], ["Tiempo", s.tiempo]], rasgo: [["Dados iniciales", s.dados !== "0D" ? s.dados : ""]]
     }[this.type] ?? [["Precio", s.precio], ["Disponibilidad", s.disponibilidad]];
-    return publicar(this.actor, { tipo: "texto", titulo: this.name, img: this.img, datos: datos.filter(d => d[1]).map(([k, v]) => ({ k, v })), html: s.notas ?? s.capacidades ?? "" });
+    return publicar(this.actor, { tipo: "texto", titulo: this.name, img: this.img, lamina: lamina(this)?.lamina ?? "", datos: datos.filter(d => d[1]).map(([k, v]) => ({ k, v })), html: s.notas ?? s.capacidades ?? "" });
   }
 
   async recargar() { return this.update({ "system.municion.valor": this.system.municion.max }); }

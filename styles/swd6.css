@@ -3,12 +3,11 @@
 @font-face { font-family: "SWD6 Texto"; src: url("../fonts/libre-franklin-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "SWD6 Texto"; src: url("../fonts/libre-franklin-latin-wght-italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
 @font-face { font-family: "SWD6 Rotulo"; src: url("../fonts/sofia-sans-extra-condensed-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "SWD6 LED"; src: url("../fonts/DSEG14Classic-Bold.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+20, U+2B, U+2D, U+30-39; ascent-override: 100%; descent-override: 0%; line-gap-override: 0%; }
-/* La D de 14 segmentos se confunde con un 3: las letras usan el rótulo a la altura de las cifras */
-@font-face { font-family: "SWD6 LED"; src: url("../fonts/sofia-sans-extra-condensed-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+41-5A, U+61-7A; size-adjust: 140%; ascent-override: 71%; descent-override: 0%; line-gap-override: 0%; }
+/* Dos capas: los segmentos apagados van dibujados dentro de cada cifra. Se regenera a partir de DSEG7 Classic. */
+@font-face { font-family: "SWD6 LED"; src: url("../fonts/swd6-segmentos.woff2") format("woff2"); font-weight: 700; font-display: block; }
 
 :root {
-  --sw-amarillo: #ffe81f; --sw-negro: #000; --sw-instrumento: #14181a; --sw-led: #ff5233; --sw-led-fondo: #1c0906; --sw-ambar: #ffb000;
+  --sw-amarillo: #ffe81f; --sw-negro: #000; --sw-instrumento: #14181a; --sw-led: #ff4a2e; --sw-led-fondo: #170504; --sw-visor: linear-gradient(#ffffff12, #ffffff05 46%, transparent 46%); --sw-ambar: #ffb000;
   --sw-rojo: #b3311f; --sw-azul: #8fd0ff;
   --sw-texto: "SWD6 Texto", "Signika", sans-serif; --sw-rotulo: "SWD6 Rotulo", "SWD6 Texto", sans-serif; --sw-digital: "SWD6 LED", "SWD6 Rotulo", sans-serif;
 }
@@ -42,7 +41,7 @@
 .swd6 h4 { font-size: 1.1rem; }
 .swd6 p { margin: 0 0 .6em; max-width: 75ch; }
 .swd6 a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
-.swd6 .led { font: 700 .9rem/1 var(--sw-digital); color: var(--sw-led); background: var(--sw-led-fondo); letter-spacing: 0; padding: 5px 6px; border: 1px solid #000; border-radius: 2px; display: inline-block; white-space: nowrap; }
+.swd6 .led { font: 700 1.05rem/1 var(--sw-digital); color: var(--sw-led); background: var(--sw-visor), var(--sw-led-fondo); letter-spacing: 0; padding: 5px 7px; border: 1px solid #000; border-radius: 2px; box-shadow: inset 0 2px 3px #000; display: inline-block; vertical-align: middle; white-space: nowrap; }
 .swd6 .nota { color: var(--tinta-2); font-size: .8125rem; }
 .swd6 .exceso { color: var(--tinta); font-weight: 650; }
 .swd6 .exceso::before { content: ""; display: inline-block; width: .6em; height: .6em; margin-inline-end: .45em; background: var(--sw-led); border: 1px solid #000; }
@@ -69,7 +68,7 @@
 .swd6-objeto .cuerpo { display: grid; gap: 16px; }
 .swd6 select option { background: var(--campo); color: var(--tinta); }
 .swd6 ::placeholder { color: var(--tinta-2); opacity: 1; }
-.swd6 input.led { font: 700 .9rem/1 var(--sw-digital); color: var(--sw-led); background: var(--sw-led-fondo); border-color: #000; min-height: 26px; padding: 5px 6px; text-align: center; width: 5.5em; caret-color: var(--sw-ambar); }
+.swd6 input.led { font: 700 1.05rem/1 var(--sw-digital); color: var(--sw-led); background: var(--sw-visor), var(--sw-led-fondo); border-color: #000; box-shadow: inset 0 2px 3px #000; min-height: 28px; padding: 5px 7px; text-align: right; width: 5.2em; caret-color: var(--sw-ambar); }
 .swd6 input[type=number] { appearance: textfield; font-variant-numeric: tabular-nums; }
 .swd6 input[type=number]::-webkit-inner-spin-button { display: none; }
 .swd6 input[type=checkbox] { appearance: none; flex: 0 0 18px; width: 18px; height: 18px; min-height: 0; margin: 0; background: #1c0906; border: 2px solid #000; border-radius: 2px; cursor: pointer; }
@@ -101,8 +100,8 @@
 .swd6 .marcadores { display: grid; gap: 6px; align-content: start; }
 .swd6 .marcador { display: flex; align-items: center; justify-content: space-between; gap: 14px; font: 700 1.05rem/1 var(--sw-rotulo); }
 .swd6 .marcador > div { display: flex; align-items: center; gap: 3px; }
-.swd6 .marcador button { width: 26px; height: 26px; background: #2b3337; border: 1px solid #000; font: 700 1rem/1 var(--sw-texto); }
-.swd6 .marcador .led { width: 3.6em; text-align: center; font-size: .9rem; min-height: 26px; }
+.swd6 .marcador button { width: 28px; height: 28px; background: #2b3337; border: 1px solid #000; font: 700 1rem/1 var(--sw-texto); }
+.swd6 .marcador .led { width: 3.6em; text-align: right; min-height: 28px; }
 .swd6 .turno { display: flex; gap: 6px; }
 .swd6 .turno .tecla { flex: 1; min-height: 28px; font-size: 1rem; white-space: nowrap; --tecla: #2b3337; --tecla-tinta: #f0efe6; }
 .swd6 .turno .tecla.pulsada { background: var(--sw-azul); color: #04202f; }
@@ -167,6 +166,19 @@
 .swd6 .acciones { display: flex; flex-wrap: wrap; gap: 4px 18px; margin-top: 6px; }
 .swd6 .vacio { padding: 12px; margin: 0; color: var(--tinta-2); }
 
+/* ---------------- Ilustraciones de los manuales ---------------- */
+.swd6 .retrato { background: linear-gradient(#fafbf8, #dfe1db); }
+.swd6 .objeto > img, .tarjeta .blancos img { background: linear-gradient(#fafbf8, #dfe1db); }
+.swd6 figure.lamina { margin: 0; background: linear-gradient(#fafbf8, #dfe1db); border: 1px solid var(--junta); border-radius: 3px; display: grid; place-items: end center; padding: 10px 10px 0; overflow: hidden; }
+.swd6 figure.lamina img { display: block; max-width: 100%; max-height: 420px; object-fit: contain; border: 0; }
+.swd6-vehiculo figure.lamina { place-items: center; padding: 10px; }
+.tarjeta > img.lamina { display: block; width: calc(100% - 20px); margin: 10px 10px 0; padding: 6px 6px 0; max-height: 240px; object-fit: contain; background: linear-gradient(#fafbf8, #dfe1db); border: 1px solid #000; border-radius: 2px; }
+@container hoja (min-width: 540px) {
+  .swd6 .con-lamina.activa, .swd6-objeto .con-lamina { grid-template-columns: minmax(0, 1fr) minmax(200px, 34%); align-items: start; }
+  .swd6 .con-lamina > * { grid-column: 1; min-width: 0; }
+  .swd6 .con-lamina > figure.lamina { grid-column: 2; grid-row: 1 / span 30; position: sticky; top: 52px; }
+}
+
 /* ---------------- Fuerza, ficha y creación ---------------- */
 .swd6 .fuerza-cabecera { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
 .swd6 .fuerza-cabecera .peligro { margin-inline-start: auto; }
@@ -205,7 +217,7 @@
 .swd6 .mira { position: relative; aspect-ratio: 1; border: 2px solid var(--junta); display: grid; grid-template: 1fr 1.3fr 1fr / 1fr 1.3fr 1fr; place-items: center; background: url("reticula.svg") center / 100% 100% no-repeat #060403; }
 .swd6 .mira > img { mix-blend-mode: lighten; grid-area: 2 / 2; width: 72%; aspect-ratio: 1; object-fit: contain; border: 0; }
 .swd6 .arco { display: grid; justify-items: center; gap: 4px; font: 700 1.05rem/1 var(--sw-rotulo); color: var(--tinta); background: #060403; padding: 5px 8px; }
-.swd6 .arco .led { width: 3.6em; font-size: 1rem; }
+.swd6 .arco .led { width: 2.6em; font-size: 1.25rem; text-align: center; }
 .swd6 .frontal { grid-area: 1 / 2; } .swd6 .izquierdo { grid-area: 2 / 1; } .swd6 .derecho { grid-area: 2 / 3; } .swd6 .trasero { grid-area: 3 / 2; }
 .swd6 .lecturas { display: grid; gap: 10px; }
 .swd6 .lecturas p { margin: 0; }
@@ -223,7 +235,7 @@
 .swd6-dialogo .form-footer { display: flex; gap: 8px; margin: 0; }
 .swd6-dialogo .form-footer button { flex: 1; min-height: 40px; font-size: 1.3rem; justify-content: center; }
 .swd6-dialogo .visor { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: center; background: var(--sw-instrumento); color: #e9e8df; border: 1px solid #000; border-radius: 3px; padding: 10px 14px 10px 10px; }
-.swd6-dialogo .visor .led { font-size: 1.9rem; padding: 10px 12px; min-width: 5em; text-align: center; }
+.swd6-dialogo .visor .led { font-size: 1.9rem; padding: 10px 12px; min-width: 5.2em; text-align: right; }
 .swd6-dialogo .tecla { justify-self: start; }
 .swd6-dialogo .efecto { max-height: 200px; overflow-y: auto; }
 
@@ -243,7 +255,7 @@
 .tarjeta > :not(header, footer) { margin: 0; padding: 0 10px; }
 .tarjeta > :not(header) { margin-top: 8px; }
 .tarjeta > .resultado { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: center; margin-top: 10px; }
-.tarjeta .resultado .led { font-size: 2.1rem; line-height: 1; background: var(--sw-led-fondo); border: 1px solid #000; border-radius: 2px; padding: 9px 10px; min-width: 2.6em; text-align: center; }
+.tarjeta .resultado .led { font-size: 2.1rem; line-height: 1; background: var(--sw-visor), var(--sw-led-fondo); border: 1px solid #000; border-radius: 2px; box-shadow: inset 0 2px 4px #000; padding: 9px 10px; min-width: 2.35em; text-align: right; }
 .tarjeta .dados { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; font-weight: 600; }
 .tarjeta .dados i { font-style: normal; font-weight: 700; width: 25px; height: 25px; display: grid; place-items: center; background: #dcded8; color: #16181a; border-radius: 3px; font-variant-numeric: tabular-nums; }
 .tarjeta .dados .salvaje { background: var(--sw-rojo); color: #fff; }
@@ -263,7 +275,7 @@
 .tarjeta .blancos span { flex: 1; min-width: 80px; }
 .tarjeta .blancos small { flex-basis: 100%; color: #c2c8c8; font-size: .8125rem; }
 .tarjeta .linea { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-.tarjeta .linea .led { font-size: 1rem; }
+.tarjeta .linea .led { font-size: 1.15rem; line-height: 1; background: var(--sw-visor), var(--sw-led-fondo); padding: 5px 7px; border: 1px solid #000; border-radius: 2px; }
 .tarjeta .aplicado p { margin: 0 0 3px; font-weight: 650; }
 .tarjeta dl > div { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 8px; }
 .tarjeta :is(dt, dd) { margin: 0; }

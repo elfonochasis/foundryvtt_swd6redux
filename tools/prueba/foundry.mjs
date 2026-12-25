@@ -28,7 +28,8 @@ export async function montar({ leer, Handlebars, generacion = 13, dialogo }) {
       this.uuid = `${parent ? `${parent.uuid}.` : ""}${this.constructor.documentName}.${this.id}`;
       registro.set(this.uuid, this);
     }
-    preparar() { const { system, ...r } = this._f; Object.assign(this, r); const M = CONFIG[this.constructor.documentName].dataModels[this.type]; if (!M) throw new Error(`Tipo sin modelo: ${this.type}`); this.system = new M(system, { parent: this }); }
+    preparar() { const { system, ...r } = this._f; this._source = r; Object.assign(this, r); const M = CONFIG[this.constructor.documentName].dataModels[this.type]; if (!M) throw new Error(`Tipo sin modelo: ${this.type}`); this.system = new M(system, { parent: this }); this.prepareBaseData(); }
+    prepareBaseData() {}
     toObject() { return { _id: this.id, ...clonar(this._f) }; }
     toDragData() { return { type: this.constructor.documentName, uuid: this.uuid }; }
     updateSource(d) { mezclar(this._f, d); }
@@ -83,7 +84,7 @@ export async function montar({ leer, Handlebars, generacion = 13, dialogo }) {
   G.Hooks = { on: (k, f) => ganchos.set(k, [...(ganchos.get(k) ?? []), f]), once: (k, f) => ganchos.set(k, [...(ganchos.get(k) ?? []), f]), call: async (k, ...a) => { for (const f of ganchos.get(k) ?? []) await f(...a); } };
   const idioma = JSON.parse(await leer("lang/es.json"));
   G.game = {
-    release: { generation: generacion }, settings: { register: (s, k, o) => ajustes.set(`${s}.${k}`, o.default), get: (s, k) => { if (!ajustes.has(`${s}.${k}`)) throw new Error(`Ajuste sin registrar: ${s}.${k}`); return ajustes.get(`${s}.${k}`); }, set: (s, k, v) => ajustes.set(`${s}.${k}`, v) },
+    release: { generation: generacion }, settings: { registerMenu() {}, register: (s, k, o) => ajustes.set(`${s}.${k}`, o.default), get: (s, k) => { if (!ajustes.has(`${s}.${k}`)) throw new Error(`Ajuste sin registrar: ${s}.${k}`); return ajustes.get(`${s}.${k}`); }, set: (s, k, v) => ajustes.set(`${s}.${k}`, v) },
     i18n: { localize: k => get(idioma, k) ?? k }, user: { isGM: true, targets: new Set(), character: null, id: "yo" }, users: { activeGM: { isSelf: true } }, actors: new Coleccion(), packs: new Map(), messages: { contents: mensajes }, macros: new Coleccion(), combats: new Map()
   };
   G.canvas = { ready: false, tokens: { controlled: [] } };

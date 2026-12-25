@@ -140,7 +140,8 @@
       </ul>
     </section>
 
-    <section data-tab="ficha" class="hoja-tab {{tab.ficha}}">
+    <section data-tab="ficha" class="hoja-tab {{tab.ficha}}{{#if lamina}} con-lamina{{/if}}">
+      {{#if lamina}}<figure class="lamina"><img src="{{lamina}}" alt="{{actor.name}}" loading="lazy"></figure>{{/if}}
       {{#if pj}}
       <div class="datos">
         <label class="campo"><span>Género</span><input type="text" name="system.detalles.genero" value="{{system.detalles.genero}}"></label>

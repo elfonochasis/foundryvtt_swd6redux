@@ -62,7 +62,8 @@
       <div class="titulo-lista"><h3>Tripulación genérica</h3>{{#if editable}}<button type="button" class="tecla menor" data-action="nuevaHabilidad">Añadir</button>{{/if}}</div>
       {{#each system.habilidadesTripulacion}}<div class="generica"><input type="text" name="system.habilidadesTripulacion.{{@index}}.habilidad" value="{{habilidad}}" aria-label="Habilidad"><input type="hidden" name="system.habilidadesTripulacion.{{@index}}.especializacion" value="{{especializacion}}"><input class="led" type="text" name="system.habilidadesTripulacion.{{@index}}.codigo" value="{{codigo}}" aria-label="Código"><button type="button" class="enlace" data-action="quitarHabilidad" data-n="{{@index}}">Quitar</button></div>{{else}}<p class="vacio">El manual no da códigos para esta tripulación.</p>{{/each}}
     </section>
-    <section data-tab="ficha" class="hoja-tab {{tab.ficha}}">
+    <section data-tab="ficha" class="hoja-tab {{tab.ficha}}{{#if lamina}} con-lamina{{/if}}">
+      {{#if lamina}}<figure class="lamina"><img src="{{lamina}}" alt="{{actor.name}}" loading="lazy"></figure>{{/if}}
       <div class="datos">
         <label class="campo"><span>Escala</span><select name="system.escala">{{{escalas}}}</select></label>
         <label class="campo"><span>Habilidad de pilotaje</span><select name="system.habilidad">{{{habilidades}}}</select></label>

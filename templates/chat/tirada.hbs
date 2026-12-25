@@ -1,6 +1,6 @@
 <article class="tarjeta {{#if (eq exito true)}}acierto{{/if}} {{#if (eq exito false)}}fallo{{/if}}">
   <header>{{#if ataque.img}}<img src="{{ataque.img}}" alt="">{{/if}}<h4>{{titulo}}</h4><span>{{codigo}}</span></header>
-  <div class="resultado"><output class="led">{{total}}</output>
+  <div class="resultado"><output class="led">{{cifras}}</output>
     <div class="dados" aria-label="Dados">{{#each carasDados}}<i class="{{#if quitado}}quitado{{/if}}">{{v}}</i>{{/each}}{{#each carasSalvaje}}<i class="salvaje {{#if seis}}seis{{/if}} {{#if uno}}uno{{/if}} {{#if quitado}}quitado{{/if}}" title="Dado salvaje">{{v}}</i>{{/each}}{{#each carasPP}}<i class="pp" title="Punto de Personaje">{{this}}</i>{{/each}}{{#if plano}}<span>+{{plano}}</span>{{/if}}{{#if suma}}<span>{{numberFormat suma sign=true}}</span>{{/if}}</div></div>
   {{#if mods}}<p class="mods">{{#each mods}}<span>{{this}}</span>{{/each}}</p>{{/if}}
   {{#if dif}}<p class="veredicto"><strong>{{#if exito}}Éxito{{else}}Fallo{{/if}}</strong> por {{margen}}<span data-dificultad>, dificultad {{#if difTexto}}{{difTexto}} {{/if}}{{dif}}</span></p>{{/if}}

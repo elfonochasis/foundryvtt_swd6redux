@@ -1,5 +1,6 @@
 <article class="tarjeta texto {{tono}}">
-  <header>{{#if img}}<img src="{{img}}" alt="">{{/if}}<h4>{{titulo}}</h4></header>
+  <header>{{#if (and img (not lamina))}}<img src="{{img}}" alt="">{{/if}}<h4>{{titulo}}</h4></header>
+  {{#if lamina}}<img class="lamina" src="{{lamina}}" alt="">{{/if}}
   {{#if datos}}<dl>{{#each datos}}<div><dt>{{k}}</dt><dd>{{v}}</dd></div>{{/each}}</dl>{{/if}}
   {{#if html}}<div class="cuerpo-texto">{{{html}}}</div>{{/if}}
   {{#each lineas}}<p class="linea"><span>{{texto}}</span>{{#if valor}}<b class="led">{{valor}}</b>{{/if}}</p>{{/each}}

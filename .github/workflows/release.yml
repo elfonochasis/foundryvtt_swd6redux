@@ -76,7 +76,7 @@ jobs:
           ' "$VERSION" "$GITHUB_REPOSITORY"
       - name: Empaquetar
         run: |
-          zip -qr swd6redux.zip system.json README.md CREDITOS.md LICENSE module templates styles fonts icons lang packs
+          zip -qr swd6redux.zip system.json README.md CREDITOS.md LICENSE module lib templates styles fonts icons lang packs
           ls -lh swd6redux.zip
       - name: Notas de la versión
         run: |

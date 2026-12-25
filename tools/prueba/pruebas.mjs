@@ -149,6 +149,19 @@ await prueba("iniciativa por bandos y muerte por herida mortal", async () => {
   await a.update({ "system.salud.nivel": 4, "system.salud.mortalTurnos": 12 }); await Hooks.call("updateCombat", c, { round: 2 }, {}); assert.equal(a.system.salud.nivel, 5);
   await Hooks.call("updateActor", a, { system: { salud: { nivel: 5 } } }); assert(a.statuses.has("dead"));
 });
+await prueba("ilustraciones: cada recorte tiene ficha y el papel se vuelve transparente", async () => {
+  const { LIBROS } = await import(path.join(RAIZ, "module/laminas-datos.mjs")), { quitarPapel, recordar, lamina } = await import(path.join(RAIZ, "module/laminas.mjs"));
+  const fichas = new Set(fs.readdirSync(path.join(RAIZ, "src/packs")).flatMap(p => pack(p).map(d => `${d.type}/${d.name}`)));
+  const claves = LIBROS.flatMap(l => l.laminas.flatMap(r => r.slice(3)));
+  assert.deepEqual(claves.filter(c => !fichas.has(c)), []); assert.equal(new Set(claves).size, claves.length);
+  // 5×5 blanco con un anillo negro: se borra lo de fuera y se respeta el blanco de dentro
+  const data = new Uint8ClampedArray(100).fill(255); for (const i of [6, 7, 8, 11, 13, 16, 17, 18]) data.set([0, 0, 0, 255], i * 4);
+  assert.deepEqual(quitarPapel({ width: 5, height: 5, data }), { x: 1, y: 1, w: 3, h: 3 }); assert.equal(data[3], 0); assert.equal(data[12 * 4 + 3], 255);
+  const antes = crear("criaturas", "Rancor"); assert(antes.img.includes("/icons/"));
+  ajustes.set("swd6redux.laminas", ["criatura-rancor"]); recordar(); const r = crear("criaturas", "Rancor");
+  assert.equal(r.img, "swd6redux-laminas/criatura-rancor-cara.webp"); assert(r._source.img.includes("/icons/"), "el documento no cambia"); assert(lamina(r).lamina); await dibujar(r, clase("Actor", "criatura"));
+  await r.update({ img: "mia.webp" }); assert.equal(r.img, "mia.webp"); ajustes.set("swd6redux.laminas", []); recordar();
+});
 await prueba("herramientas del director y ajustes", async () => {
   ajustes.set("swd6redux.dificultadAleatoria", true); const a = crear("plantillas", "Contrabandista");
   await T.tirarAtributo(a, "per", { rapido: true, nivel: "dificil" }); assert(flags().dif > 0); ajustes.set("swd6redux.dificultadAleatoria", false);

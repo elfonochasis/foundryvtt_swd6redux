@@ -2,6 +2,7 @@ import * as R from "./reglas.mjs";
 import { RUTA, SYS, enriquecer, confirmar, formulario, opciones } from "./util.mjs";
 import * as T from "./tiradas.mjs";
 import * as A from "./acciones.mjs";
+import { lamina } from "./laminas.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2, ItemSheetV2 } = foundry.applications.sheets;
@@ -48,7 +49,7 @@ class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
     for (const i of [...a.items].sort((x, y) => x.sort - y.sort || porNombre(x, y))) (objetos[i.type] ??= []).push(i);
     this.tab ??= this.pestanas[0].id;
     return Object.assign(ctx, {
-      actor: a, system: a.system, editable: this.isEditable, dj: game.user.isGM, objetos, tipo: a.type,
+      actor: a, system: a.system, lamina: lamina(a)?.lamina, editable: this.isEditable, dj: game.user.isGM, objetos, tipo: a.type,
       pestanas: this.pestanas.map(p => ({ ...p, activa: p.id === this.tab })), tab: Object.fromEntries(this.pestanas.map(p => [p.id, p.id === this.tab ? "activa" : ""]))
     });
   }
@@ -287,7 +288,7 @@ export class HojaObjeto extends HandlebarsApplicationMixin(ItemSheetV2) {
     const habs = Object.fromEntries([["", "—"], ...CONFIG.SWD6.habilidades.map(h => [h.nombre, h.nombre]).sort((a, b) => a[1].localeCompare(b[1]))]);
     const sel = (ops, v) => opciones(ops, v);
     return Object.assign(c, {
-      item: i, system: s, tipo: i.type, es: { [i.type]: true }, editable: this.isEditable, propio: this.isEditable && !!i.actor, nombreTipo: game.i18n.localize(`TYPES.Item.${i.type}`), deVehiculo: s.clase === "vehiculo",
+      item: i, system: s, lamina: lamina(i)?.lamina, tipo: i.type, es: { [i.type]: true }, editable: this.isEditable, propio: this.isEditable && !!i.actor, nombreTipo: game.i18n.localize(`TYPES.Item.${i.type}`), deVehiculo: s.clase === "vehiculo",
       texto: i.type === "especie" ? { k: "system.capacidades", v: s.capacidades, label: "Capacidades" } : { k: "system.notas", v: s.notas, label: i.type === "poder" ? "Efecto" : "Notas de juego" },
       html: await enriquecer(s.notas ?? s.capacidades, i),
       sel: {

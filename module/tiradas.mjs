@@ -41,7 +41,7 @@ function contexto(d) {
     fallo = { ...f, colision: p ? R.codigo(p) : "" };
   }
   return {
-    ...d, total, exito, fallo, margen: d.dif == null ? null : Math.abs(total - d.dif), objetivos,
+    ...d, total, cifras: String(total).padStart(2, "\u2007"), exito, fallo, margen: d.dif == null ? null : Math.abs(total - d.dif), objetivos,
     carasDados: d.dados.map((v, i) => ({ v, quitado: i === quitado })),
     carasSalvaje: d.salvaje.map((v, i) => ({ v, seis: v === 6, uno: i === 0 && v === 1, quitado: i === 0 && quitado >= 0 })),
     carasPP: d.pp.flat(),
