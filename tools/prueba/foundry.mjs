@@ -72,7 +72,7 @@ export async function montar({ leer, Handlebars, generacion = 13, dialogo }) {
   const mensajes = G.mensajes = [];
   G.ChatMessage = {
     getSpeaker: ({ actor }) => ({ alias: actor?.name ?? "Director" }),
-    create: async d => { const m = { ...d, id: `m${mensajes.length}`, visible: true, isAuthor: true, async update(c) { for (const [k, v] of Object.entries(c)) set(this, k, v); this.alCambiar?.(); } }; mensajes.push(m); return m; }
+    create: async d => { const m = { ...d, id: `m${mensajes.length}`, visible: true, isAuthor: true, async update(c) { for (const [k, v] of Object.entries(c)) set(this, k, v); this.alCambiar?.(); await G.Hooks.call("updateChatMessage", this); } }; mensajes.push(m); return m; }
   };
   G.CONFIG = { Actor: { dataModels: {}, documentClass: G.Actor }, Item: { dataModels: {}, documentClass: G.Item }, Combat: {}, sounds: { dice: "" }, Dice: {} };
   const ajustes = new Map();
@@ -81,7 +81,7 @@ export async function montar({ leer, Handlebars, generacion = 13, dialogo }) {
   G.avisos = [];
   G.ui = { notifications: Object.fromEntries(["info", "warn", "error"].map(k => [k, m => { G.avisos.push(m); }])) };
   const ganchos = new Map();
-  G.Hooks = { on: (k, f) => ganchos.set(k, [...(ganchos.get(k) ?? []), f]), once: (k, f) => ganchos.set(k, [...(ganchos.get(k) ?? []), f]), call: async (k, ...a) => { for (const f of ganchos.get(k) ?? []) await f(...a); } };
+  G.Hooks = { on: (k, f) => { ganchos.set(k, [...(ganchos.get(k) ?? []), f]); return f; }, off: (k, f) => ganchos.set(k, ganchos.get(k).filter(x => x !== f)), once: (k, f) => ganchos.set(k, [...(ganchos.get(k) ?? []), f]), call: async (k, ...a) => { for (const f of ganchos.get(k) ?? []) await f(...a); } };
   const idioma = JSON.parse(await leer("lang/es.json"));
   G.game = {
     release: { generation: generacion }, settings: { registerMenu() {}, register: (s, k, o) => ajustes.set(`${s}.${k}`, o.default), get: (s, k) => { if (!ajustes.has(`${s}.${k}`)) throw new Error(`Ajuste sin registrar: ${s}.${k}`); return ajustes.get(`${s}.${k}`); }, set: (s, k, v) => ajustes.set(`${s}.${k}`, v) },

@@ -1,7 +1,7 @@
 {
  "_id": "JBvtxolg8tafRgrc",
  "_key": "!actors!JBvtxolg8tafRgrc",
- "name": "Ala-b",
+ "name": "Ala-B",
  "type": "nave",
  "img": "systems/swd6redux/icons/vehiculo/starfighter.svg",
  "system": {
@@ -277,7 +277,7 @@
  "effects": [],
  "flags": {},
  "prototypeToken": {
-  "name": "Ala-b",
+  "name": "Ala-B",
   "displayName": 20,
   "actorLink": false,
   "disposition": 0,

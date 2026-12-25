@@ -1,7 +1,7 @@
 {
  "_id": "i5nYq6XCtWjThu2X",
  "_key": "!actors!i5nYq6XCtWjThu2X",
- "name": "Esquife estelar tipo-j",
+ "name": "Esquife estelar tipo-J",
  "type": "nave",
  "img": "systems/swd6redux/icons/vehiculo/space-shuttle.svg",
  "system": {
@@ -101,7 +101,7 @@
  "effects": [],
  "flags": {},
  "prototypeToken": {
-  "name": "Esquife estelar tipo-j",
+  "name": "Esquife estelar tipo-J",
   "displayName": 20,
   "actorLink": false,
   "disposition": 0,

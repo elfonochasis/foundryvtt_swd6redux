@@ -41,7 +41,7 @@ Hooks.once("init", () => {
     type: class extends foundry.applications.api.ApplicationV2 { async render() { L.importarLaminas(); return this; } }
   });
 
-  foundry.applications.handlebars.loadTemplates([`${RUTA}/templates/actor/fila.hbs`]);
+  foundry.applications.handlebars.loadTemplates(["fila", "detalle", "contador"].map(n => `${RUTA}/templates/actor/${n}.hbs`));
   game.swd6 = { ...A, tirar: T.tirar, reaccion: id => { const a = canvas?.tokens?.controlled[0]?.actor ?? game.user.character; return a ? T.reaccionar(a, id) : ui.notifications.warn("Selecciona el token de tu personaje."); }, importarLaminas: L.importarLaminas, usar: usarMacro };
 });
 

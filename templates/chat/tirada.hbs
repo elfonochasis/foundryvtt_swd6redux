@@ -7,7 +7,7 @@
   {{#each difMods}}<p class="mods" data-dificultad>{{this}}</p>{{/each}}
   {{#if objetivos}}<ul class="blancos">{{#each objetivos}}<li class="{{#if acierta}}si{{else}}no{{/if}}"><img src="{{img}}" alt=""><span>{{nombre}}</span><strong>{{#if acierta}}Impacta{{else}}Falla{{/if}}</strong><small data-dificultad>contra {{dif}}{{#if defensa}}, {{defensa}}{{/if}}</small></li>{{/each}}</ul>{{/if}}
   {{#if resolucionTexto}}<p class="complicacion">{{resolucionTexto}}</p>{{/if}}
-  {{#if pendiente}}<div class="uno" data-ver="dj"><p>Un 1 en el dado salvaje. Decide qué ocurre:</p><button type="button" data-accion="uno" data-valor="normal">Sumarlo</button><button type="button" data-accion="uno" data-valor="complicacion">Complicación</button><button type="button" data-accion="uno" data-valor="restar">Quitar el 1 y el más alto</button></div>{{/if}}
+  {{#if pendiente}}<p class="complicacion">Un 1 en el dado salvaje: decide el director.</p><div class="uno" data-ver="dj"><button type="button" data-accion="uno" data-valor="normal">Sumarlo</button><button type="button" data-accion="uno" data-valor="complicacion">Complicación</button><button type="button" data-accion="uno" data-valor="restar">Quitar el 1 y el más alto</button></div>{{/if}}
   {{#if bonoCombinado}}<p class="nota">Bonificación por acción combinada: <strong>+{{bonoCombinado}}</strong></p>{{/if}}
   {{#if defensa}}<p class="nota">{{#if defensa.total}}Se suma a la dificultad de los ataques{{else}}Nueva dificultad de los ataques{{/if}} hasta el final del turno.</p>{{/if}}
   {{#if fallo}}<p class="complicacion"><strong>{{fallo.titulo}}.</strong> {{fallo.texto}}{{#if fallo.colision}} Daño por colisión: {{fallo.colision}}.{{/if}}</p>{{/if}}
@@ -18,10 +18,12 @@
   <footer data-ver="autor">
     {{#if puedePP}}<button type="button" data-accion="pp">Punto de Personaje (quedan {{restanPP}})</button>{{/if}}
     {{#if (and objetivos.length (not cerrada))}}<button type="button" data-accion="recalcular">Aplicar la defensa actual</button>{{/if}}
+    {{#unless pendiente}}
     {{#if (and puedeDano (not cerrada))}}<button type="button" class="principal" data-accion="dano">Tirar daño</button>{{/if}}
     {{#if (and resistencia (not aplicado))}}<button type="button" class="principal" data-accion="aplicar">Aplicar el resultado</button>{{/if}}
     {{#if fallo.colision}}<button type="button" class="principal" data-accion="colision" data-codigo="{{fallo.colision}}">Resistir la colisión</button>{{/if}}
     {{#if autolesion}}<button type="button" class="principal" data-accion="autolesion">Resistir la herida</button>{{/if}}
     {{#if (and poder (ne exito false))}}<button type="button" data-accion="mantener">Mantener activo</button>{{/if}}
+    {{/unless}}
   </footer>
 </article>

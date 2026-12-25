@@ -140,11 +140,11 @@ export class HojaPersona extends HojaBase {
   modoMejora = false;
 
   get pestanas() {
-    const t = this.actor.type, l = [{ id: "habilidades", label: "Habilidades" }, { id: "combate", label: "Combate" }];
-    if (t !== "criatura") l.push({ id: "equipo", label: "Equipo" });
-    if (t === "personaje" || this.actor.system.fuerza.percibe || this.actor.items.some(i => i.type === "poder")) l.push({ id: "fuerza", label: "Fuerza" });
-    l.push({ id: "ficha", label: t === "personaje" ? "Historial" : "Notas" });
-    if (t === "personaje") l.push({ id: "creacion", label: "Creación" });
+    const t = this.actor.type, l = [{ id: "habilidades", icono: "rolling-dices", label: "Habilidades" }, { id: "combate", icono: "crosshair", label: "Combate" }];
+    if (t !== "criatura") l.push({ id: "equipo", icono: "knapsack", label: "Equipo" });
+    if (t === "personaje" || this.actor.system.fuerza.percibe || this.actor.items.some(i => i.type === "poder")) l.push({ id: "fuerza", icono: "star-swirl", label: "Fuerza" });
+    l.push({ id: "ficha", icono: "open-book", label: t === "personaje" ? "Historial" : "Notas" });
+    if (t === "personaje") l.push({ id: "creacion", icono: "checklist", label: "Creación" });
     return l;
   }
 
@@ -225,7 +225,7 @@ export class HojaVehiculo extends HojaBase {
   static PARTS = { hoja: { template: `${RUTA}/templates/actor/vehiculo.hbs`, scrollable: [""] } };
 
   atmosfera = false;
-  get pestanas() { return [{ id: "puente", label: this.actor.type === "nave" ? "Puente" : "Mandos" }, { id: "armas", label: "Armas" }, { id: "tripulacion", label: "Tripulación" }, { id: "ficha", label: "Datos" }]; }
+  get pestanas() { return [{ id: "puente", icono: "steering-wheel", label: this.actor.type === "nave" ? "Puente" : "Mandos" }, { id: "armas", icono: "target-laser", label: "Armas" }, { id: "tripulacion", icono: "person", label: "Tripulación" }, { id: "ficha", icono: "open-book", label: "Datos" }]; }
 
   /** Quién realiza la acción: un tripulante o la tripulación genérica del manual. */
   async quien(habilidad, titulo, esp = "") {

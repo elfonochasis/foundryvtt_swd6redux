@@ -1,7 +1,7 @@
 {
  "_id": "CrdAdqMoXHfmbrhG",
  "_key": "!actors!CrdAdqMoXHfmbrhG",
- "name": "Fragata Nebulon-b",
+ "name": "Fragata Nebulon-B",
  "type": "nave",
  "img": "systems/swd6redux/icons/vehiculo/spaceship.svg",
  "system": {
@@ -237,7 +237,7 @@
  "effects": [],
  "flags": {},
  "prototypeToken": {
-  "name": "Fragata Nebulon-b",
+  "name": "Fragata Nebulon-B",
   "displayName": 20,
   "actorLink": false,
   "disposition": 0,

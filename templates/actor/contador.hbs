@@ -1,0 +1,5 @@
+<div class="marcador"><span>{{label}}</span><div>
+  <button type="button" data-action="contador" data-campo="{{campo}}" data-paso="-1" data-min="{{min}}" aria-label="{{menos}}"><i class="ico resta" aria-hidden="true"></i></button>
+  {{#if editable}}<input class="led" type="number" name="{{campo}}" value="{{valor}}" min="{{min}}" aria-label="{{label}}">{{else}}<output class="led">{{valor}}</output>{{/if}}
+  <button type="button" data-action="{{accion}}" data-campo="{{campo}}" data-paso="1" data-min="{{min}}" aria-label="{{mas}}"><i class="ico suma" aria-hidden="true"></i></button>
+</div></div>

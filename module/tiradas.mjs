@@ -183,6 +183,10 @@ async function gastarPP(msg) {
 }
 /** En curas, poderes o saltos el resultado se aplica enseguida: si falla, se pregunta antes de darlo por bueno. */
 async function rematar(msg) {
+  // Con un 1 en el dado salvaje el resultado depende de lo que decida el director: se espera a que pulse en la tarjeta
+  if (contexto(msg.flags[SYS]).pendiente && game.users.activeGM) await new Promise(sigue => {
+    const id = Hooks.on("updateChatMessage", m => { if (m.id === msg.id && m.flags[SYS].resolucion) { Hooks.off("updateChatMessage", id); sigue(); } });
+  });
   for (;;) {
     const d = msg.flags[SYS], a = await fromUuid(d.actor), quedan = d.limite - d.pp.length, pp = a?.system?.puntos?.personaje ?? 0, falta = (d.dif ?? 0) - totalDe(d);
     if (falta <= 0 || quedan < 1 || !pp || a.system.turno?.fuerza) break;

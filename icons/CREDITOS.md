@@ -38,12 +38,10 @@ De [game-icons.net](https://game-icons.net), licencia [CC BY 3.0](https://creati
 - bundle-grenade: skoll
 - butterfly-knife: skoll
 - camel-head: delapouite
-- cancel: sbed
 - canned-fish: delapouite
 - cape: delapouite
 - cargo-ship: delapouite
 - cash: lorc
-- check-mark: delapouite
 - checklist: delapouite
 - chemical-tank: lorc
 - circular-saw: sbed
@@ -53,7 +51,6 @@ De [game-icons.net](https://game-icons.net), licencia [CC BY 3.0](https://creati
 - cog: lorc
 - combination-lock: skoll
 - compass: lorc
-- convergence-target: delapouite
 - cowboy-holster: delapouite
 - cowled: lorc
 - cpu: delapouite
@@ -84,11 +81,9 @@ De [game-icons.net](https://game-icons.net), licencia [CC BY 3.0](https://creati
 - flamethrower: delapouite
 - flash-grenade: lorc
 - flashlight: delapouite
-- flat-star: lorc
 - fulguro-punch: lorc
 - full-motorcycle-helmet: delapouite
 - gas-mask: lorc
-- gears: lorc
 - gecko: lorc
 - glock: skoll
 - gorilla: delapouite
@@ -104,7 +99,6 @@ De [game-icons.net](https://game-icons.net), licencia [CC BY 3.0](https://creati
 - hooded-figure: darkzaitzev
 - hourglass: lorc
 - hummingbird: delapouite
-- info: delapouite
 - interceptor-ship: delapouite
 - ion-cannon-blast: lorc
 - jellyfish: lorc
@@ -129,7 +123,6 @@ De [game-icons.net](https://game-icons.net), licencia [CC BY 3.0](https://creati
 - long-legged-spider: skoll
 - lynx-head: delapouite
 - magnet-blast: lorc
-- magnifying-glass: lorc
 - mailed-fist: lorc
 - manta-ray: delapouite
 - mecha-head: delapouite
@@ -151,7 +144,6 @@ De [game-icons.net](https://game-icons.net), licencia [CC BY 3.0](https://creati
 - pencil: delapouite
 - person: delapouite
 - pirate-skull: lorc
-- plain-circle: delapouite
 - plane-pilot: delapouite
 - poker-hand: lorc
 - police-officer-head: delapouite
@@ -176,7 +168,6 @@ De [game-icons.net](https://game-icons.net), licencia [CC BY 3.0](https://creati
 - sand-snake: delapouite
 - scalpel: lorc
 - scout-ship: delapouite
-- scroll-unfurled: lorc
 - scuba-tanks: delapouite
 - sea-serpent: lorc
 - semi-closed-eye: lorc
@@ -205,7 +196,6 @@ De [game-icons.net](https://game-icons.net), licencia [CC BY 3.0](https://creati
 - steering-wheel: delapouite
 - strong-man: delapouite
 - stun-grenade: delapouite
-- sword-clash: lorc
 - tablet: skoll
 - target-laser: sbed
 - third-eye: lorc
@@ -214,7 +204,6 @@ De [game-icons.net](https://game-icons.net), licencia [CC BY 3.0](https://creati
 - time-bomb: lorc
 - toolbox: delapouite
 - tracked-robot: delapouite
-- trash-can: delapouite
 - trench-body-armor: skoll
 - triceratops-head: delapouite
 - uzi: delapouite

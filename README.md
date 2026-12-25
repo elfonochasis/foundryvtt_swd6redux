@@ -69,6 +69,10 @@ Ilustran especies, criaturas, droides, vehículos, naves, plantillas y algunos o
 - Razas de la Galaxia no da el Movimiento de la mayoría de especies. En esas no se toca el del personaje.
 - Los efectos de los poderes están resumidos. Consulta la página indicada para el texto completo.
 
+## Los mandos
+
+Las teclas siguen un código de colores en hojas, ventanas y chat: blanca o gris para tirar, roja para disparar o algo peligroso, ámbar para moverse, saltar o lo que está encendido, azul para la Fuerza y los escudos, y verde para curar.
+
 ## Soporte y otros sistemas
 
 Dentro de Foundry, en **Configurar ajustes → SWD6 Redux → Soporte y otros sistemas** o con los botones de la sección **Soporte y comunidad** de la pestaña de ajustes, tienes:

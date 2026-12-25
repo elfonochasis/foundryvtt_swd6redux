@@ -1,7 +1,7 @@
 {
  "_id": "zMJ5aMmEPHKObyUs",
  "_key": "!actors!zMJ5aMmEPHKObyUs",
- "name": "Flare-s",
+ "name": "Flare-S",
  "type": "vehiculo",
  "img": "systems/swd6redux/icons/vehiculo/aero-bike.svg",
  "system": {
@@ -45,7 +45,7 @@
  "effects": [],
  "flags": {},
  "prototypeToken": {
-  "name": "Flare-s",
+  "name": "Flare-S",
   "displayName": 20,
   "actorLink": false,
   "disposition": 0,

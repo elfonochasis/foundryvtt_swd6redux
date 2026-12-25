@@ -19,19 +19,19 @@
     </div>
     <div class="marcadores">
       {{#unless criatura}}
-      <div class="marcador"><span>Puntos de Personaje</span><div><button type="button" data-action="contador" data-campo="system.puntos.personaje" data-paso="-1" aria-label="Restar un Punto de Personaje">−</button><input class="led" type="number" name="system.puntos.personaje" value="{{system.puntos.personaje}}" min="0" aria-label="Puntos de Personaje"><button type="button" data-action="contador" data-campo="system.puntos.personaje" data-paso="1" aria-label="Sumar un Punto de Personaje">+</button></div></div>
-      <div class="marcador"><span>Puntos de Fuerza</span><div><button type="button" data-action="contador" data-campo="system.fuerza.puntos" data-paso="-1" aria-label="Restar un Punto de Fuerza">−</button><input class="led" type="number" name="system.fuerza.puntos" value="{{system.fuerza.puntos}}" min="0" aria-label="Puntos de Fuerza"><button type="button" data-action="contador" data-campo="system.fuerza.puntos" data-paso="1" aria-label="Sumar un Punto de Fuerza">+</button></div></div>
+      {{> "systems/swd6redux/templates/actor/contador.hbs" label="Puntos de Personaje" campo="system.puntos.personaje" valor=system.puntos.personaje editable=true min=0 menos="Restar un Punto de Personaje" accion="contador" mas="Sumar un Punto de Personaje"}}
+      {{> "systems/swd6redux/templates/actor/contador.hbs" label="Puntos de Fuerza" campo="system.fuerza.puntos" valor=system.fuerza.puntos editable=true min=0 menos="Restar un Punto de Fuerza" accion="contador" mas="Sumar un Punto de Fuerza"}}
       {{/unless}}
-      <div class="marcador"><span>Acciones este turno</span><div><button type="button" data-action="contador" data-campo="system.turno.acciones" data-paso="-1" data-min="1" aria-label="Una acción menos">−</button><output class="led">{{system.turno.acciones}}</output><button type="button" data-action="contador" data-campo="system.turno.acciones" data-paso="1" aria-label="Una acción más">+</button></div></div>
+      {{> "systems/swd6redux/templates/actor/contador.hbs" label="Acciones este turno" campo="system.turno.acciones" valor=system.turno.acciones min=1 menos="Una acción menos" accion="contador" mas="Una acción más"}}
       <div class="turno">
-        {{#unless criatura}}<button type="button" class="tecla {{#if system.turno.fuerza}}pulsada{{/if}}" data-action="puntoFuerza" aria-pressed="{{system.turno.fuerza}}" title="Dobla tus códigos de dados este turno">{{#if system.turno.fuerza}}Códigos doblados{{else}}Gastar Punto de Fuerza{{/if}}</button>{{/unless}}
+        {{#unless criatura}}<button type="button" class="tecla azul {{#if system.turno.fuerza}}pulsada{{/if}}" data-action="puntoFuerza" aria-pressed="{{system.turno.fuerza}}" title="Dobla tus códigos de dados este turno">{{#if system.turno.fuerza}}Códigos doblados{{else}}Gastar Punto de Fuerza{{/if}}</button>{{/unless}}
         <button type="button" class="tecla menor" data-action="limpiarTurno" title="Quita acciones, defensas y Punto de Fuerza activo">Nuevo turno</button>
       </div>
     </div>
     {{#if penal}}<p class="aviso-penal"><b class="led">{{penal}}</b> a todas las tiradas: {{penalTexto}}</p>{{/if}}
   </header>
 
-  <nav class="pestanas" role="tablist">{{#each pestanas}}<button type="button" role="tab" data-action="pestana" data-tab="{{id}}" class="{{#if activa}}activa{{/if}}" aria-selected="{{activa}}">{{label}}</button>{{/each}}</nav>
+  <nav class="pestanas" role="tablist">{{#each pestanas}}<button type="button" role="tab" data-action="pestana" data-tab="{{id}}" class="{{#if activa}}activa{{/if}}" aria-selected="{{activa}}"><i class="ico {{icono}}" aria-hidden="true"></i><span>{{label}}</span></button>{{/each}}</nav>
 
   <div class="cuerpo">
     <section data-tab="habilidades" class="hoja-tab {{tab.habilidades}}">
@@ -61,10 +61,10 @@
     </section>
 
     <section data-tab="combate" class="hoja-tab {{tab.combate}}">
-      <div class="reacciones">
-        {{#each reacciones}}<button type="button" class="tecla" data-action="reaccion" data-k="{{k}}"><span>{{label}}</span><b>{{codigo}}</b></button>{{/each}}
-        <button type="button" class="tecla" data-action="mover"><span>Moverse</span><b>{{system.movimiento}} m</b></button>
-        <button type="button" class="tecla" data-action="curar"><span>Curar</span></button>
+      <div class="botonera">
+        {{#each reacciones}}<button type="button" class="tecla" data-action="reaccion" data-k="{{k}}"><i class="ico {{k}}" aria-hidden="true"></i><span>{{label}}</span><b class="led">{{codigo}}</b></button>{{/each}}
+        <button type="button" class="tecla ambar" data-action="mover"><i class="ico run" aria-hidden="true"></i><span>Moverse</span><b class="led">{{system.movimiento}}</b></button>
+        <button type="button" class="tecla verde" data-action="curar"><i class="ico medical-pack" aria-hidden="true"></i><span>Curar</span></button>
       </div>
       {{#if defensas}}<p class="defensas">{{#each defensas}}<span>{{label}}: <b class="led">{{valor}}</b> {{tipo}}{{#if total}}, total{{/if}}</span>{{/each}}</p>{{/if}}
 
@@ -78,7 +78,7 @@
           <span class="dato"><small>Daño</small><b>{{dano}}</b></span>
           {{#if cargas}}<button type="button" class="dato" data-action="recargar" title="Recargar (una acción)"><small>Munición</small><b>{{s.municion.valor}}/{{s.municion.max}}</b></button>{{else}}<span class="dato"></span>{{/if}}
           <button type="button" class="tecla fuego" data-action="atacar">Atacar</button>
-          <div class="detalle">{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button><button type="button" class="enlace" data-action="editar">Editar</button><button type="button" class="enlace" data-action="borrar">Eliminar</button></div></div>
+          {{> "systems/swd6redux/templates/actor/detalle.hbs"}}
         </li>
         {{else}}<li class="vacio">Sin armas. Arrástralas desde el compendio.</li>{{/each}}
       </ul>
@@ -91,7 +91,7 @@
           <button type="button" class="nombre-obj" data-action="desplegar" aria-expanded="false"><strong>{{i.name}}</strong><small>{{estado}}</small></button>
           <span class="dato"><small>Físico</small><b>{{s.fisico}}</b></span><span class="dato"><small>Energía</small><b>{{s.energia}}</b></span>{{#if (ne s.destreza "0D")}}<span class="dato"><small>Destreza</small><b>-{{s.destreza}}</b></span>{{/if}}
           <button type="button" class="tecla menor {{#if s.equipada}}pulsada{{/if}}" data-action="equipar" aria-pressed="{{s.equipada}}">{{#if s.equipada}}Puesta{{else}}Ponerse{{/if}}</button>
-          <div class="detalle">{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button><button type="button" class="enlace" data-action="editar">Editar</button><button type="button" class="enlace" data-action="borrar">Eliminar</button></div></div>
+          {{> "systems/swd6redux/templates/actor/detalle.hbs"}}
         </li>
         {{else}}<li class="vacio">Sin armadura.</li>{{/each}}
       </ul>
@@ -108,9 +108,9 @@
         <li class="objeto" data-item="{{i.id}}" data-item-id="{{i.id}}">
           <img src="{{i.img}}" alt="">
           <button type="button" class="nombre-obj" data-action="desplegar" aria-expanded="false"><strong>{{i.name}}</strong><small>{{s.precio}}</small></button>
-          <span class="cantidad"><button type="button" data-action="cantidad" data-paso="-1" aria-label="Quitar uno">−</button><b>{{s.cantidad}}</b><button type="button" data-action="cantidad" data-paso="1" aria-label="Añadir uno">+</button></span>
+          <span class="cantidad"><button type="button" data-action="cantidad" data-paso="-1" aria-label="Quitar uno"><i class="ico resta" aria-hidden="true"></i></button><b>{{s.cantidad}}</b><button type="button" data-action="cantidad" data-paso="1" aria-label="Añadir uno"><i class="ico suma" aria-hidden="true"></i></button></span>
           <button type="button" class="tecla menor" data-action="usarEquipo">{{#if s.paqmed}}Usar{{else}}Mostrar{{/if}}</button>
-          <div class="detalle">{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="editar">Editar</button><button type="button" class="enlace" data-action="borrar">Eliminar</button></div></div>
+          {{> "systems/swd6redux/templates/actor/detalle.hbs"}}
         </li>
         {{else}}<li class="vacio">Sin equipo. Arrástralo desde el compendio.</li>{{/each}}
       </ul>
@@ -121,7 +121,7 @@
       <div class="fuerza-cabecera">
         <label class="casilla"><input type="checkbox" name="system.fuerza.percibe" {{checked system.fuerza.percibe}}><span>Percibe la Fuerza</span></label>
         <label class="casilla"><input type="checkbox" name="system.fuerza.consumido" {{checked system.fuerza.consumido}}><span>Consumido por el Lado Oscuro</span></label>
-        <div class="marcador oscuro"><span>Puntos del Lado Oscuro</span><div><button type="button" data-action="contador" data-campo="system.fuerza.oscuros" data-paso="-1" aria-label="Expiar un punto">−</button><output class="led">{{system.fuerza.oscuros}}</output><button type="button" data-action="oscuro" aria-label="Ganar un punto y tirar la tentación">+</button></div></div>
+        {{> "systems/swd6redux/templates/actor/contador.hbs" label="Puntos del Lado Oscuro" campo="system.fuerza.oscuros" valor=system.fuerza.oscuros min=0 menos="Expiar un punto" accion="oscuro" mas="Ganar un punto y tirar la tentación"}}
         <button type="button" class="tecla peligro" data-action="invocar">Invocar al Lado Oscuro</button>
       </div>
       <div class="fuerza-habilidades">
@@ -135,7 +135,7 @@
           <button type="button" class="nombre-obj" data-action="desplegar" aria-expanded="false"><strong>{{i.name}}</strong><small>{{usa}}</small></button>
           {{#if s.mantener}}<button type="button" class="tecla menor {{#if s.activo}}pulsada{{/if}}" data-action="activo" aria-pressed="{{s.activo}}">{{#if s.activo}}Activo{{else}}Inactivo{{/if}}</button>{{/if}}
           <button type="button" class="tecla" data-action="poder">Usar</button>
-          <div class="detalle">{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button><button type="button" class="enlace" data-action="editar">Editar</button><button type="button" class="enlace" data-action="borrar">Eliminar</button></div></div>
+          {{> "systems/swd6redux/templates/actor/detalle.hbs"}}
         </li>
         {{else}}<li class="vacio">Sin poderes. Arrástralos desde el compendio.</li>{{/each}}
       </ul>
@@ -161,7 +161,7 @@
       {{/if}}
       <label class="campo fatiga"><span>Tiradas de resistencia falladas (fatiga)</span><input type="number" name="system.salud.fatiga" min="0" max="3" value="{{system.salud.fatiga}}"></label>
       {{#if rasgos}}<div class="titulo-lista"><h3>Ventajas, desventajas y técnicas</h3></div>
-      <ul class="objetos">{{#each rasgos}}<li class="objeto" data-item="{{i.id}}"><img src="{{i.img}}" alt=""><button type="button" class="nombre-obj" data-action="desplegar" aria-expanded="false"><strong>{{i.name}}</strong><small>{{clase}}</small></button><div class="detalle">{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button><button type="button" class="enlace" data-action="editar">Editar</button><button type="button" class="enlace" data-action="borrar">Eliminar</button></div></div></li>{{/each}}</ul>{{/if}}
+      <ul class="objetos">{{#each rasgos}}<li class="objeto" data-item="{{i.id}}"><img src="{{i.img}}" alt=""><button type="button" class="nombre-obj" data-action="desplegar" aria-expanded="false"><strong>{{i.name}}</strong><small>{{clase}}</small></button>{{> "systems/swd6redux/templates/actor/detalle.hbs"}}</li>{{/each}}</ul>{{/if}}
       {{#each textos}}
       <div class="texto"><h3>{{label}}</h3>
       {{#if @root.editable}}<prose-mirror name="{{k}}" toggled="true" collaborate="false" value="{{valor}}">{{{html}}}</prose-mirror>{{else}}{{{html}}}{{/if}}</div>

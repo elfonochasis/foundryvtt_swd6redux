@@ -13,14 +13,14 @@
       <div class="turno"><button type="button" class="tecla menor" data-action="limpiarTurno">Nuevo turno</button><button type="button" class="tecla menor" data-action="reparar">Reparar todo</button></div>
     </div>
   </header>
-  <nav class="pestanas" role="tablist">{{#each pestanas}}<button type="button" role="tab" data-action="pestana" data-tab="{{id}}" class="{{#if activa}}activa{{/if}}" aria-selected="{{activa}}">{{label}}</button>{{/each}}</nav>
+  <nav class="pestanas" role="tablist">{{#each pestanas}}<button type="button" role="tab" data-action="pestana" data-tab="{{id}}" class="{{#if activa}}activa{{/if}}" aria-selected="{{activa}}"><i class="ico {{icono}}" aria-hidden="true"></i><span>{{label}}</span></button>{{/each}}</nav>
   <div class="cuerpo">
     <section data-tab="puente" class="hoja-tab {{tab.puente}}">
-      <div class="reacciones">
-        <button type="button" class="tecla" data-action="pilotar"><span>Pilotar</span></button>
-        <button type="button" class="tecla" data-action="esquivar"><span>Esquivar</span></button>
-        {{#if (ne system.escudos.total "0D")}}<button type="button" class="tecla" data-action="escudos"><span>Desplegar escudos</span></button>{{/if}}
-        {{#if nave}}<button type="button" class="tecla" data-action="astrogracion"><span>Saltar al hiperespacio</span></button>{{/if}}
+      <div class="botonera">
+        <button type="button" class="tecla" data-action="pilotar"><i class="ico steering-wheel" aria-hidden="true"></i><span>Pilotar</span></button>
+        <button type="button" class="tecla" data-action="esquivar"><i class="ico dodging" aria-hidden="true"></i><span>Esquivar</span></button>
+        {{#if (ne system.escudos.total "0D")}}<button type="button" class="tecla azul" data-action="escudos"><i class="ico energy-shield" aria-hidden="true"></i><span>Desplegar escudos</span></button>{{/if}}
+        {{#if nave}}<button type="button" class="tecla ambar" data-action="astrogracion"><i class="ico star-swirl" aria-hidden="true"></i><span>Saltar al hiperespacio</span></button>{{/if}}
       </div>
       {{#if system.turno.distancia.valor}}<p class="defensas"><span>Defensa: <b class="led">{{system.turno.distancia.valor}}</b> Esquivar{{#if system.turno.distancia.total}}, total{{/if}}</span></p>{{/if}}
       <div class="puntero">

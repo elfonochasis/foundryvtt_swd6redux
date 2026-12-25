@@ -1,7 +1,7 @@
 {
  "_id": "rARRjdsfj9lrwNgh",
  "_key": "!actors!rARRjdsfj9lrwNgh",
- "name": "Ala-x",
+ "name": "Ala-X",
  "type": "nave",
  "img": "systems/swd6redux/icons/vehiculo/starfighter.svg",
  "system": {
@@ -167,7 +167,7 @@
  "effects": [],
  "flags": {},
  "prototypeToken": {
-  "name": "Ala-x",
+  "name": "Ala-X",
   "displayName": 20,
   "actorLink": false,
   "disposition": 0,

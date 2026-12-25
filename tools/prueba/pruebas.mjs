@@ -38,6 +38,10 @@ async function pulsar(accion, datos = {}, msg = ultimo()) {
   T.alMostrar(msg, { classList: { add() {} }, querySelectorAll: q => (q === "[data-accion]" ? [b] : []) });
   await clic({ preventDefault() {} });
 }
+// Cuando una tirada espera al director, este pulsa en la tarjeta
+let decision = "normal";
+const enganchar = Hooks.on;
+Hooks.on = (k, f) => { if (k === "updateChatMessage") setTimeout(() => pulsar("uno", { valor: decision })); return enganchar(k, f); };
 const objetivo = a => ({ actor: a, name: a.name, center: {}, document: { uuid: a.uuid, elevation: 0, texture: { src: a.img } } });
 
 await prueba("códigos y dado salvaje", () => {
@@ -95,6 +99,9 @@ await prueba("Puntos de Personaje y de Fuerza", async () => {
 await prueba("un 1 en el dado salvaje lo decide el director", async () => {
   const pj = crear("plantillas", "Contrabandista"); dados.push(...Array(Math.floor(pj.system.atributo("con") / 3) - 1).fill(5), 1);
   await T.tirarAtributo(pj, "con", { rapido: true }); assert(ultimo().content.includes("Un 1 en el dado salvaje"));
+  const st = crear("personajes-director", "Soldado de asalto imperial"); st.system.mods.length = 0; dados.length = 0; dados.push(...Array(20).fill(1)); await T.resistir(st, { total: 9, tipo: "fisico", escala: "personaje" }, "x");
+  assert(!ultimo().content.includes("data-accion=\"aplicar\""), "no se aplica antes de decidir"); await pulsar("uno", { valor: "normal" }); assert(ultimo().content.includes("data-accion=\"aplicar\""));
+  dados.length = 0; dados.push(...Array(Math.floor(pj.system.atributo("con") / 3) - 1).fill(5), 1); await T.tirarAtributo(pj, "con", { rapido: true });
   const t = T.totalDe(flags()); await pulsar("uno", { valor: "restar" }); assert.equal(T.totalDe(flags()), t - 6);
 });
 await prueba("la reacción cambia la dificultad del ataque", async () => {
@@ -112,7 +119,7 @@ await prueba("aturdir deja inconsciente y la armadura se daña", async () => {
   assert(a.items.filter(i => i.type === "armadura").every(i => i.system.dano === 2));
 });
 await prueba("vehículos: disparar, esquivar, escudos, daño y salto", async () => {
-  const x = crear("naves", "Ala-x"), tie = crear("naves", "Caza TIE"), pj = crear("plantillas", "Piloto temerario");
+  const x = crear("naves", "Ala-X"), tie = crear("naves", "Caza TIE"), pj = crear("plantillas", "Piloto temerario");
   await x.update({ "system.tripulantes": [{ uuid: pj.uuid, nombre: pj.name, img: "" }] });
   game.user.targets = new Set([objetivo(tie)]);
   const C = clase("Actor", "nave"), app = new C({ document: x }), acc = C.DEFAULT_OPTIONS.actions;
@@ -178,8 +185,15 @@ await prueba("se ofrecen Puntos de Personaje antes de dar por fallado un proceso
   const r = await T.tirarAtributo(a, "per", { rapido: true, proceso: true, numero: 2 * n + a.system.atributo("per") % 3 + 4 });
   assert(r.total >= r.datos.dif); assert.equal(a.system.puntos.personaje, pp - 1); assert(flags().cerrada);
 });
+await prueba("una cura espera a que el director decida qué pasa con un 1", async () => {
+  const a = crear("plantillas", "Contrabandista"); await a.update({ "system.puntos.personaje": 0 });
+  const n = Math.floor(a.system.atributo("per") / 3), plano = a.system.atributo("per") % 3;
+  dados.push(...Array(n - 1).fill(5), 1); decision = "restar";
+  const r = await T.tirarAtributo(a, "per", { rapido: true, proceso: true, numero: 5 * (n - 1) + plano }); decision = "normal";
+  assert.equal(r.total, 5 * (n - 2) + plano); assert(r.total < r.datos.dif);
+});
 await prueba("la defensa de una nave sigue a la tarjeta y los escudos perdidos no protegen", async () => {
-  const x = crear("naves", "Ala-x"), pj = crear("plantillas", "Piloto temerario");
+  const x = crear("naves", "Ala-X"), pj = crear("plantillas", "Piloto temerario");
   await game.swd6.esquivarVehiculo(x, pj); const antes = x.system.turno.distancia.valor || 0; if (flags().salvaje[0] === 1) await pulsar("uno", { valor: "normal" });
   dados.length = 0; dados.push(4); await pulsar("pp"); assert.equal(x.system.turno.distancia.valor, T.totalDe(flags())); assert(x.system.turno.distancia.valor > antes);
   await x.update({ "system.escudos": { frontal: 1, perdidos: 3 } }); await T.resistir(x, { total: 10, tipo: "energia", escala: "caza" }); assert(!flags().mods.some(t => /Escudo/.test(t)));
