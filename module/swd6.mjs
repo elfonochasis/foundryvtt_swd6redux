@@ -7,6 +7,9 @@ import * as A from "./acciones.mjs";
 import { ActorSW, ItemSW, CombateSW, ESTADOS, nuevoTurno, sincronizarEstados } from "./documentos.mjs";
 import * as L from "./laminas.mjs";
 import { HojaPersona, HojaVehiculo, HojaObjeto } from "./hojas.mjs";
+import { registrarSoporte } from "./soporte.mjs";
+
+registrarSoporte({ id: "swd6redux", tipo: "system", titulo: "SWD6 Redux", repo: "https://github.com/elfonochasis/foundryvtt_swd6redux" });
 
 Hooks.once("init", () => {
   CONFIG.SWD6 = { habilidades: HABILIDADES };

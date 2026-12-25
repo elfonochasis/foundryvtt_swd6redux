@@ -1,4 +1,10 @@
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/B0B83H7BQ)
+
 # SWD6 Redux para Foundry VTT
+
+[![Última versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_swd6redux?label=versi%C3%B3n)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest)
+![Foundry v13–v14](https://img.shields.io/badge/Foundry-v13%20%E2%80%93%20v14-orange)
+[![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_swd6redux/total?label=descargas)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases)
 
 Sistema en español para **SWD6 Redux (REUP)** en Foundry VTT 13 y 14. Necesitas el manual para jugar: aquí están las reglas automatizadas y los datos de juego, con la página donde consultarlos.
 
@@ -62,6 +68,14 @@ Ilustran especies, criaturas, droides, vehículos, naves, plantillas y algunos o
 - El número propuesto para cada dificultad es el central de su intervalo. El director puede cambiarlo en los ajustes o en cada tirada.
 - Razas de la Galaxia no da el Movimiento de la mayoría de especies. En esas no se toca el del personaje.
 - Los efectos de los poderes están resumidos. Consulta la página indicada para el texto completo.
+
+## Soporte y otros sistemas
+
+Dentro de Foundry, en **Configurar ajustes → SWD6 Redux → Soporte y otros sistemas** o con los botones de la sección **Soporte y comunidad** de la pestaña de ajustes, tienes:
+
+- **Informar de un error:** abre una [incidencia en GitHub](https://github.com/elfonochasis/foundryvtt_swd6redux/issues) o un correo a [elfonochasis@gmail.com](mailto:elfonochasis@gmail.com) con el diagnóstico ya rellenado (versiones, módulos activos y últimos errores de la consola). También puedes copiarlo para pegarlo donde quieras.
+- **Más sistemas y módulos:** el catálogo del [recopilatorio](https://github.com/elfonochasis/recopilatorio_foundryvtt), con lo que ya usas marcado, aviso cuando hay una versión nueva y el manifiesto de cada uno listo para copiar.
+- **Apoyar el proyecto** en [Ko-fi](https://ko-fi.com/elfonochasis): todo esto se hace en ratos libres y es gratis.
 
 ## Desarrollo
 
