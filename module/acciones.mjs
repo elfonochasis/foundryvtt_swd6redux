@@ -39,9 +39,9 @@ export async function usarPoder(actor, poder) {
     const t = s[h].texto.toLowerCase();
     let num = r[`numero_${h}`] + (/relaci/.test(t) ? Number(r.relacion || 0) : 0) + (/proximidad/.test(t) ? Number(r.proximidad || 0) : 0);
     if (!/relaci|proximidad/.test(hs.map(x => s[x].texto).join(" ").toLowerCase())) num += mod;
-    if (rechaza) num += 5; // un nivel más por rechazar la bonificación del Lado Oscuro (pág. 157)
+    if (rechaza) { const q = R.subirNivel(r[`nivel_${h}`], 1); num += R.numeroDe(q.nivel, ajuste("dificultad")) + q.extra - R.numeroDe(r[`nivel_${h}`], ajuste("dificultad")); } // un nivel más por rechazar la bonificación del Lado Oscuro (pág. 157)
     const res = await tirarFuerza(actor, h, {
-      titulo: `${poder.name}: ${R.FUERZA[h].toLowerCase()}`, numero: num, rapido: true, oscuro: !rechaza,
+      titulo: `${poder.name}: ${R.FUERZA[h].toLowerCase()}`, numero: num, rapido: true, proceso: true, oscuro: !rechaza,
       mods: r.junto && hs.length > 1 ? [{ etiqueta: "Mismo turno", puntos: -3 * (hs.length - 1) }] : [],
       poder: s.mantener && h === hs.at(-1) ? poder.uuid : null
     });
@@ -61,7 +61,7 @@ export async function invocarOscuro(actor) {
   if (!r) return;
   const nivel = f.percibe ? 1 : 2;
   const num = r.dano ? base : R.numeroDe(R.NIVELES[nivel + 2], ajuste("dificultad")) + 3 * f.invocaciones;
-  const o = { titulo: "Invocar al Lado Oscuro", numero: num, rapido: true };
+  const o = { titulo: "Invocar al Lado Oscuro", numero: num, rapido: true, proceso: true };
   const res = R.puntos(f.controlar) >= 3 ? await tirarFuerza(actor, "controlar", o) : await tirarAtributo(actor, "per", o);
   if (!res) return;
   await actor.update({ "system.fuerza.invocaciones": f.invocaciones + 1 });
@@ -108,7 +108,7 @@ export async function curar(paciente) {
     const kit = medico.items.find(i => i.type === "equipo" && i.system.paqmed && i.system.cantidad > 0) ?? paciente.items.find(i => i.type === "equipo" && i.system.paqmed && i.system.cantidad > 0);
     if (!kit) return ui.notifications.warn("Nadie lleva un paqmed.");
     const q = R.subirNivel(R.DIF_PAQMED[s.nivel], s.paqmeds);
-    const res = await tirar(medico, { titulo: `Paqmed para ${paciente.name}`, puntos: auxilios.puntos, limite: auxilios.limite, mods: propio, nivel: q.nivel, numero: R.numeroDe(q.nivel, ajuste("dificultad")) + q.extra });
+    const res = await tirar(medico, { titulo: `Paqmed para ${paciente.name}`, puntos: auxilios.puntos, limite: auxilios.limite, mods: propio, nivel: q.nivel, numero: R.numeroDe(q.nivel, ajuste("dificultad")) + q.extra, proceso: true });
     if (!res) return;
     await kit.update({ "system.cantidad": kit.system.cantidad - 1 });
     const dif = res.datos.dif ?? 0, bien = res.total >= dif, mal = dif - res.total > 10;
@@ -118,7 +118,7 @@ export async function curar(paciente) {
   }
   if (r.metodo === "revivir") {
     const mortal = s.nivel === 4, nivel = mortal || s.nivel === 3 ? "moderada" : "facil";
-    const res = await tirar(medico, { titulo: mortal ? `Estabilizar a ${paciente.name}` : `Reanimar a ${paciente.name}`, puntos: auxilios.puntos, limite: auxilios.limite, mods: propio, nivel });
+    const res = await tirar(medico, { titulo: mortal ? `Estabilizar a ${paciente.name}` : `Reanimar a ${paciente.name}`, puntos: auxilios.puntos, limite: auxilios.limite, mods: propio, nivel, proceso: true });
     if (!res || res.total < (res.datos.dif ?? 0)) return;
     await paciente.update(mortal ? { "system.salud.estable": true } : { "system.salud.inconsciente": false, "system.salud.aturdidos": 0 });
     return anunciar(paciente, mortal ? "Estabilizado" : "Consciente", mortal ? "Necesita un paqmed o un tanque de bacta antes de una hora." : s.nivel === 3 ? "Despierta aturdido: no puede usar habilidades y solo se mueve a la mitad de su velocidad cautelosa." : "Recupera la consciencia.");
@@ -127,8 +127,8 @@ export async function curar(paciente) {
   const bacta = r.metodo === "bacta";
   if (!bacta && !medicina) return ui.notifications.warn("La cirugía exige la habilidad (A) Medicina.");
   const res = medicina
-    ? await tirarHabilidad(medico, medicina, { titulo: bacta ? "Tanque de bacta" : "Cirugía", nivel: bacta ? "muyfacil" : "facil" })
-    : await tirar(medico, { titulo: "Tanque de bacta sin (A) Medicina", puntos: auxilios.puntos, limite: auxilios.limite, nivel: "heroica" });
+    ? await tirarHabilidad(medico, medicina, { titulo: bacta ? "Tanque de bacta" : "Cirugía", nivel: bacta ? "muyfacil" : "facil", proceso: true })
+    : await tirar(medico, { titulo: "Tanque de bacta sin (A) Medicina", puntos: auxilios.puntos, limite: auxilios.limite, nivel: "heroica", proceso: true });
   if (!res) return;
   if (res.total >= (res.datos.dif ?? 0)) {
     const f = (bacta ? R.TIEMPO_BACTA : R.TIEMPO_CIRUGIA)[s.nivel], [dado, u] = f ? f.split(" ") : ["0", ""];
@@ -280,15 +280,14 @@ export async function desplegarEscudos(vehiculo, actor, fijos) {
   const vs = Object.keys(ks).filter(k => r[k] > 0), n = vs.reduce((a, k) => a + r[k], 0);
   if (n > disp) return ui.notifications.warn(`Has repartido ${n}D y solo hay ${disp}D.`);
   const h = fijos != null ? { puntos: fijos, limite: "ninguno" } : buscarHabilidad(actor, hab);
-  const res = vs.length ? await tirar(actor ?? vehiculo, { titulo: hab, puntos: h.puntos, limite: h.limite, nivel: ["facil", "moderada", "dificil", "muydificil"][vs.length - 1], sinEstado: fijos != null, siempre: fijos != null, sinFuerza: fijos != null }) : { total: 1, datos: {} };
+  const res = vs.length ? await tirar(actor ?? vehiculo, { titulo: hab, puntos: h.puntos, limite: h.limite, nivel: ["facil", "moderada", "dificil", "muydificil"][vs.length - 1], proceso: true, sinEstado: fijos != null, siempre: fijos != null, sinFuerza: fijos != null }) : { total: 1, datos: {} };
   if (res && res.total >= (res.datos.dif ?? 0)) await vehiculo.update({ "system.escudos": Object.fromEntries(Object.keys(ks).map(k => [k, r[k]])) });
 }
 
 export async function esquivarVehiculo(vehiculo, actor, fijos) {
   const s = vehiculo.system, h = fijos != null ? { puntos: fijos, limite: "ninguno" } : buscarHabilidad(actor, s.habilidad, s.especializacion);
   if (!h) return ui.notifications.warn("El piloto no tiene la habilidad de este vehículo.");
-  const res = await tirar(actor ?? vehiculo, { titulo: `Esquivar con ${vehiculo.name}`, puntos: h.puntos, limite: fijos != null ? "ninguno" : "reaccion", equipo: [{ etiqueta: "Maniobrabilidad", puntos: s.maniobraActual }], reaccion: true, boton: "Esquivar", sinEstado: fijos != null, siempre: fijos != null, sinFuerza: fijos != null });
-  if (res) await vehiculo.update({ "system.turno.distancia": { valor: res.total, total: !!res.r.total, tipo: "Esquivar" } });
+  return tirar(actor ?? vehiculo, { titulo: `Esquivar con ${vehiculo.name}`, puntos: h.puntos, limite: fijos != null ? "ninguno" : "reaccion", equipo: [{ etiqueta: "Maniobrabilidad", puntos: s.maniobraActual }], reaccion: true, defensa: { campo: "distancia", tipo: "Esquivar", uuid: vehiculo.uuid }, boton: "Esquivar", sinEstado: fijos != null, siempre: fijos != null, sinFuerza: fijos != null });
 }
 
 export async function astrogracion(nave, actor, fijos) {
@@ -319,7 +318,7 @@ export async function astrogracion(nave, actor, fijos) {
   });
   if (!r) return;
   const x = calc(r), h = fijos != null ? { puntos: fijos, limite: "ninguno" } : buscarHabilidad(actor, "Astrogración");
-  const res = await tirar(actor ?? nave, { titulo: `Astrogración: ${r.a || "origen"} a ${r.b || "destino"}`, puntos: h.puntos, limite: h.limite, numero: x.dificultad, sinEstado: fijos != null, siempre: fijos != null, sinFuerza: fijos != null, nota: `Duración: ${horas(x.horas)}.` });
+  const res = await tirar(actor ?? nave, { titulo: `Astrogración: ${r.a || "origen"} a ${r.b || "destino"}`, puntos: h.puntos, limite: h.limite, numero: x.dificultad, proceso: true, sinEstado: fijos != null, siempre: fijos != null, sinFuerza: fijos != null, nota: `Duración: ${horas(x.horas)}.` });
   if (!res) return;
   const falta = x.dificultad - res.total;
   if (falta <= 0) return anunciar(nave, "Salto al hiperespacio", `Llegada en ${horas(x.horas)}.`, { tono: "luz" });

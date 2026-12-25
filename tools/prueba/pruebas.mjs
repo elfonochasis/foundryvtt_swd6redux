@@ -164,6 +164,26 @@ await prueba("ilustraciones: cada recorte tiene ficha y el papel se vuelve trans
   assert.equal(r.img, "swd6redux-laminas/criatura-rancor-cara.webp"); assert(r._source.img.includes("/icons/"), "el documento no cambia"); assert(lamina(r).lamina); await dibujar(r, clase("Actor", "criatura"));
   await r.update({ img: "mia.webp" }); assert.equal(r.img, "mia.webp"); ajustes.set("swd6redux.laminas", []); recordar();
 });
+await prueba("al volver a comparar se conservan los ajustes del ataque", async () => {
+  const a = crear("plantillas", "Contrabandista"), b = crear("plantillas", "Forajida");
+  await a.createEmbeddedDocuments("Item", [{ name: "Puño", type: "arma", system: { clase: "cuerpo", habilidad: "Pelear", dano: "FOR", dificultad: "Muy Fácil" } }]);
+  game.user.targets = new Set([objetivo(b)]);
+  await T.atacar(a.items.at(-1), { rapido: true }); const m = ultimo();
+  await b.update({ "system.turno.cuerpo": { valor: 12, total: false, tipo: "Bloquear" } }); await pulsar("recalcular", {}, m);
+  assert.equal(m.flags.swd6redux.objetivos[0].dif, 17, "bloquear con un arma a quien va desarmado: +5");
+});
+await prueba("se ofrecen Puntos de Personaje antes de dar por fallado un proceso", async () => {
+  const a = crear("plantillas", "Contrabandista"), pp = a.system.puntos.personaje, n = Math.floor(a.system.atributo("per") / 3);
+  dados.push(...Array(n).fill(2), 5); respuestas = [{}];
+  const r = await T.tirarAtributo(a, "per", { rapido: true, proceso: true, numero: 2 * n + a.system.atributo("per") % 3 + 4 });
+  assert(r.total >= r.datos.dif); assert.equal(a.system.puntos.personaje, pp - 1); assert(flags().cerrada);
+});
+await prueba("la defensa de una nave sigue a la tarjeta y los escudos perdidos no protegen", async () => {
+  const x = crear("naves", "Ala-x"), pj = crear("plantillas", "Piloto temerario");
+  await game.swd6.esquivarVehiculo(x, pj); const antes = x.system.turno.distancia.valor || 0; if (flags().salvaje[0] === 1) await pulsar("uno", { valor: "normal" });
+  dados.length = 0; dados.push(4); await pulsar("pp"); assert.equal(x.system.turno.distancia.valor, T.totalDe(flags())); assert(x.system.turno.distancia.valor > antes);
+  await x.update({ "system.escudos": { frontal: 1, perdidos: 3 } }); await T.resistir(x, { total: 10, tipo: "energia", escala: "caza" }); assert(!flags().mods.some(t => /Escudo/.test(t)));
+});
 await prueba("herramientas del director y ajustes", async () => {
   ajustes.set("swd6redux.dificultadAleatoria", true); const a = crear("plantillas", "Contrabandista");
   await T.tirarAtributo(a, "per", { rapido: true, nivel: "dificil" }); assert(flags().dif > 0); ajustes.set("swd6redux.dificultadAleatoria", false);

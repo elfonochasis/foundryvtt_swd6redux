@@ -22,7 +22,7 @@
 {{#if ultima}}{{#unless ataque}}<button type="button" class="enlace" data-ultima="{{ultima.total}}">Enfrentar a la última tirada: {{ultima.nombre}}, {{ultima.total}}</button>{{/unless}}{{/if}}
 {{else}}<label class="casilla"><input type="checkbox" name="total"><span>Reacción total: única acción del turno, se suma a la dificultad</span></label>{{/unless}}
 <div class="dos">
-  {{#unless sinAcciones}}<label class="campo"><span>Acciones este turno</span><input type="number" name="acciones" value="{{acciones}}" min="1"></label>{{/unless}}
+  {{#unless sinAcciones}}<label class="campo"><span>Acciones este turno (-1D cada extra)</span><input type="number" name="acciones" value="{{acciones}}" min="1"></label>{{/unless}}
   <label class="campo"><span>Preparación</span><select name="preparacion"><option value="0">Sin preparar</option><option value="1">Doble de tiempo (+1D)</option><option value="2">Cuádruple (+2D)</option><option value="3">Óctuple (+3D)</option></select></label>
   <label class="campo"><span>Dados extra</span><input type="text" name="dados" placeholder="+1D"></label>
   <label class="campo"><span>Modificador al resultado</span><input type="number" name="plano" value="0"></label>

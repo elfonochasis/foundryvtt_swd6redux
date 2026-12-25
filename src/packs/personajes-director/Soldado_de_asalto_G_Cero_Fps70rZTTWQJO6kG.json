@@ -1,770 +1,710 @@
 {
- "_id": "Fps70rZTTWQJO6kG",
- "_key": "!actors!Fps70rZTTWQJO6kG",
- "name": "Soldado de asalto G-Cero",
- "type": "pnj",
- "img": "systems/swd6redux/icons/actor/spartan-helmet.svg",
- "system": {
-  "atributos": {
-   "con": {
-    "valor": "2D"
-   },
-   "des": {
-    "valor": "3D"
-   },
-   "for": {
-    "valor": "2D"
-   },
-   "mec": {
-    "valor": "3D"
-   },
-   "per": {
-    "valor": "2D+2"
-   },
-   "tec": {
-    "valor": "2D"
-   }
-  },
-  "movimiento": 11,
-  "categoria": "El Imperio Galáctico",
-  "notas": "<p class=\"ref\">Manual, pág. 283</p>"
- },
- "items": [
-  {
-   "name": "Armas de proyectiles",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
-   "system": {
-    "atributo": "des",
-    "mejora": "2D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno+",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "F7y5N6xgB63Q5yhi",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.F7y5N6xgB63Q5yhi",
-   "effects": [],
-   "flags": {},
-   "sort": 0,
-   "folder": null
-  },
-  {
-   "name": "Artillería naval",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
-   "system": {
-    "atributo": "mec",
-    "mejora": "1D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "UXMVM4iSOhsPQtxj",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.UXMVM4iSOhsPQtxj",
-   "effects": [],
-   "flags": {},
-   "sort": 10,
-   "folder": null
-  },
-  {
-   "name": "Artillería naval: lanzador de torpedos de protones",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
-   "system": {
-    "atributo": "mec",
-    "mejora": "2D+2",
-    "avanzada": false,
-    "padre": "Artillería naval",
-    "tiempo": "1 turno",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "gLDHqZ5OmjeUF1Al",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.gLDHqZ5OmjeUF1Al",
-   "effects": [],
-   "flags": {},
-   "sort": 20,
-   "folder": null
-  },
-  {
-   "name": "Astrogración",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
-   "system": {
-    "atributo": "mec",
-    "mejora": "1D+2",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "Varios",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "EkCcqGr8ZbSb553d",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.EkCcqGr8ZbSb553d",
-   "effects": [],
-   "flags": {},
-   "sort": 30,
-   "folder": null
-  },
-  {
-   "name": "Blásteres",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
-   "system": {
-    "atributo": "des",
-    "mejora": "1D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "h84eS1mHTDW79P0Y",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.h84eS1mHTDW79P0Y",
-   "effects": [],
-   "flags": {},
-   "sort": 40,
-   "folder": null
-  },
-  {
-   "name": "Bloquear desarmado",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
-   "system": {
-    "atributo": "des",
-    "mejora": "2D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "VO2InqAMyuXWO1aX",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.VO2InqAMyuXWO1aX",
-   "effects": [],
-   "flags": {},
-   "sort": 50,
-   "folder": null
-  },
-  {
-   "name": "Buscar",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
-   "system": {
-    "atributo": "per",
-    "mejora": "3D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno+",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "xDxEhu5hN56U8O1t",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.xDxEhu5hN56U8O1t",
-   "effects": [],
-   "flags": {},
-   "sort": 60,
-   "folder": null
-  },
-  {
-   "name": "Demoliciones",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
-   "system": {
-    "atributo": "tec",
-    "mejora": "1D+1",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno-mins",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "tBawWI8lYYCat00d",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.tBawWI8lYYCat00d",
-   "effects": [],
-   "flags": {},
-   "sort": 70,
-   "folder": null
-  },
-  {
-   "name": "Esquivar",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
-   "system": {
-    "atributo": "des",
-    "mejora": "1D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "PDS6VyNWp5nO91WP",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.PDS6VyNWp5nO91WP",
-   "effects": [],
-   "flags": {},
-   "sort": 80,
-   "folder": null
-  },
-  {
-   "name": "Granadas",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
-   "system": {
-    "atributo": "des",
-    "mejora": "2D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "inhGqKKo7X2TgxLx",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.inhGqKKo7X2TgxLx",
-   "effects": [],
-   "flags": {},
-   "sort": 90,
-   "folder": null
-  },
-  {
-   "name": "Manejar trajes potenciadores: armadura de soldado de asalto G-Cero",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
-   "system": {
-    "atributo": "mec",
-    "mejora": "3D",
-    "avanzada": false,
-    "padre": "Manejar trajes potenciadores",
-    "tiempo": "1 turno+",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "5CInDuGAAtlNBwqE",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.5CInDuGAAtlNBwqE",
-   "effects": [],
-   "flags": {},
-   "sort": 100,
-   "folder": null
-  },
-  {
-   "name": "Manejar vehículos repulsados",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
-   "system": {
-    "atributo": "mec",
-    "mejora": "2D+2",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno+",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "E8CUOiCyIhGf1pNK",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.E8CUOiCyIhGf1pNK",
-   "effects": [],
-   "flags": {},
-   "sort": 110,
-   "folder": null
-  },
-  {
-   "name": "Pelear",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/fist.svg",
-   "system": {
-    "atributo": "for",
-    "mejora": "1D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "7orymwHOk3aHI9fF",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.7orymwHOk3aHI9fF",
-   "effects": [],
-   "flags": {},
-   "sort": 120,
-   "folder": null
-  },
-  {
-   "name": "Resistencia",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/fist.svg",
-   "system": {
-    "atributo": "for",
-    "mejora": "2D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "Varios",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "ZYFR8FqWwKzJ0EvS",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.ZYFR8FqWwKzJ0EvS",
-   "effects": [],
-   "flags": {},
-   "sort": 130,
-   "folder": null
-  },
-  {
-   "name": "Seguridad",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
-   "system": {
-    "atributo": "tec",
-    "mejora": "2D+1",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno-mins",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "YQfQCpip8zSPZsqK",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.YQfQCpip8zSPZsqK",
-   "effects": [],
-   "flags": {},
-   "sort": 140,
-   "folder": null
-  },
-  {
-   "name": "Supervivencia",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/brain.svg",
-   "system": {
-    "atributo": "con",
-    "mejora": "3D+1",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno-hrs",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "ZeATqkN44kM2ePyQ",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.ZeATqkN44kM2ePyQ",
-   "effects": [],
-   "flags": {},
-   "sort": 150,
-   "folder": null
-  },
-  {
-   "name": "Transportes espaciales",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
-   "system": {
-    "atributo": "mec",
-    "mejora": "2D+2",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno+",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "8K4jzbeIwwuVGrBO",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.8K4jzbeIwwuVGrBO",
-   "effects": [],
-   "flags": {},
-   "sort": 160,
-   "folder": null
-  },
-  {
-   "name": "Reparar trajes potenciadores",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
-   "system": {
-    "atributo": "tec",
-    "mejora": "2D+1",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "wnsBq7piDmx8H7RK",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.wnsBq7piDmx8H7RK",
-   "effects": [],
-   "flags": {},
-   "sort": 170,
-   "folder": null
-  },
-  {
-   "name": "Armadura de soldado de asalto G-Cero",
-   "type": "armadura",
-   "img": "systems/swd6redux/icons/armadura/custodian-helmet.svg",
-   "system": {
-    "fisico": "4D",
-    "energia": "0D",
-    "destreza": "0D",
-    "percepcion": false,
-    "equipada": true,
-    "modelo": "",
-    "precio": "",
-    "disponibilidad": "",
-    "dano": 0,
-    "notas": "<p>+4D físicos</p>"
-   },
-   "_id": "EwCTCxhSwkcR7zQx",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.EwCTCxhSwkcR7zQx",
-   "effects": [],
-   "flags": {},
-   "sort": 180,
-   "folder": null
-  },
-  {
-   "name": "+3D energía",
-   "type": "equipo",
-   "img": "systems/swd6redux/icons/equipo/cog.svg",
-   "system": {
-    "cantidad": 1,
-    "modelo": "",
-    "precio": "",
-    "disponibilidad": "",
-    "paqmed": false,
-    "notas": ""
-   },
-   "_id": "LbppE7gGKUVIdDJI",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.LbppE7gGKUVIdDJI",
-   "effects": [],
-   "flags": {},
-   "sort": 190,
-   "folder": null
-  },
-  {
-   "name": "-1D Destreza y habilidades relacionadas",
-   "type": "equipo",
-   "img": "systems/swd6redux/icons/equipo/cog.svg",
-   "system": {
-    "cantidad": 1,
-    "modelo": "",
-    "precio": "",
-    "disponibilidad": "",
-    "paqmed": false,
-    "notas": ""
-   },
-   "_id": "TMwDJSk868PXeSsq",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.TMwDJSk868PXeSsq",
-   "effects": [],
-   "flags": {},
-   "sort": 200,
-   "folder": null
-  },
-  {
-   "name": "Unidades espaciales 1",
-   "type": "equipo",
-   "img": "systems/swd6redux/icons/equipo/cog.svg",
-   "system": {
-    "cantidad": 1,
-    "modelo": "",
-    "precio": "",
-    "disponibilidad": "",
-    "paqmed": false,
-    "notas": ""
-   },
-   "_id": "w5dGzKFHAg1RAwNt",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.w5dGzKFHAg1RAwNt",
-   "effects": [],
-   "flags": {},
-   "sort": 210,
-   "folder": null
-  },
-  {
-   "name": "Movimiento 8",
-   "type": "equipo",
-   "img": "systems/swd6redux/icons/equipo/cog.svg",
-   "system": {
-    "cantidad": 1,
-    "modelo": "",
-    "precio": "",
-    "disponibilidad": "",
-    "paqmed": false,
-    "notas": ""
-   },
-   "_id": "UF12VGLJYXPMyH2Y",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.UF12VGLJYXPMyH2Y",
-   "effects": [],
-   "flags": {},
-   "sort": 220,
-   "folder": null
-  },
-  {
-   "name": "Lanzagranadas",
-   "type": "arma",
-   "img": "systems/swd6redux/icons/arma/missile-launcher.svg",
-   "system": {
-    "clase": "explosivo",
-    "habilidad": "Armas de proyectiles",
-    "especializacion": "lanzagranadas",
-    "escala": "personaje",
-    "dano": "",
-    "danoTexto": "Según tipo de granada.",
-    "danoMax": "",
-    "tramos": "",
-    "dificultad": "",
-    "alcance": {
-     "min": 0,
-     "corto": 250,
-     "medio": 350,
-     "largo": 500
-    },
-    "alcanceTexto": "0-250/350/500",
-    "alcanceAtm": {
-     "min": 0,
-     "corto": 0,
-     "medio": 0,
-     "largo": 0
-    },
-    "alcanceAtmTexto": "",
-    "radio": "Según tipo de granada.",
-    "municion": {
-     "valor": 4,
-     "max": 4
-    },
-    "cadencia": "1",
-    "control": "0D",
-    "angulo": "",
-    "artilleros": "",
-    "tipoDano": "fisico",
-    "ionico": false,
-    "aturdidor": false,
-    "equipada": true,
-    "cantidad": 1,
-    "modelo": "Lanzagranadas",
-    "precio": "500",
-    "disponibilidad": "2, X",
-    "notas": "<p class=\"ref\">Manual, pág. 375</p>"
-   },
-   "_id": "nIIIuCScb1FJv75i",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.nIIIuCScb1FJv75i",
-   "effects": [],
-   "flags": {},
-   "sort": 230,
-   "folder": null
-  },
-  {
-   "name": "Granada de fragmentación",
-   "type": "arma",
-   "img": "systems/swd6redux/icons/arma/grenade.svg",
-   "system": {
-    "clase": "explosivo",
-    "habilidad": "Granadas",
-    "especializacion": "",
-    "escala": "personaje",
-    "dano": "5D",
-    "danoTexto": "5D/4D/3D/2D",
-    "danoMax": "",
-    "tramos": "5D/4D/3D/2D",
-    "dificultad": "",
-    "alcance": {
-     "min": 3,
-     "corto": 7,
-     "medio": 20,
-     "largo": 40
-    },
-    "alcanceTexto": "3-7/20/40",
-    "alcanceAtm": {
-     "min": 0,
-     "corto": 0,
-     "medio": 0,
-     "largo": 0
-    },
-    "alcanceAtmTexto": "",
-    "radio": "0-2/4/6/10",
-    "municion": {
-     "valor": 0,
-     "max": 0
-    },
-    "cadencia": "",
-    "control": "0D",
-    "angulo": "",
-    "artilleros": "",
-    "tipoDano": "fisico",
-    "ionico": false,
-    "aturdidor": false,
-    "equipada": true,
-    "cantidad": 1,
-    "modelo": "Granada",
-    "precio": "200",
-    "disponibilidad": "1, R",
-    "notas": "<p class=\"ref\">Manual, pág. 375</p>"
-   },
-   "_id": "OoFTV08egKpZTGht",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.OoFTV08egKpZTGht",
-   "effects": [],
-   "flags": {},
-   "sort": 240,
-   "folder": null
-  },
-  {
-   "name": "Granadas de gas/ aturdidoras",
-   "type": "equipo",
-   "img": "systems/swd6redux/icons/equipo/cog.svg",
-   "system": {
-    "cantidad": 1,
-    "modelo": "",
-    "precio": "",
-    "disponibilidad": "",
-    "paqmed": false,
-    "notas": "<p>munición:30, 5D/4D/3D/2D [aturdir], radio de explosión 0-2/4/6/8</p>"
-   },
-   "_id": "xQyxCRW3mzfMDiBk",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.xQyxCRW3mzfMDiBk",
-   "effects": [],
-   "flags": {},
-   "sort": 250,
-   "folder": null
-  },
-  {
-   "name": "Lanzador de mini torpedos de protones",
-   "type": "equipo",
-   "img": "systems/swd6redux/icons/equipo/cog.svg",
-   "system": {
-    "cantidad": 1,
-    "modelo": "",
-    "precio": "",
-    "disponibilidad": "",
-    "paqmed": false,
-    "notas": "<p>habilidad artillería naval, 6D, munición 6, 25-100/300/700, [en espacio: 1/3/7]</p>"
-   },
-   "_id": "8O4xYry62uj7YReh",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.8O4xYry62uj7YReh",
-   "effects": [],
-   "flags": {},
-   "sort": 260,
-   "folder": null
-  },
-  {
-   "name": "Cañón bláster",
-   "type": "arma",
-   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
-   "system": {
-    "clase": "distancia",
-    "habilidad": "Blásteres",
-    "especializacion": "",
-    "escala": "personaje",
-    "dano": "6D",
-    "danoTexto": "6D",
-    "danoMax": "",
-    "tramos": "",
-    "dificultad": "",
-    "alcance": {
-     "min": 10,
-     "corto": 50,
-     "medio": 100,
-     "largo": 150
-    },
-    "alcanceTexto": "10-50/100/150",
-    "alcanceAtm": {
-     "min": 0,
-     "corto": 0,
-     "medio": 0,
-     "largo": 0
-    },
-    "alcanceAtmTexto": "",
-    "radio": "",
-    "municion": {
-     "valor": 0,
-     "max": 0
-    },
-    "cadencia": "",
-    "control": "0D",
-    "angulo": "",
-    "artilleros": "",
-    "tipoDano": "energia",
-    "ionico": false,
-    "aturdidor": false,
-    "equipada": true,
-    "cantidad": 1,
-    "modelo": "",
-    "precio": "",
-    "disponibilidad": "",
-    "notas": ""
-   },
-   "_id": "XWkNAqalXawkDRKP",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.XWkNAqalXawkDRKP",
-   "effects": [],
-   "flags": {},
-   "sort": 270,
-   "folder": null
-  },
-  {
-   "name": "Cortadores láser",
-   "type": "arma",
-   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
-   "system": {
-    "clase": "distancia",
-    "habilidad": "Blásteres",
-    "especializacion": "",
-    "escala": "personaje",
-    "dano": "3D",
-    "danoTexto": "3D",
-    "danoMax": "",
-    "tramos": "",
-    "dificultad": "",
-    "alcance": {
-     "min": 0,
-     "corto": 0,
-     "medio": 0,
-     "largo": 0
-    },
-    "alcanceTexto": "",
-    "alcanceAtm": {
-     "min": 0,
-     "corto": 0,
-     "medio": 0,
-     "largo": 0
-    },
-    "alcanceAtmTexto": "",
-    "radio": "",
-    "municion": {
-     "valor": 0,
-     "max": 0
-    },
-    "cadencia": "",
-    "control": "0D",
-    "angulo": "",
-    "artilleros": "",
-    "tipoDano": "energia",
-    "ionico": false,
-    "aturdidor": false,
-    "equipada": true,
-    "cantidad": 1,
-    "modelo": "",
-    "precio": "",
-    "disponibilidad": "",
-    "notas": ""
-   },
-   "_id": "zFnT08aEzTg42SsO",
-   "_key": "!actors.items!Fps70rZTTWQJO6kG.zFnT08aEzTg42SsO",
-   "effects": [],
-   "flags": {},
-   "sort": 280,
-   "folder": null
-  }
- ],
- "effects": [],
- "flags": {},
- "prototypeToken": {
+  "_id": "Fps70rZTTWQJO6kG",
+  "_key": "!actors!Fps70rZTTWQJO6kG",
   "name": "Soldado de asalto G-Cero",
-  "displayName": 20,
-  "actorLink": false,
-  "disposition": -1,
-  "displayBars": 20,
-  "bar1": {
-   "attribute": "estado"
+  "type": "pnj",
+  "img": "systems/swd6redux/icons/actor/spartan-helmet.svg",
+  "system": {
+    "atributos": {
+      "con": {
+        "valor": "2D"
+      },
+      "des": {
+        "valor": "3D"
+      },
+      "for": {
+        "valor": "2D"
+      },
+      "mec": {
+        "valor": "3D"
+      },
+      "per": {
+        "valor": "2D+2"
+      },
+      "tec": {
+        "valor": "2D"
+      }
+    },
+    "movimiento": 11,
+    "categoria": "El Imperio Galáctico",
+    "notas": "<p class=\"ref\">Manual, pág. 283</p>"
   },
-  "texture": {
-   "src": "systems/swd6redux/icons/actor/spartan-helmet.svg"
+  "items": [
+    {
+      "name": "Armas de proyectiles",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+      "system": {
+        "atributo": "des",
+        "mejora": "2D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno+",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "F7y5N6xgB63Q5yhi",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.F7y5N6xgB63Q5yhi",
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "folder": null
+    },
+    {
+      "name": "Artillería naval",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+      "system": {
+        "atributo": "mec",
+        "mejora": "1D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "UXMVM4iSOhsPQtxj",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.UXMVM4iSOhsPQtxj",
+      "effects": [],
+      "flags": {},
+      "sort": 10,
+      "folder": null
+    },
+    {
+      "name": "Artillería naval: lanzador de torpedos de protones",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+      "system": {
+        "atributo": "mec",
+        "mejora": "2D+2",
+        "avanzada": false,
+        "padre": "Artillería naval",
+        "tiempo": "1 turno",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "gLDHqZ5OmjeUF1Al",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.gLDHqZ5OmjeUF1Al",
+      "effects": [],
+      "flags": {},
+      "sort": 20,
+      "folder": null
+    },
+    {
+      "name": "Astrogración",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+      "system": {
+        "atributo": "mec",
+        "mejora": "1D+2",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "Varios",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "EkCcqGr8ZbSb553d",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.EkCcqGr8ZbSb553d",
+      "effects": [],
+      "flags": {},
+      "sort": 30,
+      "folder": null
+    },
+    {
+      "name": "Blásteres",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+      "system": {
+        "atributo": "des",
+        "mejora": "1D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "h84eS1mHTDW79P0Y",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.h84eS1mHTDW79P0Y",
+      "effects": [],
+      "flags": {},
+      "sort": 40,
+      "folder": null
+    },
+    {
+      "name": "Bloquear desarmado",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+      "system": {
+        "atributo": "des",
+        "mejora": "2D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "VO2InqAMyuXWO1aX",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.VO2InqAMyuXWO1aX",
+      "effects": [],
+      "flags": {},
+      "sort": 50,
+      "folder": null
+    },
+    {
+      "name": "Buscar",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+      "system": {
+        "atributo": "per",
+        "mejora": "3D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno+",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "xDxEhu5hN56U8O1t",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.xDxEhu5hN56U8O1t",
+      "effects": [],
+      "flags": {},
+      "sort": 60,
+      "folder": null
+    },
+    {
+      "name": "Demoliciones",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+      "system": {
+        "atributo": "tec",
+        "mejora": "1D+1",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno-mins",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "tBawWI8lYYCat00d",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.tBawWI8lYYCat00d",
+      "effects": [],
+      "flags": {},
+      "sort": 70,
+      "folder": null
+    },
+    {
+      "name": "Esquivar",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+      "system": {
+        "atributo": "des",
+        "mejora": "1D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "PDS6VyNWp5nO91WP",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.PDS6VyNWp5nO91WP",
+      "effects": [],
+      "flags": {},
+      "sort": 80,
+      "folder": null
+    },
+    {
+      "name": "Granadas",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+      "system": {
+        "atributo": "des",
+        "mejora": "2D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "inhGqKKo7X2TgxLx",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.inhGqKKo7X2TgxLx",
+      "effects": [],
+      "flags": {},
+      "sort": 90,
+      "folder": null
+    },
+    {
+      "name": "Manejar trajes potenciadores: armadura de soldado de asalto G-Cero",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+      "system": {
+        "atributo": "mec",
+        "mejora": "3D",
+        "avanzada": false,
+        "padre": "Manejar trajes potenciadores",
+        "tiempo": "1 turno+",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "5CInDuGAAtlNBwqE",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.5CInDuGAAtlNBwqE",
+      "effects": [],
+      "flags": {},
+      "sort": 100,
+      "folder": null
+    },
+    {
+      "name": "Manejar vehículos repulsados",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+      "system": {
+        "atributo": "mec",
+        "mejora": "2D+2",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno+",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "E8CUOiCyIhGf1pNK",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.E8CUOiCyIhGf1pNK",
+      "effects": [],
+      "flags": {},
+      "sort": 110,
+      "folder": null
+    },
+    {
+      "name": "Pelear",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/fist.svg",
+      "system": {
+        "atributo": "for",
+        "mejora": "1D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "7orymwHOk3aHI9fF",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.7orymwHOk3aHI9fF",
+      "effects": [],
+      "flags": {},
+      "sort": 120,
+      "folder": null
+    },
+    {
+      "name": "Resistencia",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/fist.svg",
+      "system": {
+        "atributo": "for",
+        "mejora": "2D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "Varios",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "ZYFR8FqWwKzJ0EvS",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.ZYFR8FqWwKzJ0EvS",
+      "effects": [],
+      "flags": {},
+      "sort": 130,
+      "folder": null
+    },
+    {
+      "name": "Seguridad",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+      "system": {
+        "atributo": "tec",
+        "mejora": "2D+1",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno-mins",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "YQfQCpip8zSPZsqK",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.YQfQCpip8zSPZsqK",
+      "effects": [],
+      "flags": {},
+      "sort": 140,
+      "folder": null
+    },
+    {
+      "name": "Supervivencia",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/brain.svg",
+      "system": {
+        "atributo": "con",
+        "mejora": "3D+1",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno-hrs",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "ZeATqkN44kM2ePyQ",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.ZeATqkN44kM2ePyQ",
+      "effects": [],
+      "flags": {},
+      "sort": 150,
+      "folder": null
+    },
+    {
+      "name": "Transportes espaciales",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+      "system": {
+        "atributo": "mec",
+        "mejora": "2D+2",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno+",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "8K4jzbeIwwuVGrBO",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.8K4jzbeIwwuVGrBO",
+      "effects": [],
+      "flags": {},
+      "sort": 160,
+      "folder": null
+    },
+    {
+      "name": "Reparar trajes potenciadores",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+      "system": {
+        "atributo": "tec",
+        "mejora": "2D+1",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "wnsBq7piDmx8H7RK",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.wnsBq7piDmx8H7RK",
+      "effects": [],
+      "flags": {},
+      "sort": 170,
+      "folder": null
+    },
+    {
+      "name": "Armadura de soldado de asalto G-Cero",
+      "type": "armadura",
+      "img": "systems/swd6redux/icons/armadura/custodian-helmet.svg",
+      "system": {
+        "fisico": "4D",
+        "energia": "3D",
+        "destreza": "1D",
+        "percepcion": false,
+        "equipada": true,
+        "modelo": "",
+        "precio": "",
+        "disponibilidad": "",
+        "dano": 0,
+        "notas": "<p>+4D físicos, +3D energía, -1D Destreza y habilidades relacionadas. Unidades espaciales 1, Movimiento 8.</p>"
+      },
+      "_id": "EwCTCxhSwkcR7zQx",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.EwCTCxhSwkcR7zQx",
+      "effects": [],
+      "flags": {},
+      "sort": 180,
+      "folder": null
+    },
+    {
+      "name": "Lanzagranadas",
+      "type": "arma",
+      "img": "systems/swd6redux/icons/arma/missile-launcher.svg",
+      "system": {
+        "clase": "explosivo",
+        "habilidad": "Armas de proyectiles",
+        "especializacion": "lanzagranadas",
+        "escala": "personaje",
+        "dano": "5D",
+        "danoTexto": "5D/4D/3D/2D",
+        "danoMax": "",
+        "tramos": "5D/4D/3D/2D",
+        "dificultad": "",
+        "alcance": {
+          "min": 5,
+          "corto": 50,
+          "medio": 100,
+          "largo": 200
+        },
+        "alcanceTexto": "5-50/100/200",
+        "alcanceAtm": {
+          "min": 0,
+          "corto": 0,
+          "medio": 0,
+          "largo": 0
+        },
+        "alcanceAtmTexto": "",
+        "radio": "0-2/4/6/10",
+        "municion": {
+          "valor": 30,
+          "max": 30
+        },
+        "cadencia": "1",
+        "control": "0D",
+        "angulo": "",
+        "artilleros": "",
+        "tipoDano": "fisico",
+        "ionico": false,
+        "aturdidor": false,
+        "equipada": true,
+        "cantidad": 1,
+        "modelo": "Lanzagranadas",
+        "precio": "500",
+        "disponibilidad": "2, X",
+        "notas": "<p>Granadas de fragmentación. En el espacio, alcance 0/1/2.</p>"
+      },
+      "_id": "nIIIuCScb1FJv75i",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.nIIIuCScb1FJv75i",
+      "effects": [],
+      "flags": {},
+      "sort": 230,
+      "folder": null
+    },
+    {
+      "name": "Lanzagranadas: gas o aturdidoras",
+      "type": "arma",
+      "img": "systems/swd6redux/icons/arma/missile-launcher.svg",
+      "system": {
+        "clase": "explosivo",
+        "habilidad": "Armas de proyectiles",
+        "especializacion": "lanzagranadas",
+        "escala": "personaje",
+        "dano": "5D",
+        "danoTexto": "5D/4D/3D/2D",
+        "danoMax": "",
+        "tramos": "5D/4D/3D/2D",
+        "dificultad": "",
+        "alcance": {
+          "min": 5,
+          "corto": 50,
+          "medio": 100,
+          "largo": 200
+        },
+        "alcanceTexto": "5-50/100/200",
+        "alcanceAtm": {
+          "min": 0,
+          "corto": 0,
+          "medio": 0,
+          "largo": 0
+        },
+        "alcanceAtmTexto": "",
+        "radio": "0-2/4/6/8",
+        "municion": {
+          "valor": 30,
+          "max": 30
+        },
+        "cadencia": "1",
+        "control": "0D",
+        "angulo": "",
+        "artilleros": "",
+        "tipoDano": "fisico",
+        "ionico": false,
+        "aturdidor": true,
+        "equipada": true,
+        "cantidad": 1,
+        "modelo": "Lanzagranadas",
+        "precio": "500",
+        "disponibilidad": "2, X",
+        "notas": "<p>Granadas de gas o aturdidoras. En el espacio, alcance 0/1/2.</p>"
+      },
+      "_id": "xQyxCRW3mzfMDiBk",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.xQyxCRW3mzfMDiBk",
+      "effects": [],
+      "flags": {},
+      "sort": 250,
+      "folder": null
+    },
+    {
+      "name": "Lanzador de mini torpedos de protones",
+      "type": "arma",
+      "img": "systems/swd6redux/icons/arma/missile-launcher.svg",
+      "system": {
+        "clase": "distancia",
+        "habilidad": "Artillería naval",
+        "especializacion": "lanzador de torpedos de protones",
+        "escala": "personaje",
+        "dano": "6D",
+        "danoTexto": "6D",
+        "danoMax": "",
+        "tramos": "",
+        "dificultad": "",
+        "alcance": {
+          "min": 25,
+          "corto": 100,
+          "medio": 300,
+          "largo": 700
+        },
+        "alcanceTexto": "25-100/300/700",
+        "alcanceAtm": {
+          "min": 0,
+          "corto": 0,
+          "medio": 0,
+          "largo": 0
+        },
+        "alcanceAtmTexto": "",
+        "radio": "",
+        "municion": {
+          "valor": 6,
+          "max": 6
+        },
+        "cadencia": "",
+        "control": "0D",
+        "angulo": "",
+        "artilleros": "",
+        "tipoDano": "energia",
+        "ionico": false,
+        "aturdidor": false,
+        "equipada": true,
+        "cantidad": 1,
+        "modelo": "",
+        "precio": "",
+        "disponibilidad": "",
+        "notas": "<p>En el espacio, alcance 1/3/7.</p>"
+      },
+      "_id": "8O4xYry62uj7YReh",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.8O4xYry62uj7YReh",
+      "effects": [],
+      "flags": {},
+      "sort": 260,
+      "folder": null
+    },
+    {
+      "name": "Cañón bláster",
+      "type": "arma",
+      "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+      "system": {
+        "clase": "distancia",
+        "habilidad": "Blásteres",
+        "especializacion": "",
+        "escala": "personaje",
+        "dano": "6D",
+        "danoTexto": "6D",
+        "danoMax": "",
+        "tramos": "",
+        "dificultad": "",
+        "alcance": {
+          "min": 10,
+          "corto": 50,
+          "medio": 100,
+          "largo": 150
+        },
+        "alcanceTexto": "10-50/100/150",
+        "alcanceAtm": {
+          "min": 0,
+          "corto": 0,
+          "medio": 0,
+          "largo": 0
+        },
+        "alcanceAtmTexto": "",
+        "radio": "",
+        "municion": {
+          "valor": 0,
+          "max": 0
+        },
+        "cadencia": "",
+        "control": "0D",
+        "angulo": "",
+        "artilleros": "",
+        "tipoDano": "energia",
+        "ionico": false,
+        "aturdidor": false,
+        "equipada": true,
+        "cantidad": 1,
+        "modelo": "",
+        "precio": "",
+        "disponibilidad": "",
+        "notas": ""
+      },
+      "_id": "XWkNAqalXawkDRKP",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.XWkNAqalXawkDRKP",
+      "effects": [],
+      "flags": {},
+      "sort": 270,
+      "folder": null
+    },
+    {
+      "name": "Cortadores láser",
+      "type": "arma",
+      "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+      "system": {
+        "clase": "distancia",
+        "habilidad": "Blásteres",
+        "especializacion": "",
+        "escala": "caza",
+        "dano": "3D",
+        "danoTexto": "3D",
+        "danoMax": "",
+        "tramos": "",
+        "dificultad": "",
+        "alcance": {
+          "min": 0,
+          "corto": 0,
+          "medio": 0,
+          "largo": 0
+        },
+        "alcanceTexto": "",
+        "alcanceAtm": {
+          "min": 0,
+          "corto": 0,
+          "medio": 0,
+          "largo": 0
+        },
+        "alcanceAtmTexto": "",
+        "radio": "",
+        "municion": {
+          "valor": 0,
+          "max": 0
+        },
+        "cadencia": "",
+        "control": "0D",
+        "angulo": "",
+        "artilleros": "",
+        "tipoDano": "energia",
+        "ionico": false,
+        "aturdidor": false,
+        "equipada": true,
+        "cantidad": 1,
+        "modelo": "",
+        "precio": "",
+        "disponibilidad": "",
+        "notas": ""
+      },
+      "_id": "zFnT08aEzTg42SsO",
+      "_key": "!actors.items!Fps70rZTTWQJO6kG.zFnT08aEzTg42SsO",
+      "effects": [],
+      "flags": {},
+      "sort": 280,
+      "folder": null
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "prototypeToken": {
+    "name": "Soldado de asalto G-Cero",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "estado"
+    },
+    "texture": {
+      "src": "systems/swd6redux/icons/actor/spartan-helmet.svg"
+    },
+    "sight": {
+      "enabled": false
+    }
   },
-  "sight": {
-   "enabled": false
+  "folder": "GmDnQAm0mkIWkZPj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
   }
- },
- "folder": "GmDnQAm0mkIWkZPj",
- "sort": 0,
- "ownership": {
-  "default": 0
- }
 }

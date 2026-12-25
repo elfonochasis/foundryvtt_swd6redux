@@ -80,7 +80,7 @@ export async function actualizar(msg, cambios) {
 /** Una reacción fija la dificultad de los ataques hasta el final del turno. */
 async function sincronizarDefensa(d) {
   if (!d.defensa || (d.salvaje[0] === 1 && !d.resolucion)) return;
-  const a = await fromUuid(d.actor);
+  const a = await fromUuid(d.defensa.uuid ?? d.actor);
   if (a?.isOwner) await a.update({ [`system.turno.${d.defensa.campo}`]: { valor: totalDe(d), total: d.defensa.total, tipo: d.defensa.tipo } });
 }
 
@@ -90,6 +90,7 @@ async function sincronizarDefensa(d) {
  * @param {Actor} actor quien tira
  * @param {object} o
  *   titulo, puntos (código propio), equipo [{etiqueta,puntos}] (no se dobla con Punto de Fuerza),
+ *   proceso (el resultado se aplica al momento: antes se ofrece gastar Puntos de Personaje),
  *   limite (clave de LIMITE_PP), nivel/numero de dificultad, ataque, defensa, reaccion, rapido, sinAcciones, siempre
  */
 export async function tirar(actor, o) {
@@ -166,7 +167,29 @@ export async function tirar(actor, o) {
   const msg = await publicar(actor, datos, { rolls: [t.roll] });
   await sincronizarDefensa(msg.flags[SYS]);
   if (actor?.isOwner && s.turno && !o.sinAcciones && r.acciones !== s.turno.acciones && s.turno.acciones !== undefined) await actor.update({ "system.turno.acciones": Math.max(1, r.acciones) });
+  if (o.proceso) await rematar(msg);
   return { msg, datos: msg.flags[SYS], total: totalDe(msg.flags[SYS]), r };
+}
+
+/** Tira un Punto de Personaje y lo suma a la tarjeta. */
+async function gastarPP(msg) {
+  const d = msg.flags[SYS], a = await fromUuid(d.actor), pp = a?.system?.puntos?.personaje ?? 0;
+  if (a?.system.turno?.fuerza) return ui.notifications.warn("No se pueden gastar Puntos de Personaje en el mismo turno que un Punto de Fuerza.");
+  if (!pp) return ui.notifications.warn(`${a?.name ?? "Nadie"} no tiene Puntos de Personaje.`);
+  const roll = await new Roll("1d6x6[Punto de Personaje]").evaluate();
+  await game.dice3d?.showForRoll(roll, game.user, true);
+  await a.update({ "system.puntos.personaje": pp - 1, "system.turno.pp": true });
+  return actualizar(msg, { pp: [...d.pp, roll.dice[0].results.map(r => r.result)] });
+}
+/** En curas, poderes o saltos el resultado se aplica enseguida: si falla, se pregunta antes de darlo por bueno. */
+async function rematar(msg) {
+  for (;;) {
+    const d = msg.flags[SYS], a = await fromUuid(d.actor), quedan = d.limite - d.pp.length, pp = a?.system?.puntos?.personaje ?? 0, falta = (d.dif ?? 0) - totalDe(d);
+    if (falta <= 0 || quedan < 1 || !pp || a.system.turno?.fuerza) break;
+    const r = await formulario({ titulo: d.titulo, boton: "Gastar 1 punto", ancho: 420, extra: [{ id: "dejar", label: "Dejarlo así" }], contenido: `<p>Saca <b class="led">${totalDe(d)}</b> y le falta${falta > 1 ? "n" : ""} ${falta} para el éxito. Tiene ${pp} Punto${pp > 1 ? "s" : ""} de Personaje y puede gastar ${Math.min(quedan, pp)} en esta tirada.</p>` });
+    if (!r || r.accion === "dejar" || !(await gastarPP(msg))) break;
+  }
+  await actualizar(msg, { cerrada: true });
 }
 
 /* ================ Habilidades y atributos ================ */
@@ -240,6 +263,7 @@ export async function atacar(arma, { quien, puntosFijos, atm = false, rapido } =
   const dueno = arma.actor, s = arma.system, vehiculo = ["vehiculo", "nave"].includes(dueno.type);
   const actor = vehiculo ? quien : dueno;
   if (s.municion.max && s.municion.valor < 1) return ui.notifications.warn(`${arma.name} no tiene munición. Recarga antes de disparar.`);
+  if (s.clase === "explosivo" && !s.municion.max && s.cantidad < 1) return ui.notifications.warn(`No quedan unidades de ${arma.name}.`);
   const nombreHab = s.habilidad || (s.cuerpo ? "Pelear" : "Blásteres");
   const h = puntosFijos != null ? { nombre: nombreHab, puntos: puntosFijos, limite: "ninguno" } : actor ? buscarHabilidad(actor, nombreHab, s.especializacion) : null;
   if (!h) return ui.notifications.warn(vehiculo ? "Elige quién dispara el arma en la pestaña Tripulación." : `${actor?.name ?? "El actor"} no tiene la habilidad ${nombreHab}.`);
@@ -277,6 +301,21 @@ export async function atacar(arma, { quien, puntosFijos, atm = false, rapido } =
   return res;
 }
 
+/** Dificultad de un ataque contra la defensa de un objetivo: escala, armas contra manos desnudas y misiles contra blancos veloces. */
+async function contra(a, o, defensa, base) {
+  let dif = base;
+  if (defensa?.valor) {
+    let v = defensa.valor;
+    const esq = R.escala(a.escala, o.escala ?? "personaje").esquivar;
+    if (esq) v += await suma(esq);
+    if (a.cuerpo && defensa.tipo === "Bloquear" && !a.armado) v += 5;
+    if (a.cuerpo && defensa.tipo === "Bloquear desarmado" && a.armado) v -= 10; // +10 del atacante armado (pág. 94)
+    dif = defensa.total ? base + v : v;
+  }
+  if (a.misil) dif += o.velocidad >= 6 ? 20 : o.velocidad === 5 ? 15 : o.velocidad === 4 ? 10 : o.velocidad === 3 ? 5 : 0;
+  return dif;
+}
+
 /** Calcula la dificultad frente a cada objetivo: alcance o defensa, más cobertura y situación. */
 async function prepararAtaque(d, a, r) {
   const extraPuntos = (R.COBERTURA[r.cobertura]?.[1] ?? 0) + (R.VISIBILIDAD[r.visibilidad]?.[1] ?? 0) + (R.SITUACION[r.situacion]?.[1] ?? 0) + (R.LOCALIZACION[r.localizacion]?.[1] ?? 0) + R.puntos(r.modDif);
@@ -286,17 +325,8 @@ async function prepararAtaque(d, a, r) {
   if (extraPuntos) difs.push(`${R.conSigno(extraPuntos)} a la dificultad: ${extra > 0 ? "+" : ""}${extra}`);
   const objetivos = [];
   for (const o of a.objetivos) {
-    let dif = base;
-    if (o.defensa?.valor) {
-      let v = o.defensa.valor;
-      const esq = R.escala(a.escala, o.escala).esquivar;
-      if (esq) v += await suma(esq);
-      if (a.cuerpo && o.defensa.tipo === "Bloquear" && !a.armado) v += 5;
-      if (a.cuerpo && o.defensa.tipo === "Bloquear desarmado" && a.armado) v -= 10; // +10 del atacante armado (pág. 94)
-      dif = o.defensa.total ? base + v : v;
-    }
-    if (a.misil) dif += o.velocidad >= 6 ? 20 : o.velocidad === 5 ? 15 : o.velocidad === 4 ? 10 : o.velocidad === 3 ? 5 : 0;
-    objetivos.push({ uuid: o.uuid, nombre: o.nombre, img: o.img, dif: Math.max(1, dif + extra), defensa: o.defensa?.valor ? o.defensa.tipo : "" });
+    const dif = await contra(a, o, o.defensa, base);
+    objetivos.push({ uuid: o.uuid, nombre: o.nombre, img: o.img, dif: Math.max(1, dif + extra), defensa: o.defensa?.valor ? o.defensa.tipo : "", escala: o.escala, velocidad: o.velocidad });
   }
   d.objetivos = objetivos;
   if (!objetivos.length && d.dif != null) d.dif = Math.max(1, d.dif + extra);
@@ -304,7 +334,7 @@ async function prepararAtaque(d, a, r) {
   d.difMods = difs;
   d.alcance = r.alcance ? R.ALCANCES[r.alcance].label : "";
   d.ataque = {
-    arma: a.arma, nombre: a.nombre, img: a.img, tieneDano: a.tieneDano, espadaLaser: a.espadaLaser, atacante: a.atacante, dueno: a.dueno, danoEscala: a.danoEscala, escala: a.escala,
+    arma: a.arma, nombre: a.nombre, img: a.img, tieneDano: a.tieneDano, espadaLaser: a.espadaLaser, atacante: a.atacante, dueno: a.dueno, danoEscala: a.danoEscala, escala: a.escala, cuerpo: a.cuerpo, armado: a.armado, misil: a.misil,
     aturdir: !!r.aturdir, localizacion: r.localizacion || "", fuerza: !!(await fromUuid(a.atacante))?.system?.turno?.fuerza, alcance: r.alcance || "", base, extra
   };
 }
@@ -313,10 +343,9 @@ async function prepararAtaque(d, a, r) {
 async function recalcular(msg) {
   const d = msg.flags[SYS];
   const objetivos = [];
-  const arma = await fromUuid(d.ataque.arma);
   for (const o of d.objetivos) {
-    const a = await fromUuid(o.uuid), def = a?.system?.turno?.[arma?.system?.cuerpo ? "cuerpo" : "distancia"];
-    objetivos.push(def?.valor ? { ...o, dif: Math.max(1, (def.total ? d.ataque.base : 0) + def.valor + d.ataque.extra), defensa: def.tipo } : o);
+    const def = (await fromUuid(o.uuid))?.system?.turno?.[d.ataque.cuerpo ? "cuerpo" : "distancia"];
+    objetivos.push(def?.valor ? { ...o, dif: Math.max(1, (await contra(d.ataque, o, def, d.ataque.base)) + d.ataque.extra), defensa: def.tipo } : o);
   }
   await actualizar(msg, { objetivos });
 }
@@ -370,7 +399,7 @@ export async function resistir(actor, dano, nombre = "Daño") {
   let base, extra = null;
   if (vehiculo) {
     base = R.puntos(s.resistencia);
-    if (!dano.ionico && s.escudosActuales) extra = { angulos: ["frontal", "trasero", "izquierdo", "derecho"].map(k => ({ k, v: s.escudos[k] })) };
+    if (!dano.ionico && s.escudosActuales) extra = { angulos: ["frontal", "trasero", "izquierdo", "derecho"].map(k => ({ k, v: Math.min(s.escudos[k], Math.floor(s.escudosActuales / 3)) })).filter(x => x.v) };
   } else {
     base = s.atributo("for");
     equipo.push({ etiqueta: "Armadura", puntos: s.armadura[dano.tipo ?? "fisico"] });
@@ -379,7 +408,8 @@ export async function resistir(actor, dano, nombre = "Daño") {
     titulo: vehiculo ? `${actor.type === "nave" ? "Casco" : "Resistencia"} contra ${nombre}` : `Resistir ${nombre}`, puntos: base, equipo, sinAcciones: true, siempre: true, limite: vehiculo ? "ninguno" : "resistencia",
     numero: dano.total, boton: "Resistir", extra, texto: `Daño recibido: ${dano.total}`,
     alTirar: async (d, r) => {
-      if (r.angulo && s.escudos?.[r.angulo]) { d.suma += await suma(s.escudos[r.angulo] * 3); d.mods.push(`Escudo ${r.angulo} +${s.escudos[r.angulo]}D`); }
+      const escudo = extra?.angulos.find(x => x.k === r.angulo)?.v;
+      if (escudo) { d.suma += await suma(escudo * 3); d.mods.push(`Escudo ${r.angulo} +${escudo}D`); }
       d.dif = null; d.resistencia = { ...dano, actor: actor.uuid, vehiculo }; d.oculta = false;
     }
   });
@@ -396,15 +426,7 @@ async function aplicarResistencia(msg) {
 /* ================ Botones de las tarjetas ================ */
 
 const ACCIONES = {
-  async pp(msg, d) {
-    const a = await fromUuid(d.actor), pp = a?.system?.puntos?.personaje ?? 0;
-    if (a.system.turno?.fuerza) return ui.notifications.warn("No se pueden gastar Puntos de Personaje en el mismo turno que un Punto de Fuerza.");
-    if (!pp) return ui.notifications.warn(`${a.name} no tiene Puntos de Personaje.`);
-    const roll = await new Roll("1d6x6[Punto de Personaje]").evaluate();
-    await game.dice3d?.showForRoll(roll, game.user, true);
-    await a.update({ "system.puntos.personaje": pp - 1, "system.turno.pp": true });
-    await actualizar(msg, { pp: [...d.pp, roll.dice[0].results.map(r => r.result)] });
-  },
+  pp: msg => gastarPP(msg),
   uno: (msg, d, b) => actualizar(msg, { resolucion: b.dataset.valor }),
   dano: msg => tirarDano(msg),
   recalcular: msg => recalcular(msg),

@@ -184,6 +184,7 @@ De [game-icons.net](https://game-icons.net), licencia [CC BY 3.0](https://creati
 - shaking-hands: delapouite
 - sharp-smile: lorc
 - shield: sbed
+- skull-crossed-bones: lorc
 - sleepy: lorc
 - sling: delapouite
 - slingshot: delapouite

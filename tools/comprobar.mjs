@@ -16,6 +16,8 @@ const sys = JSON.parse(fs.readFileSync(en("system.json"), "utf8"));
 for (const s of [...sys.styles, ...sys.esmodules, ...sys.languages.map(l => l.path)]) if (!fs.existsSync(en(s))) err(`system.json cita ${s}, que no existe`);
 for (const [, u] of fs.readFileSync(en("styles/swd6.css"), "utf8").matchAll(/url\("([^"]+)"\)/g)) if (!fs.existsSync(en("styles", u))) err(`El CSS cita ${u}, que no existe`);
 
+for (const f of recorrer(en("module"), ".mjs")) for (const [, u] of fs.readFileSync(f, "utf8").matchAll(/\$\{RUTA\}\/(icons\/[\w/-]+\.svg)/g)) if (!fs.existsSync(en(u))) err(`${f} cita ${u}, que no existe`);
+
 const ids = new Set();
 let docs = 0;
 const imagen = (img, donde) => { if (img?.startsWith(`systems/${sys.id}/`) && !fs.existsSync(en(img.slice(`systems/${sys.id}/`.length)))) err(`${donde}: falta ${img}`); };

@@ -1,272 +1,342 @@
 {
- "_id": "GTRzqD79zKzp7Vgb",
- "_key": "!actors!GTRzqD79zKzp7Vgb",
- "name": "Soldado de asalto acuático",
- "type": "pnj",
- "img": "systems/swd6redux/icons/actor/spartan-helmet.svg",
- "system": {
-  "atributos": {
-   "con": {
-    "valor": "3D"
-   },
-   "des": {
-    "valor": "3D"
-   },
-   "for": {
-    "valor": "2D+2"
-   },
-   "mec": {
-    "valor": "3D"
-   },
-   "per": {
-    "valor": "3D"
-   },
-   "tec": {
-    "valor": "3D"
-   }
-  },
-  "movimiento": 10,
-  "categoria": "El Imperio Galáctico",
-  "notas": "<p class=\"ref\">Manual, pág. 282</p>"
- },
- "items": [
-  {
-   "name": "Blásteres",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
-   "system": {
-    "atributo": "des",
-    "mejora": "1D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "sRZO1LGxY01ZNwAA",
-   "_key": "!actors.items!GTRzqD79zKzp7Vgb.sRZO1LGxY01ZNwAA",
-   "effects": [],
-   "flags": {},
-   "sort": 0,
-   "folder": null
-  },
-  {
-   "name": "Bloquear desarmado",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
-   "system": {
-    "atributo": "des",
-    "mejora": "1D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "79e8r04JfFr1AhRU",
-   "_key": "!actors.items!GTRzqD79zKzp7Vgb.79e8r04JfFr1AhRU",
-   "effects": [],
-   "flags": {},
-   "sort": 10,
-   "folder": null
-  },
-  {
-   "name": "Manejar vehículos acuáticos",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
-   "system": {
-    "atributo": "mec",
-    "mejora": "0D+2",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno+",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "9HLdOacJPu6ESelA",
-   "_key": "!actors.items!GTRzqD79zKzp7Vgb.9HLdOacJPu6ESelA",
-   "effects": [],
-   "flags": {},
-   "sort": 20,
-   "folder": null
-  },
-  {
-   "name": "Nadar",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/fist.svg",
-   "system": {
-    "atributo": "for",
-    "mejora": "2D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno-hrs",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "hhMGACMplpQqJLHx",
-   "_key": "!actors.items!GTRzqD79zKzp7Vgb.hhMGACMplpQqJLHx",
-   "effects": [],
-   "flags": {},
-   "sort": 30,
-   "folder": null
-  },
-  {
-   "name": "Pelear",
-   "type": "habilidad",
-   "img": "systems/swd6redux/icons/habilidad/fist.svg",
-   "system": {
-    "atributo": "for",
-    "mejora": "1D",
-    "avanzada": false,
-    "padre": "",
-    "tiempo": "1 turno",
-    "requisito": "",
-    "notas": ""
-   },
-   "_id": "W2fFkarFPTcJJfQ4",
-   "_key": "!actors.items!GTRzqD79zKzp7Vgb.W2fFkarFPTcJJfQ4",
-   "effects": [],
-   "flags": {},
-   "sort": 40,
-   "folder": null
-  },
-  {
-   "name": "12",
-   "type": "equipo",
-   "img": "systems/swd6redux/icons/equipo/cog.svg",
-   "system": {
-    "cantidad": 1,
-    "modelo": "",
-    "precio": "",
-    "disponibilidad": "",
-    "paqmed": false,
-    "notas": "<p>nadando</p>"
-   },
-   "_id": "J2oEH3rq7pFqWW6U",
-   "_key": "!actors.items!GTRzqD79zKzp7Vgb.J2oEH3rq7pFqWW6U",
-   "effects": [],
-   "flags": {},
-   "sort": 50,
-   "folder": null
-  },
-  {
-   "name": "Fusil submarino con bláster",
-   "type": "equipo",
-   "img": "systems/swd6redux/icons/equipo/cog.svg",
-   "system": {
-    "cantidad": 1,
-    "modelo": "",
-    "precio": "",
-    "disponibilidad": "",
-    "paqmed": false,
-    "notas": "<p>bláster: 5D, 0-10/50/100 [aire], 0-5, 25/35 [bajo el agua], arpones: 4D, 0-5/15/25 [bajo el agua]</p>"
-   },
-   "_id": "emPCYo2W9r7BDldV",
-   "_key": "!actors.items!GTRzqD79zKzp7Vgb.emPCYo2W9r7BDldV",
-   "effects": [],
-   "flags": {},
-   "sort": 60,
-   "folder": null
-  },
-  {
-   "name": "Granada de fragmentación",
-   "type": "arma",
-   "img": "systems/swd6redux/icons/arma/grenade.svg",
-   "system": {
-    "clase": "explosivo",
-    "habilidad": "Granadas",
-    "especializacion": "",
-    "escala": "personaje",
-    "dano": "5D",
-    "danoTexto": "5D/4D/3D/2D",
-    "danoMax": "",
-    "tramos": "5D/4D/3D/2D",
-    "dificultad": "",
-    "alcance": {
-     "min": 3,
-     "corto": 7,
-     "medio": 20,
-     "largo": 40
-    },
-    "alcanceTexto": "3-7/20/40",
-    "alcanceAtm": {
-     "min": 0,
-     "corto": 0,
-     "medio": 0,
-     "largo": 0
-    },
-    "alcanceAtmTexto": "",
-    "radio": "0-2/4/6/10",
-    "municion": {
-     "valor": 0,
-     "max": 0
-    },
-    "cadencia": "",
-    "control": "0D",
-    "angulo": "",
-    "artilleros": "",
-    "tipoDano": "fisico",
-    "ionico": false,
-    "aturdidor": false,
-    "equipada": true,
-    "cantidad": 1,
-    "modelo": "Granada",
-    "precio": "200",
-    "disponibilidad": "1, R",
-    "notas": "<p class=\"ref\">Manual, pág. 375</p>"
-   },
-   "_id": "WcnBvxYQ1ZjwjwXx",
-   "_key": "!actors.items!GTRzqD79zKzp7Vgb.WcnBvxYQ1ZjwjwXx",
-   "effects": [],
-   "flags": {},
-   "sort": 70,
-   "folder": null
-  },
-  {
-   "name": "Armadura de soldado de asalto acuático",
-   "type": "armadura",
-   "img": "systems/swd6redux/icons/armadura/custodian-helmet.svg",
-   "system": {
-    "fisico": "1D",
-    "energia": "1D",
-    "destreza": "0D",
-    "percepcion": false,
-    "equipada": true,
-    "modelo": "",
-    "precio": "",
-    "disponibilidad": "",
-    "dano": 0,
-    "notas": "<p>+1D físicos y energía, aumenta nadar en +2D</p>"
-   },
-   "_id": "OD69t5jSOh7yRZGQ",
-   "_key": "!actors.items!GTRzqD79zKzp7Vgb.OD69t5jSOh7yRZGQ",
-   "effects": [],
-   "flags": {},
-   "sort": 80,
-   "folder": null
-  }
- ],
- "effects": [],
- "flags": {},
- "prototypeToken": {
+  "_id": "GTRzqD79zKzp7Vgb",
+  "_key": "!actors!GTRzqD79zKzp7Vgb",
   "name": "Soldado de asalto acuático",
-  "displayName": 20,
-  "actorLink": false,
-  "disposition": -1,
-  "displayBars": 20,
-  "bar1": {
-   "attribute": "estado"
+  "type": "pnj",
+  "img": "systems/swd6redux/icons/actor/spartan-helmet.svg",
+  "system": {
+    "atributos": {
+      "con": {
+        "valor": "3D"
+      },
+      "des": {
+        "valor": "3D"
+      },
+      "for": {
+        "valor": "2D+2"
+      },
+      "mec": {
+        "valor": "3D"
+      },
+      "per": {
+        "valor": "3D"
+      },
+      "tec": {
+        "valor": "3D"
+      }
+    },
+    "movimiento": 10,
+    "categoria": "El Imperio Galáctico",
+    "notas": "<p>Movimiento nadando: 12.</p><p class=\"ref\">Manual, pág. 282</p>"
   },
-  "texture": {
-   "src": "systems/swd6redux/icons/actor/spartan-helmet.svg"
+  "items": [
+    {
+      "name": "Blásteres",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+      "system": {
+        "atributo": "des",
+        "mejora": "1D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "sRZO1LGxY01ZNwAA",
+      "_key": "!actors.items!GTRzqD79zKzp7Vgb.sRZO1LGxY01ZNwAA",
+      "effects": [],
+      "flags": {},
+      "sort": 0,
+      "folder": null
+    },
+    {
+      "name": "Bloquear desarmado",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+      "system": {
+        "atributo": "des",
+        "mejora": "1D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "79e8r04JfFr1AhRU",
+      "_key": "!actors.items!GTRzqD79zKzp7Vgb.79e8r04JfFr1AhRU",
+      "effects": [],
+      "flags": {},
+      "sort": 10,
+      "folder": null
+    },
+    {
+      "name": "Manejar vehículos acuáticos",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+      "system": {
+        "atributo": "mec",
+        "mejora": "0D+2",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno+",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "9HLdOacJPu6ESelA",
+      "_key": "!actors.items!GTRzqD79zKzp7Vgb.9HLdOacJPu6ESelA",
+      "effects": [],
+      "flags": {},
+      "sort": 20,
+      "folder": null
+    },
+    {
+      "name": "Nadar",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/fist.svg",
+      "system": {
+        "atributo": "for",
+        "mejora": "2D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno-hrs",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "hhMGACMplpQqJLHx",
+      "_key": "!actors.items!GTRzqD79zKzp7Vgb.hhMGACMplpQqJLHx",
+      "effects": [],
+      "flags": {},
+      "sort": 30,
+      "folder": null
+    },
+    {
+      "name": "Pelear",
+      "type": "habilidad",
+      "img": "systems/swd6redux/icons/habilidad/fist.svg",
+      "system": {
+        "atributo": "for",
+        "mejora": "1D",
+        "avanzada": false,
+        "padre": "",
+        "tiempo": "1 turno",
+        "requisito": "",
+        "notas": ""
+      },
+      "_id": "W2fFkarFPTcJJfQ4",
+      "_key": "!actors.items!GTRzqD79zKzp7Vgb.W2fFkarFPTcJJfQ4",
+      "effects": [],
+      "flags": {},
+      "sort": 40,
+      "folder": null
+    },
+    {
+      "name": "Fusil submarino: bláster",
+      "type": "arma",
+      "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+      "system": {
+        "clase": "distancia",
+        "habilidad": "Blásteres",
+        "especializacion": "",
+        "escala": "personaje",
+        "dano": "5D",
+        "danoTexto": "5D",
+        "danoMax": "",
+        "tramos": "",
+        "dificultad": "",
+        "alcance": {
+          "min": 0,
+          "corto": 10,
+          "medio": 50,
+          "largo": 100
+        },
+        "alcanceTexto": "0-10/50/100",
+        "alcanceAtm": {
+          "min": 0,
+          "corto": 0,
+          "medio": 0,
+          "largo": 0
+        },
+        "alcanceAtmTexto": "",
+        "radio": "",
+        "municion": {
+          "valor": 0,
+          "max": 0
+        },
+        "cadencia": "",
+        "control": "0D",
+        "angulo": "",
+        "artilleros": "",
+        "tipoDano": "energia",
+        "ionico": false,
+        "aturdidor": false,
+        "equipada": true,
+        "cantidad": 1,
+        "modelo": "Granada",
+        "precio": "200",
+        "disponibilidad": "1, R",
+        "notas": "<p>Bajo el agua, alcance 0-5/25/35.</p>"
+      },
+      "_id": "emPCYo2W9r7BDldV",
+      "_key": "!actors.items!GTRzqD79zKzp7Vgb.emPCYo2W9r7BDldV",
+      "effects": [],
+      "flags": {},
+      "sort": 60,
+      "folder": null
+    },
+    {
+      "name": "Granada de fragmentación",
+      "type": "arma",
+      "img": "systems/swd6redux/icons/arma/grenade.svg",
+      "system": {
+        "clase": "explosivo",
+        "habilidad": "Granadas",
+        "especializacion": "",
+        "escala": "personaje",
+        "dano": "5D",
+        "danoTexto": "5D/4D/3D/2D",
+        "danoMax": "",
+        "tramos": "5D/4D/3D/2D",
+        "dificultad": "",
+        "alcance": {
+          "min": 3,
+          "corto": 7,
+          "medio": 20,
+          "largo": 40
+        },
+        "alcanceTexto": "3-7/20/40",
+        "alcanceAtm": {
+          "min": 0,
+          "corto": 0,
+          "medio": 0,
+          "largo": 0
+        },
+        "alcanceAtmTexto": "",
+        "radio": "0-2/4/6/10",
+        "municion": {
+          "valor": 0,
+          "max": 0
+        },
+        "cadencia": "",
+        "control": "0D",
+        "angulo": "",
+        "artilleros": "",
+        "tipoDano": "fisico",
+        "ionico": false,
+        "aturdidor": false,
+        "equipada": true,
+        "cantidad": 1,
+        "modelo": "Granada",
+        "precio": "200",
+        "disponibilidad": "1, R",
+        "notas": "<p class=\"ref\">Manual, pág. 375</p>"
+      },
+      "_id": "WcnBvxYQ1ZjwjwXx",
+      "_key": "!actors.items!GTRzqD79zKzp7Vgb.WcnBvxYQ1ZjwjwXx",
+      "effects": [],
+      "flags": {},
+      "sort": 70,
+      "folder": null
+    },
+    {
+      "name": "Armadura de soldado de asalto acuático",
+      "type": "armadura",
+      "img": "systems/swd6redux/icons/armadura/custodian-helmet.svg",
+      "system": {
+        "fisico": "1D",
+        "energia": "1D",
+        "destreza": "0D",
+        "percepcion": false,
+        "equipada": true,
+        "modelo": "",
+        "precio": "",
+        "disponibilidad": "",
+        "dano": 0,
+        "notas": "<p>+1D físicos y energía, aumenta nadar en +2D</p>"
+      },
+      "_id": "OD69t5jSOh7yRZGQ",
+      "_key": "!actors.items!GTRzqD79zKzp7Vgb.OD69t5jSOh7yRZGQ",
+      "effects": [],
+      "flags": {},
+      "sort": 80,
+      "folder": null
+    },
+    {
+      "name": "Fusil submarino: arpones",
+      "type": "arma",
+      "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+      "system": {
+        "clase": "distancia",
+        "habilidad": "Blásteres",
+        "especializacion": "",
+        "escala": "personaje",
+        "dano": "4D",
+        "danoTexto": "4D",
+        "danoMax": "",
+        "tramos": "",
+        "dificultad": "",
+        "alcance": {
+          "min": 0,
+          "corto": 5,
+          "medio": 15,
+          "largo": 25
+        },
+        "alcanceTexto": "0-5/15/25 bajo el agua",
+        "alcanceAtm": {
+          "min": 0,
+          "corto": 0,
+          "medio": 0,
+          "largo": 0
+        },
+        "alcanceAtmTexto": "",
+        "radio": "",
+        "municion": {
+          "valor": 0,
+          "max": 0
+        },
+        "cadencia": "",
+        "control": "0D",
+        "angulo": "",
+        "artilleros": "",
+        "tipoDano": "fisico",
+        "ionico": false,
+        "aturdidor": false,
+        "equipada": true,
+        "cantidad": 1,
+        "modelo": "Granada",
+        "precio": "200",
+        "disponibilidad": "1, R",
+        "notas": ""
+      },
+      "_id": "VdlDB7r9W2oYCPme",
+      "_key": "!actors.items!GTRzqD79zKzp7Vgb.VdlDB7r9W2oYCPme",
+      "effects": [],
+      "flags": {},
+      "sort": 61,
+      "folder": null
+    }
+  ],
+  "effects": [],
+  "flags": {},
+  "prototypeToken": {
+    "name": "Soldado de asalto acuático",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "estado"
+    },
+    "texture": {
+      "src": "systems/swd6redux/icons/actor/spartan-helmet.svg"
+    },
+    "sight": {
+      "enabled": false
+    }
   },
-  "sight": {
-   "enabled": false
+  "folder": "GmDnQAm0mkIWkZPj",
+  "sort": 0,
+  "ownership": {
+    "default": 0
   }
- },
- "folder": "GmDnQAm0mkIWkZPj",
- "sort": 0,
- "ownership": {
-  "default": 0
- }
 }

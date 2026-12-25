@@ -1,60 +1,60 @@
 {
- "_id": "96YCFXj8wxNKoARV",
- "_key": "!actors!96YCFXj8wxNKoARV",
- "name": "Ysalamiri",
- "type": "criatura",
- "img": "systems/swd6redux/icons/criatura/gecko.svg",
- "system": {
-  "atributos": {
-   "con": {
-    "valor": "0D"
-   },
-   "des": {
-    "valor": "0D"
-   },
-   "for": {
-    "valor": "0D"
-   },
-   "mec": {
-    "valor": "0D"
-   },
-   "per": {
-    "valor": "1D+1"
-   },
-   "tec": {
-    "valor": "0D"
-   }
-  },
-  "movimiento": 0,
-  "movimientoTexto": "0",
-  "tamano": "Hasta 50 centímetros de longitud.",
-  "categoria": "Criatura neutralizadora de la Fuerza",
-  "escala": "personaje",
-  "terquedad": "",
-  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Neutralizar la Fuerza:</strong> Los ysalamiri pueden crear “burbujas” en las que la Fuerza no puede ser manipulada. Un solo ysalamiri puede formar una burbuja defensiva de hasta 10 metros de radio. Dentro de esa burbuja, los personajes no pueden usar habilidades de la Fuerza, Puntos de Fuerza ni Puntos de Personaje. Los ataques mediante Fuerza dirigidos a un ysalamiri se disipan en cuanto entran en la burbuja creada por la criatura.</li></ul><p class=\"ref\">Manual, pág. 347</p>"
- },
- "items": [],
- "effects": [],
- "flags": {},
- "prototypeToken": {
+  "_id": "96YCFXj8wxNKoARV",
+  "_key": "!actors!96YCFXj8wxNKoARV",
   "name": "Ysalamiri",
-  "displayName": 20,
-  "actorLink": false,
-  "disposition": -1,
-  "displayBars": 20,
-  "bar1": {
-   "attribute": "estado"
+  "type": "criatura",
+  "img": "systems/swd6redux/icons/criatura/gecko.svg",
+  "system": {
+    "atributos": {
+      "con": {
+        "valor": "0D"
+      },
+      "des": {
+        "valor": "0D+2"
+      },
+      "for": {
+        "valor": "0D+2"
+      },
+      "mec": {
+        "valor": "0D"
+      },
+      "per": {
+        "valor": "1D+1"
+      },
+      "tec": {
+        "valor": "0D"
+      }
+    },
+    "movimiento": 0,
+    "movimientoTexto": "0",
+    "tamano": "Hasta 50 centímetros de longitud.",
+    "categoria": "Criatura neutralizadora de la Fuerza",
+    "escala": "personaje",
+    "terquedad": "",
+    "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Neutralizar la Fuerza:</strong> Los ysalamiri pueden crear “burbujas” en las que la Fuerza no puede ser manipulada. Un solo ysalamiri puede formar una burbuja defensiva de hasta 10 metros de radio. Dentro de esa burbuja, los personajes no pueden usar habilidades de la Fuerza, Puntos de Fuerza ni Puntos de Personaje. Los ataques mediante Fuerza dirigidos a un ysalamiri se disipan en cuanto entran en la burbuja creada por la criatura.</li></ul><p class=\"ref\">Manual, pág. 347</p>"
   },
-  "texture": {
-   "src": "systems/swd6redux/icons/criatura/gecko.svg"
+  "items": [],
+  "effects": [],
+  "flags": {},
+  "prototypeToken": {
+    "name": "Ysalamiri",
+    "displayName": 20,
+    "actorLink": false,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "estado"
+    },
+    "texture": {
+      "src": "systems/swd6redux/icons/criatura/gecko.svg"
+    },
+    "sight": {
+      "enabled": false
+    }
   },
-  "sight": {
-   "enabled": false
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
   }
- },
- "folder": null,
- "sort": 0,
- "ownership": {
-  "default": 0
- }
 }

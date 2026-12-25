@@ -26,7 +26,7 @@ class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
       equipar(ev, b) { const i = item(this, b); return i.update({ "system.equipada": !i.system.equipada }); },
       recargar(ev, b) { return item(this, b)?.recargar(); },
       cantidad(ev, b) { const i = item(this, b); return i.update({ "system.cantidad": Math.max(0, i.system.cantidad + Number(b.dataset.paso)) }); },
-      desplegar(ev, b) { const n = b.closest("[data-item]"); n.classList.toggle("abierto"); b.setAttribute("aria-expanded", n.classList.contains("abierto")); },
+      desplegar(ev, b) { const n = b.closest("[data-item]"); n.classList.toggle("abierto"); this.abiertos[n.classList.contains("abierto") ? "add" : "delete"](n.dataset.item); b.setAttribute("aria-expanded", n.classList.contains("abierto")); },
       limpiarTurno() { return this.actor.limpiarTurno(); },
       retrato() { new foundry.applications.apps.FilePicker.implementation({ type: "image", current: this.actor.img, callback: img => this.actor.update({ img }) }).render({ force: true }); }
     }
@@ -34,6 +34,7 @@ class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
 
   tab = null;
   filtro = "";
+  abiertos = new Set();
 
   #pintarPestanas() {
     for (const n of this.element.querySelectorAll("[data-tab]")) {
@@ -64,6 +65,9 @@ class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
       n.draggable = true;
       n.addEventListener("dragstart", ev => { ev.stopPropagation(); ev.dataTransfer.setData("text/plain", JSON.stringify(this.actor.items.get(n.dataset.item).toDragData())); });
     });
+    // Lo que estaba desplegado sigue desplegado al volver a dibujar
+    for (const id of this.abiertos) { const n = el.querySelector(`li.objeto[data-item="${id}"]`); n?.classList.add("abierto"); n?.querySelector("[aria-expanded]")?.setAttribute("aria-expanded", true); }
+    el.querySelectorAll("input.led").forEach(n => n.addEventListener("focus", () => n.select()));
     el.querySelectorAll("[data-arrastre]").forEach(n => {
       n.draggable = true;
       n.addEventListener("dragstart", ev => { ev.stopPropagation(); ev.dataTransfer.setData("text/plain", JSON.stringify({ type: SYS, ...n.dataset, actor: this.actor.uuid })); });
@@ -79,6 +83,9 @@ class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
       const filtrar = () => {
         this.filtro = b.value.toLowerCase();
         el.querySelectorAll("[data-nombre]").forEach(n => { n.hidden = !!this.filtro && !n.dataset.nombre.toLowerCase().includes(this.filtro); });
+        let hay = false;
+        el.querySelectorAll(".atributos > .atributo").forEach(n => { const si = !this.filtro || !!n.querySelector("li:not([hidden])"); n.hidden = !si; hay ||= si; });
+        el.querySelector("[data-sin-resultados]").hidden = hay;
       };
       b.value = this.filtro; filtrar();
       b.addEventListener("input", filtrar); b.addEventListener("change", ev => ev.stopPropagation());
@@ -157,7 +164,7 @@ export class HojaPersona extends HojaBase {
     c.heridas = R.HERIDAS.slice(1).map((label, i) => ({ n: i + 1, label, on: s.salud.nivel === i + 1 }));
     c.aturdido = s.salud.aturdidoTurnos > 0 || s.salud.aturdidos > 0;
     c.penal = pen ? R.codigo(pen) : ""; c.penalTexto = [...s.mods.map(m => `${m.etiqueta} ${R.codigo(m.puntos)}`), ...(s.turno.acciones > 1 ? [`${s.turno.acciones} acciones ${R.codigo(-3 * (s.turno.acciones - 1))}`] : [])].join(", ");
-    c.reacciones = Object.entries(T.REACCIONES).map(([k, x]) => ({ k, label: x.label, codigo: R.codigo(T.buscarHabilidad(a, x.label).puntos) }));
+    c.reacciones = Object.entries(T.REACCIONES).filter(([k]) => k !== "espadas" || hs.some(i => i.name === "Espadas láser")).map(([k, x]) => ({ k, label: x.label, codigo: R.codigo(T.buscarHabilidad(a, x.label).puntos) }));
     c.defensas = [["A distancia", s.turno.distancia], ["Cuerpo a cuerpo", s.turno.cuerpo]].filter(d => d[1].valor).map(([label, d]) => ({ label, ...d }));
     c.proteccion = { fisico: R.codigo(s.atributo("for") + s.armadura.fisico), energia: R.codigo(s.atributo("for") + s.armadura.energia) };
     c.armas = await Promise.all((c.objetos.arma ?? []).map(async i => {

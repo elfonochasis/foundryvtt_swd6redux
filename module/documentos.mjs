@@ -189,6 +189,7 @@ const percepcion = a => {
 export class CombateSW extends Combat {
   /** Iniciativa por bandos: tira la mayor Percepción de cada uno (pág. 81). */
   async rollInitiative() {
+    if (!game.user.isGM) { ui.notifications.info("La iniciativa se tira por bandos: la lanza el director."); return this; }
     const bandos = new Map();
     for (const c of this.combatants) { const b = bandoDe(c); bandos.set(b, [...(bandos.get(b) ?? []), c]); }
     let filas = [], usados = new Set();
@@ -222,7 +223,9 @@ export class CombateSW extends Combat {
 
 /** Fin de turno: caducan defensas, acciones y aturdimientos; tiran los mortalmente heridos. */
 export async function nuevoTurno(combate, cambios, opciones) {
-  if (!soyArbitro() || !("round" in cambios) || opciones?.direction === -1 || cambios.round < 2) return;
+  if (!soyArbitro() || !("round" in cambios) || opciones?.direction === -1 || cambios.round < 1) return;
+  // Al empezar solo falta la iniciativa, si nadie la ha tirado todavía
+  if (cambios.round === 1) return combate.combatants.some(c => c.initiative == null) ? combate.rollInitiative() : undefined;
   const vistos = new Set();
   for (const c of combate.combatants) {
     const a = c.actor;
@@ -243,7 +246,7 @@ export async function nuevoTurno(combate, cambios, opciones) {
 export const ESTADOS = [
   { id: "aturdido", name: "Aturdido", img: `${RUTA}/icons/ui/star-swirl.svg` }, { id: "herido", name: "Herido", img: `${RUTA}/icons/ui/broken-shield.svg` },
   { id: "doble", name: "Doblemente herido", img: `${RUTA}/icons/ui/heart-beats.svg` }, { id: "incapacitado", name: "Incapacitado", img: `${RUTA}/icons/ui/sleepy.svg` },
-  { id: "mortal", name: "Mortalmente herido", img: `${RUTA}/icons/ui/death-skull.svg` }, { id: "dead", name: "Muerto", img: `${RUTA}/icons/ui/skull.svg` },
+  { id: "mortal", name: "Mortalmente herido", img: `${RUTA}/icons/ui/death-skull.svg` }, { id: "dead", name: "Muerto", img: `${RUTA}/icons/ui/skull-crossed-bones.svg` },
   { id: "inconsciente", name: "Inconsciente", img: `${RUTA}/icons/ui/hourglass.svg` }, { id: "ionizado", name: "Controles ionizados", img: `${RUTA}/icons/ui/power-lightning.svg` }
 ];
 const ocupados = new Set();
@@ -256,5 +259,7 @@ export async function sincronizarEstados(actor, cambios) {
   ocupados.add(actor.uuid);
   try {
     for (const [id, activo] of Object.entries(q)) if (actor.statuses.has(id) !== activo) await actor.toggleStatusEffect(id, { active: activo, overlay: id === "dead" });
+    // El gestor de combate salta a los caídos si están marcados como derrotados
+    for (const c of game.combat?.combatants ?? []) if (c.actor === actor && !!c.defeated !== q.dead) await c.update({ defeated: q.dead });
   } finally { ocupados.delete(actor.uuid); }
 }

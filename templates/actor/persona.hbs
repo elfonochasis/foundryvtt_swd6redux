@@ -39,6 +39,7 @@
         <input type="search" data-filtro placeholder="Buscar habilidad" aria-label="Buscar habilidad">
         {{#if pj}}<button type="button" class="tecla menor {{#if mejora}}pulsada{{/if}}" data-action="modo" aria-pressed="{{mejora}}">{{#if mejora}}Terminar de mejorar{{else}}Mejorar con Puntos de Personaje{{/if}}</button>{{/if}}
       </div>
+      <p class="vacio" data-sin-resultados hidden>Ninguna habilidad coincide con la búsqueda.</p>
       <div class="atributos">
         {{#each atributos}}
         <article class="atributo">
