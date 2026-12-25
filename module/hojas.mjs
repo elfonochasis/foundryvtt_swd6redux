@@ -249,7 +249,7 @@ export class HojaVehiculo extends HojaBase {
     c.armas = await Promise.all((c.objetos.arma ?? []).map(async i => ({ i, s: i.system, alcance: this.atmosfera ? i.system.alcanceAtmTexto : i.system.alcanceTexto, notas: await this._notas(i), cargas: i.system.municion.max > 0 })));
     c.escalas = opciones(R.ESCALAS, s.escala);
     c.habilidades = opciones(Object.fromEntries([["", "—"], ...CONFIG.SWD6.habilidades.filter(h => h.atributo === "mec").map(h => [h.nombre, h.nombre])]), s.habilidad);
-    c.datos = [["modelo", "Modelo"], ["clase", "Tipo"], ["tamano", "Tamaño"], ["tripulacion", "Tripulación"], ["pasajeros", "Pasajeros"], ["carga", "Capacidad de carga"], ...(c.nave ? [["autonomia", "Autonomía"], ["computadora", "Computadora de navegación"]] : [["cobertura", "Cobertura"], ["techo", "Techo de vuelo"]]), ["precio", "Precio"]].map(([k, label]) => ({ k, label, v: s[k] }));
+    c.datos = [["clase", "Tipo"], ["tamano", "Tamaño"], ["tripulacion", "Tripulación"], ["pasajeros", "Pasajeros"], ["carga", "Capacidad de carga"], ...(c.nave ? [["autonomia", "Autonomía"], ["computadora", "Computadora de navegación"]] : [["cobertura", "Cobertura"], ["techo", "Techo de vuelo"]]), ["precio", "Precio"]].map(([k, label]) => ({ k, label, v: s[k] }));
     c.notas = await enriquecer(s.notas, this.actor);
     return c;
   }

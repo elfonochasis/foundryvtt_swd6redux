@@ -55,6 +55,9 @@ async function dibujar(doc, C) {
   const app = new C({ document: doc }), c = await app._prepareContext({});
   const h = (await plantilla(C.PARTS.hoja.template))(c);
   assert(!/undefined|NaN|\[object/.test(h), `${doc.name}: ${h.match(/.{60}(undefined|NaN|\[object).{30}/s)?.[0]}`);
+  // Dos campos con el mismo nombre se guardarían como una lista y corromperían el dato
+  const n = [...h.matchAll(/ name="([^"]+)"/g)].map(m => m[1]), rep = n.filter((x, i) => n.indexOf(x) !== i);
+  assert.deepEqual(rep, [], `${doc.name}: campos repetidos`);
 }
 await prueba("compendios y hojas", async () => {
   for (const p of ["plantillas", "personajes-director", "criaturas", "droides", "vehiculos", "naves"]) for (const d of pack(p)) { try { const a = Actor.crear(d); await dibujar(a, clase("Actor", a.type)); } catch (e) { e.message = `${p}/${d.name}: ${e.message}`; throw e; } }
