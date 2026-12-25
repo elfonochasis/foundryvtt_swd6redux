@@ -1,0 +1,39 @@
+{
+ "_id": "a0Teulr8t5AAIakH",
+ "_key": "!items!a0Teulr8t5AAIakH",
+ "name": "Controlar el dolor",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil para personajes heridos o aturdidos, Fácil para personajes incapacitados, Difícil para personajes mortalmente heridos. El poder puede mantenerse “activo”, así que el personaje puede ignorar el dolor de sus heridas durante un largo periodo de tiempo. Sin embargo, cada vez que vuelva a ser herido, debe hacer una nueva tirada de controlar, con la dificultad correspondiente al nuevo nivel de la herida."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Ignora las penalizaciones por heridas y aturdimiento desde el turno en que se activa. La herida sigue ahí y puede empeorar; cada nueva herida exige otra tirada.</p><p class=\"ref\">Manual, pág. 160</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

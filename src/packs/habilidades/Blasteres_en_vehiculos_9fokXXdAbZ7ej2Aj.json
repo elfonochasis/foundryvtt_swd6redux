@@ -1,0 +1,23 @@
+{
+ "_id": "9fokXXdAbZ7ej2Aj",
+ "_key": "!items!9fokXXdAbZ7ej2Aj",
+ "name": "Blásteres en vehículos",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+ "system": {
+  "atributo": "des",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de bláster montado en vehículo (cañón bláster pesado, cañón láser pesado, cañón bláster ligero, cañón láser ligero, cañón bláster medio, cañón láser medio).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "RvDsEBzmIS9S0Wec",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

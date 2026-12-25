@@ -1,0 +1,241 @@
+{
+ "_id": "r7F6Jf3kJ3IWW0A6",
+ "_key": "!journal!r7F6Jf3kJ3IWW0A6",
+ "name": "Reglas de referencia",
+ "pages": [
+  {
+   "_id": "odumZmvkTswWj6zP",
+   "_key": "!journal.pages!r7F6Jf3kJ3IWW0A6.odumZmvkTswWj6zP",
+   "name": "Cómo usar el sistema",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Primeros pasos</h2><ol><li>Importa una plantilla del compendio <strong>Plantillas de personaje</strong> o crea un actor y arrastra encima una especie, habilidades, equipo y poderes.</li><li>En la pestaña <strong>Creación</strong> reparte los dados y comprueba los límites.</li><li>Pulsa el nombre de un atributo o una habilidad para tirar. Con Mayúsculas se tira sin ventana, con las penalizaciones ya aplicadas.</li></ol>\n<h2>Tu turno en combate</h2><ol><li>Indica en la cabecera de la hoja cuántas acciones vas a hacer. Cada acción a partir de la primera resta 1D a todas.</li><li>Fija un objetivo y pulsa el arma: la distancia, la escala y la defensa del objetivo se rellenan solas.</li><li>Si te atacan, usa los botones de <strong>Reacción</strong>. El resultado sustituye a la dificultad hasta que acabe el turno; en una reacción total, se suma.</li><li>Tras impactar, pulsa <strong>Tirar daño</strong> y después <strong>Resistir</strong> en la tarjeta. La herida se aplica al actor.</li></ol>\n<h2>Después de tirar</h2><ul><li>Con un 1 en el dado salvaje, el director elige en la tarjeta qué ocurre.</li><li>Los Puntos de Personaje se gastan desde la propia tarjeta, con los límites del manual.</li><li>El Punto de Fuerza se activa desde la hoja antes de tirar y dobla los códigos hasta el final del turno.</li></ul>"
+   },
+   "sort": 1000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "yvhQKdjBT7oC6l15",
+   "_key": "!journal.pages!r7F6Jf3kJ3IWW0A6.yvhQKdjBT7oC6l15",
+   "name": "Dificultades y modificadores",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dificultad</th><th>Número</th></tr></thead><tbody><tr><td>Muy Fácil</td><td>1-5</td></tr><tr><td>Fácil</td><td>6-10</td></tr><tr><td>Moderada</td><td>11-15</td></tr><tr><td>Difícil</td><td>16-20</td></tr><tr><td>Muy Difícil</td><td>21-30</td></tr><tr><td>Heroica</td><td>31+</td></tr></tbody></table><h2>Dificultad aleatoria (opcional)</h2><table><thead><tr><th>Tarea</th><th>Dados</th></tr></thead><tbody><tr><td>Muy Fácil</td><td>1D</td></tr><tr><td>Fácil</td><td>2D</td></tr><tr><td>Moderada</td><td>3D-4D</td></tr><tr><td>Difícil</td><td>5D-6D</td></tr><tr><td>Muy Difícil</td><td>7D-8D</td></tr><tr><td>Heroica</td><td>9D+</td></tr></tbody></table><h2>Ventaja sobre el rival</h2><table><thead><tr><th>Modificador</th><th>Ventaja</th></tr></thead><tbody><tr><td>+1 a +5</td><td>Ligera</td></tr><tr><td>+6 a +10</td><td>Buena</td></tr><tr><td>+11 a +15</td><td>Importante</td></tr><tr><td>+16 o más</td><td>Casi decisiva</td></tr></tbody></table><p class=\"ref\">Manual, pág. 79</p>"
+   },
+   "sort": 2000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "qqFLPFJrdmqouT69",
+   "_key": "!journal.pages!r7F6Jf3kJ3IWW0A6.qqFLPFJrdmqouT69",
+   "name": "Dado salvaje y puntos",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Dado salvaje</h2><table><thead><tr><th>Resultado</th><th>Efecto</th></tr></thead><tbody><tr><td>2-5</td><td>Se suma con normalidad</td></tr><tr><td>6</td><td>Se suma y se vuelve a tirar mientras salga 6</td></tr><tr><td>1 (solo la primera tirada)</td><td>El director elige: sumarlo, sumarlo con complicación, o no sumarlo ni a él ni al dado más alto</td></tr></tbody></table><h2>Límite de Puntos de Personaje por tirada</h2><table><thead><tr><th>Tirada</th><th>Máximo</th></tr></thead><tbody><tr><td>Habilidad o atributo</td><td>2</td></tr><tr><td>Daño de un ataque</td><td>2</td></tr><tr><td>Especialización</td><td>5</td></tr><tr><td>Acrobacias, esquivar, espadas láser o esquivar con un vehículo</td><td>5</td></tr><tr><td>Fortaleza para resistir daño</td><td>5</td></tr></tbody></table><p>No pueden gastarse Puntos de Personaje en el mismo turno que un Punto de Fuerza.</p><p class=\"ref\">Manual, pág. 88</p>"
+   },
+   "sort": 3000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "KGZ5RmsxJJiULMu6",
+   "_key": "!journal.pages!r7F6Jf3kJ3IWW0A6.KGZ5RmsxJJiULMu6",
+   "name": "Combate",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Alcance</h2><table><thead><tr><th>Alcance</th><th>Dificultad</th></tr></thead><tbody><tr><td>Quemarropa</td><td>Muy Fácil</td></tr><tr><td>Corto</td><td>Fácil</td></tr><tr><td>Medio</td><td>Moderada</td></tr><tr><td>Largo</td><td>Difícil</td></tr></tbody></table><h2>Visibilidad y cobertura</h2><table><thead><tr><th>Situación</th><th>Dificultad</th></tr></thead><tbody><tr><td>Humo ligero</td><td>+1D</td></tr><tr><td>Humo espeso</td><td>+2D</td></tr><tr><td>Humo muy espeso</td><td>+4D</td></tr><tr><td>Luz escasa</td><td>+1D</td></tr><tr><td>Luz de luna llena</td><td>+2D</td></tr><tr><td>Completa oscuridad</td><td>+4D</td></tr><tr><td>1/4 de cobertura</td><td>+1D</td></tr><tr><td>1/2 de cobertura</td><td>+2D</td></tr><tr><td>3/4 de cobertura</td><td>+4D</td></tr></tbody></table><h2>Situación</h2><table><thead><tr><th>Situación</th><th>Dificultad</th></tr></thead><tbody><tr><td>Gravedad baja</td><td>-1D</td></tr><tr><td>Sin gravedad</td><td>-2D</td></tr><tr><td>Gravedad alta</td><td>+3D</td></tr><tr><td>Atacante ciego o cegado</td><td>+4D</td></tr><tr><td>Objetivo ciego, cegado o atacado por la espalda</td><td>-4D</td></tr><tr><td>Objetivo agachado</td><td>+1D</td></tr><tr><td>Objetivo agachado en movimiento</td><td>+2D</td></tr><tr><td>Objetivo tumbado, quemarropa o corto</td><td>-2D</td></tr><tr><td>Objetivo tumbado, medio o largo</td><td>+2D</td></tr></tbody></table><h2>Localización del impacto</h2><table><thead><tr><th>Zona</th><th>Dificultad</th><th>Daño</th></tr></thead><tbody><tr><td>Cabeza</td><td>+1D</td><td>+12</td></tr><tr><td>Corazón</td><td>+4D</td><td>+12</td></tr><tr><td>Pecho, abdomen</td><td>0</td><td>0</td></tr><tr><td>Brazo</td><td>+1D</td><td>-2</td></tr><tr><td>Pierna</td><td>+1D</td><td>-1</td></tr><tr><td>Mano</td><td>+4D</td><td>-2</td></tr></tbody></table><h2>Impacto de precisión</h2><table><thead><tr><th>Tamaño del blanco</th><th>Dificultad</th></tr></thead><tbody><tr><td>10 a 50 cm</td><td>+1D</td></tr><tr><td>1 a 10 cm</td><td>+4D</td></tr><tr><td>Menos de 1 cm</td><td>+8D</td></tr></tbody></table><h2>Escala</h2><p>Se usa la diferencia entre ambas escalas. Si el atacante es menor, la suma al ataque y el objetivo a resistir. Si es mayor, la suma al daño y el objetivo a esquivar.</p><table><thead><tr><th>Escala</th><th>Modificador</th></tr></thead><tbody><tr><td>Personaje</td><td>0</td></tr><tr><td>Deslizador</td><td>2D</td></tr><tr><td>Caminante</td><td>4D</td></tr><tr><td>Caza espacial</td><td>6D</td></tr><tr><td>Nave capital</td><td>12D</td></tr><tr><td>Estrella de la Muerte</td><td>24D</td></tr></tbody></table><p class=\"ref\">Manual, pág. 95</p><p class=\"ref\">Manual, pág. 101</p>"
+   },
+   "sort": 4000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "vT7Fj1V0fjxw5Q3j",
+   "_key": "!journal.pages!r7F6Jf3kJ3IWW0A6.vT7Fj1V0fjxw5Q3j",
+   "name": "Protección y objetos",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Protección</th><th>Resistencia</th></tr></thead><tbody><tr><td>Puerta débil de madera</td><td>1D</td></tr><tr><td>Puerta estándar de madera</td><td>2D</td></tr><tr><td>Puerta estándar de metal</td><td>3D</td></tr><tr><td>Puerta reforzada</td><td>4D</td></tr><tr><td>Puerta blindada</td><td>6D</td></tr></tbody></table><table><thead><tr><th>El daño supera por</th><th>La protección queda</th><th>Daño que pasa</th></tr></thead><tbody><tr><td>0-3</td><td>Apenas dañada</td><td>Ninguno</td></tr><tr><td>4-8</td><td>Ligeramente dañada</td><td>-4D</td></tr><tr><td>9-12</td><td>Moderadamente dañada</td><td>-2D</td></tr><tr><td>13-15</td><td>Gravemente dañada</td><td>-1D</td></tr><tr><td>16+</td><td>Destruida</td><td>Total</td></tr></tbody></table><h2>Armas dañadas</h2><p>La mayoría de armas de mano resisten con 2D. Ligera: -1D al daño. Moderada: -2D al daño y +10 a la dificultad. Grave: inutilizable, reparable. Destruida: sin arreglo.</p><p class=\"ref\">Manual, pág. 98</p>"
+   },
+   "sort": 5000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "6fsIKoKrejpy3Rdd",
+   "_key": "!journal.pages!r7F6Jf3kJ3IWW0A6.6fsIKoKrejpy3Rdd",
+   "name": "Heridas y curación",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Daño - Fortaleza</th><th>Efecto</th></tr></thead><tbody><tr><td>1-3</td><td>Aturdido</td></tr><tr><td>4-8</td><td>Herido</td></tr><tr><td>9-12</td><td>Incapacitado</td></tr><tr><td>13-15</td><td>Mortalmente herido</td></tr><tr><td>16+</td><td>Muerto</td></tr></tbody></table><h2>Curación natural</h2><table><thead><tr><th>Estado</th><th>Descanso</th><th>Empeora</th><th>Igual</th><th>Mejora</th></tr></thead><tbody><tr><td>Herido</td><td>3 días</td><td>2-4</td><td>5-6</td><td>7+</td></tr><tr><td>Doblemente herido</td><td>3 días</td><td>2-4</td><td>5-6</td><td>7+</td></tr><tr><td>Incapacitado</td><td>2 semanas</td><td>2-6</td><td>7-8</td><td>9+</td></tr><tr><td>Mortalmente herido</td><td>35 días</td><td>2-6 (muere)</td><td>7-8</td><td>9+</td></tr></tbody></table><h2>Paqmed</h2><table><thead><tr><th>Estado</th><th>Dificultad de primeros auxilios</th></tr></thead><tbody><tr><td>Aturdido, inconsciente</td><td>Muy Fácil</td></tr><tr><td>Herido, doblemente herido</td><td>Fácil</td></tr><tr><td>Incapacitado</td><td>Moderada</td></tr><tr><td>Mortalmente herido</td><td>Difícil</td></tr></tbody></table><h2>Tanque de bacta</h2><table><thead><tr><th>Estado</th><th>Tiempo</th></tr></thead><tbody><tr><td>Herido</td><td>1D horas</td></tr><tr><td>Incapacitado</td><td>4D horas</td></tr><tr><td>Mortalmente herido</td><td>1D días</td></tr></tbody></table><h2>Daño diverso</h2><table><thead><tr><th>Fuente</th><th>Daño</th></tr></thead><tbody><tr><td>Ácido industrial (sin diluir)</td><td>2D+1</td></tr><tr><td>Caída de 3-6 metros</td><td>2D</td></tr><tr><td>Caída de 7-12 metros</td><td>3D</td></tr><tr><td>Caída de 13-18 metros</td><td>4D</td></tr><tr><td>Caída de 19-30 metros</td><td>5D</td></tr><tr><td>Caída de 31-50 metros</td><td>7D</td></tr><tr><td>Caída de 51+ metros</td><td>9D</td></tr><tr><td>Comida envenenada (caso muy grave)</td><td>4D</td></tr><tr><td>Electricidad (toma estándar)</td><td>1D</td></tr><tr><td>Electricidad (alta tensión)</td><td>9D</td></tr><tr><td>Frío extremo</td><td>1D</td></tr><tr><td>Fuego (antorcha)</td><td>1D</td></tr><tr><td>Radiación intensa</td><td>3D</td></tr><tr><td>Veneno general (dosis letal)</td><td>8D+2</td></tr></tbody></table><p class=\"ref\">Manual, pág. 106</p>"
+   },
+   "sort": 6000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "KAIi0ifUjP8PpDEf",
+   "_key": "!journal.pages!r7F6Jf3kJ3IWW0A6.KAIi0ifUjP8PpDEf",
+   "name": "Movimiento",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Velocidad</th><th>Distancia</th><th>Reglas</th></tr></thead><tbody><tr><td>Cautelosa</td><td>½ Movimiento</td><td>Acción libre hasta terreno Moderado; desde Difícil, un nivel menos</td></tr><tr><td>Crucero</td><td>Movimiento</td><td>Una acción; se tira desde terreno Difícil</td></tr><tr><td>Alta</td><td>×2</td><td>Se tira siempre; desde Difícil, un nivel más</td></tr><tr><td>Al máximo</td><td>×4</td><td>Única acción; un nivel más, dos desde Difícil</td></tr></tbody></table><h2>Fallo de movimiento a pie</h2><table><thead><tr><th>Falla por</th><th>Resultado</th></tr></thead><tbody><tr><td>1-3</td><td>Pequeño resbalón: -1D el resto del turno</td></tr><tr><td>4-6</td><td>Resbalón: mitad del movimiento, -3D este turno y -1D el siguiente</td></tr><tr><td>7-10</td><td>Caída: sin más acciones y -2D el turno siguiente</td></tr><tr><td>11-15</td><td>Desplome menor: sin acciones este turno ni el siguiente; daño por colisión -3D</td></tr><tr><td>16-20</td><td>Desplome: daño por colisión</td></tr><tr><td>21+</td><td>Desplome grave: daño por colisión +2D</td></tr></tbody></table><h2>Daño por colisión</h2><table><thead><tr><th>Velocidad</th><th>A pie</th><th>Vehículo</th></tr></thead><tbody><tr><td>Cautelosa</td><td>1D</td><td>2D</td></tr><tr><td>Crucero</td><td>2D</td><td>4D</td></tr><tr><td>Alta</td><td>3D</td><td>6D</td></tr><tr><td>Al máximo</td><td>4D</td><td>10D</td></tr></tbody></table><p class=\"ref\">Manual, pág. 111</p>"
+   },
+   "sort": 7000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "KcHDRbIDeDDXy6D3",
+   "_key": "!journal.pages!r7F6Jf3kJ3IWW0A6.KcHDRbIDeDDXy6D3",
+   "name": "Vehículos y naves",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Daño - resistencia</th><th>Efecto</th></tr></thead><tbody><tr><td>0-3</td><td>Escudos disipados o controles ionizados</td></tr><tr><td>4-8</td><td>Ligeramente dañado</td></tr><tr><td>9-12</td><td>Moderadamente dañado</td></tr><tr><td>13-15</td><td>Gravemente dañado</td></tr><tr><td>16+</td><td>Destruido</td></tr></tbody></table><h2>Cañones de iones</h2><table><thead><tr><th>Daño - casco</th><th>Efecto</th></tr></thead><tbody><tr><td>0-3</td><td>1 control ionizado</td></tr><tr><td>4-8</td><td>2 controles ionizados</td></tr><tr><td>9-12</td><td>3 controles ionizados</td></tr><tr><td>13-15</td><td>4 controles ionizados</td></tr><tr><td>16+</td><td>Controles muertos</td></tr></tbody></table><h2>Escudos</h2><table><thead><tr><th>Ángulos cubiertos</th><th>Dificultad</th></tr></thead><tbody><tr><td>Uno</td><td>Fácil</td></tr><tr><td>Dos</td><td>Moderada</td></tr><tr><td>Tres</td><td>Difícil</td></tr><tr><td>Cuatro</td><td>Muy Difícil</td></tr></tbody></table><h2>Misiles, bombas y torpedos</h2><table><thead><tr><th>Unidades espaciales del blanco</th><th>En atmósfera</th><th>Dificultad</th></tr></thead><tbody><tr><td>3</td><td>100-150</td><td>+5</td></tr><tr><td>4</td><td>151-200</td><td>+10</td></tr><tr><td>5</td><td>201-250</td><td>+15</td></tr><tr><td>6+</td><td>251+</td><td>+20</td></tr></tbody></table><h2>Rayo de tracción (si el blanco se resiste)</h2><table><thead><tr><th>Rayo - casco</th><th>Atraída</th><th>Daño</th></tr></thead><tbody><tr><td>0-3</td><td>Sin cambios</td><td>Ninguno</td></tr><tr><td>4-8</td><td>1 unidad</td><td>-1 Movimiento</td></tr><tr><td>9-12</td><td>2 unidades</td><td>-2 Movimientos</td></tr><tr><td>13-15</td><td>3 unidades</td><td>-3 Movimientos</td></tr><tr><td>16+</td><td>4 unidades</td><td>-4 Movimientos</td></tr></tbody></table><h2>Daño a los pasajeros</h2><table><thead><tr><th>Daño del vehículo</th><th>Pasajeros</th></tr></thead><tbody><tr><td>Ligero</td><td>1D</td></tr><tr><td>Moderado</td><td>3D</td></tr><tr><td>Grave</td><td>6D</td></tr><tr><td>Destruido</td><td>12D</td></tr></tbody></table><h2>Pérdida de Movimiento</h2><table><thead><tr><th>Pérdida</th><th>Efecto</th></tr></thead><tbody><tr><td>-1</td><td>Sin velocidad al máximo</td></tr><tr><td>-2</td><td>Solo crucero</td></tr><tr><td>-3</td><td>Solo cautelosa</td></tr><tr><td>-4</td><td>Sin motores</td></tr><tr><td>-5</td><td>Destruido</td></tr></tbody></table><p class=\"ref\">Manual, pág. 119</p><p class=\"ref\">Manual, pág. 142</p>"
+   },
+   "sort": 8000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "MVZM8DUm2LrVRxYB",
+   "_key": "!journal.pages!r7F6Jf3kJ3IWW0A6.MVZM8DUm2LrVRxYB",
+   "name": "Astrogración",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Situación</th><th>Dificultad</th></tr></thead><tbody><tr><td>Sin computadora de navegación ni droide astromecánico</td><td>+30</td></tr><tr><td>Entrada apresurada</td><td>×2</td></tr><tr><td>Nave ligeramente dañada</td><td>+5</td></tr><tr><td>Nave moderadamente dañada</td><td>+10</td></tr><tr><td>Cada hora extra</td><td>-1</td></tr><tr><td>Cada hora ahorrada</td><td>+1</td></tr><tr><td>Obstáculos</td><td>+1 a +30 o más</td></tr></tbody></table><h2>Gaceta de astrogración</h2><p>Duración con hiperimpulsor ×1.</p><table><thead><tr><th></th><th>Bespin</th><th>Celanon</th><th>Corellia</th><th>Coruscant</th><th>Dagobah</th><th>Dantooine</th><th>Endor</th><th>Gamorr</th><th>Lianna</th><th>Sullust</th><th>Tatooine</th></tr></thead><tbody><tr><td>Alderaan</td><td>8h</td><td>2d12h</td><td>6h</td><td>16h</td><td>1d6h</td><td>13h</td><td>18h</td><td>7d12h</td><td>13d4h</td><td>8d21h</td><td>7h</td></tr><tr><td>Bespin</td><td></td><td>2d20h</td><td>6h</td><td>6d14h</td><td>1d3h</td><td>22h</td><td>1d8h</td><td>3d3h</td><td>18d14h</td><td>11d4h</td><td>16h</td></tr><tr><td>Celanon</td><td></td><td></td><td>8h</td><td>13h</td><td>16d5h</td><td>1d22h</td><td>2d17h</td><td>8d9h</td><td>14h</td><td>15h</td><td>4d6h</td></tr><tr><td>Corellia</td><td></td><td></td><td></td><td>4h</td><td>1d7h</td><td>12h</td><td>17h</td><td>10d14h</td><td>15h</td><td>19h</td><td>4h</td></tr><tr><td>Coruscant</td><td></td><td></td><td></td><td></td><td>12d14h</td><td>19h</td><td>6d12h</td><td>16d3h</td><td>12d14h</td><td>8d2h</td><td>22d14h</td></tr><tr><td>Dagobah</td><td></td><td></td><td></td><td></td><td></td><td>1d8h</td><td>4d1h</td><td>27d8h</td><td>31d15h</td><td>3d6h</td><td>1d4h</td></tr><tr><td>Dantooine</td><td></td><td></td><td></td><td></td><td></td><td></td><td>21h</td><td>3d14h</td><td>19h</td><td>5d6h</td><td>20h</td></tr><tr><td>Endor</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>14d5h</td><td>18d2h</td><td>19h</td><td>1d</td></tr><tr><td>Gamorr</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>23d4h</td><td>3d2h</td><td>1d16h</td></tr><tr><td>Lianna</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>3d12h</td><td>2d3h</td></tr><tr><td>Sullust</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td>1d14h</td></tr></tbody></table><p class=\"ref\">Manual, pág. 127</p>"
+   },
+   "sort": 9000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "BdFDR45EZleSvEiQ",
+   "_key": "!journal.pages!r7F6Jf3kJ3IWW0A6.BdFDR45EZleSvEiQ",
+   "name": "La Fuerza",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Relación</h2><table><thead><tr><th>Usuario y objetivo</th><th>Dificultad</th></tr></thead><tbody><tr><td>Familia cercana</td><td>0</td></tr><tr><td>Amigos íntimos</td><td>+2</td></tr><tr><td>Amigos</td><td>+5</td></tr><tr><td>Conocidos</td><td>+7</td></tr><tr><td>Algo conocidos</td><td>+10</td></tr><tr><td>Se vieron una vez</td><td>+12</td></tr><tr><td>Conocidos solo de reputación</td><td>+15</td></tr><tr><td>Completos extraños</td><td>+20</td></tr><tr><td>Extraños de distinta especie</td><td>+30</td></tr></tbody></table><h2>Proximidad</h2><table><thead><tr><th>Distancia</th><th>Dificultad</th></tr></thead><tbody><tr><td>Tocándose</td><td>0</td></tr><tr><td>A la vista</td><td>+2</td></tr><tr><td>No a la vista, 1-100 m</td><td>+5</td></tr><tr><td>101 m a 10 km</td><td>+7</td></tr><tr><td>11 a 1.000 km</td><td>+10</td></tr><tr><td>Mismo planeta, más de 1.000 km</td><td>+15</td></tr><tr><td>Mismo sistema</td><td>+20</td></tr><tr><td>Distinto sistema</td><td>+30</td></tr></tbody></table><h2>Lado Oscuro</h2><p>Al recibir un Punto del Lado Oscuro se tira 1D: si sale menos que el total de puntos, el personaje cae. Mientras no haya caído, cada punto da +1D a las habilidades de la Fuerza.</p><p class=\"ref\">Manual, pág. 158</p><p class=\"ref\">Manual, pág. 90</p>"
+   },
+   "sort": 10000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "6nmrE6kkEVrGkMf9",
+   "_key": "!journal.pages!r7F6Jf3kJ3IWW0A6.6nmrE6kkEVrGkMf9",
+   "name": "Progreso",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Mejora de +1</th><th>Coste en Puntos de Personaje</th></tr></thead><tbody><tr><td>Habilidad</td><td>El número antes de la D</td></tr><tr><td>Especialización</td><td>La mitad, hacia arriba</td></tr><tr><td>Habilidad avanzada</td><td>El doble</td></tr><tr><td>Habilidad de la Fuerza</td><td>El número antes de la D; el doble sin maestro</td></tr><tr><td>Atributo</td><td>El número antes de la D ×10, con tirada contra el máximo de la especie</td></tr><tr><td>Movimiento (+1 metro)</td><td>El Movimiento actual</td></tr></tbody></table><h2>Aprender</h2><table><thead><tr><th>Qué</th><th>Coste</th></tr></thead><tbody><tr><td>Habilidad o especialización nueva</td><td>El número de dados del atributo; empieza 1 punto por encima</td></tr><tr><td>Habilidad avanzada nueva</td><td>2, empieza a 1D</td></tr><tr><td>Habilidad de la Fuerza nueva</td><td>10, empieza a 1D e incluye un poder</td></tr><tr><td>Poder de la Fuerza sin mejorar la habilidad</td><td>5</td></tr><tr><td>Pasar a percibir la Fuerza</td><td>20</td></tr></tbody></table><p class=\"ref\">Manual, pág. 28</p><p class=\"ref\">Manual, pág. 156</p>"
+   },
+   "sort": 11000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "QWQd7DExnLO3NBIN",
+   "_key": "!journal.pages!r7F6Jf3kJ3IWW0A6.QWQd7DExnLO3NBIN",
+   "name": "Reparar y modificar",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<h2>Reparar</h2><table><thead><tr><th>Sistema</th><th>Fácil</th><th>Moderada</th><th>Difícil</th><th>Muy Difícil</th></tr></thead><tbody><tr><td>Maniobrabilidad</td><td>-1D (10 %)</td><td>-2D (15 %)</td><td>-3D o más (20 %)</td><td></td></tr><tr><td>Movimiento</td><td>1 (10 %)</td><td>2 (15 %)</td><td>3 (20 %)</td><td>4 (25 %)</td></tr><tr><td>Escudos</td><td>1D (5 %)</td><td>2D (5 %)</td><td>3D (5 %)</td><td>4D+ (10 %)</td></tr><tr><td>Armas</td><td>Ligero (15 %)</td><td>Moderado (25 %)</td><td></td><td>Grave (35 %)</td></tr><tr><td>Hiperimpulsor</td><td></td><td>Dañado</td><td></td><td></td></tr><tr><td>Impulsor destruido</td><td></td><td></td><td>35 % de la nave</td><td></td></tr></tbody></table><h2>Modificar</h2><table><thead><tr><th>Mejora</th><th>Dificultad</th><th>Coste</th><th>Contratiempo</th></tr></thead><tbody><tr><td>Daño, control o escudos +1</td><td>Fácil</td><td>15 %</td><td>+1</td></tr><tr><td>Daño, control o escudos +2</td><td>Moderada</td><td>25 %</td><td>+1</td></tr><tr><td>Daño, control o escudos +1D</td><td>Difícil</td><td>30 %</td><td>+1</td></tr><tr><td>Daño, control o escudos +1D+1</td><td>Muy Difícil</td><td>35 %</td><td>+2</td></tr><tr><td>Daño, control o escudos +1D+2</td><td>Heroica</td><td>50 %</td><td>+3</td></tr><tr><td>Hiperimpulsor ×4 a ×3</td><td>Fácil</td><td>10 %</td><td>+1</td></tr><tr><td>Hiperimpulsor ×3 a ×2</td><td>Moderada</td><td>15 %</td><td>+1</td></tr><tr><td>Hiperimpulsor ×2 a ×1</td><td>Muy Difícil</td><td>25 %</td><td>+2</td></tr><tr><td>Hiperimpulsor ×1 a ×½</td><td>Heroica</td><td>35 %</td><td>+3</td></tr><tr><td>Maniobrabilidad +1</td><td>Fácil</td><td>5 %</td><td>+1</td></tr><tr><td>Maniobrabilidad +2</td><td>Moderada</td><td>10 %</td><td>+1</td></tr><tr><td>Maniobrabilidad +1D</td><td>Difícil</td><td>15 %</td><td>+1</td></tr><tr><td>Maniobrabilidad +1D+1</td><td>Muy Difícil</td><td>20 %</td><td>+2</td></tr><tr><td>Maniobrabilidad +1D+2</td><td>Heroica</td><td>25 %</td><td>+3</td></tr></tbody></table><p class=\"ref\">Manual, pág. 61</p>"
+   },
+   "sort": 12000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  }
+ ],
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

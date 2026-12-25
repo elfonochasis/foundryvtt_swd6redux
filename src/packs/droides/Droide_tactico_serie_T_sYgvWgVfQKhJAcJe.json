@@ -1,0 +1,317 @@
+{
+ "_id": "sYgvWgVfQKhJAcJe",
+ "_key": "!actors!sYgvWgVfQKhJAcJe",
+ "name": "Droide táctico serie T",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/android-mask.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "3D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "2D"
+   },
+   "mec": {
+    "valor": "3D"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 10,
+  "movimientoTexto": "10",
+  "tamano": "1,8 metros de estatura",
+  "categoria": "Droide táctico serie T de Baktoid Combat Automata",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Cuerpo humanoide (dos piernas, dos brazos, cabeza)</li><li>Intercomunicador interno</li><li>Circuitos de disparo sincronizados (+2D en mando sobre droides vinculados en remoto)</li><li>Placas protectoras de duracero (+2D contra el daño físico, +1D contra el daño energético)</li><li>Vocalizador</li><li>Electrobinoculares</li><li>carabina bláster (5D de daño, alcance: 3-20/60/210)</li></ul><p>Precio: 14.000 créditos. Disponibilidad: 4, X</p><p class=\"ref\">Manual, pág. 402</p>"
+ },
+ "items": [
+  {
+   "name": "Tácticas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "lQfTs5AJTtjADONV",
+   "_key": "!actors.items!sYgvWgVfQKhJAcJe.lQfTs5AJTtjADONV",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "hI1T5Xcd2SQo3qPi",
+   "_key": "!actors.items!sYgvWgVfQKhJAcJe.hI1T5Xcd2SQo3qPi",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Blásteres en vehículos",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "u0bfiZ9ixfgAIQn1",
+   "_key": "!actors.items!sYgvWgVfQKhJAcJe.u0bfiZ9ixfgAIQn1",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "z8IVqOyPe9Brhsmj",
+   "_key": "!actors.items!sYgvWgVfQKhJAcJe.z8IVqOyPe9Brhsmj",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Escudos de naves capitales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "jTdN1qqESABuidUn",
+   "_key": "!actors.items!sYgvWgVfQKhJAcJe.jTdN1qqESABuidUn",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Pilotar naves capitales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "5Dtk32WCO4LvcxQi",
+   "_key": "!actors.items!sYgvWgVfQKhJAcJe.5Dtk32WCO4LvcxQi",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "16FQRJTwAoTTTHDs",
+   "_key": "!actors.items!sYgvWgVfQKhJAcJe.16FQRJTwAoTTTHDs",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Mando",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "VpWo7X6US8RTGigX",
+   "_key": "!actors.items!sYgvWgVfQKhJAcJe.VpWo7X6US8RTGigX",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Programar / reparar computadoras",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "KzyP5V3c8ChMOH7r",
+   "_key": "!actors.items!sYgvWgVfQKhJAcJe.KzyP5V3c8ChMOH7r",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Placas protectoras de duracero",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/layered-armor.svg",
+   "system": {
+    "fisico": "2D",
+    "energia": "1D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>Placas protectoras de duracero (+2D contra el daño físico, +1D contra el daño energético)</p>"
+   },
+   "_id": "qsGNYsjaGHNlwoZQ",
+   "_key": "!actors.items!sYgvWgVfQKhJAcJe.qsGNYsjaGHNlwoZQ",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Carabina bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bolter-gun.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 3,
+     "corto": 20,
+     "medio": 60,
+     "largo": 210
+    },
+    "alcanceTexto": "3-20/60/210",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>carabina bláster (5D de daño, alcance: 3-20/60/210)</p>"
+   },
+   "_id": "zQCGkAWiIJjeDrGi",
+   "_key": "!actors.items!sYgvWgVfQKhJAcJe.zQCGkAWiIJjeDrGi",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide táctico serie T",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/android-mask.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "FJLHiGJjIxbPJXN9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

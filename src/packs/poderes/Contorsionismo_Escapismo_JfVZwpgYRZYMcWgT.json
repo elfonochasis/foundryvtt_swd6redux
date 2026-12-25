@@ -1,0 +1,39 @@
+{
+ "_id": "JfVZwpgYRZYMcWgT",
+ "_key": "!items!JfVZwpgYRZYMcWgT",
+ "name": "Contorsionismo / Escapismo",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil para soltar ligaduras flojas; Fácil para ligaduras apretadas; Moderada para restricciones serias; Difícil a Heroica para máxima seguridad (varía a discreción del director, en función de las medidas de seguridad)."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Concentración, controlar el dolor, incrementar un atributo",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Permite soltarse de ataduras dislocando articulaciones.</p><p class=\"ref\">Manual, pág. 160</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

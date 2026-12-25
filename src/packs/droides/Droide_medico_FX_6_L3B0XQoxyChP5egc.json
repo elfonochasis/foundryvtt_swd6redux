@@ -1,0 +1,160 @@
+{
+ "_id": "L3B0XQoxyChP5egc",
+ "_key": "!actors!L3B0XQoxyChP5egc",
+ "name": "Droide médico FX-6",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/medical-pack-alt.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "1D"
+   },
+   "for": {
+    "valor": "1D"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 4,
+  "movimientoTexto": "4",
+  "tamano": "1,83 metros de alto",
+  "categoria": "Droide asistente médico serie FX de Medtech Industries",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Enlace scomp para computadora médica: enlazado a la computadora médica o droide quirúrgico adecuados añade +1D a todas sus habilidades médicas</li><li>Pantalla de lectura</li><li>Computadora y sensor de diagnóstico médico</li><li>Computadora y sensores analíticos</li><li>14 brazos de manipulación ligeros</li><li>6 brazos de manipulación principales</li><li>Diversos accesorios quirúrgicos</li><li>Inyectores hipodérmicos (4D daño por aturdimiento)</li><li>Dispensadores de medicina</li><li>Tres ruedas para desplazamiento</li></ul><p>Precio: 4.300. Disponibilidad: 2, R</p><p class=\"ref\">Manual, pág. 394</p>"
+ },
+ "items": [
+  {
+   "name": "Especies alienígenas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "ArGGhDfg7QuGi9Ch",
+   "_key": "!actors.items!L3B0XQoxyChP5egc.ArGGhDfg7QuGi9Ch",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "(A) Medicina",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "4D",
+    "avanzada": true,
+    "padre": "",
+    "tiempo": "mins-hrs",
+    "requisito": "Primeros auxilios 5D",
+    "notas": ""
+   },
+   "_id": "6qfDtpMWCdBCDHN5",
+   "_key": "!actors.items!L3B0XQoxyChP5egc.6qfDtpMWCdBCDHN5",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Primeros auxilios",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "DqQzs4Jw1kK1PZSx",
+   "_key": "!actors.items!L3B0XQoxyChP5egc.DqQzs4Jw1kK1PZSx",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "(A) Manejar tanque de bacta",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "3D+1",
+    "avanzada": true,
+    "padre": "",
+    "tiempo": "",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "AGZUZmoZszVsXFiT",
+   "_key": "!actors.items!L3B0XQoxyChP5egc.AGZUZmoZszVsXFiT",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "(A) Diagnosticar lesión/enfermedad",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "3D+2",
+    "avanzada": true,
+    "padre": "",
+    "tiempo": "",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "vfD5ZL50ZkHYgOEW",
+   "_key": "!actors.items!L3B0XQoxyChP5egc.vfD5ZL50ZkHYgOEW",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide médico FX-6",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/medical-pack-alt.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "mQyas7dpaAuUYm7B",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

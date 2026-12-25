@@ -1,0 +1,39 @@
+{
+ "_id": "BH7fkTcXyIQDfBoY",
+ "_key": "!items!BH7fkTcXyIQDfBoY",
+ "name": "Sentir el clima",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil si el jedi ha vivido en esa zona por más de un año; Moderada si ha vivido en esa zona entre 6 y 12 meses. Difícil si ha vivido en esa zona entre 1 y 6 meses. Muy Difícil si ha vivido en esa zona menos de un mes. Modificada por proximidad y condiciones meteorológicas locales."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Incrementar los sentidos",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Predice el tiempo atmosférico local. Exige familiaridad con la zona.</p><p class=\"ref\">Manual, pág. 166</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

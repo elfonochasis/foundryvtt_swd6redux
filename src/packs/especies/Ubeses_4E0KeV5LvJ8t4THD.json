@@ -1,0 +1,52 @@
+{
+ "_id": "4E0KeV5LvJ8t4THD",
+ "_key": "!items!4E0KeV5LvJ8t4THD",
+ "name": "Ubeses",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "2D+2"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 0
+  },
+  "movimientoTexto": "El suplemento no indica el Movimiento.",
+  "tamano": "1.7 a 2.2",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Supervivencia:</strong> Bonificación de +2D a todas las tiradas de esta Habilidad.</li><li><strong>Aptitud técnica:</strong> Reciben el doble de los puntos que asignen durante la creación de personaje en todas las habilidades de TEC, pero como máximo pueden asignar a cada habilidad 1D para recibir 2D.</li><li><strong>Sistema respiratorio:</strong> Necesitan máscaras con filtros especiales cuando están fuera de su planeta. La exposición a atmósferas extrañas provoca una penalización de -1D a todas las acciones.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 56</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "TrhiCeEjcR7jY7KH",
+ "_key": "!items!TrhiCeEjcR7jY7KH",
+ "name": "Escudos deflectores",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/energy-shield.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Escudos deflectores estándar",
+  "precio": "",
+  "disponibilidad": "",
+  "paqmed": false,
+  "notas": "<p class=\"ref\">Manual, pág. 482</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "YVtArlmZekP414NR",
+ "_key": "!items!YVtArlmZekP414NR",
+ "name": "Brazo de sujeción para trabajos delicados",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/metal-hand.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Muchos",
+  "precio": "350 créditos",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Levantar.</p><p>Los brazos de sujeción para trabajos delicados son retráctiles, plegándose en un pequeño compartimento en el chasis del droide. El brazo se extiende hasta 0,5 metros y tiene mecanismos con servos en las articulaciones y “dedos” (que permiten al droide teclear o manipular objetos pequeños). Hay muchos tipos disponibles, algunos terminados en garras o pinzas, otros con “manos” de tres o cinco dedos.</p><p class=\"ref\">Manual, pág. 415</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

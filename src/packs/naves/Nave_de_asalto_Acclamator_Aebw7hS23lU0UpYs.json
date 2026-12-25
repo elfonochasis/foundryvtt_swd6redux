@@ -1,0 +1,240 @@
+{
+ "_id": "Aebw7hS23lU0UpYs",
+ "_key": "!actors!Aebw7hS23lU0UpYs",
+ "name": "Nave de asalto Acclamator",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/spaceship.svg",
+ "system": {
+  "modelo": "Nave militar de asalto clase Acclamator de Rothana Heavy Engineering",
+  "clase": "Nave de asalto",
+  "escala": "capital",
+  "tamano": "752 metros",
+  "habilidad": "Pilotar naves capitales",
+  "especializacion": "Clase Acclamator",
+  "tripulacion": "20.141",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "*",
+    "especializacion": "",
+    "codigo": "4D"
+   }
+  ],
+  "tripulacionTexto": "Todas las habilidades típicamente a 4D",
+  "pasajeros": "16.000 (tropas)",
+  "carga": "11.250 toneladas métricas",
+  "precio": "29 millones (nuevo), 19 millones (usado)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "2 años",
+  "maniobrabilidad": "2D",
+  "movimiento": 330,
+  "velocidad": "950 km/h",
+  "espacio": 6,
+  "resistencia": "4D+1",
+  "escudos": {
+   "total": "2D+1"
+  },
+  "hiperimpulsor": {
+   "principal": 0.75,
+   "emergencia": 10.0
+  },
+  "computadora": "Sí",
+  "sensores": {
+   "pasivo": "40/1D",
+   "exploracion": "70/2D",
+   "busqueda": "150/3D",
+   "enfocados": "4/3D+2"
+  },
+  "notas": "<p>Complemento tierra/aire: 320 motos deslizadoras, 48 caminantes AT/TE, 80 cañoneras LAAT, 36 piezas de artillería pesada autopropulsada.</p><p>Todas las habilidades típicamente a 4D</p><p class=\"ref\">Manual, pág. 462</p>"
+ },
+ "items": [
+  {
+   "name": "Turbo Cuatriláseres",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 15,
+     "medio": 35,
+     "largo": 75
+    },
+    "alcanceTexto": "3-15/35/75",
+    "alcanceAtm": {
+     "min": 6000,
+     "corto": 30000,
+     "medio": 70000,
+     "largo": 150000
+    },
+    "alcanceAtmTexto": "6-30/70/150km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D+1",
+    "angulo": "Torreta Parcial (6 frontal/izquierdo, 6 frontal/derecho)",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 12,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "qRkTf0YLDRHHhqfA",
+   "_key": "!actors.items!Aebw7hS23lU0UpYs.qRkTf0YLDRHHhqfA",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Lanzadores de torpedos de protones (100 torpedos)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/missile-pod.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "9D",
+    "danoTexto": "9D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 2,
+     "corto": 12,
+     "medio": 30,
+     "largo": 60
+    },
+    "alcanceTexto": "2-12/30/60",
+    "alcanceAtm": {
+     "min": 4000,
+     "corto": 24000,
+     "medio": 60000,
+     "largo": 120000
+    },
+    "alcanceAtmTexto": "4-24/60/120 km",
+    "radio": "",
+    "municion": {
+     "valor": 100,
+     "max": 100
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 4,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "DCWAjr5YEeQiJSH0",
+   "_key": "!actors.items!Aebw7hS23lU0UpYs.DCWAjr5YEeQiJSH0",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Cañones láser apuntados",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "4D+1",
+    "danoTexto": "4D+1",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1200,
+     "largo": 2500
+    },
+    "alcanceAtmTexto": "100-300/1,2/2,5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "2 baterías frontales, 2 baterías izquierdas, 2 baterías derechas",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 24,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "V2Xldea4Lq4fFie1",
+   "_key": "!actors.items!Aebw7hS23lU0UpYs.V2Xldea4Lq4fFie1",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Nave de asalto Acclamator",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/spaceship.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "hNGCtugR4JgHglK5",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

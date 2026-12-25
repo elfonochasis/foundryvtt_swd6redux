@@ -1,0 +1,22 @@
+{
+ "_id": "0uDARBePMIJfNgox",
+ "_key": "!items!0uDARBePMIJfNgox",
+ "name": "Ración de supervivencia",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/light-backpack.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Ración de comida deshidratada estándar.",
+  "precio": "2",
+  "disponibilidad": "5",
+  "paqmed": false,
+  "notas": "<p>Cada ración de comida deshidratada contiene suficientes nutrientes para que se alimente un humano (no incluye líquidos).</p><p class=\"ref\">Manual, pág. 361</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Cw1PNxAsY3nty3Sj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

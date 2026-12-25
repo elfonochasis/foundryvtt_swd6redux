@@ -1,0 +1,57 @@
+{
+ "_id": "Qi3bMtsfgNXNLnU2",
+ "_key": "!items!Qi3bMtsfgNXNLnU2",
+ "name": "Taser",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Armas de fuego",
+  "especializacion": "taser / armas blancas",
+  "escala": "personaje",
+  "dano": "4D",
+  "danoTexto": "4D daño por aturdimiento/ionización",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 0,
+   "corto": 2,
+   "medio": 4,
+   "largo": 7
+  },
+  "alcanceTexto": "0-2/4/7",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": true,
+  "aturdidor": true,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Arma aturdidora droide",
+  "precio": "250",
+  "disponibilidad": "2, T",
+  "notas": "<p>Un taser droide dispara dos pequeños proyectiles unidos a largos y delgados cables que dan una descarga eléctrica que incapacita los sistemas nervioso y muscular de un objetivo orgánico o interfiere con los sistemas de un droide como lo haría una pistola de iones. Además, un taser puede usarse como arma cuerpo a cuerpo como una sonda de electroshock.</p><p class=\"ref\">Manual, pág. 418</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oV5sGICTPGPaZ9eA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

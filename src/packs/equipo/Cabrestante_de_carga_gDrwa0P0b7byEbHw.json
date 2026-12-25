@@ -1,0 +1,22 @@
+{
+ "_id": "gDrwa0P0b7byEbHw",
+ "_key": "!items!gDrwa0P0b7byEbHw",
+ "name": "Cabrestante de carga",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rope-coil.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Cabrestante de Carga AR5G de Utilitech",
+  "precio": "400 (unidad básica), 800 (cabrestante pesado)",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Levantar.</p><p>Un cabrestante de carga viene equipado típicamente con 50 metros de cable de duracero y es capaz de soportar 80 kilogramos (aunque el droide debe anclarse a sí mismo y factores como terreno inestable o desnivelado puede incrementar la dificultad de levantar en un nivel). Un cabrestante pesado también está disponible; actúa de forma muy similar al cabrestante estándar, pero da al droide +1D a los intentos de levantar.</p><p class=\"ref\">Manual, pág. 415</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

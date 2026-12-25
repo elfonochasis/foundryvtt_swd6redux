@@ -1,0 +1,22 @@
+{
+ "_id": "c2d5bUW1OJ8zxclB",
+ "_key": "!items!c2d5bUW1OJ8zxclB",
+ "name": "Máscara para respirar",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/gas-mask.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Máscara para respirar Respira Fácil de VargeCorp",
+  "precio": "200 (25 por filtro/cartucho atmosférico).",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Una máscara para respirar proporciona 1 hora de atmósfera respirable antes de tener que cambiar el filtro y el cartucho atmosférico. Una funcional garantiza inmunidad ante venenos por inhalación, incluyendo atmósferas tóxicas. No brinda protección contra temperaturas extremas o vacío intenso.</p><p class=\"ref\">Manual, pág. 357</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mt3O2D68CbdQMllT",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "_id": "bMMbULLGi6xCEccO",
+ "_key": "!items!bMMbULLGi6xCEccO",
+ "name": "Reparar vehículos acuáticos",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o clase particular de vehículo (transporte oceánico, lancha costera, esquife, velero).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "_id": "IYddy6GutlLNn42Y",
+ "_key": "!actors!IYddy6GutlLNn42Y",
+ "name": "Moto deslizadora militar 74-Z de Aratech",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/aero-bike.svg",
+ "system": {
+  "modelo": "Moto deslizadora militar 74-Z de Aratech",
+  "clase": "Moto deslizadora",
+  "escala": "deslizador",
+  "tamano": "3 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "moto deslizadora",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "",
+  "pasajeros": "",
+  "carga": "3 kilogramos",
+  "precio": "6.750 (nueva), 1.200 (usada)",
+  "cobertura": "1/4",
+  "techo": "25 metros",
+  "autonomia": "",
+  "maniobrabilidad": "3D+2",
+  "movimiento": 175,
+  "velocidad": "500 km/h",
+  "espacio": 0,
+  "resistencia": "2D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 433</p>"
+ },
+ "items": [
+  {
+   "name": "Cañón láser",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "deslizador",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 50,
+     "medio": 100,
+     "largo": 200
+    },
+    "alcanceTexto": "3-50/100/200",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "m90cya4tsSvCdUL9",
+   "_key": "!actors.items!IYddy6GutlLNn42Y.m90cya4tsSvCdUL9",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Moto deslizadora militar 74-Z de Aratech",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/aero-bike.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "DhzjjizlPWyPWBR3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

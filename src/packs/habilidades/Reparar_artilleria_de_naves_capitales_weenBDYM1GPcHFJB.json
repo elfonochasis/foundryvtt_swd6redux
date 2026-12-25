@@ -1,0 +1,23 @@
+{
+ "_id": "weenBDYM1GPcHFJB",
+ "_key": "!items!weenBDYM1GPcHFJB",
+ "name": "Reparar artillería de naves capitales",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de arma (misiles de impacto, proyectores de pozo de gravedad, cañones de iones, cañones láser, torpedos de protones, rayos tractores, turboláseres).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

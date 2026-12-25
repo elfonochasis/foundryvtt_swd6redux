@@ -1,0 +1,22 @@
+{
+ "_id": "64pJyQtCBqSMVzL4",
+ "_key": "!items!64pJyQtCBqSMVzL4",
+ "name": "Datapad",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/tablet.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Datapad estándar.",
+  "precio": "100; (1.000 con proyector holográfico e intercomunicador integrado).",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Programar/reparar computadoras.</p><p>Los datapads pueden usarse para acceder a redes públicas de información o a la HoloRed si se combina con un intercomunicador u otro dispositivo de conexión. Puede cargarse con hasta 5 datacards simultáneamente.</p><p class=\"ref\">Manual, pág. 355</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DfeqbRGRKqqpDPqO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "_id": "cBN6XIuxlRikOx3Y",
+ "_key": "!actors!cBN6XIuxlRikOx3Y",
+ "name": "Reek",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/triceratops-head.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "1D+1"
+   },
+   "for": {
+    "valor": "6D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 10,
+  "movimientoTexto": "10",
+  "tamano": "6 metros de longitud.",
+  "categoria": "Herbívoro gregario",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Furioso:</strong> Cuando se enfurece, un reek gana una bonificación de +1D en todas las tiradas de Percepción hechas para determinar la iniciativa.</li><li><strong>Cornada:</strong> Puede atacar con su cuerno, causando un daño igual a FOR+1D.</li><li><strong>Piel gruesa:</strong> Debido al grueso pellejo del reek, gana una bonificación de +2D en las tiradas de Fortaleza para resistir daño físico, y de +1D para daño energético.</li></ul><p class=\"ref\">Manual, pág. 343</p>"
+ },
+ "items": [
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "tyTgnEbAl0mZD48M",
+   "_key": "!actors.items!cBN6XIuxlRikOx3Y.tyTgnEbAl0mZD48M",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Ocultar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "lDHcibKsf9Qufe9M",
+   "_key": "!actors.items!cBN6XIuxlRikOx3Y.lDHcibKsf9Qufe9M",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Cornada",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bull-horns.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D",
+    "danoTexto": "FOR+1D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Puede atacar con su cuerno, causando un daño igual a FOR+1D.</p>"
+   },
+   "_id": "rDQLGSimmGwhByWb",
+   "_key": "!actors.items!cBN6XIuxlRikOx3Y.rDQLGSimmGwhByWb",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Piel gruesa",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+   "system": {
+    "fisico": "2D",
+    "energia": "2D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>Piel gruesa: Debido al grueso pellejo del reek, gana una bonificación de +2D en las tiradas de Fortaleza para resistir daño físico, y de +1D para daño energético.</p>"
+   },
+   "_id": "iToGex0qidCOYnxC",
+   "_key": "!actors.items!cBN6XIuxlRikOx3Y.iToGex0qidCOYnxC",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Reek",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/triceratops-head.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

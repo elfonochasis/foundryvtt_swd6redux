@@ -1,0 +1,19 @@
+{
+ "_id": "Tc205MnqDTi52PMQ",
+ "_key": "!items!Tc205MnqDTi52PMQ",
+ "name": "Bloqueo poderoso",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Moderada</p><p>Un bloquear desarmado exitoso causa un daño de Fortaleza+1D al objetivo. Esta técnica puede usarse como habilidad de reacción.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

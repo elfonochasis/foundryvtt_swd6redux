@@ -1,0 +1,57 @@
+{
+ "_id": "qnvjPToqTZmE6PGl",
+ "_key": "!items!qnvjPToqTZmE6PGl",
+ "name": "Red",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/fishing-net.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Armas arrojadizas",
+  "especializacion": "red",
+  "escala": "personaje",
+  "dano": "",
+  "danoTexto": "Enreda con una Fortaleza de 4D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 1,
+   "corto": 3,
+   "medio": 5,
+   "largo": 10
+  },
+  "alcanceTexto": "1-3/5/10",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Red",
+  "precio": "20",
+  "disponibilidad": "3",
+  "notas": "<p>Cualquier personaje enredado con éxito por una red sufre una penalización de -2D en todas las acciones, incluidas las tiradas de iniciativa. Desenredarse uno mismo de una red puede lograrse de dos maneras: el personaje enredado debe tener éxito en una tirada Moderada de Destreza y emplear 1D turnos en liberarse (fallar significa que deberá volver a intentarlo, pero a un nivel inferior de dificultad), o bien hacer una tirada de oposición de Fortaleza contra el valor de Fortaleza de la red.</p><p class=\"ref\">Manual, pág. 369</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lDYZJzHMTRt3e9iw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

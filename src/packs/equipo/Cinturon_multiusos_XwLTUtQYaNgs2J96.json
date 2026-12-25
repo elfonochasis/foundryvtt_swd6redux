@@ -1,0 +1,22 @@
+{
+ "_id": "XwLTUtQYaNgs2J96",
+ "_key": "!items!XwLTUtQYaNgs2J96",
+ "name": "Cinturón multiusos",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/belt.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Cinturón multiusos estándar",
+  "precio": "500",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p class=\"ref\">Manual, pág. 362</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "7fkpJ5iAjZDixpFn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

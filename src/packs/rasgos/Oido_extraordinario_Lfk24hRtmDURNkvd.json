@@ -1,0 +1,19 @@
+{
+ "_id": "Lfk24hRtmDURNkvd",
+ "_key": "!items!Lfk24hRtmDURNkvd",
+ "name": "Oído extraordinario",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/laurel-crown.svg",
+ "system": {
+  "tipo": "ventaja",
+  "dados": "-2D",
+  "notas": "<p>Distingue sonidos similares, su dirección y susurros lejanos.</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "0Vb10MojIWYqzSS9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

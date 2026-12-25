@@ -1,0 +1,26 @@
+{
+ "_id": "8xFe9q9pGiHbt3sA",
+ "_key": "!items!8xFe9q9pGiHbt3sA",
+ "name": "Armadura media de batalla",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/trench-body-armor.svg",
+ "system": {
+  "fisico": "1D",
+  "energia": "1D",
+  "destreza": "1D",
+  "percepcion": true,
+  "equipada": true,
+  "modelo": "Plasteel TYI Flex-Armor de Drolan",
+  "precio": "2.000",
+  "disponibilidad": "3",
+  "dano": 0,
+  "notas": "<p>Cabeza, torso, brazos y piernas: +1D contra ataques físicos y energéticos; penalización de -1D a todas las tiradas de Destreza, Percepción y habilidades relacionadas.</p><p class=\"ref\">Manual, pág. 377</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

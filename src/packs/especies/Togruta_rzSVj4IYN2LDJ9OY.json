@@ -1,0 +1,52 @@
+{
+ "_id": "rzSVj4IYN2LDJ9OY",
+ "_key": "!items!rzSVj4IYN2LDJ9OY",
+ "name": "Togruta",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "13D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,7-1,9 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Camuflaje:</strong> Poseen coloridos patrones de piel que les ayudan a fundirse con entornos naturales (muy parecido a las rayas de un tigre). Esto les proporciona una bonificación de +2 puntos en las tiradas de sigilo.</li><li><strong>Consciencia espacial:</strong> Usando un tipo pasivo de ecolocalización, pueden percibir su entorno. Si no se puede ver, un personaje togruta podrá intentar una tirada Moderada de buscar. El éxito le permitirá percibir ataques en curso y actuar adecuadamente haciendo tiradas defensivas.</li></ul><h4>Factores históricos</h4><ul><li><strong>Tomado por venenoso:</strong> Aunque no son venenosos, es un malentendido común de las otras especies el creer que son venenosos.</li><li><strong>Orientado al grupo:</strong> Trabajan bien en grupos grandes, y el individualismo se ve como una anormalidad en su cultura. Cuando trabajan como parte de un equipo para lograr un objetivo, los personajes togruta son el doble de efectivos que los personajes normales (es decir, contribuyen con una bonificación de +2 puntos en vez del +1 cuando ayudan en una acción combinada; consulta las reglas para acciones combinadas).</li></ul><p class=\"ref\">Manual, pág. 316</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "_id": "yYk96Q67wwW9Ek1D",
+ "_key": "!items!yYk96Q67wwW9Ek1D",
+ "name": "Manejar vehículos sumergibles",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+ "system": {
+  "atributo": "mec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o clase particular de sumergible (bongo, submarino eléctrico).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3xVeFb90bv7I0uPK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

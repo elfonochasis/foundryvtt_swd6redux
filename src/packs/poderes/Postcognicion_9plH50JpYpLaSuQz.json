@@ -1,0 +1,39 @@
+{
+ "_id": "9plH50JpYpLaSuQz",
+ "_key": "!items!9plH50JpYpLaSuQz",
+ "name": "Postcognición",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil si se mira al pasado a menos de dos horas; Moderada para remontarse más de dos horas, pero menos de una semana; Difícil para remontarse a más de una semana, pero menos de 6 meses; Muy Difícil para remontarse más de 6 meses, pero menos de un año; Heroica para remontarse más de un año, pero menos de dos años; +10 por cada año adicional."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Detectar vida, hibernar, sentir la Fuerza",
+  "tiempo": "Cinco minutos; puede reducirse añadiendo +10 por cada minuto ahorrado. Tiempo mínimo empleado: 1 minuto",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Lee en un objeto los sucesos que lo rodearon. Igualar la dificultad da impresiones turbias; el doble, buenas impresiones salvo en el sentido principal; el triple, como haber estado allí.</p><p class=\"ref\">Manual, pág. 165</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

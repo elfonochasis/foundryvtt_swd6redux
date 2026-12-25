@@ -1,0 +1,22 @@
+{
+ "_id": "i7LTHO5I7sZjRCcH",
+ "_key": "!items!i7LTHO5I7sZjRCcH",
+ "name": "Paqmed",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/medical-pack.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Paqmed estándar.",
+  "precio": "100",
+  "disponibilidad": "1",
+  "paqmed": true,
+  "notas": "<p>Habilidad: Primeros auxilios.</p><p>Cura un nivel de herida con una tirada exitosa de primeros auxilios, quedando gastado después de usarlo.</p><p class=\"ref\">Manual, pág. 358</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nk3GmvyopM4MXver",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "BUyO0AUvjGW8F6cG",
+ "_key": "!items!BUyO0AUvjGW8F6cG",
+ "name": "Amplificador de señal del receptor remoto",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/dial-padlock.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Amplificador para el receptor del procesador remoto",
+  "precio": "500",
+  "disponibilidad": "3",
+  "paqmed": false,
+  "notas": "<p>Un droide que dependa de un procesador remoto para operar puede aumentar su alcance de recepción en un 50% con el uso de un amplificador de señal. Con una tirada Heroica de comunicaciones, el droide podrá extender el alcance hasta un 100% más lejos el rango habitual durante una hora.</p><p class=\"ref\">Manual, pág. 418</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

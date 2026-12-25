@@ -1,0 +1,39 @@
+{
+ "_id": "yE36SpUN75iJhCzz",
+ "_key": "!items!yE36SpUN75iJhCzz",
+ "name": "Incrementar coordinación",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada, modificada por proximidad."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Según las personas afectadas: 1 a 10, Muy Fácil; 11 a 100, Fácil; 101 a 500, Moderada; 501 a 5.000, Difícil; 5.001 a 50.000, Muy Difícil; 50.001 a 500.000, Heroica."
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Coordina a un grupo que comparte la intención del jedi para que actúe con más eficacia.</p><p class=\"ref\">Manual, pág. 176</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rjsLtKLv7Kt51OaW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

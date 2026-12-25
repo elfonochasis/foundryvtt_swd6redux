@@ -1,0 +1,22 @@
+{
+ "_id": "ZDD438EUF4Hg7hXX",
+ "_key": "!items!ZDD438EUF4Hg7hXX",
+ "name": "Hiperimpulsor X5",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rocket-thruster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Hiperimpulsor de reserva Salvavidas 1000 de Sienar Fleet Systems",
+  "precio": "2.500 más costes de instalación",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Peso: 8 toneladas métricas.</p><p>El Salvavidas 1000 sólo está recomendado como hiperimpulsor de emergencia y debe ser revisado después de cada uso.</p><p class=\"ref\">Manual, pág. 482</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

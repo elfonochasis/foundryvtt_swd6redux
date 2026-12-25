@@ -1,0 +1,209 @@
+{
+ "_id": "SCqcj6701FN4frOl",
+ "_key": "!actors!SCqcj6701FN4frOl",
+ "name": "K’lor’slug",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/sand-snake.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "4D"
+   },
+   "for": {
+    "valor": "2D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "4D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 10,
+  "movimientoTexto": "10",
+  "tamano": "2-3 metros de longitud.",
+  "categoria": "Depredador de pantano",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Pinzas:</strong> Causan un daño igual a FOR+1D+2.</li><li><strong>Cola:</strong> Causa un daño igual a FOR+1D. Si el k’lor’slug hace una tirada Difícil de Destreza, el objetivo recibe un aguijonazo y sufre los efectos de la potente neurotoxina de la criatura. Los personajes afectados deben hacer una tirada Difícil de resistencia o Fortaleza o quedarán inmovilizados. El veneno es efectivo durante 1D minutos.</li><li><strong>Camuflaje:</strong> El k’lor’slug recibe una bonificación de +2D en sigilo cuando está escondido en el barro rosado de los pantanos de Noe’ha’on’s.</li></ul><p class=\"ref\">Manual, pág. 341</p>"
+ },
+ "items": [
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "NbcG7CTbG9bdPCzx",
+   "_key": "!actors.items!SCqcj6701FN4frOl.NbcG7CTbG9bdPCzx",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "AaD0XxXNsoxcyjbx",
+   "_key": "!actors.items!SCqcj6701FN4frOl.AaD0XxXNsoxcyjbx",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Pinzas",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D+2",
+    "danoTexto": "FOR+1D+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causan un daño igual a FOR+1D+2.</p>"
+   },
+   "_id": "Ytzb7skQkmgegCwx",
+   "_key": "!actors.items!SCqcj6701FN4frOl.Ytzb7skQkmgegCwx",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Cola",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/curled-tentacle.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D",
+    "danoTexto": "FOR+1D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causa un daño igual a FOR+1D. Si el k’lor’slug hace una tirada Difícil de Destreza, el objetivo recibe un aguijonazo y sufre los efectos de la potente neurotoxina de la criatura. Los personajes afectados deben hacer una tirada Difícil de resistencia o Fortaleza o quedarán inmovilizados. El veneno es efectivo durante 1D minutos.</p>"
+   },
+   "_id": "GQREyyGyCmyUXbUU",
+   "_key": "!actors.items!SCqcj6701FN4frOl.GQREyyGyCmyUXbUU",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "K’lor’slug",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/sand-snake.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

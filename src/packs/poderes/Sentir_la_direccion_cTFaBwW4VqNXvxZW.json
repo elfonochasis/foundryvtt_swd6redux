@@ -1,0 +1,39 @@
+{
+ "_id": "cTFaBwW4VqNXvxZW",
+ "_key": "!items!cTFaBwW4VqNXvxZW",
+ "name": "Sentir la dirección",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil; modificada por proximidad."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Guía hacia un objeto o lugar, no hacia seres vivos. Igualar la dificultad da la dirección aproximada.</p><p class=\"ref\">Manual, pág. 167</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

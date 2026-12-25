@@ -1,0 +1,23 @@
+{
+ "_id": "FnJnMl3kOA60OKEH",
+ "_key": "!items!FnJnMl3kOA60OKEH",
+ "name": "Convencer",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+ "system": {
+  "atributo": "per",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Forma específica de convencer (debate, narración, flirteo, oración).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5UlNnCyhsA2pqdKj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

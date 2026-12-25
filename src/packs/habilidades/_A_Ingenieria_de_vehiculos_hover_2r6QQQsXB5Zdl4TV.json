@@ -1,0 +1,23 @@
+{
+ "_id": "2r6QQQsXB5Zdl4TV",
+ "_key": "!items!2r6QQQsXB5Zdl4TV",
+ "name": "(A) Ingeniería de vehículos hóver",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": true,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "Reparar vehículos hóver 4D",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

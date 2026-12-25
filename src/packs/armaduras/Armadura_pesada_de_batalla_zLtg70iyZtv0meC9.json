@@ -1,0 +1,26 @@
+{
+ "_id": "zLtg70iyZtv0meC9",
+ "_key": "!items!zLtg70iyZtv0meC9",
+ "name": "Armadura pesada de batalla",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/trench-body-armor.svg",
+ "system": {
+  "fisico": "2D",
+  "energia": "2D",
+  "destreza": "2D",
+  "percepcion": true,
+  "equipada": true,
+  "modelo": "Dura-Armor de Core World Arms",
+  "precio": "8.000",
+  "disponibilidad": "3",
+  "dano": 0,
+  "notas": "<p>Cabeza, torso, brazos, piernas: +2D a todos los ataques tanto físicos como energéticos; penalización de -2D a todas las tiradas de Destreza, Percepción y habilidades relacionadas.</p><p class=\"ref\">Manual, pág. 378</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

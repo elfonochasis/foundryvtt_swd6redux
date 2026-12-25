@@ -1,0 +1,52 @@
+{
+ "_id": "cKMCxUFW6iAcaUuP",
+ "_key": "!items!cKMCxUFW6iAcaUuP",
+ "name": "Clon de la República",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "15D+2",
+  "extra": "2D",
+  "atributos": {
+   "con": {
+    "min": "2D+1",
+    "max": "2D+1"
+   },
+   "des": {
+    "min": "3D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "3D",
+    "max": "3D"
+   },
+   "mec": {
+    "min": "2D+2",
+    "max": "2D+2"
+   },
+   "per": {
+    "min": "2D+1",
+    "max": "2D+1"
+   },
+   "tec": {
+    "min": "2D+1",
+    "max": "2D+1"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,83 metros de estatura",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Entrenamiento militar:</strong> Todos los clones pasan un entrenamiento militar intensivo durante sus años de formación. En el momento de crear al personaje, el clon recibe 2D extra para gastarlos en habilidades relacionadas con lo militar.</li></ul><h4>Factores históricos</h4><ul><li><strong>Obediente:</strong> Los clones son condicionados para obedecer las órdenes de sus superiores sin cuestionarlas, siguiendo fielmente la cadena de mando.</li><li><strong>Crecimiento acelerado:</strong> Los clones maduran el doble de rápido que los humanos normales.</li></ul><p class=\"ref\">Manual, pág. 289</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

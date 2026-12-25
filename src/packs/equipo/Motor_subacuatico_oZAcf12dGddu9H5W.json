@@ -1,0 +1,22 @@
+{
+ "_id": "oZAcf12dGddu9H5W",
+ "_key": "!items!oZAcf12dGddu9H5W",
+ "name": "Motor subacuático",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rocket-thruster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Propulsión acuática para droide",
+  "precio": "Velocidad de Movimiento deseada × 215",
+  "disponibilidad": "3",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Fortaleza: nadar.</p><p>El motor subacuático permite al droide moverse con facilidad bajo el agua. El precio depende de la velocidad del motor adquirido, siendo igual a 215 veces el valor de Movimiento nadando. Por ejemplo, un motor con una velocidad de 5 costaría 1.075 créditos. Los modelos disponibles tienen un Movimiento desde 1 hasta 15.</p><p class=\"ref\">Manual, pág. 414</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

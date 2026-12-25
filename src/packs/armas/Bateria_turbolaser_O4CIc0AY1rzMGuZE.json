@@ -1,0 +1,57 @@
+{
+ "_id": "O4CIc0AY1rzMGuZE",
+ "_key": "!items!O4CIc0AY1rzMGuZE",
+ "name": "Batería turboláser",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/laser-turret.svg",
+ "system": {
+  "clase": "explosivo",
+  "habilidad": "Artillería bláster",
+  "especializacion": "superficie-espacio",
+  "escala": "caza",
+  "dano": "6D",
+  "danoTexto": "6D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 50,
+   "corto": 600,
+   "medio": 5000,
+   "largo": 25000
+  },
+  "alcanceTexto": "50-600/5/25 km",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "10 metros",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "2",
+  "control": "1D",
+  "angulo": "",
+  "artilleros": "5",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Turbolaser System 1 de Loronar",
+  "precio": "250.000 (nueva), 125.000 (usada)",
+  "disponibilidad": "3, X",
+  "notas": "<p class=\"ref\">Manual, pág. 373</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "R9FH7qH9B796MqGS",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

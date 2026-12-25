@@ -1,0 +1,214 @@
+{
+ "_id": "e67xsD0efAadib8c",
+ "_key": "!actors!e67xsD0efAadib8c",
+ "name": "Droide sonda serie Viper",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/eye-target.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D+2"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "4D"
+   },
+   "mec": {
+    "valor": "3D"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "2D+1"
+   }
+  },
+  "movimiento": 14,
+  "movimientoTexto": "14",
+  "tamano": "1,6 metros de altura",
+  "categoria": "Droide sonda Viper de Arakyd Industries",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Sensor de largo alcance (+1D a buscar para objetos a una distancia de entre 200 metros y 5 kilómetros)</li><li>Sensor de movimiento (+2D a buscar para objetos móviles a 100 metros o menos)</li><li>Sensor atmosférico: puede determinar la clase de atmósfera (Tipo I, Tipo II, Tipo III, Tipo IV) en no más de media hora</li><li>Cañón bláster (4D+2 de daño)</li><li>Mecanismo de autodestrucción</li><li>Motor repulsor para moverse sobre cualquier terreno</li><li>Varios brazos retráctiles para manipular</li><li>Varios brazos sensores retráctiles para la recogida de muestras</li></ul><p>Precio: 18.500. Disponibilidad: 3, X</p><p class=\"ref\">Manual, pág. 403</p>"
+ },
+ "items": [
+  {
+   "name": "Sistemas planetarios",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "eHrHGvQZlUf08eph",
+   "_key": "!actors.items!e67xsD0efAadib8c.eHrHGvQZlUf08eph",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "VvPqkmOihb0xQczN",
+   "_key": "!actors.items!e67xsD0efAadib8c.VvPqkmOihb0xQczN",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Sensores",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "gOkVQG2lZBqsSf7M",
+   "_key": "!actors.items!e67xsD0efAadib8c.gOkVQG2lZBqsSf7M",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "AZ100u5EieKwjiiV",
+   "_key": "!actors.items!e67xsD0efAadib8c.AZ100u5EieKwjiiV",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Buscar: rastrear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "4D+1",
+    "avanzada": false,
+    "padre": "Buscar",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "ouVeJUU83PK1dBth",
+   "_key": "!actors.items!e67xsD0efAadib8c.ouVeJUU83PK1dBth",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Cañón bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "4D+2",
+    "danoTexto": "4D+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Cañón bláster (4D+2 de daño)</p>"
+   },
+   "_id": "rGyZAyfrllTqXe6b",
+   "_key": "!actors.items!e67xsD0efAadib8c.rGyZAyfrllTqXe6b",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide sonda serie Viper",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/eye-target.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "FJLHiGJjIxbPJXN9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

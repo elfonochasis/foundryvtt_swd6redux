@@ -1,0 +1,22 @@
+{
+ "_id": "3VdHKaC6AzOGlmpS",
+ "_key": "!items!3VdHKaC6AzOGlmpS",
+ "name": "Kit de supervivencia",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/light-backpack.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Kit de supervivencia de Chedak.",
+  "precio": "1.000",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Un kit de supervivencia contiene: • 2 cantimploras de condensación con purificación de agua. Se requiere una tirada Muy Fácil de supervivencia para su uso. El tiempo medio de filtración es de 5 minutos. La unidad avisará al usuario cuando el proceso de limpieza se haya completado. • Un saco de dormir. • Raciones de comida para una semana. • Dos varas luminosas. • Dos máscaras para respirar, 24 filtros y 12 cartuchos de aire. • Una capa todo-clima.</p><p class=\"ref\">Manual, pág. 360</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Cw1PNxAsY3nty3Sj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

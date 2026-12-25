@@ -1,0 +1,22 @@
+{
+ "_id": "kBGzn2RZvIgijgYy",
+ "_key": "!items!kBGzn2RZvIgijgYy",
+ "name": "Kit quirúrgico",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/scalpel.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Kit quirúrgico estándar.",
+  "precio": "1.000",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: (A) medicina.</p><p>Cura completamente al paciente mediante una tirada exitosa de (A) medicina (la dificultad base es Fácil, modificándose a discreción del director). La dificultad puede ser modificada en función de la complejidad y las condiciones de la cirugía. El tiempo de curación es 4D horas en pacientes heridos, 1D días en pacientes incapacitados y 2D para los mortalmente heridos. Si la tirada fracasa, la lesión del paciente empeora dos niveles.</p><p class=\"ref\">Manual, pág. 358</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nk3GmvyopM4MXver",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

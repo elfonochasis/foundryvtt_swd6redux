@@ -1,0 +1,68 @@
+{
+ "_id": "bgKMS3TyupFJC7Lr",
+ "_key": "!actors!bgKMS3TyupFJC7Lr",
+ "name": "Geodeslizador X-34",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/city-car.svg",
+ "system": {
+  "modelo": "Geodeslizador X-34 de SoroSuub",
+  "clase": "Geodeslizador",
+  "escala": "deslizador",
+  "tamano": "3,4 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "geodeslizador",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "",
+  "pasajeros": "1",
+  "carga": "10 kilogramos",
+  "precio": "10.550 (nuevo), 2.500 (usado)",
+  "cobertura": "1/2",
+  "techo": "2 metros",
+  "autonomia": "",
+  "maniobrabilidad": "2D",
+  "movimiento": 115,
+  "velocidad": "330 km/h",
+  "espacio": 0,
+  "resistencia": "2D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 433</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Geodeslizador X-34",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/city-car.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "YQhbzItqM8O9xac1",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

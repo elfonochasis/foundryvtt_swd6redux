@@ -1,0 +1,23 @@
+{
+ "_id": "uuOWCAt3ejxSnR47",
+ "_key": "!items!uuOWCAt3ejxSnR47",
+ "name": "Manejar trajes potenciadores",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+ "system": {
+  "atributo": "mec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo particular de traje potenciador (armadura de soldado de asalto G-Cero, servo-elevador).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3xVeFb90bv7I0uPK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

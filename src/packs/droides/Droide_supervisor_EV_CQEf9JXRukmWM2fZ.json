@@ -1,0 +1,200 @@
+{
+ "_id": "CQEf9JXRukmWM2fZ",
+ "_key": "!actors!CQEf9JXRukmWM2fZ",
+ "name": "Droide supervisor EV",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/robot-golem.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "3D"
+   },
+   "des": {
+    "valor": "1D"
+   },
+   "for": {
+    "valor": "1D"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "3D"
+   }
+  },
+  "movimiento": 7,
+  "movimientoTexto": "7",
+  "tamano": "1,8 metros de estatura",
+  "categoria": "Droide supervisor EV de MerenData",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Cuerpo humanoide (dos brazos, dos piernas, cabeza)</li><li>Intercomunicador binario de alta frecuencia</li><li>Sistema de antena/receptor de radiocomunicaciones</li><li>Dos sensores de vídeo y audio, alcance humano</li><li>Sistema vocalizador de habla/sonidos</li><li>Soldador de arco (6D)</li><li>Datapad</li></ul><p>Precio: 11.380. Disponibilidad: 2, T</p><p class=\"ref\">Manual, pág. 398</p>"
+ },
+ "items": [
+  {
+   "name": "Idiomas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "bSTktVbnwhNVSSuO",
+   "_key": "!actors.items!CQEf9JXRukmWM2fZ.bSTktVbnwhNVSSuO",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Intimidar: droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "Intimidar",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "GiT8K5xb1BbvyQXT",
+   "_key": "!actors.items!CQEf9JXRukmWM2fZ.GiT8K5xb1BbvyQXT",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Tasar: droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "Tasar",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "cwBFkUeaAOx0ISjk",
+   "_key": "!actors.items!CQEf9JXRukmWM2fZ.cwBFkUeaAOx0ISjk",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Mando: droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "Mando",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "S83GyDDCKZFNAFEe",
+   "_key": "!actors.items!CQEf9JXRukmWM2fZ.S83GyDDCKZFNAFEe",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Programar / reparar computadoras",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "BCOMLvbkbd4oANm6",
+   "_key": "!actors.items!CQEf9JXRukmWM2fZ.BCOMLvbkbd4oANm6",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Programar droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "B7IV8PHjo0Zg1WTi",
+   "_key": "!actors.items!CQEf9JXRukmWM2fZ.B7IV8PHjo0Zg1WTi",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Reparar droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "mAYQXfsu9Hd58ohS",
+   "_key": "!actors.items!CQEf9JXRukmWM2fZ.mAYQXfsu9Hd58ohS",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide supervisor EV",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/robot-golem.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "XtofiKEMMJ0Hk7h9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

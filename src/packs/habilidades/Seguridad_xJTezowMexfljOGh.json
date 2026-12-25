@@ -1,0 +1,23 @@
+{
+ "_id": "xJTezowMexfljOGh",
+ "_key": "!items!xJTezowMexfljOGh",
+ "name": "Seguridad",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-mins",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de dispositivo de seguridad (cierre magnético, puerta acorazada, lector de retina).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

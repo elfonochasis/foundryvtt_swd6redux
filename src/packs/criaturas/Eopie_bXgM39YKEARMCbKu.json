@@ -1,0 +1,135 @@
+{
+ "_id": "bXgM39YKEARMCbKu",
+ "_key": "!actors!bXgM39YKEARMCbKu",
+ "name": "Eopie",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/camel-head.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "1D+1"
+   },
+   "for": {
+    "valor": "4D+1"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "1D+1"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 6,
+  "movimientoTexto": "6",
+  "tamano": "2 metros de alto",
+  "categoria": "Bestia de transporte",
+  "escala": "personaje",
+  "terquedad": "2D",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Mordisco:</strong> Causa un daño igual a FOR+2.</li></ul><h4>Notas</h4><ul><li>Por cada diez años de edad, la Terquedad de un eopie disminuye en 1D (mínimo 0D).</li></ul><p class=\"ref\">Manual, pág. 339</p>"
+ },
+ "items": [
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "OPNnaO8eL5MuORWP",
+   "_key": "!actors.items!bXgM39YKEARMCbKu.OPNnaO8eL5MuORWP",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Mordisco",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+2",
+    "danoTexto": "FOR+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causa un daño igual a FOR+2.</p>"
+   },
+   "_id": "dxunFPqEZFji9DW9",
+   "_key": "!actors.items!bXgM39YKEARMCbKu.dxunFPqEZFji9DW9",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Eopie",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/camel-head.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

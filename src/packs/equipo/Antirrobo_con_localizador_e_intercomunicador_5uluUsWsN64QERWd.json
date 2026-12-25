@@ -1,0 +1,22 @@
+{
+ "_id": "5uluUsWsN64QERWd",
+ "_key": "!items!5uluUsWsN64QERWd",
+ "name": "Antirrobo con localizador e intercomunicador",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/walkie-talkie.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Señalizador de socorro rastreable",
+  "precio": "100",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Un droide equipado con este dispositivo puede mandar una señal de socorro al intercomunicador de su amo sin que haya actividad aparente del droide. La señal de socorro no transmite ninguna información, pero puede ser rastreada. La señal se sigue emitiendo si el droide es desactivado, pero se apaga si el droide es destruido.</p><p class=\"ref\">Manual, pág. 413</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

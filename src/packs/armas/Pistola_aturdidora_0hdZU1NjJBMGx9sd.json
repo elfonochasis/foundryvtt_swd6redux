@@ -1,0 +1,57 @@
+{
+ "_id": "0hdZU1NjJBMGx9sd",
+ "_key": "!items!0hdZU1NjJBMGx9sd",
+ "name": "Pistola aturdidora",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/blaster.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Blásteres",
+  "especializacion": "pistola bláster",
+  "escala": "personaje",
+  "dano": "3D",
+  "danoTexto": "3D (Aturdir)",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 10,
+   "medio": 20,
+   "largo": 40
+  },
+  "alcanceTexto": "3-10/20/40",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 50,
+   "max": 50
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": true,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Pistola aturdidora",
+  "precio": "200",
+  "disponibilidad": "1, T",
+  "notas": "<p>Arma aturdidora más pequeña que un bláster de bolsillo. Aumenta el precio listado en 1.500 créditos para un modelo que añada +5 a la dificultad de cualquier tirada de buscar o sensores para detectarla.</p><p class=\"ref\">Manual, pág. 372</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "BJg3I7H8WBbDeJLp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

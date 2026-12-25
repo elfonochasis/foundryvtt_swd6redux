@@ -1,0 +1,135 @@
+{
+ "_id": "TPW9BadBHJtjnO5M",
+ "_key": "!actors!TPW9BadBHJtjnO5M",
+ "name": "STAP",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/aero-bike.svg",
+ "system": {
+  "modelo": "STAP-1 de Baktoid Armor Workshop",
+  "clase": "Plataforma Aérea Monoplaza",
+  "escala": "deslizador",
+  "tamano": "1,9 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "STAP",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "codigo": "4D"
+   },
+   {
+    "habilidad": "Manejar vehículos repulsados",
+    "especializacion": "",
+    "codigo": "4D"
+   }
+  ],
+  "tripulacionTexto": "Blásteres en vehículos 4D, manejar vehículos repulsados 4D",
+  "pasajeros": "Ninguno",
+  "carga": "Ninguna",
+  "precio": "No disponible para la venta",
+  "cobertura": "1/4",
+  "techo": "20 metros",
+  "autonomia": "",
+  "maniobrabilidad": "3D",
+  "movimiento": 140,
+  "velocidad": "400 km/h",
+  "espacio": 0,
+  "resistencia": "1D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 434</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones bláster (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "deslizador",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 400,
+     "medio": 900,
+     "largo": 3000
+    },
+    "alcanceTexto": "50-400/900/3 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "h524ZeQtFaZdautw",
+   "_key": "!actors.items!TPW9BadBHJtjnO5M.h524ZeQtFaZdautw",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "STAP",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/aero-bike.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "DhzjjizlPWyPWBR3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

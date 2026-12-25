@@ -1,0 +1,52 @@
+{
+ "_id": "ZC0inK8hmXCOmyLH",
+ "_key": "!items!ZC0inK8hmXCOmyLH",
+ "name": "Falleen",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "13D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D+1",
+    "max": "4D+2"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "2D+1",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 9,
+   "max": 12
+  },
+  "movimientoTexto": "9/12",
+  "tamano": "1,7-2,4 metros de estatura",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Feromonas de atracción:</strong> Exudar feromonas especiales y cambiar el color de la piel para afectar a otros da a los falleen +1D a su habilidad convencer con +1D adicional por cada hora de preparación y meditación continuas para mejorar el efecto. La bonificación total no puede ser mayor a +3D para cualquier intento de usar la habilidad, y dicho intento debe hacerse tras una hora de meditación absoluta.</li><li><strong>Anfibios:</strong> Pueden “respirar” agua hasta 12 horas seguidas. Reciben +1D en todas las tiradas de la habilidad nadar.</li></ul><h4>Factores históricos</h4><ul><li><strong>Raros:</strong> Los falleen son vistos raramente en la galaxia desde que el bloqueo imperial de su sistema limitó gravemente el viajar desde y hacia su mundo natal.</li></ul><p class=\"ref\">Manual, pág. 301</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

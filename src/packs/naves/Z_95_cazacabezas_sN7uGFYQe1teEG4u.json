@@ -1,0 +1,195 @@
+{
+ "_id": "sN7uGFYQe1teEG4u",
+ "_key": "!actors!sN7uGFYQe1teEG4u",
+ "name": "Z-95 cazacabezas",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/starfighter.svg",
+ "system": {
+  "modelo": "Z-95 I3 Cazacabezas de Incom/Subpro (I3 por Improved Model [Modelo Mejorado 3])",
+  "clase": "Caza espacial multipropósito",
+  "escala": "caza",
+  "tamano": "11,8 metros",
+  "habilidad": "Pilotar cazas espaciales",
+  "especializacion": "Z-95",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "codigo": "3D+2"
+   },
+   {
+    "habilidad": "Escudos navales",
+    "especializacion": "",
+    "codigo": "3D+1"
+   },
+   {
+    "habilidad": "Pilotar cazas espaciales",
+    "especializacion": "",
+    "codigo": "3D+2"
+   }
+  ],
+  "tripulacionTexto": "Artillería naval 3D+2, escudos navales 3D+1, pilotar cazas espaciales 3D+2",
+  "pasajeros": "",
+  "carga": "85 kilogramos",
+  "precio": "80.000 (nuevo), 45.000 (usado)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "1 día",
+  "maniobrabilidad": "1D",
+  "movimiento": 400,
+  "velocidad": "1.150 km/h",
+  "espacio": 7,
+  "resistencia": "4D",
+  "escudos": {
+   "total": "1D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "15/0D",
+   "exploracion": "25/1D",
+   "busqueda": "40/2D",
+   "enfocados": "1/2D"
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 461</p>"
+ },
+ "items": [
+  {
+   "name": "Blásteres triples (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 5,
+     "medio": 10,
+     "largo": 17
+    },
+    "alcanceTexto": "1-5/10/17",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 500,
+     "medio": 1000,
+     "largo": 1700
+    },
+    "alcanceAtmTexto": "100-500/1/1,7 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "iMNQ91xB6QcGOyfS",
+   "_key": "!actors.items!sN7uGFYQe1teEG4u.iMNQ91xB6QcGOyfS",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Lanzadores de misiles de impacto (6 misiles cada uno)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/missile-pod.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "7D",
+    "danoTexto": "7D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 0,
+     "corto": 1,
+     "medio": 3,
+     "largo": 7
+    },
+    "alcanceTexto": "1/3/7",
+    "alcanceAtm": {
+     "min": 30,
+     "corto": 100,
+     "medio": 300,
+     "largo": 700
+    },
+    "alcanceAtmTexto": "30-100/300/700",
+    "radio": "",
+    "municion": {
+     "valor": 6,
+     "max": 6
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "4TTK4J9np7NPe5nZ",
+   "_key": "!actors.items!sN7uGFYQe1teEG4u.4TTK4J9np7NPe5nZ",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Z-95 cazacabezas",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/starfighter.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "5I2PwAvx9CG47b13",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

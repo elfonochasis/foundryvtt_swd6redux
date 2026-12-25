@@ -1,0 +1,52 @@
+{
+ "_id": "sgCXHROYyWkVKsLZ",
+ "_key": "!items!sgCXHROYyWkVKsLZ",
+ "name": "Nautolano",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "11D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "des": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D+1"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (nadando y caminando)",
+  "tamano": "1,8-2 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Buenos nadadores:</strong> Los nautolanos, al ser anfibios, ganan una bonificación de +1D permanente a todas las tiradas de la habilidad nadar.</li><li><strong>Visión con luz escasa:</strong> Puede ver el doble de lejos que un humano normal en condiciones de luz escasa. El director de juego debería permitir a los personajes nautolanos realizar las tiradas apropiadas de habilidades de Percepción en condiciones de luz escasa a un nivel de dificultad menor que el que correspondería a un humano normal.</li><li><strong>Detección de feromonas:</strong> Poseen zarcillos que actúan como sus órganos sensitivos principales, aunque apenas funcionan fuera del agua. Los zarcillos son tan sensibles que sienten el olor y las feromonas, lo que permite a un nautolano observador el tener una idea del estado emocional del objetivo. A causa de esto, ganan un +1D a todas las tiradas de habilidades que impliquen relaciones interpersonales (por ejemplo, negociar, mando, intimidar o convencer) cuando están en el agua. Fuera del agua, esta bonificación se reduce a añadir un simple +1 (punto).</li></ul><h4>Factores históricos</h4><ul><li><strong>Idiomas:</strong> El idioma nautila sólo es totalmente pronunciable bajo el agua.</li></ul><p class=\"ref\">Manual, pág. 313</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "KiANprCq3CzjqTPf",
+ "_key": "!items!KiANprCq3CzjqTPf",
+ "name": "Controlar una enfermedad ajena",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil, modificada por relación."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Igual que controlar una enfermedad (poder de controlar)."
+  },
+  "requeridos": "Acelerar la curación, controlar una enfermedad",
+  "tiempo": "De 30 minutos hasta varias semanas",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": true,
+  "proximidad": false,
+  "notas": "<p>Aplica controlar una enfermedad a otro personaje. Requiere contacto.</p><p class=\"ref\">Manual, pág. 172</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

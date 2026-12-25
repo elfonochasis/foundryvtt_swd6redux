@@ -1,0 +1,52 @@
+{
+ "_id": "AU44OSBj0ApFm8GF",
+ "_key": "!items!AU44OSBj0ApFm8GF",
+ "name": "Barabel",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "2D+1"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "3D",
+    "max": "5D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "per": {
+    "min": "1D+1",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "2D+1"
+   }
+  },
+  "movimiento": {
+   "base": 11,
+   "max": 14
+  },
+  "movimientoTexto": "11/14",
+  "tamano": "1,9-2,2 metros de estatura",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Armadura corporal natural:</strong> Sus negras escamas actúan como armadura, proporcionando una bonificación de +2D contra ataques físicos y +1D contra ataques energéticos.</li><li><strong>Resistencia a la radiación:</strong> A causa de la proximidad de su mundo natal a su estrella, han desarrollado una resistencia natural a la mayoría de las formas de radiación. Reciben una bonificación de +2D al defenderse de los efectos de la radiación.</li><li><strong>Visión:</strong> Pueden ver la radiación infrarroja, dándoles la capacidad de ver en completa oscuridad siempre que haya diferencias de temperatura en el entorno.</li></ul><h4>Factores históricos</h4><ul><li><strong>Respeto por los jedi:</strong> Los barabels, aunque tienen poca aptitud para sentir la Fuerza, sienten un profundo respeto por los Caballeros Jedi. Casi siempre acatarán las órdenes de un Caballero Jedi (o de alguien que se presente a sí mismo como jedi de un modo creíble). Naturalmente, los enemigos de los jedi (o de aquellos que se hacen pasar por jedi) serán también enemigos para los barabels.</li><li><strong>Reputación:</strong> Tienen reputación de guerreros feroces y grandes cazadores, y son temidos con frecuencia. Aquellos que los conocen casi siempre se mantienen alejados de ellos.</li></ul><p class=\"ref\">Manual, pág. 292</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

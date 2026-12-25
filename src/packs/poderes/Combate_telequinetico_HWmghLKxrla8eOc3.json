@@ -1,0 +1,39 @@
+{
+ "_id": "HWmghLKxrla8eOc3",
+ "_key": "!items!HWmghLKxrla8eOc3",
+ "name": "Combate telequinético",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/psychic-waves.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil."
+  },
+  "requeridos": "Telequinesis",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Maneja a distancia (hasta 10 metros) un arma cuerpo a cuerpo o espada láser con la habilidad normal, con penalización por acciones múltiples.</p><p class=\"ref\">Manual, pág. 168</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xjdtuzUg1N8qbP7R",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

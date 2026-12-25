@@ -1,0 +1,22 @@
+{
+ "_id": "JzDjk8fjRYgxwtpr",
+ "_key": "!items!JzDjk8fjRYgxwtpr",
+ "name": "Capa todo-clima",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cape.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Capa todo-clima A/KT.",
+  "precio": "100",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Añade una bonificación de +1 punto a las tiradas de supervivencia de su portador.</p><p class=\"ref\">Manual, pág. 360</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Cw1PNxAsY3nty3Sj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

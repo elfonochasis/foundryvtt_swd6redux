@@ -1,0 +1,19 @@
+{
+ "_id": "USsDVEy6HHmEcv99",
+ "_key": "!items!USsDVEy6HHmEcv99",
+ "name": "Levantarse inmediatamente",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Moderada</p><p>Si un personaje es zancadilleado o derribado, puede usar esta técnica para volver a ponerse en pie. El uso exitoso de esta técnica indica que el personaje puede levantarse sin sufrir penalización por acción múltiple.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

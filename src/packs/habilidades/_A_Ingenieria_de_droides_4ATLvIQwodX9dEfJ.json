@@ -1,0 +1,23 @@
+{
+ "_id": "4ATLvIQwodX9dEfJ",
+ "_key": "!items!4ATLvIQwodX9dEfJ",
+ "name": "(A) Ingeniería de droides",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": true,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "Reparar droides 5D o programar droides 5D",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "sOKK3y6InDRMVS4Y",
+ "_key": "!items!sOKK3y6InDRMVS4Y",
+ "name": "Caamasi",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "des": {
+    "min": "1D+2",
+    "max": "4D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,6-2,0 metros de estatura",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Compartir recuerdos:</strong> Pueden almacenar y compartir recuerdos con otros de su especie. Los usuarios de la Fuerza pueden también compartir recuerdos con ellos aunque esto requiere un uso exitoso de telepatía receptiva (para recibir un recuerdo) o de telepatía proyectiva (para compartir un recuerdo).</li><li><strong>Sabio y tranquilo:</strong> Debido a su reputación de ser pacíficos y sabios, ganan +2 puntos en todas sus tiradas de negociar y convencer.</li></ul><p class=\"ref\">Manual, pág. 294</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

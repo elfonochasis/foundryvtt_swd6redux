@@ -1,0 +1,52 @@
+{
+ "_id": "GjWowLy8ylQNmAfV",
+ "_key": "!items!GjWowLy8ylQNmAfV",
+ "name": "Devaroniano",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D"
+   }
+  },
+  "movimiento": {
+   "base": 8,
+   "max": 10
+  },
+  "movimientoTexto": "8/10",
+  "tamano": "1,7-1,9 metros de estatura",
+  "capacidades": "<h4>Factores históricos</h4><ul><li><strong>Pasión por viajar:</strong> A los machos devaronianos no les gusta permanecer mucho tiempo en un mismo sitio. Normalmente aprovechan la primera oportunidad que se les presenta para irse a otro lugar.</li></ul><p class=\"ref\">Manual, pág. 299</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

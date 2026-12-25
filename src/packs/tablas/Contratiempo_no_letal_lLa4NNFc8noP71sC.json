@@ -1,0 +1,63 @@
+{
+ "_id": "lLa4NNFc8noP71sC",
+ "_key": "!tables!lLa4NNFc8noP71sC",
+ "name": "Contratiempo no letal",
+ "img": "systems/swd6redux/icons/rasgo/rolling-dices.svg",
+ "description": "Manual, pág. 61.",
+ "results": [
+  {
+   "_id": "7Dqcji1kvCZYLGM0",
+   "_key": "!tables.results!lLa4NNFc8noP71sC.7Dqcji1kvCZYLGM0",
+   "type": "text",
+   "name": "",
+   "description": "El objeto está bien.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 4,
+   "range": [
+    1,
+    4
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "TP6GNZS8ADzdUzgT",
+   "_key": "!tables.results!lLa4NNFc8noP71sC.TP6GNZS8ADzdUzgT",
+   "type": "text",
+   "name": "",
+   "description": "Deja de funcionar; una acción para arreglarlo de un golpe.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "55GGEZ7tu2dNX7Sl",
+   "_key": "!tables.results!lLa4NNFc8noP71sC.55GGEZ7tu2dNX7Sl",
+   "type": "text",
+   "name": "",
+   "description": "Queda roto sin reparación posible.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

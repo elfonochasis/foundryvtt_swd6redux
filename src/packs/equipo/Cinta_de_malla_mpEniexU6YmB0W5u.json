@@ -1,0 +1,22 @@
+{
+ "_id": "mpEniexU6YmB0W5u",
+ "_key": "!items!mpEniexU6YmB0W5u",
+ "name": "Cinta de malla",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/bandage-roll.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Cinta de malla estándar",
+  "precio": "5",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>La cinta requiere una Fortaleza de 3D para romperla cuando se ha usado para atar a otro personaje. Cada rollo consta de 30 metros de cinta de 5 centímetros de ancho.</p><p class=\"ref\">Manual, pág. 362</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "7fkpJ5iAjZDixpFn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

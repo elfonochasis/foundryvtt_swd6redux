@@ -1,0 +1,68 @@
+{
+ "_id": "Q0MRVkgyPgdXPrEO",
+ "_key": "!actors!Q0MRVkgyPgdXPrEO",
+ "name": "Z004 de Ubrikkian 9000",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/city-car.svg",
+ "system": {
+  "modelo": "Z004 de Ubrikkian 9000",
+  "clase": "Deslizador deportivo",
+  "escala": "deslizador",
+  "tamano": "2,46 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "geodeslizador",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "Varían mucho",
+  "pasajeros": "1",
+  "carga": "30 kilogramos",
+  "precio": "8.000 (nuevo), 2.500 (usado)",
+  "cobertura": "Total",
+  "techo": "1,5 metros",
+  "autonomia": "",
+  "maniobrabilidad": "2D+1",
+  "movimiento": 105,
+  "velocidad": "300 km/h",
+  "espacio": 0,
+  "resistencia": "1D+2",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p>Varían mucho</p><p class=\"ref\">Manual, pág. 432</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Z004 de Ubrikkian 9000",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/city-car.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "YQhbzItqM8O9xac1",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

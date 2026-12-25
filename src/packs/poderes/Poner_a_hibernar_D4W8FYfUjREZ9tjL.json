@@ -1,0 +1,39 @@
+{
+ "_id": "D4W8FYfUjREZ9tjL",
+ "_key": "!items!D4W8FYfUjREZ9tjL",
+ "name": "Poner a hibernar",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil. Modificada por relación."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil."
+  },
+  "requeridos": "Hibernar",
+  "tiempo": "Cinco minutos",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": true,
+  "proximidad": false,
+  "notas": "<p>Pone en hibernación a un voluntario tocándolo. También puede sacarlo del trance, con +10 a alterar.</p><p class=\"ref\">Manual, pág. 173</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

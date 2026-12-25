@@ -1,0 +1,23 @@
+{
+ "_id": "45Ws2esLltas0p2q",
+ "_key": "!items!45Ws2esLltas0p2q",
+ "name": "(A) Ingeniería de computadoras",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": true,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "Programar / reparar computadoras 5D",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

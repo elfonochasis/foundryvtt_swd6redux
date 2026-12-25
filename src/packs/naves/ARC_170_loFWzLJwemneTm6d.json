@@ -1,0 +1,234 @@
+{
+ "_id": "loFWzLJwemneTm6d",
+ "_key": "!actors!loFWzLJwemneTm6d",
+ "name": "ARC-170",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/starfighter.svg",
+ "system": {
+  "modelo": "ARC-170 (Aggressive ReConn) de Incom / Subpro",
+  "clase": "Caza de superioridad espacial",
+  "escala": "caza",
+  "tamano": "14,5 metros",
+  "habilidad": "Pilotar cazas espaciales",
+  "especializacion": "ARC-170",
+  "tripulacion": "2 y droide astromecánico (pueden combinar), artilleros: 1, mín.: 1/+10",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "",
+  "pasajeros": "",
+  "carga": "110 kilogramos",
+  "precio": "155.000 (nuevo), 70.000 (usado)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "5 días",
+  "maniobrabilidad": "2D",
+  "movimiento": 350,
+  "velocidad": "1.000 km/h",
+  "espacio": 7,
+  "resistencia": "4D+2",
+  "escudos": {
+   "total": "1D"
+  },
+  "hiperimpulsor": {
+   "principal": 1.5,
+   "emergencia": 0
+  },
+  "computadora": "No (usa un astromecánico con 10 saltos programados)",
+  "sensores": {
+   "pasivo": "25/0D",
+   "exploracion": "50/1D",
+   "busqueda": "70/2D",
+   "enfocados": "3/3D+1"
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 455</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones láser medios (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "5D+2",
+    "danoTexto": "5D+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1200,
+     "largo": 2500
+    },
+    "alcanceAtmTexto": "100-300/1,2/2,5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "FdmPeUnyUpCEIBGn",
+   "_key": "!actors.items!loFWzLJwemneTm6d.FdmPeUnyUpCEIBGn",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Cañones láser (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "4D+1",
+    "danoTexto": "4D+1",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 10,
+     "largo": 20
+    },
+    "alcanceTexto": "1-3/10/20",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 12000,
+     "largo": 2000
+    },
+    "alcanceAtmTexto": "100-300/12/2 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Trasero",
+    "artilleros": "1",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "wCxO3n3wwsUv2Bsj",
+   "_key": "!actors.items!loFWzLJwemneTm6d.wCxO3n3wwsUv2Bsj",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Lanzador de torpedos de protones (6 torpedos)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/missile-pod.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "9D",
+    "danoTexto": "9D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 0,
+     "corto": 1,
+     "medio": 3,
+     "largo": 7
+    },
+    "alcanceTexto": "1/3/7",
+    "alcanceAtm": {
+     "min": 30,
+     "corto": 100,
+     "medio": 300,
+     "largo": 700
+    },
+    "alcanceAtmTexto": "30-100/300/700",
+    "radio": "",
+    "municion": {
+     "valor": 6,
+     "max": 6
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "hU6q0MbEY4ECEE4P",
+   "_key": "!actors.items!loFWzLJwemneTm6d.hU6q0MbEY4ECEE4P",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "ARC-170",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/starfighter.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "5I2PwAvx9CG47b13",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

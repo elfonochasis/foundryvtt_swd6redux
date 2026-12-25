@@ -1,0 +1,39 @@
+{
+ "_id": "Oqri1DAqoizDVqZy",
+ "_key": "!items!Oqri1DAqoizDVqZy",
+ "name": "Sentir el peligro",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada o tirada de controlar del atacante."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Detectar vida",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Detecta los ataques un turno antes de que ocurran y permite decidir la reacción.</p><p class=\"ref\">Manual, pág. 166</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

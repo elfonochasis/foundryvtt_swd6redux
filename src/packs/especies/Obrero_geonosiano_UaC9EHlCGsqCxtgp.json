@@ -1,0 +1,52 @@
+{
+ "_id": "UaC9EHlCGsqCxtgp",
+ "_key": "!items!UaC9EHlCGsqCxtgp",
+ "name": "Obrero geonosiano",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "11D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "des": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,6 metros de estatura",
+  "capacidades": "<p class=\"ref\">Manual, pág. 304</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

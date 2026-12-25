@@ -1,0 +1,39 @@
+{
+ "_id": "cFp2NhomNyFPyapq",
+ "_key": "!items!cFp2NhomNyFPyapq",
+ "name": "Acelerar la curación ajena",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil. Modificada por relación."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil."
+  },
+  "requeridos": "Controlar el dolor, controlar el dolor ajeno",
+  "tiempo": "Un minuto",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": true,
+  "proximidad": false,
+  "notas": "<p>El objetivo obtiene las tiradas de curación extra de acelerar la curación. Requiere contacto.</p><p class=\"ref\">Manual, pág. 171</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

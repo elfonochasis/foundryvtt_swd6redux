@@ -1,0 +1,22 @@
+{
+ "_id": "UK6XOZ6aGr85O6qR",
+ "_key": "!items!UK6XOZ6aGr85O6qR",
+ "name": "Holocámara",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/video-camera.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Equipo de Holo-Imagen TL3 de Neuro-Saav",
+  "precio": "2.500 (unidad básica)",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Sensores.</p><p>La holocámara TL3 está diseñada específicamente para droides; es un pequeño dispositivo de proceso que puede unirse a los módulos ópticos ya existentes en el droide, permitiendo una vista en primera persona de la perspectiva del droide (hasta 20 metros, limitado por su línea de visión). Las imágenes pueden descargarse en datacards, data placas u holoproyectores, permitiendo reproducir y almacenar la grabación. La TL3 básica se une a la óptica existente en el droide, aunque sólo graba dentro del rango humano. Por 200 créditos adicionales puede mejorarse, lo que adapta la TL3 para poder grabar con las siguientes mejoras: conexión con macrobinoculares (mejora el alcance hasta los 100 metros), todo el entorno (grabación en 360 grados con 10 metros de radio; la reproducción hace parecer que el espectador estuviera junto al droide y puede mirar en cualquier dirección para ver qué hay cerca), visión térmica, sensor de movimiento y conexión UV (graba en modo “visión nocturna” con conexiones térmicas/UV; enfoca objetos móviles con la opción de sensor de movimiento).</p><p class=\"ref\">Manual, pág. 420</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

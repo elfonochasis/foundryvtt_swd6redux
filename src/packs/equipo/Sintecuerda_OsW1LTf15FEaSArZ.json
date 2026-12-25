@@ -1,0 +1,22 @@
+{
+ "_id": "OsW1LTf15FEaSArZ",
+ "_key": "!items!OsW1LTf15FEaSArZ",
+ "name": "Sintecuerda",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rope-coil.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Sintecuerda SureGrip.",
+  "precio": "20",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>: 45 metros. Puede soportar 700 kg.</p><p class=\"ref\">Manual, pág. 361</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Cw1PNxAsY3nty3Sj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

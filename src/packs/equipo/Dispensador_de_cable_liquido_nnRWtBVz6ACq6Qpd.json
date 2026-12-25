@@ -1,0 +1,22 @@
+{
+ "_id": "nnRWtBVz6ACq6Qpd",
+ "_key": "!items!nnRWtBVz6ACq6Qpd",
+ "name": "Dispensador de cable líquido",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rope-coil.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Dispensador de cable líquido SureGrip",
+  "precio": "10",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>15 metros. Puede soportar 500 kg.</p><p class=\"ref\">Manual, pág. 360</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Cw1PNxAsY3nty3Sj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

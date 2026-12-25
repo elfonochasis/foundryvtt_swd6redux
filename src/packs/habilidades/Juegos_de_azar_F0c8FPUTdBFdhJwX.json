@@ -1,0 +1,23 @@
+{
+ "_id": "F0c8FPUTdBFdhJwX",
+ "_key": "!items!F0c8FPUTdBFdhJwX",
+ "name": "Juegos de azar",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+ "system": {
+  "atributo": "per",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-mins",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Juego de azar particular (Sabacc, Palillos Trin, Warp-Top).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5UlNnCyhsA2pqdKj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

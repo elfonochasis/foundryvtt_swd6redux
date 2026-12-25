@@ -1,0 +1,57 @@
+{
+ "_id": "ZwgH2StbByqHwutd",
+ "_key": "!items!ZwgH2StbByqHwutd",
+ "name": "Rifle bláster pesado",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/bolter-gun.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Blásteres",
+  "especializacion": "rifle bláster",
+  "escala": "personaje",
+  "dano": "5D+1",
+  "danoTexto": "5D+1",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 40,
+   "medio": 120,
+   "largo": 300
+  },
+  "alcanceTexto": "3-40/120/300",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 100,
+   "max": 100
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Rifle bláster pesado",
+  "precio": "1.500",
+  "disponibilidad": "2, X",
+  "notas": "<p>Si se pasa un turno para apuntar utilizando la culata retráctil y el visor, el personaje recibe una bonificación de +1D en blásteres.</p><p class=\"ref\">Manual, pág. 372</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "m1MLrPmaIDUCvKwv",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

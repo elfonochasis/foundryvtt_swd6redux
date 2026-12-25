@@ -1,0 +1,22 @@
+{
+ "_id": "APxGuaGj8EsnbQDy",
+ "_key": "!items!APxGuaGj8EsnbQDy",
+ "name": "Servos de salto",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/steeltoe-boots.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Servos mejorados de Arakyd Industries",
+  "precio": "550",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Trepar/saltar.</p><p>Añade +1D+2 a todas las tiradas de saltar.</p><p class=\"ref\">Manual, pág. 414</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "b9OrCLRloTqoRfHR",
+ "_key": "!items!b9OrCLRloTqoRfHR",
+ "name": "Computadora táctica de batalla",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/tablet.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Computadora de batalla",
+  "precio": "5.000 (equipo transceptor: 20)",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>Este paquete de software y transmisor puede instalarse en cualquier droide. Además, pequeños transceptores deben instalarse también en las armas a distancia utilizadas con el paquete. Si el droide equipado coge un arma no equipada con el transceptor asociado, la computadora táctica de batalla se desconecta y requiere una tirada Muy Difícil de programar droides para reiniciarla. El droide debe gastar una acción para analizar las condiciones actuales de combate, transmitiendo sus cálculos a los sensores instalados en las armas de sus aliados. Esto proporciona una bonificación de +1D a la siguiente tirada de ataque a distancia hecho antes del siguiente turno por un número de aliados igual al número de dados del droide en la habilidad tácticas.</p><p class=\"ref\">Manual, pág. 419</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

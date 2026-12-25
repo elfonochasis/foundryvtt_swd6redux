@@ -1,0 +1,249 @@
+{
+ "_id": "aOZ6HL0pkrYnJiVt",
+ "_key": "!actors!aOZ6HL0pkrYnJiVt",
+ "name": "Nexu",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/lynx-head.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "4D+2"
+   },
+   "for": {
+    "valor": "4D+1"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 16,
+  "movimientoTexto": "16",
+  "tamano": "2 metros de longitud (promedio).",
+  "categoria": "Depredador acechador",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Mordisco:</strong> Causa un daño igual a FOR+2.</li><li><strong>Garras:</strong> Causa un daño igual a FOR+1.</li><li><strong>Reflejos excepcionales:</strong> El nexu gana una bonificación de +1D en todas las tiradas de Percepción hechas para determinar la iniciativa.</li><li><strong>Oído agudo:</strong> El nexu tiene un oído excelente, ganando una bonificación de +1D en todas las tiradas de buscar que impliquen sonido.</li></ul><p class=\"ref\">Manual, pág. 342</p>"
+ },
+ "items": [
+  {
+   "name": "Trepar / saltar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "RNz5UMCCDt2zKifn",
+   "_key": "!actors.items!aOZ6HL0pkrYnJiVt.RNz5UMCCDt2zKifn",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "8qcDvMUUPGD6gauD",
+   "_key": "!actors.items!aOZ6HL0pkrYnJiVt.8qcDvMUUPGD6gauD",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Ocultar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "cUOOSECo08jwJXtw",
+   "_key": "!actors.items!aOZ6HL0pkrYnJiVt.cUOOSECo08jwJXtw",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Lrb40UvxBgreikh6",
+   "_key": "!actors.items!aOZ6HL0pkrYnJiVt.Lrb40UvxBgreikh6",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Mordisco",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+2",
+    "danoTexto": "FOR+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causa un daño igual a FOR+2.</p>"
+   },
+   "_id": "d1xLAbc6rsDc4aTK",
+   "_key": "!actors.items!aOZ6HL0pkrYnJiVt.d1xLAbc6rsDc4aTK",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Garras",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/claw-slashes.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1",
+    "danoTexto": "FOR+1",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causa un daño igual a FOR+1.</p>"
+   },
+   "_id": "SqOLaL0OHD7rIPV2",
+   "_key": "!actors.items!aOZ6HL0pkrYnJiVt.SqOLaL0OHD7rIPV2",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Nexu",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/lynx-head.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

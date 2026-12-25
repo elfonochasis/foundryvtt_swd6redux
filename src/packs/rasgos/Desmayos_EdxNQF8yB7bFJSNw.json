@@ -1,0 +1,19 @@
+{
+ "_id": "EdxNQF8yB7bFJSNw",
+ "_key": "!items!EdxNQF8yB7bFJSNw",
+ "name": "Desmayos",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "2D",
+  "notas": "<p>Se desmaya 10 minutos cada vez que saca un 1 en el dado salvaje.</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

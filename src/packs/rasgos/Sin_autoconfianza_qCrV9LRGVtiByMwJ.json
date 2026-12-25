@@ -1,0 +1,19 @@
+{
+ "_id": "qCrV9LRGVtiByMwJ",
+ "_key": "!items!qCrV9LRGVtiByMwJ",
+ "name": "Sin autoconfianza",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "2D",
+  "notas": "<p>En tareas importantes, 50 % (1-3 en 1D) de sufrir -2D.</p><p class=\"ref\">Manual, pág. 32</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

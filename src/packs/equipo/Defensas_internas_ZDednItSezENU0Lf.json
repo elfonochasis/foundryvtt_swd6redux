@@ -1,0 +1,22 @@
+{
+ "_id": "ZDednItSezENU0Lf",
+ "_key": "!items!ZDednItSezENU0Lf",
+ "name": "Defensas internas",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Sistema de protección contra acceso no autorizado",
+  "precio": "1.500",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>Las defensas internas se activan cuando un personaje intenta acceder a los paneles internos de mantenimiento del droide sin permiso. Éstas sueltan una descarga eléctrica que causa 3D de daño al invasor, pero no causa ningún daño al droide. El sistema permanece activo hasta que sea deshabilitado (lo que requiere una tirada Muy Difícil de seguridad o reparar droides, además de 1 hora de trabajo), o bien hasta que se quede sin energía, lo que sucederá tras 10 descargas.</p><p class=\"ref\">Manual, pág. 416</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

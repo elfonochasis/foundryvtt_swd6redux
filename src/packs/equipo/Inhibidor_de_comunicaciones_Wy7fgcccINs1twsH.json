@@ -1,0 +1,22 @@
+{
+ "_id": "Wy7fgcccINs1twsH",
+ "_key": "!items!Wy7fgcccINs1twsH",
+ "name": "Inhibidor de comunicaciones",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radar-cross-section.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Dispositivo inhibidor de comunicaciones",
+  "precio": "5.000",
+  "disponibilidad": "3, X",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Comunicaciones.</p><p>El inhibidor de señal emite señales en múltiples frecuencias para interferir con cualquier señal de intercomunicador en un radio de 1 kilómetro. El droide debe hacer una tirada Muy Difícil de comunicaciones para interferir exitosamente cualquier señal de entrada o salida de intercomunicador. El dispositivo también garantiza al droide una bonificación de +2D en programar/reparar computadoras para penetrar en un sistema computarizado y hacerlo caer. El droide consigue también una bonificación de +2D para mantener la situación en caso de que haya hackers tratando de detener la inhibición de señal.</p><p class=\"ref\">Manual, pág. 413</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

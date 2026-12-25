@@ -1,0 +1,22 @@
+{
+ "_id": "eLccTjzygEL87LRd",
+ "_key": "!items!eLccTjzygEL87LRd",
+ "name": "Motor iónico Starscream-9",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rocket-thruster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Motor iónico Starscream-9 de Sienar Fleet Systems",
+  "precio": "500.000 créditos más costes de instalación",
+  "disponibilidad": "X",
+  "paqmed": false,
+  "notas": "<p>Peso: 24 toneladas métricas.</p><p>El Starscream-9 es un motor iónico militar, originalmente diseñado para usarse en cazas espaciales. Están disponibles (a un precio desorbitante) en el mercado negro. Tienen una velocidad en unidades espaciales de 12 (en atmósfera de 450; 1.300 km/h). La posesión de uno de estos motores es una infracción seria en el espacio imperial. Debido a la tecnología puntera de este motor, dobla todas las dificultades para modificarlo y dobla todos los modificadores al tirar los contratiempos.</p><p class=\"ref\">Manual, pág. 480</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

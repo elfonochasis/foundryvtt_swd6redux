@@ -1,0 +1,22 @@
+{
+ "_id": "gCCvvzL6ZlmonRht",
+ "_key": "!items!gCCvvzL6ZlmonRht",
+ "name": "Mochila médica adaptada",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/medical-pack-alt.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "ECM-598 de Chiwab Amalgamated Pharmaceuticals Company.",
+  "precio": "600",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Primeros auxilios, (A) medicina.</p><p>Trata todos los componentes como si requiriesen una tirada Muy Fácil de (A) medicina o una Moderada de primeros auxilios salvo que se diga lo contrario. Cada kit contiene los siguientes elementos: • Paqmeds: Un kit médico tiene seis bolsillos exteriores para portar paqmeds (no incluidos en el precio). • Escáner manual de diagnóstico: Proporciona una lectura de los signos vitales del paciente, especifica la lesión y recomienda procedimientos. También puede usarse con una tirada Difícil de sensores. • Medicinas: Anestésicos, para la regulación de la tensión, la respiración y el pulso, así como otras medicinas esenciales (para cierta cantidad de especies comunes). • Base de datos de procedimientos de emergencia: Tirada Fácil de programar/reparar computadoras. Partiendo de lo encontrado en el escáner inicial, esta base de datos de emergencia proporciona al usuario una rápida colección de referencias de procedimientos de tratamiento. • Máscara de filtrado: Suministra suficiente flujo de oxígeno; también puede ser conectada a alguna de las diversas bombonas de mezcla atmosférica para seres que no respiran oxígeno. • Paquetes de sellado térmico: Vendajes sellantes presurizados con medicamentos que, al ser expuestos al aire, cauterizan y esterilizan una herida de hasta 10 cm de diámetro. • Escalpelo láser: Tirada Fácil de (A) medicina o Difícil de primeros auxilios. Herramienta de corte de precisión. • Dispensador de medicina: Pueden cargarse con distintos medicamentos. • Camilla repulsora portátil: Camilla antigravitatoria plegable para una persona, capaz de soportar 150 kg. • Manguitos de presión: Manguitos metálicos de diámetro variable (5-30 cm) que hinchan cámaras presurizadas alrededor del área de la herida. • Vendaje térmico estéril: Cubre un área de hasta 1,6 m x 0,75m con una capa esterilizada y aislante térmica. • 2 Bolsas de plasma universal: Administrados por vía intravenosa, proporcionan sueros estabilizadores de plasma universal.</p><p class=\"ref\">Manual, pág. 358</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nk3GmvyopM4MXver",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

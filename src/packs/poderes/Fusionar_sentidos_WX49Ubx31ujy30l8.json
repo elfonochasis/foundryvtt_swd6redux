@@ -1,0 +1,39 @@
+{
+ "_id": "WX49Ubx31ujy30l8",
+ "_key": "!items!WX49Ubx31ujy30l8",
+ "name": "Fusionar sentidos",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada. Modificada por proximidad."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Incrementar los sentidos",
+  "tiempo": "Tres turnos",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Percibe a través de una criatura de inteligencia animal o inferior y le hace sugerencias. El usuario queda inmóvil; si la criatura sufre daño, él recibe la mitad.</p><p class=\"ref\">Manual, pág. 164</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

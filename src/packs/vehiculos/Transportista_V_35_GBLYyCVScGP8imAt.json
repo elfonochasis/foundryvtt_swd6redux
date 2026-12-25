@@ -1,0 +1,68 @@
+{
+ "_id": "GBLYyCVScGP8imAt",
+ "_key": "!actors!GBLYyCVScGP8imAt",
+ "name": "Transportista V-35",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/city-car.svg",
+ "system": {
+  "modelo": "Transportista V-35 de SoroSuub",
+  "clase": "Deslizador terrestre",
+  "escala": "deslizador",
+  "tamano": "3,8 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "geodeslizador",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "",
+  "pasajeros": "2",
+  "carga": "120 kilogramos",
+  "precio": "8.500 (nuevo), 1.500 (usado)",
+  "cobertura": "1/4 (piloto), 3/4 (pasajeros)",
+  "techo": "1,5 metros",
+  "autonomia": "",
+  "maniobrabilidad": "1D+2",
+  "movimiento": 40,
+  "velocidad": "120 km/h",
+  "espacio": 0,
+  "resistencia": "2D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 432</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Transportista V-35",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/city-car.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "YQhbzItqM8O9xac1",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

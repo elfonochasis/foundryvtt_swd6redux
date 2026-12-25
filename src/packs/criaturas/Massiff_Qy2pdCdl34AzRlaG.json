@@ -1,0 +1,235 @@
+{
+ "_id": "Qy2pdCdl34AzRlaG",
+ "_key": "!actors!Qy2pdCdl34AzRlaG",
+ "name": "Massiff",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/direwolf.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "3D+1"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "2D+2"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 10,
+  "movimientoTexto": "10",
+  "tamano": "2 metros de longitud.",
+  "categoria": "Depredador acorazado",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Mordisco:</strong> Causa un daño igual a FOR+2.</li><li><strong>Resistente a la radiación:</strong> El massiff gana una bonificación de +1D en Fortaleza para resistir los efectos de radiación nociva.</li><li><strong>Rastrear por el olor:</strong> El massiff puede rastrear un olor, ganando una bonificación de +1D al usar buscar: rastrear.</li></ul><p class=\"ref\">Manual, pág. 341</p>"
+ },
+ "items": [
+  {
+   "name": "Correr",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "hP2C56WHtkwJKNgv",
+   "_key": "!actors.items!Qy2pdCdl34AzRlaG.hP2C56WHtkwJKNgv",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Trepar / saltar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "ebw8r35WDQ73blAj",
+   "_key": "!actors.items!Qy2pdCdl34AzRlaG.ebw8r35WDQ73blAj",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "SwwGBx1xriZlpCtr",
+   "_key": "!actors.items!Qy2pdCdl34AzRlaG.SwwGBx1xriZlpCtr",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Buscar: rastrear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "Buscar",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "vuqkZ4nZNHd3LOS1",
+   "_key": "!actors.items!Qy2pdCdl34AzRlaG.vuqkZ4nZNHd3LOS1",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Ocultar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "ARvrGSYFlWlkVo4K",
+   "_key": "!actors.items!Qy2pdCdl34AzRlaG.ARvrGSYFlWlkVo4K",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "9a8L2zEHgztlOs5X",
+   "_key": "!actors.items!Qy2pdCdl34AzRlaG.9a8L2zEHgztlOs5X",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Mordisco",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+2",
+    "danoTexto": "FOR+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causa un daño igual a FOR+2.</p>"
+   },
+   "_id": "DUHBCNh8nz72YEZr",
+   "_key": "!actors.items!Qy2pdCdl34AzRlaG.DUHBCNh8nz72YEZr",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Massiff",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/direwolf.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "kq1Ta0bSi50osWdl",
+ "_key": "!items!kq1Ta0bSi50osWdl",
+ "name": "Garras cavadoras",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/grasping-claws.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Garras droide cavadoras",
+  "precio": "500",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Fortaleza: cavar.</p><p>Un droide con garras cavadoras gana una velocidad de excavación igual a la mitad de su Movimiento (redondeado hacia abajo). Puede moverse a la totalidad de su velocidad de excavación a través de roca sólida y a la mitad de esa velocidad a través de transparicero.</p><p class=\"ref\">Manual, pág. 414</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

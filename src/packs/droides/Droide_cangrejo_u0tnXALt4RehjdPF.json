@@ -1,0 +1,197 @@
+{
+ "_id": "u0tnXALt4RehjdPF",
+ "_key": "!actors!u0tnXALt4RehjdPF",
+ "name": "Droide cangrejo",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/spider-bot.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "3D"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 9,
+  "movimientoTexto": "9",
+  "tamano": "1,49 metros de alto",
+  "categoria": "Droide cangrejo LM-432 de la Confederación de Sistemas Independientes",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Blásteres gemelos (6D de daño)</li><li>Rociador de chorro de agua/barro</li><li>Blindaje de armorplast (+1D para resistir daño)</li><li>Seis patas (2 acabadas en pesados estabilizadores de duranium, que proporcionan +3D en trepar/saltar)</li></ul><p>Precio: 20.000. Disponibilidad: 3, X</p><p class=\"ref\">Manual, pág. 400</p>"
+ },
+ "items": [
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "62Eu47JRwkzuSFg3",
+   "_key": "!actors.items!u0tnXALt4RehjdPF.62Eu47JRwkzuSFg3",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Trepar / saltar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "AH9f1sd00vrKVAHO",
+   "_key": "!actors.items!u0tnXALt4RehjdPF.AH9f1sd00vrKVAHO",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "89cbxcEjkPDaK98I",
+   "_key": "!actors.items!u0tnXALt4RehjdPF.89cbxcEjkPDaK98I",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Blásteres gemelos",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "6D",
+    "danoTexto": "6D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Blásteres gemelos (6D de daño)</p>"
+   },
+   "_id": "m37a3EdDy0GwIBNl",
+   "_key": "!actors.items!u0tnXALt4RehjdPF.m37a3EdDy0GwIBNl",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Blindaje de armorplast",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+   "system": {
+    "fisico": "1D",
+    "energia": "1D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>Blindaje de armorplast (+1D para resistir daño)</p>"
+   },
+   "_id": "aatoRcfAaY5lxRbI",
+   "_key": "!actors.items!u0tnXALt4RehjdPF.aatoRcfAaY5lxRbI",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide cangrejo",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/spider-bot.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "FJLHiGJjIxbPJXN9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "haFQ3ZNnqRBaKFjz",
+ "_key": "!items!haFQ3ZNnqRBaKFjz",
+ "name": "Estación de batalla para droides",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/block-house.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Estación de combate para droides",
+  "precio": "50.000 por cada 100 droides",
+  "disponibilidad": "1, R",
+  "paqmed": false,
+  "notas": "<p>Las estaciones de batalla para droides proporcionan la misma funcionalidad que las estaciones de mando para droides normales, pero se usan para dirigir a los droides en combate. Son instalaciones típicamente grandes, capaces de coordinar cientos o miles de droides de todo tipo. Algunas estaciones de batalla droides funcionan como comandantes droide. Los valores típicos de este cerebro droide son tácticas 4D+2 y mando 6D, pero pueden variar.</p><p class=\"ref\">Manual, pág. 425</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,308 @@
+{
+ "_id": "fJDr2IPuJvGPmKwI",
+ "_key": "!actors!fJDr2IPuJvGPmKwI",
+ "name": "Droide sonda ojo oscuro",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/eye-target.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "3D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "1D"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 16,
+  "movimientoTexto": "16",
+  "tamano": "0,2 metros",
+  "categoria": "Droide sonda DRK-1 “Ojo Oscuro” de Arakyd Industries",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Escudo antiescaneo (proporciona una bonificación de +1D+1 a las tiradas de ocultar)</li><li>Intercomunicador</li><li>Equipo sensor mejorado (+2 de bonificación a todas las tiradas de buscar)</li><li>Visión infrarroja (el droide puede ver en la oscuridad hasta a 30 metros)</li><li>Cañón láser (5D de daño, alcance: 3-30/100/300)</li><li>Visión con luz escasa (el droide puede ver el doble de lejos que un humano con luz escasa)</li><li>Sensores de movimiento (+2 de bonificación a las tiradas de buscar contra objetivos en movimiento)</li><li>Unidad de grabación (el droide puede grabar y reproducir hasta 5 minutos de grabación)</li><li>Sistema de autodestrucción (el droide puede autodestruirse / explotar bajo circunstancias predeterminadas)</li><li>Sensores de sonido (+2 de bonificación a las tiradas de buscar que impliquen sonido)</li><li>Bláster aturdidor (4D daño de aturdimiento, alcance: 3-10/30/120)</li><li>Lanzador de dardos venenosos (alcance 3-10/30/60, ver más abajo para más detalles)</li><li>Visión telescópica (los sensores visuales del droide tienen capacidad de largo alcance)</li><li>Soportes. El droide tiene tres apéndices con armas o equipo acoplado a ellos. Generalmente montan un holoproyector, un lanzagranadas y un cargador con 6 granadas de fragmentación.</li></ul><p>Precio: No disponible para la venta.. Disponibilidad: 4, X</p><p class=\"ref\">Manual, pág. 401</p>"
+ },
+ "items": [
+  {
+   "name": "Estudios: conocimientos sobre los jedi",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "Estudios",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "zCqvJezGqN7NFt67",
+   "_key": "!actors.items!fJDr2IPuJvGPmKwI.zCqvJezGqN7NFt67",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "4D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "XRiF8uHgmjMbLukt",
+   "_key": "!actors.items!fJDr2IPuJvGPmKwI.XRiF8uHgmjMbLukt",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "O12j6EBYDhQPy6C1",
+   "_key": "!actors.items!fJDr2IPuJvGPmKwI.O12j6EBYDhQPy6C1",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "axF6yFoHcI2IyjrZ",
+   "_key": "!actors.items!fJDr2IPuJvGPmKwI.axF6yFoHcI2IyjrZ",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "7D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "DvycPGCBQbj1TLsm",
+   "_key": "!actors.items!fJDr2IPuJvGPmKwI.DvycPGCBQbj1TLsm",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Ocultar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "4D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "5Rd1lWcOdqqAwqzt",
+   "_key": "!actors.items!fJDr2IPuJvGPmKwI.5Rd1lWcOdqqAwqzt",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "9pjGxXKx9KCGnq6D",
+   "_key": "!actors.items!fJDr2IPuJvGPmKwI.9pjGxXKx9KCGnq6D",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Cañón láser",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 3,
+     "corto": 30,
+     "medio": 100,
+     "largo": 300
+    },
+    "alcanceTexto": "3-30/100/300",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Cañón láser (5D de daño, alcance: 3-30/100/300)</p>"
+   },
+   "_id": "JV9dcdBEBGLVDgcb",
+   "_key": "!actors.items!fJDr2IPuJvGPmKwI.JV9dcdBEBGLVDgcb",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Bláster aturdidor",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 3,
+     "corto": 10,
+     "medio": 30,
+     "largo": 120
+    },
+    "alcanceTexto": "3-10/30/120",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Bláster aturdidor (4D daño de aturdimiento, alcance: 3-10/30/120)</p>"
+   },
+   "_id": "2ZAbOFGxCsGEQBQw",
+   "_key": "!actors.items!fJDr2IPuJvGPmKwI.2ZAbOFGxCsGEQBQw",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide sonda ojo oscuro",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/eye-target.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "FJLHiGJjIxbPJXN9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

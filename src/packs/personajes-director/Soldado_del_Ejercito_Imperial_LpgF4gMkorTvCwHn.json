@@ -1,0 +1,385 @@
+{
+ "_id": "LpgF4gMkorTvCwHn",
+ "_key": "!actors!LpgF4gMkorTvCwHn",
+ "name": "Soldado del Ejército Imperial",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/helmet.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D+1"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "3D+1"
+   },
+   "mec": {
+    "valor": "1D+1"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "El Imperio Galáctico",
+  "notas": "<p class=\"ref\">Manual, pág. 283</p>"
+ },
+ "items": [
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "6bo0nE5ETmXw5zdG",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.6bo0nE5ETmXw5zdG",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Blásteres en vehículos",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "RnRCm2UTF06A0SEe",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.RnRCm2UTF06A0SEe",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "itAvQUMPI5MsaF2v",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.itAvQUMPI5MsaF2v",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Granadas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "zECSNNuCICp6rAWp",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.zECSNNuCICp6rAWp",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Manejar vehículos repulsados",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "HCe1nN5B7fyXyVYB",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.HCe1nN5B7fyXyVYB",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "3sCLNqsE2SDA6aca",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.3sCLNqsE2SDA6aca",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "QJkYlCwb1ELrbmyD",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.QJkYlCwb1ELrbmyD",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Rifle bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bolter-gun.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "rifle bláster",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 30,
+     "medio": 100,
+     "largo": 300
+    },
+    "alcanceTexto": "3-30/100/300",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 100,
+     "max": 100
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Rifle bláster",
+    "precio": "1.000 (cargador de energía: 25)",
+    "disponibilidad": "2, X",
+    "notas": "<p>Si se pasa un turno para apuntar utilizando la culata retráctil y el visor, el personaje recibe una bonificación de +1D en blásteres.</p><p class=\"ref\">Manual, pág. 371</p>"
+   },
+   "_id": "6aEZBqDXaBllPtej",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.6aEZBqDXaBllPtej",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Armadura de campaña y casco",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/full-motorcycle-helmet.svg",
+   "system": {
+    "fisico": "1D",
+    "energia": "1D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>+1D físicos, +2 energía</p>"
+   },
+   "_id": "s48DQBUzRbf41sMn",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.s48DQBUzRbf41sMn",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Granada de fragmentación",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/grenade.svg",
+   "system": {
+    "clase": "explosivo",
+    "habilidad": "Granadas",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D/4D/3D/2D",
+    "danoMax": "",
+    "tramos": "5D/4D/3D/2D",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 7,
+     "medio": 20,
+     "largo": 40
+    },
+    "alcanceTexto": "3-7/20/40",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "0-2/4/6/10",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Granada",
+    "precio": "200",
+    "disponibilidad": "1, R",
+    "notas": "<p class=\"ref\">Manual, pág. 375</p>"
+   },
+   "_id": "7BHQ9U5JUPYeWxIT",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.7BHQ9U5JUPYeWxIT",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Intercomunicador para el casco",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/walkie-talkie.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "jpTCzx08BsDKovYn",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.jpTCzx08BsDKovYn",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  },
+  {
+   "name": "Material de supervivencia",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/light-backpack.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "vinnhNplT7ULNhQC",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.vinnhNplT7ULNhQC",
+   "effects": [],
+   "flags": {},
+   "sort": 110,
+   "folder": null
+  },
+  {
+   "name": "Cinturón de herramientas con suministros",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/belt.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "KCzLrnGAVJqzNMNU",
+   "_key": "!actors.items!LpgF4gMkorTvCwHn.KCzLrnGAVJqzNMNU",
+   "effects": [],
+   "flags": {},
+   "sort": 120,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Soldado del Ejército Imperial",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/helmet.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "GmDnQAm0mkIWkZPj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "kGpHFanrspdDcbUM",
+ "_key": "!items!kGpHFanrspdDcbUM",
+ "name": "Linterna de fusión",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/flashlight.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Linterna de fusión estándar.",
+  "precio": "25",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Alcance: 50 metros de radio.</p><p class=\"ref\">Manual, pág. 356</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lBHhA67hGbFrpFeg",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

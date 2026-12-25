@@ -1,0 +1,100 @@
+{
+ "_id": "xeuUidKQ0sjDecj7",
+ "_key": "!actors!xeuUidKQ0sjDecj7",
+ "name": "Droide fundidor 8D",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/robot-golem.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "1D"
+   },
+   "for": {
+    "valor": "4D"
+   },
+   "mec": {
+    "valor": "2D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 7,
+  "movimientoTexto": "7",
+  "tamano": "1,65 metros de estatura",
+  "categoria": "Operador de fundición 8D de Roche",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Cuerpo humanoide (dos brazos, dos piernas, cabeza)</li><li>Vocalizador</li><li>Chasis resistente al calor de duracero enlazado molecularmente con kevlex (+1D para resistir daño físico o energético, se funde a 4.000 ºC)</li><li>Fotorreceptores protegidos (-1D a buscar; visión infrarroja)</li></ul><p>Precio: 7.200. Disponibilidad: 2, T</p><p class=\"ref\">Manual, pág. 403</p>"
+ },
+ "items": [
+  {
+   "name": "Resistencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "wqdWTmLEACx1VkGS",
+   "_key": "!actors.items!xeuUidKQ0sjDecj7.wqdWTmLEACx1VkGS",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Manejar maquinaria",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "7J7vOrNH01yXZn0f",
+   "_key": "!actors.items!xeuUidKQ0sjDecj7.7J7vOrNH01yXZn0f",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide fundidor 8D",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/robot-golem.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "TWZQEPjWquYK8VNR",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

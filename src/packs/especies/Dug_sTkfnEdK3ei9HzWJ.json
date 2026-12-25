@@ -1,0 +1,52 @@
+{
+ "_id": "sTkfnEdK3ei9HzWJ",
+ "_key": "!items!sTkfnEdK3ei9HzWJ",
+ "name": "Dug",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D+1"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "4D+1"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "2D",
+    "max": "3D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D+1"
+   }
+  },
+  "movimiento": {
+   "base": 6,
+   "max": 8
+  },
+  "movimientoTexto": "6/8 (Manual)",
+  "tamano": "0.9 a 1.2 metro.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Extremidades peculiares:</strong> -2D al código de velocidad y tiradas de movimiento si no utiliza las cuatro extremidades para correr (si se usan las reglas de la primera edición). Bonificación de +1D a las tiradas de escalar (no a saltar).</li><li><strong>Grito:</strong> Los dugs pueden lanzar un potente grito capaz de ser oído a varios kilómetros.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 23</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

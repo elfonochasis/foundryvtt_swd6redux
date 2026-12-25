@@ -1,0 +1,39 @@
+{
+ "_id": "5HPiKVUvbjBM9ZeP",
+ "_key": "!items!5HPiKVUvbjBM9ZeP",
+ "name": "Subir por las paredes",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Aumento de la velocidad, incrementar un atributo",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Usa el movimiento por una pared, empezando y acabando en el suelo, junto con una tirada de correr. Cambiar entre suelo y pared cuesta 2 metros. Si falla, cae.</p><p class=\"ref\">Manual, pág. 163</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

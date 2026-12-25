@@ -1,0 +1,22 @@
+{
+ "_id": "CAAMRhKHtWX3n7Qv",
+ "_key": "!items!CAAMRhKHtWX3n7Qv",
+ "name": "Motor iónico Starslinger de Incom",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rocket-thruster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Motor iónico Starslinger de Incom",
+  "precio": "20.000 más costes de instalación",
+  "disponibilidad": "T",
+  "paqmed": false,
+  "notas": "<p>Peso: 12 toneladas métricas.</p><p>Velocidad en unidades espaciales de 6. Requiere un permiso imperial que cuesta 500 créditos. Dobla todas las dificultades para modificar este motor y dobla todos los modificadores cuando tires los contratiempos para modificaciones mejores que +1.</p><p class=\"ref\">Manual, pág. 480</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

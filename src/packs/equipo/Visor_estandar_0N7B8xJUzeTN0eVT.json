@@ -1,0 +1,22 @@
+{
+ "_id": "0N7B8xJUzeTN0eVT",
+ "_key": "!items!0N7B8xJUzeTN0eVT",
+ "name": "Visor estándar",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/steampunk-goggles.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Sistema True-Site de SoroSuub",
+  "precio": "100 (1.000 el de luz escasa)",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Varias.</p><p>La proyección de una cruz filar holográfica añade +1D a las tiradas de blásteres (u otra habilidad de arma a distancia) a medio y largo alcance.</p><p class=\"ref\">Manual, pág. 364</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "qUz1HMiTeNIfRKp7",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "MweGtPDMDZT1EQwp",
+ "_key": "!items!MweGtPDMDZT1EQwp",
+ "name": "Intercomunicador militar",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/walkie-talkie.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Intercomunicador militar de mano.",
+  "precio": "100",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Comunicaciones. Alcance: 50 kilómetros por tierra y hasta una órbita baja incluso con mal tiempo.</p><p>Este equipo de comunicaciones tiene acceso a frecuencias militares restringidas y encriptadas.</p><p class=\"ref\">Manual, pág. 352</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nGA2FMxPHtZKBAx2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

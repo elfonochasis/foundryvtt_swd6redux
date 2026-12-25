@@ -1,0 +1,39 @@
+{
+ "_id": "ufRL0cIcK4SKxtGW",
+ "_key": "!items!ufRL0cIcK4SKxtGW",
+ "name": "Vínculo de vida",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Consultar más adelante. Modificada por proximidad."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Detectar vida, incrementar los sentidos, sentir vida, telepatía receptiva",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Crea una conexión mental permanente con otra persona. Si ambos tienen el poder, la dificultad de sentir baja un nivel.</p><p class=\"ref\">Manual, pág. 171</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "kv99JeJv2A75WPc1",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

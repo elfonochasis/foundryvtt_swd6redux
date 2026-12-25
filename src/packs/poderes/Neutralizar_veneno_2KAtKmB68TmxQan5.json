@@ -1,0 +1,39 @@
+{
+ "_id": "2KAtKmB68TmxQan5",
+ "_key": "!items!2KAtKmB68TmxQan5",
+ "name": "Neutralizar veneno",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil para un veneno muy suave, como el alcohol; Fácil para un veneno suave; Moderado para un veneno normal; Difícil para un veneno virulento; Muy Difícil a Heroico para neurotoxina."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Cinco minutos",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Neutraliza o expulsa un veneno del propio cuerpo.</p><p class=\"ref\">Manual, pág. 162</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

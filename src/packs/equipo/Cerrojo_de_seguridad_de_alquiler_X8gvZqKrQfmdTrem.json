@@ -1,0 +1,22 @@
+{
+ "_id": "X8gvZqKrQfmdTrem",
+ "_key": "!items!X8gvZqKrQfmdTrem",
+ "name": "Cerrojo de seguridad de alquiler",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/handcuffs.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Cerrojo de seguridad activado por tarjeta",
+  "precio": "10",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>El cerrojo de seguridad de alquiler funciona igual que uno estándar, excepto que también es un lector de créditos. El usuario debe depositar un cierto número de créditos en el lector para controlar al droide durante una cantidad de tiempo concreta. Al finalizar dicho tiempo, el droide se desactiva y no se reactiva hasta que se vuelven a depositar los créditos suficientes.</p><p class=\"ref\">Manual, pág. 424</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

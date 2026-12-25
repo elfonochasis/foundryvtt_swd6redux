@@ -1,0 +1,26 @@
+{
+ "_id": "BztvlFiR3QYGdQvW",
+ "_key": "!items!BztvlFiR3QYGdQvW",
+ "name": "Carcasa de duravlex",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/layered-armor.svg",
+ "system": {
+  "fisico": "1D",
+  "energia": "1D",
+  "destreza": "1D",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Armadura de aleación de duracero-kevlex de Roche",
+  "precio": "1.000",
+  "disponibilidad": "2",
+  "dano": 0,
+  "notas": "<p>Añade una protección de +1D contra ataques físicos y energéticos, +3D contra fuego y calor extremo. Penalización de -1D a la Destreza. La armadura droide va instalada e integrada en el chasis del droide, por lo que no puede ponerse o quitarse con facilidad antes o después de una batalla.</p><p class=\"ref\">Manual, pág. 411</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "WBgmkhkGxdcucnON",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

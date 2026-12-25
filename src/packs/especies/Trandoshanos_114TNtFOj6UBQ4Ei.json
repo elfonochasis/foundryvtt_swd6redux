@@ -1,0 +1,52 @@
+{
+ "_id": "114TNtFOj6UBQ4Ei",
+ "_key": "!items!114TNtFOj6UBQ4Ei",
+ "name": "Trandoshanos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D+1",
+    "max": "4D+1"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D+1"
+   },
+   "mec": {
+    "min": "1D+1",
+    "max": "3D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "3D+2"
+   },
+   "for": {
+    "min": "3D",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "2D+2"
+   }
+  },
+  "movimiento": {
+   "base": 8,
+   "max": 8
+  },
+  "movimientoTexto": "8-10 (Manual)",
+  "tamano": "1.9 a 2.4 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Visión:</strong> Los trandoshanos pueden ver el espectro infrarrojo.</li><li><strong>Torpeza:</strong> Las manos de los trandoshanos no son muy hábiles, cualquier acción que implique manipulación precisa tiene una penalización de -2D reduciendo el código de dados como máximo a 1D. Las armas de los trandoshanos suelen tener el gatillo adaptado, aunque normalmente pueden utilizar armas humanoides sin penalización.</li><li><strong>Regeneración:</strong> los miembros amputados de un trandoshano vuelven a crecer en un tiempo de al menos una semana en caso de individuos jóvenes, los más viejos pueden tardar meses.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 54</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

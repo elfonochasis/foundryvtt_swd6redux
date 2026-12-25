@@ -1,0 +1,23 @@
+{
+ "_id": "j9cDdfbwUWQdPbhZ",
+ "_key": "!items!j9cDdfbwUWQdPbhZ",
+ "name": "Vaciar bolsillos",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+ "system": {
+  "atributo": "des",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "RvDsEBzmIS9S0Wec",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

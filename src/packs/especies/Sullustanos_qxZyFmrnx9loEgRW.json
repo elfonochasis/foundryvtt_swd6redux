@@ -1,0 +1,52 @@
+{
+ "_id": "qxZyFmrnx9loEgRW",
+ "_key": "!items!qxZyFmrnx9loEgRW",
+ "name": "Sullustanos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "2D+2"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D+1"
+   },
+   "for": {
+    "min": "1D",
+    "max": "2D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D+2"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (Manual)",
+  "tamano": "1.3 a 1.8 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Vista y oído:</strong> Ambos sentidos están muy desarrollados en los sullustanes, pueden compensar una penalización de hasta</li><li>2D por falta de luz y reciben una bonificación de +2D a las tiradas de PER basadas en el oído.</li><li><strong>Sentido de la orientación:</strong> Un sullustan se orienta sin necesidad de tiradas en cualquier lugar donde ya haya estado como si tuviera un mapa mental perfecto de los sitios que ha recorrido. Además recibe una bonificación de +2D a las tiradas de astrogración para rutas que ya haya hecho anteriormente.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 50</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

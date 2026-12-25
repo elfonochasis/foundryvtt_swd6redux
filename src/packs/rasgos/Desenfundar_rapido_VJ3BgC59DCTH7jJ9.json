@@ -1,0 +1,19 @@
+{
+ "_id": "VJ3BgC59DCTH7jJ9",
+ "_key": "!items!VJ3BgC59DCTH7jJ9",
+ "name": "Desenfundar rápido",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/laurel-crown.svg",
+ "system": {
+  "tipo": "ventaja",
+  "dados": "-2D",
+  "notas": "<p>Desenfundar un tipo concreto de arma no cuenta como acción. Se puede escoger otra vez para otro tipo.</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "0Vb10MojIWYqzSS9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,250 @@
+{
+ "_id": "khaIPW1aVMqrSjLx",
+ "_key": "!actors!khaIPW1aVMqrSjLx",
+ "name": "Ala-a",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/starfighter.svg",
+ "system": {
+  "modelo": "Caza espacial Ala-A de la Alianza",
+  "clase": "Caza espacial interceptor y multipropósito",
+  "escala": "caza",
+  "tamano": "9,6 metros",
+  "habilidad": "Pilotar cazas espaciales",
+  "especializacion": "Ala-A",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "codigo": "4D+2"
+   },
+   {
+    "habilidad": "Escudos navales",
+    "especializacion": "",
+    "codigo": "3D+1"
+   },
+   {
+    "habilidad": "Pilotar cazas espaciales",
+    "especializacion": "",
+    "codigo": "5D"
+   }
+  ],
+  "tripulacionTexto": "Artillería naval 4D+2, escudos navales 3D+1, pilotar cazas espaciales 5D",
+  "pasajeros": "",
+  "carga": "40 kilogramos",
+  "precio": "175.000 (nuevo), 70.000 (usado)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "1 semana",
+  "maniobrabilidad": "4D",
+  "movimiento": 450,
+  "velocidad": "1.300 km/h",
+  "espacio": 12,
+  "resistencia": "2D+2",
+  "escudos": {
+   "total": "1D"
+  },
+  "hiperimpulsor": {
+   "principal": 1.0,
+   "emergencia": 0
+  },
+  "computadora": "Sí (limitada a 2 saltos)",
+  "sensores": {
+   "pasivo": "30/0D",
+   "exploracion": "50/1D",
+   "busqueda": "75/2D",
+   "enfocados": "4/4D+1"
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 451</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones láser (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1200,
+     "largo": 2500
+    },
+    "alcanceAtmTexto": "100-300/1,2/2,5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "3D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "jplqaiOczgJp13Tj",
+   "_key": "!actors.items!khaIPW1aVMqrSjLx.jplqaiOczgJp13Tj",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Lanzadores de misiles de impacto medios (6 misiles cada uno)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/missile-pod.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "8D",
+    "danoTexto": "8D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 0,
+     "corto": 1,
+     "medio": 3,
+     "largo": 7
+    },
+    "alcanceTexto": "1/3/7",
+    "alcanceAtm": {
+     "min": 30,
+     "corto": 100,
+     "medio": 300,
+     "largo": 700
+    },
+    "alcanceAtmTexto": "30-100/300/700",
+    "radio": "",
+    "municion": {
+     "valor": 6,
+     "max": 6
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "tX7OY2YmHG5Kc1IP",
+   "_key": "!actors.items!khaIPW1aVMqrSjLx.tX7OY2YmHG5Kc1IP",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Ofuscador de la adquisición de objetivos del enemigo",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Sensores",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "2D",
+    "danoTexto": "-2D al control de disparo (del adversario)",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 7,
+     "largo": 15
+    },
+    "alcanceTexto": "1-3/7/15",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 700,
+     "largo": 1500
+    },
+    "alcanceAtmTexto": "100-300/700/1,5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "Todos",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "f94MhN0JJjElUOKv",
+   "_key": "!actors.items!khaIPW1aVMqrSjLx.f94MhN0JJjElUOKv",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Ala-a",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/starfighter.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "5I2PwAvx9CG47b13",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

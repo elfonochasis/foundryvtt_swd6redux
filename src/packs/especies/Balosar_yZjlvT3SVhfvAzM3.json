@@ -1,0 +1,52 @@
+{
+ "_id": "yZjlvT3SVhfvAzM3",
+ "_key": "!items!yZjlvT3SVhfvAzM3",
+ "name": "Balosar",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "mec": {
+    "min": "1D+2",
+    "max": "4D+1"
+   },
+   "per": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "tec": {
+    "min": "1D+1",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 0
+  },
+  "movimientoTexto": "El suplemento no indica el Movimiento.",
+  "tamano": "1.5 a 1.8 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Antenas palpadoras:</strong> proporcionan +1D a buscar por sonidos</li><li><strong>Resistencia al veneno:</strong> Otorga +1D a vigor para resistir venenos.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 9</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

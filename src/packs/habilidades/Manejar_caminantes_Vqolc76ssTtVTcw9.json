@@ -1,0 +1,23 @@
+{
+ "_id": "Vqolc76ssTtVTcw9",
+ "_key": "!items!Vqolc76ssTtVTcw9",
+ "name": "Manejar caminantes",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+ "system": {
+  "atributo": "mec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo particular de caminante (AT-AT, AT-ST, AT-PT).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3xVeFb90bv7I0uPK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

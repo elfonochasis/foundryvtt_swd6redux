@@ -1,0 +1,57 @@
+{
+ "_id": "FCHk7yZEgfP7H9FB",
+ "_key": "!items!FCHk7yZEgfP7H9FB",
+ "name": "Hacha de mano",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/fire-axe.svg",
+ "system": {
+  "clase": "cuerpo",
+  "habilidad": "Armas blancas",
+  "especializacion": "hacha de mano",
+  "escala": "personaje",
+  "dano": "FOR+2",
+  "danoTexto": "FOR+2, 1D+2 (arrojándola)",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "Fácil",
+  "alcance": {
+   "min": 3,
+   "corto": 6,
+   "medio": 10,
+   "largo": 15
+  },
+  "alcanceTexto": "3-6/10/15",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Hacha de mano típica",
+  "precio": "35",
+  "disponibilidad": "1",
+  "notas": "<p>Habilidad alternativa: Armas arrojadizas: hacha de mano.</p><p class=\"ref\">Manual, pág. 367</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z9dmU20iNZu2e1b8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

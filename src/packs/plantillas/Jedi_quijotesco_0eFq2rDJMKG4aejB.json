@@ -1,0 +1,510 @@
+{
+ "_id": "0eFq2rDJMKG4aejB",
+ "_key": "!actors!0eFq2rDJMKG4aejB",
+ "name": "Jedi quijotesco",
+ "type": "personaje",
+ "img": "systems/swd6redux/icons/actor/light-sabers.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D+1"
+   },
+   "mec": {
+    "valor": "2D+2"
+   },
+   "des": {
+    "valor": "3D+2"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "2D+1"
+   }
+  },
+  "movimiento": 10,
+  "puntos": {
+   "personaje": 5
+  },
+  "fuerza": {
+   "percibe": true,
+   "puntos": 2,
+   "controlar": "1D",
+   "sentir": "0D",
+   "alterar": "0D"
+  },
+  "creditos": 1000,
+  "detalles": {
+   "tipo": "Jedi quijotesco",
+   "especie": "",
+   "cita": ""
+  },
+  "capacidades": "<p>Controlar 1D Puedes escoger un poder de la Fuerza.</p>",
+  "notas": "<p>Equipo de la plantilla: Vieja espada de duelo (FOR+1D+1), armadura improvisada (+1 físico), 1.000 créditos.</p><p class=\"ref\">Manual, pág. 524</p><p>Reparte 7D entre las habilidades de la plantilla (máximo 2D en cada una) desde la pestaña Creación.</p>"
+ },
+ "items": [
+  {
+   "name": "Sistemas planetarios",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "sM4UJKtN2hKctp3k",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.sM4UJKtN2hKctp3k",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Cabalgar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "p8OanUQcgHSEz9Oi",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.p8OanUQcgHSEz9Oi",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "MeywNM59SIFJG784",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.MeywNM59SIFJG784",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Armas blancas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "zyORD3Dlgw62SAAA",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.zyORD3Dlgw62SAAA",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Convencer",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "zOSxoiunCX6XAwHa",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.zOSxoiunCX6XAwHa",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "RUfTIx9HNpC8ZwZY",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.RUfTIx9HNpC8ZwZY",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Engañar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "QOnQwesVtR5KXxMl",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.QOnQwesVtR5KXxMl",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Bloquear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "6sVRLbrexvYhCAXw",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.6sVRLbrexvYhCAXw",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Negociar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 min-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "kFfsBVDP3MLPddic",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.kFfsBVDP3MLPddic",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Correr",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "N19vFmTqDsqHktA6",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.N19vFmTqDsqHktA6",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "iF2H0ApRdELyxzz9",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.iF2H0ApRdELyxzz9",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "ZMFChdSgoGpsszyw",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.ZMFChdSgoGpsszyw",
+   "effects": [],
+   "flags": {},
+   "sort": 110,
+   "folder": null
+  },
+  {
+   "name": "Nadar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "RS43VEEyD1BcYuhB",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.RS43VEEyD1BcYuhB",
+   "effects": [],
+   "flags": {},
+   "sort": 120,
+   "folder": null
+  },
+  {
+   "name": "Primeros auxilios",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "FLmjIMD2AmyQ71ee",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.FLmjIMD2AmyQ71ee",
+   "effects": [],
+   "flags": {},
+   "sort": 130,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "PGpBd6Te99on2Nx8",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.PGpBd6Te99on2Nx8",
+   "effects": [],
+   "flags": {},
+   "sort": 140,
+   "folder": null
+  },
+  {
+   "name": "Reparar armaduras",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "VqDxvMvhYTgFE6jQ",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.VqDxvMvhYTgFE6jQ",
+   "effects": [],
+   "flags": {},
+   "sort": 150,
+   "folder": null
+  },
+  {
+   "name": "Resistencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "A0sFBvRiyKAsAyCb",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.A0sFBvRiyKAsAyCb",
+   "effects": [],
+   "flags": {},
+   "sort": 160,
+   "folder": null
+  },
+  {
+   "name": "Trepar / saltar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Z8MwASVloFfWGDPs",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.Z8MwASVloFfWGDPs",
+   "effects": [],
+   "flags": {},
+   "sort": 170,
+   "folder": null
+  },
+  {
+   "name": "Vieja espada de duelo",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/lightning-saber.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Armas blancas",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D+1",
+    "danoTexto": "FOR+1D+1",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": ""
+   },
+   "_id": "NJvy0NcB5D7Gh2lm",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.NJvy0NcB5D7Gh2lm",
+   "effects": [],
+   "flags": {},
+   "sort": 180,
+   "folder": null
+  },
+  {
+   "name": "Armadura improvisada",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+   "system": {
+    "fisico": "0D+1",
+    "energia": "0D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>+1 físico</p>"
+   },
+   "_id": "DMLun7tXskCW5sFH",
+   "_key": "!actors.items!0eFq2rDJMKG4aejB.DMLun7tXskCW5sFH",
+   "effects": [],
+   "flags": {},
+   "sort": 190,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Jedi quijotesco",
+  "displayName": 20,
+  "actorLink": true,
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/light-sabers.svg"
+  },
+  "sight": {
+   "enabled": true
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

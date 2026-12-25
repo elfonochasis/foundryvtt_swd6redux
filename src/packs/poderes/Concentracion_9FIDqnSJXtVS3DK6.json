@@ -1,0 +1,39 @@
+{
+ "_id": "9FIDqnSJXtVS3DK6",
+ "_key": "!items!9FIDqnSJXtVS3DK6",
+ "name": "Concentración",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil si el jedi está relajado y en paz; Difícil si está lleno de agresividad, miedo u otras emociones negativas; Muy Difícil si está actuando en base a esas emociones negativas."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Con éxito, +4D a una única acción de ese turno. Se pierde si se hace cualquier otra cosa. Puede combinarse con Puntos de Fuerza o de Personaje.</p><p class=\"ref\">Manual, pág. 159</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

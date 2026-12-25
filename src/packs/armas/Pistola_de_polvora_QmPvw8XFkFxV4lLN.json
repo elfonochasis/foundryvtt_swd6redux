@@ -1,0 +1,57 @@
+{
+ "_id": "QmPvw8XFkFxV4lLN",
+ "_key": "!items!QmPvw8XFkFxV4lLN",
+ "name": "Pistola de pólvora",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/saber-and-pistol.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Pistolas arcaicas",
+  "especializacion": "pistola de pólvora",
+  "escala": "personaje",
+  "dano": "2D+2",
+  "danoTexto": "2D+2",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 4,
+   "medio": 8,
+   "largo": 12
+  },
+  "alcanceTexto": "3-4/8/12",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 1,
+   "max": 1
+  },
+  "cadencia": "1/4 (tras el turno del disparo, 3 turnos para recargar)",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Pistola de pólvora típica",
+  "precio": "200 (10 balas: 2 créditos)",
+  "disponibilidad": "2, R",
+  "notas": "<p class=\"ref\">Manual, pág. 369</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lDYZJzHMTRt3e9iw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

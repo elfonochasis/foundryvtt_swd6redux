@@ -1,0 +1,19 @@
+{
+ "_id": "SnWsUoObkcijiSQh",
+ "_key": "!items!SnWsUoObkcijiSQh",
+ "name": "Convicto liberado",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "1D",
+  "notas": "<p>Cumplió condena y carga con ese estigma.</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

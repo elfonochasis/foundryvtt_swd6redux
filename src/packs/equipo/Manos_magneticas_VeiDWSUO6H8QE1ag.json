@@ -1,0 +1,22 @@
+{
+ "_id": "VeiDWSUO6H8QE1ag",
+ "_key": "!items!VeiDWSUO6H8QE1ag",
+ "name": "Manos magnéticas",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/metal-hand.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Apéndice magnético para droide",
+  "precio": "100",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Al usarse en conjunción con los pies magnéticos, las manos magnéticas proporcionan una bonificación de +1D a todas las tiradas de trepar/saltar cuando se escalen partes del casco de una nave. Además, la combinación de manos y pies magnéticos añaden +5 a la dificultad de cualquier intento de hacer caer al droide del casco de la nave.</p><p class=\"ref\">Manual, pág. 414</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

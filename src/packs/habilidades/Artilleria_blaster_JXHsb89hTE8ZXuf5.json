@@ -1,0 +1,23 @@
+{
+ "_id": "JXHsb89hTE8ZXuf5",
+ "_key": "!items!JXHsb89hTE8ZXuf5",
+ "name": "Artillería bláster",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+ "system": {
+  "atributo": "des",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: El tipo o modelo particular de artillería (anti-infantería, anti-vehículo, DF.9 de Armas Golan, tierra-espacio, tierra-tierra).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "RvDsEBzmIS9S0Wec",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

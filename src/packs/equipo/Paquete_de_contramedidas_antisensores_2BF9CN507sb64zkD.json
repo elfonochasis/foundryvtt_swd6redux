@@ -1,0 +1,22 @@
+{
+ "_id": "2BF9CN507sb64zkD",
+ "_key": "!items!2BF9CN507sb64zkD",
+ "name": "Paquete de contramedidas antisensores",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radar-sweep.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Enmascarador de sensores para droides",
+  "precio": "1.000",
+  "disponibilidad": "3, T o X",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Sensores.</p><p>Un paquete de contramedidas emite señales que interfieren con las señales recibidas por los sensores. Permite a un droide hacer una tirada enfrentada de sensores para evitar ser detectado por escáneres.</p><p class=\"ref\">Manual, pág. 413</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

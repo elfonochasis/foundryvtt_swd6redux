@@ -1,0 +1,39 @@
+{
+ "_id": "8SU6X755BBZsQVMG",
+ "_key": "!items!8SU6X755BBZsQVMG",
+ "name": "Permanecer consciente",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil para personajes aturdidos, Moderada para personajes incapacitados, Difícil para personajes mortalmente heridos."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Controlar el dolor",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Evita desmayarse por una herida: se pierden las acciones de ese turno y, activándolo como primera acción del siguiente, permite una acción más antes de caer (salvo que se controle el dolor).</p><p class=\"ref\">Manual, pág. 162</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

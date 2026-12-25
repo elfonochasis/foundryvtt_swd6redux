@@ -1,0 +1,22 @@
+{
+ "_id": "sGSZ5Ifll1rTjWlZ",
+ "_key": "!items!sGSZ5Ifll1rTjWlZ",
+ "name": "Hiperimpulsor X2",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rocket-thruster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Avatar-10 de Corellian Engineering Corporation",
+  "precio": "10.000 más costes de instalación",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Peso: 15 toneladas métricas.</p><p>Las tiradas de reparar transportes espaciales para instalar un Avatar-10 reciben una bonificación de +1D.</p><p class=\"ref\">Manual, pág. 482</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

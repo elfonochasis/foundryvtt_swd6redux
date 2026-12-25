@@ -1,0 +1,57 @@
+{
+ "_id": "vjWwC7hMEiObcT4X",
+ "_key": "!items!vjWwC7hMEiObcT4X",
+ "name": "Pistola de balas",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/glock.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Armas de fuego",
+  "especializacion": "pistola de balas",
+  "escala": "personaje",
+  "dano": "3D",
+  "danoTexto": "3D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 10,
+   "medio": 30,
+   "largo": 60
+  },
+  "alcanceTexto": "3-10/30/60",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 16,
+   "max": 16
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Pistola de balas típica",
+  "precio": "300 (cargador de munición: 8 créditos)",
+  "disponibilidad": "2, T",
+  "notas": "<p>-1D al daño cuando se usan contra un objetivo que lleve armadura corporal.</p><p class=\"ref\">Manual, pág. 369</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lDYZJzHMTRt3e9iw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

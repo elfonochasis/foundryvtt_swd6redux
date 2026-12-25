@@ -1,0 +1,80 @@
+<div class="hoja">
+  <header class="cabina">
+    <button type="button" class="retrato" data-action="retrato" aria-label="Cambiar la imagen"><img src="{{item.img}}" alt=""></button>
+    <div class="identidad"><input class="nombre" type="text" name="name" value="{{item.name}}" aria-label="Nombre"><div class="subtitulo"><span>{{nombreTipo}}</span><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button>{{#if propio}}<button type="button" class="enlace" data-action="eliminar">Eliminar</button>{{/if}}</div></div>
+  </header>
+  <div class="cuerpo">
+    <div class="datos">
+    {{#if es.habilidad}}
+      <label class="campo"><span>Atributo</span><select name="system.atributo">{{{sel.atributo}}}</select></label>
+      <label class="campo"><span>{{#if system.avanzada}}Código{{else}}Dados sobre el atributo{{/if}}</span><input type="text" name="system.mejora" value="{{system.mejora}}"></label>
+      <label class="campo"><span>Especialización de</span><select name="system.padre">{{{sel.padre}}}</select></label>
+      <label class="campo"><span>Tiempo empleado</span><input type="text" name="system.tiempo" value="{{system.tiempo}}"></label>
+      <label class="campo ancho"><span>Requisito</span><input type="text" name="system.requisito" value="{{system.requisito}}"></label>
+      <label class="casilla"><input type="checkbox" name="system.avanzada" {{checked system.avanzada}}><span>Habilidad avanzada</span></label>
+    {{/if}}
+    {{#if es.arma}}
+      <label class="campo"><span>Clase</span><select name="system.clase">{{{sel.clase}}}</select></label>
+      <label class="campo"><span>Escala</span><select name="system.escala">{{{sel.escala}}}</select></label>
+      <label class="campo"><span>Habilidad</span><select name="system.habilidad">{{{sel.habilidad}}}</select></label>
+      <label class="campo"><span>Especialización</span><input type="text" name="system.especializacion" value="{{system.especializacion}}"></label>
+      <label class="campo"><span>Daño</span><input type="text" name="system.dano" value="{{system.dano}}" placeholder="5D o FOR+1D"></label>
+      <label class="campo"><span>Daño máximo</span><input type="text" name="system.danoMax" value="{{system.danoMax}}"></label>
+      <label class="campo"><span>Tipo de daño</span><select name="system.tipoDano">{{{sel.tipoDano}}}</select></label>
+      <label class="campo"><span>Dificultad</span><select name="system.dificultad">{{{sel.dificultad}}}</select></label>
+      <fieldset class="ancho cuatro"><legend>Alcance{{#if deVehiculo}} en el espacio o en tierra{{/if}}</legend>
+        <label class="campo"><span>Mínimo</span><input type="number" step="any" name="system.alcance.min" value="{{system.alcance.min}}"></label><label class="campo"><span>Corto</span><input type="number" step="any" name="system.alcance.corto" value="{{system.alcance.corto}}"></label><label class="campo"><span>Medio</span><input type="number" step="any" name="system.alcance.medio" value="{{system.alcance.medio}}"></label><label class="campo"><span>Largo</span><input type="number" step="any" name="system.alcance.largo" value="{{system.alcance.largo}}"></label></fieldset>
+      <label class="campo"><span>Alcance del manual</span><input type="text" name="system.alcanceTexto" value="{{system.alcanceTexto}}"></label>
+      <label class="campo"><span>Cadencia de disparo</span><input type="text" name="system.cadencia" value="{{system.cadencia}}"></label>
+      <label class="campo"><span>Munición</span><input type="number" name="system.municion.valor" value="{{system.municion.valor}}"></label>
+      <label class="campo"><span>Capacidad</span><input type="number" name="system.municion.max" value="{{system.municion.max}}"></label>
+      <label class="campo"><span>Control de disparo</span><input type="text" name="system.control" value="{{system.control}}"></label>
+      <label class="campo"><span>Radio de explosión</span><input type="text" name="system.radio" value="{{system.radio}}"></label>
+      <label class="campo"><span>Daño por tramo</span><input type="text" name="system.tramos" value="{{system.tramos}}" placeholder="5D/4D/3D/2D"></label>
+      {{#if deVehiculo}}<label class="campo"><span>Ángulo de disparo</span><input type="text" name="system.angulo" value="{{system.angulo}}"></label><label class="campo"><span>Artilleros</span><input type="text" name="system.artilleros" value="{{system.artilleros}}"></label><label class="campo"><span>Alcance en atmósfera</span><input type="text" name="system.alcanceAtmTexto" value="{{system.alcanceAtmTexto}}"></label>{{/if}}
+      <label class="casilla"><input type="checkbox" name="system.aturdidor" {{checked system.aturdidor}}><span>Solo aturde</span></label>
+      <label class="casilla"><input type="checkbox" name="system.ionico" {{checked system.ionico}}><span>Daño iónico</span></label>
+    {{/if}}
+    {{#if es.armadura}}
+      <label class="campo"><span>Contra daño físico</span><input type="text" name="system.fisico" value="{{system.fisico}}"></label>
+      <label class="campo"><span>Contra energía</span><input type="text" name="system.energia" value="{{system.energia}}"></label>
+      <label class="campo"><span>Penalización a Destreza</span><input type="text" name="system.destreza" value="{{system.destreza}}"></label>
+      <label class="campo"><span>Estado</span><select name="system.dano" data-dtype="Number">{{{sel.estado}}}</select></label>
+      <label class="casilla"><input type="checkbox" name="system.percepcion" {{checked system.percepcion}}><span>También penaliza Percepción</span></label>
+      <label class="casilla"><input type="checkbox" name="system.equipada" {{checked system.equipada}}><span>Puesta</span></label>
+    {{/if}}
+    {{#if es.equipo}}
+      <label class="campo"><span>Cantidad</span><input type="number" name="system.cantidad" value="{{system.cantidad}}"></label>
+      <label class="casilla"><input type="checkbox" name="system.paqmed" {{checked system.paqmed}}><span>Es un paqmed</span></label>
+    {{/if}}
+    {{#if es.rasgo}}
+      <label class="campo"><span>Tipo</span><select name="system.tipo">{{{sel.rasgo}}}</select></label>
+      <label class="campo"><span>Dados iniciales de habilidad</span><input type="text" name="system.dados" value="{{system.dados}}"></label>
+    {{/if}}
+    {{#if es.poder}}
+      {{#each fuerza}}
+      <fieldset class="ancho"><legend><label class="casilla"><input type="checkbox" name="system.{{k}}.usa" {{checked usa}}><span>{{label}}</span></label></legend>
+        <label class="campo"><span>Nivel</span><select name="system.{{k}}.nivel">{{{niveles}}}</select></label>
+        <label class="campo"><span>Dificultad</span><textarea name="system.{{k}}.texto" rows="2">{{texto}}</textarea></label></fieldset>
+      {{/each}}
+      <label class="campo"><span>Poderes requeridos</span><input type="text" name="system.requeridos" value="{{system.requeridos}}"></label>
+      <label class="campo"><span>Tiempo empleado</span><input type="text" name="system.tiempo" value="{{system.tiempo}}"></label>
+      <label class="campo"><span>Puntos del Lado Oscuro que da</span><input type="number" name="system.oscuro" value="{{system.oscuro}}"></label>
+      <label class="casilla"><input type="checkbox" name="system.mantener" {{checked system.mantener}}><span>Puede mantenerse activo</span></label>
+      <label class="casilla"><input type="checkbox" name="system.relacion" {{checked system.relacion}}><span>Modificado por relación</span></label>
+      <label class="casilla"><input type="checkbox" name="system.proximidad" {{checked system.proximidad}}><span>Modificado por proximidad</span></label>
+    {{/if}}
+    {{#if es.especie}}
+      <label class="campo"><span>Dados de atributo</span><input type="text" name="system.dados" value="{{system.dados}}"></label>
+      <label class="campo"><span>Dados que añade el jugador</span><input type="text" name="system.extra" value="{{system.extra}}"></label>
+      <label class="campo"><span>Movimiento</span><input type="number" name="system.movimiento.base" value="{{system.movimiento.base}}"></label>
+      <label class="campo"><span>Movimiento máximo</span><input type="number" name="system.movimiento.max" value="{{system.movimiento.max}}"></label>
+      <table class="tabla ancho"><thead><tr><th>Atributo</th><th>Mínimo</th><th>Máximo</th></tr></thead><tbody>{{#each atributos}}<tr><td>{{label}}</td><td><input type="text" name="system.atributos.{{k}}.min" value="{{min}}" aria-label="Mínimo de {{label}}"></td><td><input type="text" name="system.atributos.{{k}}.max" value="{{max}}" aria-label="Máximo de {{label}}"></td></tr>{{/each}}</tbody></table>
+      <label class="campo ancho"><span>Tamaño</span><input type="text" name="system.tamano" value="{{system.tamano}}"></label>
+    {{/if}}
+    </div>
+    <div class="texto"><h3>{{texto.label}}</h3>{{#if editable}}<prose-mirror name="{{texto.k}}" toggled="true" value="{{texto.v}}">{{{html}}}</prose-mirror>{{else}}{{{html}}}{{/if}}</div>
+    {{#if (or es.arma es.armadura es.equipo)}}<div class="datos">
+      <label class="campo"><span>Modelo</span><input type="text" name="system.modelo" value="{{system.modelo}}"></label><label class="campo"><span>Precio</span><input type="text" name="system.precio" value="{{system.precio}}"></label><label class="campo"><span>Disponibilidad</span><input type="text" name="system.disponibilidad" value="{{system.disponibilidad}}"></label></div>{{/if}}
+  </div>
+</div>

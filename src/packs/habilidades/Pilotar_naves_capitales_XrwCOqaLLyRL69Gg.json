@@ -1,0 +1,23 @@
+{
+ "_id": "XrwCOqaLLyRL69Gg",
+ "_key": "!items!XrwCOqaLLyRL69Gg",
+ "name": "Pilotar naves capitales",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+ "system": {
+  "atributo": "mec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o clase de nave a escala de nave capital (Destructor Estelar Imperial, Destructor Estelar Victoria, Fragata Nebulon-B, Nave de Batalla de la Federación de Comercio).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3xVeFb90bv7I0uPK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

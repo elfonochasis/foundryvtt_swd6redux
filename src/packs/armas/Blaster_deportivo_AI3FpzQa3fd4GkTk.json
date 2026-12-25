@@ -1,0 +1,57 @@
+{
+ "_id": "AI3FpzQa3fd4GkTk",
+ "_key": "!items!AI3FpzQa3fd4GkTk",
+ "name": "Bláster deportivo",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/blaster.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Blásteres",
+  "especializacion": "bláster deportivo",
+  "escala": "personaje",
+  "dano": "3D+1",
+  "danoTexto": "3D+1",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 10,
+   "medio": 30,
+   "largo": 60
+  },
+  "alcanceTexto": "3-10/30/60",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 50,
+   "max": 50
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Bláster deportivo",
+  "precio": "350 (cargador de energía: 25)",
+  "disponibilidad": "1, T",
+  "notas": "<p class=\"ref\">Manual, pág. 370</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "m1MLrPmaIDUCvKwv",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

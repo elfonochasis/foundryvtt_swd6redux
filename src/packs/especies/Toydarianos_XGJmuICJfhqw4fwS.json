@@ -1,0 +1,52 @@
+{
+ "_id": "XGJmuICJfhqw4fwS",
+ "_key": "!items!XGJmuICJfhqw4fwS",
+ "name": "Toydarianos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "con": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "mec": {
+    "min": "1D+2",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "2D+1",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "tec": {
+    "min": "1D+1",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 0
+  },
+  "movimientoTexto": "El suplemento no indica el Movimiento.",
+  "tamano": "1 a 1.4 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Alas:</strong> No les permiten desplazarse muy rápido, pero los toydarianos prefieren volar a caminar.</li><li><strong>Resistencia a la Fuerza:</strong> bonificación de +3D a la Percepción para resistir poderes de la Fuerza que utilicen sentir.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 53</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

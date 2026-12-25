@@ -1,0 +1,57 @@
+{
+ "_id": "fnG7jm7qZgWCWwwU",
+ "_key": "!items!fnG7jm7qZgWCWwwU",
+ "name": "Cañón láser anti-vehículo",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Artillería bláster",
+  "especializacion": "anti-vehículo",
+  "escala": "deslizador",
+  "dano": "2D+2",
+  "danoTexto": "2D+2",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 10,
+   "corto": 500,
+   "medio": 2000,
+   "largo": 10000
+  },
+  "alcanceTexto": "10-500/2 /10 km",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "1/2",
+  "control": "1D",
+  "angulo": "",
+  "artilleros": "4, mínimo: 2/+10",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "1.4 FD P-Tower de Atgar",
+  "precio": "10.000 (nuevo), 2.000 (usado)",
+  "disponibilidad": "2, R o X",
+  "notas": "<p class=\"ref\">Manual, pág. 374</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "R9FH7qH9B796MqGS",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

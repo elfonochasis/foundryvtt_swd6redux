@@ -1,0 +1,19 @@
+{
+ "_id": "jkHI7TEY6n8VQRo5",
+ "_key": "!items!jkHI7TEY6n8VQRo5",
+ "name": "Ilusiones de grandeza",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "1D",
+  "notas": "<p>Cree que nadie puede superarlo.</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "_id": "ThFU4JzAFRcrCKZt",
+ "_key": "!items!ThFU4JzAFRcrCKZt",
+ "name": "Rifle antidisturbios",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/bolter-gun.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Blásteres",
+  "especializacion": "rifle bláster",
+  "escala": "personaje",
+  "dano": "8D",
+  "danoTexto": "8D (Aturdir)",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 10,
+   "medio": 30,
+   "largo": 60
+  },
+  "alcanceTexto": "3-10/30/60",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 50,
+   "max": 50
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": true,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Rifle antidisturbios",
+  "precio": "750",
+  "disponibilidad": "2, R",
+  "notas": "<p class=\"ref\">Manual, pág. 373</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "BJg3I7H8WBbDeJLp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

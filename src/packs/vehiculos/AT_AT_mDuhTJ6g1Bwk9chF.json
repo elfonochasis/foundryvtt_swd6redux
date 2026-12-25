@@ -1,0 +1,190 @@
+{
+ "_id": "mDuhTJ6g1Bwk9chF",
+ "_key": "!actors!mDuhTJ6g1Bwk9chF",
+ "name": "AT-AT",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/walking-turret.svg",
+ "system": {
+  "modelo": "Transporte blindado todoterreno",
+  "clase": "Caminante de asalto",
+  "escala": "caminante",
+  "tamano": "20,6 metros de longitud, 15,5 metros de altura",
+  "habilidad": "Manejar caminantes",
+  "especializacion": "AT-AT",
+  "tripulacion": "5, mínimo: 3/+10",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "codigo": "5D"
+   },
+   {
+    "habilidad": "Manejar caminantes",
+    "especializacion": "",
+    "codigo": "5D"
+   }
+  ],
+  "tripulacionTexto": "Blásteres en vehículos 5D, manejar caminantes 5D",
+  "pasajeros": "40 (tropas) o 2 AT-STs",
+  "carga": "1 tonelada métrica",
+  "precio": "No disponible para la venta",
+  "cobertura": "Total",
+  "techo": "",
+  "autonomia": "",
+  "maniobrabilidad": "0D",
+  "movimiento": 21,
+  "velocidad": "60 km/h",
+  "espacio": 0,
+  "resistencia": "6D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p>La cabeza del andador AT-AT va montada sobre un cuello pivotante, que puede ser girado para mirar hacia los ángulos de disparo frontal, izquierdo y derecho. Un AT-AT puede mover su cabeza hacia un ángulo de disparo en cada turno (de izquierdo a frontal, de derecho a frontal, de frontal a derecho o de frontal a izquierdo).</p><p class=\"ref\">Manual, pág. 429</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones láser pesados (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "6D",
+    "danoTexto": "6D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 500,
+     "medio": 1500,
+     "largo": 3000
+    },
+    "alcanceTexto": "50-500/1,5/3 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "1 (copiloto o comandante)",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "WE2pWTudaMVACeku",
+   "_key": "!actors.items!mDuhTJ6g1Bwk9chF.WE2pWTudaMVACeku",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Blásteres medios (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 200,
+     "medio": 500,
+     "largo": 1000
+    },
+    "alcanceTexto": "50-200/500/1 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "1 (copiloto o comandante)",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "cuDfCSfLmHVu5HUy",
+   "_key": "!actors.items!mDuhTJ6g1Bwk9chF.cuDfCSfLmHVu5HUy",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "AT-AT",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/walking-turret.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "IwKJIfh7CiFUmbMr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

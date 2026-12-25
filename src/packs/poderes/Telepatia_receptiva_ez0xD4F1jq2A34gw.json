@@ -1,0 +1,39 @@
+{
+ "_id": "ez0xD4F1jq2A34gw",
+ "_key": "!items!ez0xD4F1jq2A34gw",
+ "name": "Telepatía receptiva",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil para objetivos amistosos que no se resisten. Un personaje que se resiste hace una tirada de Percepción o de controlar para determinar la dificultad. Modificada por proximidad y relación."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Detectar vida, sentir vida",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": true,
+  "proximidad": true,
+  "notas": "<p>Lee pensamientos superficiales y emociones. Si dobla la dificultad, accede a los recuerdos de las últimas 24 horas en el turno siguiente.</p><p class=\"ref\">Manual, pág. 168</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

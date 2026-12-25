@@ -1,0 +1,647 @@
+{
+ "_id": "9cZGMTrNhROzKbKQ",
+ "_key": "!actors!9cZGMTrNhROzKbKQ",
+ "name": "Soldado ARC",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/spartan-helmet.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D+2"
+   },
+   "des": {
+    "valor": "3D+2"
+   },
+   "for": {
+    "valor": "3D+2"
+   },
+   "mec": {
+    "valor": "3D+1"
+   },
+   "per": {
+    "valor": "2D+1"
+   },
+   "tec": {
+    "valor": "2D+1"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "República Galáctica",
+  "notas": "<p class=\"ref\">Manual, pág. 285</p>"
+ },
+ "items": [
+  {
+   "name": "Armas blancas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "8avYQbpwSfRORaOb",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.8avYQbpwSfRORaOb",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Armas de proyectiles",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "ma7kmtcHVYASbtLr",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.ma7kmtcHVYASbtLr",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "4D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "7hqHSr20Y4X0QI1f",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.7hqHSr20Y4X0QI1f",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Buscar: rastrear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "5D",
+    "avanzada": false,
+    "padre": "Buscar",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "eExGK7NuNSj7Ow23",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.eExGK7NuNSj7Ow23",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "5D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "U2r9VWmsVyPajM90",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.U2r9VWmsVyPajM90",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Blásteres: bláster ligero de repetición",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "5D+2",
+    "avanzada": false,
+    "padre": "Blásteres",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "jqWs2NCBIeeegYIg",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.jqWs2NCBIeeegYIg",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Bloquear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "JAqhPkjkEhRJbnoe",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.JAqhPkjkEhRJbnoe",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Bloquear desarmado",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "6y1fNDPGO4kCgb30",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.6y1fNDPGO4kCgb30",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Demoliciones",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "AZxoeO3aEU5kAF25",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.AZxoeO3aEU5kAF25",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "kqiYRGuy34TJYyYC",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.kqiYRGuy34TJYyYC",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Granadas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "nW9uQjYlNCG0bhZR",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.nW9uQjYlNCG0bhZR",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  },
+  {
+   "name": "Intimidar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "SysusDLSZTRhqsCF",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.SysusDLSZTRhqsCF",
+   "effects": [],
+   "flags": {},
+   "sort": 110,
+   "folder": null
+  },
+  {
+   "name": "Mando",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Cz04AsCoEUmAAX5B",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.Cz04AsCoEUmAAX5B",
+   "effects": [],
+   "flags": {},
+   "sort": 120,
+   "folder": null
+  },
+  {
+   "name": "Nadar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "tSewSRdK5OrDYgXB",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.tSewSRdK5OrDYgXB",
+   "effects": [],
+   "flags": {},
+   "sort": 130,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "VzoWze54sKRqYNHr",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.VzoWze54sKRqYNHr",
+   "effects": [],
+   "flags": {},
+   "sort": 140,
+   "folder": null
+  },
+  {
+   "name": "Programar / reparar computadoras",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Y7csqyVgrQAkW2kK",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.Y7csqyVgrQAkW2kK",
+   "effects": [],
+   "flags": {},
+   "sort": 150,
+   "folder": null
+  },
+  {
+   "name": "Reparar armaduras",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "V6gxq4iQPIHeUKBp",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.V6gxq4iQPIHeUKBp",
+   "effects": [],
+   "flags": {},
+   "sort": 160,
+   "folder": null
+  },
+  {
+   "name": "Reparar blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "rl4SKfQNR9XaGnzq",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.rl4SKfQNR9XaGnzq",
+   "effects": [],
+   "flags": {},
+   "sort": 170,
+   "folder": null
+  },
+  {
+   "name": "Seguridad",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "zbl8GoUPXaAKhqSG",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.zbl8GoUPXaAKhqSG",
+   "effects": [],
+   "flags": {},
+   "sort": 180,
+   "folder": null
+  },
+  {
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "2D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "5cGtbUVoNVCRiwtr",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.5cGtbUVoNVCRiwtr",
+   "effects": [],
+   "flags": {},
+   "sort": 190,
+   "folder": null
+  },
+  {
+   "name": "Tácticas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "NT31MeS3CzTeSQPe",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.NT31MeS3CzTeSQPe",
+   "effects": [],
+   "flags": {},
+   "sort": 200,
+   "folder": null
+  },
+  {
+   "name": "Trepar / saltar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "HjrGIoEZZFwi4fcs",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.HjrGIoEZZFwi4fcs",
+   "effects": [],
+   "flags": {},
+   "sort": 210,
+   "folder": null
+  },
+  {
+   "name": "Bláster ligero de repetición",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "bláster de repetición",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "6D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 50,
+     "medio": 120,
+     "largo": 300
+    },
+    "alcanceTexto": "3-50/120/300",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 25,
+     "max": 25
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Bláster ligero de repetición",
+    "precio": "2.000 (cargador de energía: 25)",
+    "disponibilidad": "2, X",
+    "notas": "<p class=\"ref\">Manual, pág. 370</p>"
+   },
+   "_id": "aFxVWFqBUs9qOMtD",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.aFxVWFqBUs9qOMtD",
+   "effects": [],
+   "flags": {},
+   "sort": 220,
+   "folder": null
+  },
+  {
+   "name": "Intercomunicador personal",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/walkie-talkie.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "Intercomunicador personal de mano.",
+    "precio": "25",
+    "disponibilidad": "1",
+    "paqmed": false,
+    "notas": "<p>Habilidad: Comunicaciones. Alcance: 50 kilómetros por tierra y hasta una órbita baja con tiempo despejado.</p><p class=\"ref\">Manual, pág. 352</p>"
+   },
+   "_id": "1rOPcESN1CfRNy3H",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.1rOPcESN1CfRNy3H",
+   "effects": [],
+   "flags": {},
+   "sort": 230,
+   "folder": null
+  },
+  {
+   "name": "Granada de fragmentación",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/grenade.svg",
+   "system": {
+    "clase": "explosivo",
+    "habilidad": "Granadas",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D/4D/3D/2D",
+    "danoMax": "",
+    "tramos": "5D/4D/3D/2D",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 7,
+     "medio": 20,
+     "largo": 40
+    },
+    "alcanceTexto": "3-7/20/40",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "0-2/4/6/10",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 5,
+    "modelo": "Granada",
+    "precio": "200",
+    "disponibilidad": "1, R",
+    "notas": "<p class=\"ref\">Manual, pág. 375</p>"
+   },
+   "_id": "xq90jyxARTec2ECx",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.xq90jyxARTec2ECx",
+   "effects": [],
+   "flags": {},
+   "sort": 240,
+   "folder": null
+  },
+  {
+   "name": "Armadura de soldado ARC",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/custodian-helmet.svg",
+   "system": {
+    "fisico": "1D",
+    "energia": "1D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>+1D físicos y +2 energía, aumenta Destreza y habilidades relacionadas en +1D</p>"
+   },
+   "_id": "GciVYIUNgIF5kltg",
+   "_key": "!actors.items!9cZGMTrNhROzKbKQ.GciVYIUNgIF5kltg",
+   "effects": [],
+   "flags": {},
+   "sort": 250,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Soldado ARC",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/spartan-helmet.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "lBKAy0DJrtVGwRQu",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "rDfxqFIvyC0bf8SZ",
+ "_key": "!items!rDfxqFIvyC0bf8SZ",
+ "name": "Módulo de expansión del escudo",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/energy-shield.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Extensión del alcance del escudo",
+  "precio": "Ver tabla",
+  "disponibilidad": "3, X",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Bloquear: Escudos.</p><p>Un módulo de expansión del escudo permite al droide extender el radio de sus escudos para brindar protección a personajes adyacentes. El droide debe hacer una tirada Moderada de bloquear: escudos para extender su escudo en un ángulo de disparo concreto. Los droides de tamaño humano sólo pueden extenderlo en un único ángulo al mismo tiempo, mientras que los droides más grandes pueden instalar un segundo módulo. El precio del módulo depende del generador de escudo instalado. Consulta la tabla:</p><p class=\"ref\">Manual, pág. 417</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "_id": "0ASkqtyz7qvcItiZ",
+ "_key": "!items!0ASkqtyz7qvcItiZ",
+ "name": "(A) Ingeniería de naves capitales",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": true,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "Reparar naves capitales 5D",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "_id": "ro6SsYBApitTtO0s",
+ "_key": "!tables!ro6SsYBApitTtO0s",
+ "name": "Contratiempo del arma",
+ "img": "systems/swd6redux/icons/rasgo/rolling-dices.svg",
+ "description": "Equipo modificado con un 1 en el dado salvaje: suma el modificador de contratiempo. Manual, pág. 61.",
+ "results": [
+  {
+   "_id": "KCTROM1p39I4G6Pu",
+   "_key": "!tables.results!ro6SsYBApitTtO0s.KCTROM1p39I4G6Pu",
+   "type": "text",
+   "name": "",
+   "description": "El arma está bien.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 3,
+   "range": [
+    1,
+    3
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "ZWl6rS2xtKcxeVN0",
+   "_key": "!tables.results!ro6SsYBApitTtO0s.ZWl6rS2xtKcxeVN0",
+   "type": "text",
+   "name": "",
+   "description": "Deja de funcionar; una acción para arreglarla de un golpe o recalibrarla.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "74WnQ7EChaqIvZrB",
+   "_key": "!tables.results!ro6SsYBApitTtO0s.74WnQ7EChaqIvZrB",
+   "type": "text",
+   "name": "",
+   "description": "Queda rota sin reparación posible.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "Ze54MYaLCYjHTwq0",
+   "_key": "!tables.results!ro6SsYBApitTtO0s.Ze54MYaLCYjHTwq0",
+   "type": "text",
+   "name": "",
+   "description": "Explota y causa un daño igual a la bonificación de modificación.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

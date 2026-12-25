@@ -1,0 +1,19 @@
+{
+ "_id": "ylFcJxe3OmhWs6Vr",
+ "_key": "!items!ylFcJxe3OmhWs6Vr",
+ "name": "Patada voladora",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Difícil</p><p>El personaje puede añadir +2D a su tirada de daño si su tirada de habilidad supera el número de dificultad. Si no lo supera indica que el personaje pierde el equilibrio y su oponente puede hacerle un ataque adicional este turno sin la penalización por acción múltiple.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

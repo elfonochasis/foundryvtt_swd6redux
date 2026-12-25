@@ -1,0 +1,57 @@
+{
+ "_id": "PdBRoAs4RpKghamN",
+ "_key": "!items!PdBRoAs4RpKghamN",
+ "name": "Lanzacohetes",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/missile-pod.svg",
+ "system": {
+  "clase": "explosivo",
+  "habilidad": "Armas de proyectiles",
+  "especializacion": "lanzacohetes",
+  "escala": "deslizador",
+  "dano": "6D",
+  "danoTexto": "6D/4D/3D/2D",
+  "danoMax": "",
+  "tramos": "6D/4D/3D/2D",
+  "dificultad": "",
+  "alcance": {
+   "min": 5,
+   "corto": 50,
+   "medio": 150,
+   "largo": 400
+  },
+  "alcanceTexto": "5-50/150/400",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "0-2/5/10/15",
+  "municion": {
+   "valor": 4,
+   "max": 4
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Lanzacohetes portátil",
+  "precio": "2.000",
+  "disponibilidad": "2, X",
+  "notas": "<p class=\"ref\">Manual, pág. 375</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "GwkTD79Cx5iwc9to",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

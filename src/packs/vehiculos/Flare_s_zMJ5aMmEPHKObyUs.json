@@ -1,0 +1,68 @@
+{
+ "_id": "zMJ5aMmEPHKObyUs",
+ "_key": "!actors!zMJ5aMmEPHKObyUs",
+ "name": "Flare-s",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/aero-bike.svg",
+ "system": {
+  "modelo": "Swoop Flare-S de Mobquet",
+  "clase": "Swoop",
+  "escala": "deslizador",
+  "tamano": "2,5 metros",
+  "habilidad": "Manejar swoops",
+  "especializacion": "",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "",
+  "pasajeros": "",
+  "carga": "2 kilogramos",
+  "precio": "5.750 (nuevo), 1.500 (usado)",
+  "cobertura": "1/4",
+  "techo": "350 metros",
+  "autonomia": "",
+  "maniobrabilidad": "4D+2",
+  "movimiento": 225,
+  "velocidad": "650 km/h",
+  "espacio": 0,
+  "resistencia": "1D+1",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 435</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Flare-s",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/aero-bike.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "KiQVuW1lg0XAL47E",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

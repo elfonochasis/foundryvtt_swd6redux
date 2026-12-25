@@ -1,0 +1,57 @@
+{
+ "_id": "PqDRSVh8fWxUK3OT",
+ "_key": "!items!PqDRSVh8fWxUK3OT",
+ "name": "Detonita",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/time-bomb.svg",
+ "system": {
+  "clase": "explosivo",
+  "habilidad": "Demoliciones",
+  "especializacion": "carga explosiva",
+  "escala": "deslizador",
+  "dano": "1D",
+  "danoTexto": "1D (daño a escala deslizador)",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Carga de detonita",
+  "precio": "500 por bloque",
+  "disponibilidad": "2, R",
+  "notas": "<p class=\"ref\">Manual, pág. 374</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "GwkTD79Cx5iwc9to",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "HykhTi3lLpVyneEE",
+ "_key": "!items!HykhTi3lLpVyneEE",
+ "name": "Anzat",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "14D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "des": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "mec": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "1D+1",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,6-1,8 metros de estatura",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Rastreo anzati:</strong> Los anzati son capaces de sentir la Fuerza en otros, y se considera que todos perciben la Fuerza y que poseen la habilidad de la Fuerza Sentir. Cuando rastrean una presa, usan a menudo poderes de la Fuerza como detectar vida, sentir vida, telepatía receptiva, sentir la Fuerza y sentir potencial en la Fuerza.</li><li><strong>Longevidad:</strong> Los anzati son prácticamente inmortales y pueden vivir durante eones.</li><li><strong>Sigiloso:</strong> Como deben cazar en secreto entre seres inteligentes, han perfeccionado su sigilo y secretismo. Esto se refleja con un +1D a sus habilidades ocultar y sigilo.</li><li><strong>Vampiros:</strong> Los anzati se alimentan de seres vivos. Por cada turno empleado en alimentarse, 2 puntos son sustraídos a los atributos Conocimiento, Mecánica, Percepción y Técnica de la víctima. Si alguno de los atributos queda reducido a 0 o menos, la víctima muere. El daño a los atributos es permanente y reduce las habilidades asociadas de modo acorde.</li></ul><p class=\"ref\">Manual, pág. 290</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

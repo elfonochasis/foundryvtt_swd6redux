@@ -1,0 +1,39 @@
+{
+ "_id": "xH51uRLG1otqvAvj",
+ "_key": "!items!xH51uRLG1otqvAvj",
+ "name": "Resistir aturdimiento",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un minuto. Este poder puede mantenerse “activo”",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Ignora los resultados de aturdido. Un resultado de inconsciente desactiva el poder y deja aturdido. Debe activarse antes de recibir el daño.</p><p class=\"ref\">Manual, pág. 163</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

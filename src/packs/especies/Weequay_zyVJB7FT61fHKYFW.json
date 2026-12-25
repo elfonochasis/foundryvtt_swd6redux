@@ -1,0 +1,52 @@
+{
+ "_id": "zyVJB7FT61fHKYFW",
+ "_key": "!items!zyVJB7FT61fHKYFW",
+ "name": "Weequay",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "3D+1"
+   },
+   "des": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D+2"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,6-1,9 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Comunicación a corta distancia:</strong> Los weequay del mismo clan son capaces de comunicarse entre sí mediante feromonas. Salvo que se tengan capacidades jedi, no se conoce ninguna otra especie capaz de sentir este tipo de comunicación. Para ellos, esta forma de comunicarse es tan rica y clara como el habla lo es para otras especies.</li></ul><h4>Factores históricos</h4><ul><li><strong>Rivalidad con los houk:</strong> Aunque los recientes conflictos houkweequay han sido oficialmente resueltos, sigue existiendo un alto grado de animosidad entre las dos especies.</li></ul><p class=\"ref\">Manual, pág. 319</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "_id": "apOS22hLRsNoahmc",
+ "_key": "!items!apOS22hLRsNoahmc",
+ "name": "Anfibastón",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/snake-totem.svg",
+ "system": {
+  "clase": "cuerpo",
+  "habilidad": "Armas blancas",
+  "especializacion": "anfibastón",
+  "escala": "personaje",
+  "dano": "",
+  "danoTexto": "Varía (ver a continuación).",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Arma cuerpo a cuerpo multipropósito.",
+  "precio": "No está a la venta.",
+  "disponibilidad": "4, X",
+  "notas": "<p>El anfibastón es un arma orgánica usada por los yuuzhan vong. Si es usada por alguien familiarizado con sus diversas funciones, el anfibastón puede usarse de los siguientes modos: Bastón: Un bastón rígido. Lanza de dos cabezas: Una lanza con dos cabezas que suma +1D a todas las tiradas de bloquear. Látigo: Añade +1D a los intentos de “desarmar” o “enredar” a un oponente; los impactos exitosos con el látigo inyectan veneno. Látigo-lanza: Combina las características del látigo y la lanza, aunque las bonificaciones serán sólo de +2 puntos. Escupir veneno: Además, el anfibastón puede escupir veneno, o inyectarlo mediante un ataque exitoso de látigo que cause un daño superior a aturdido. En cualquier caso, una víctima afectada por el veneno del anfibastón debe tener éxito en una tirada Muy Difícil de Fortaleza. Si ha sido inyectado, el veneno reduce la Destreza de la víctima en 1D (acumulativo). Si el veneno fue rociado en los ojos de la víctima, produce ceguera. Los efectos duran hasta que se recibe tratamiento. A continuación, se listan los valores del anfibastón:</p><p class=\"ref\">Manual, pág. 364</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z9dmU20iNZu2e1b8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

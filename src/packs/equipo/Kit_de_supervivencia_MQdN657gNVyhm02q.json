@@ -1,0 +1,22 @@
+{
+ "_id": "MQdN657gNVyhm02q",
+ "_key": "!items!MQdN657gNVyhm02q",
+ "name": "Kit de supervivencia",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/light-backpack.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Kit asistente de supervivencia",
+  "precio": "100",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Contiene una pequeña unidad refrigeradora, un reciclador-dispensador de agua, una vara luminosa recargable y un iniciador de fuego. Proporciona una bonificación de +1D a las tiradas de supervivencia del amo del droide.</p><p class=\"ref\">Manual, pág. 420</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

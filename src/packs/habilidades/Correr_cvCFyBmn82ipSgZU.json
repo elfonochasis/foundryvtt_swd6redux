@@ -1,0 +1,23 @@
+{
+ "_id": "cvCFyBmn82ipSgZU",
+ "_key": "!items!cvCFyBmn82ipSgZU",
+ "name": "Correr",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+ "system": {
+  "atributo": "des",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Larga distancia, sprint corto. Correr es la habilidad para correr y mantener el equilibrio, especialmente en terreno peligroso. La dificultad de correr depende del tipo de terreno que se atraviesa y lo rápido que se mueve el personaje. Más información en el capítulo “Movimiento y persecución”.</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "RvDsEBzmIS9S0Wec",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

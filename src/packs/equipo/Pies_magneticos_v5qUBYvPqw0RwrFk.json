@@ -1,0 +1,22 @@
+{
+ "_id": "v5qUBYvPqw0RwrFk",
+ "_key": "!items!v5qUBYvPqw0RwrFk",
+ "name": "Pies magnéticos",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/metal-hand.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "A-550 Magnas de Cybot Galactica",
+  "precio": "185",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Permite al droide moverse normalmente sobre superficies metálicas inestables o inclinadas, como el exterior de una nave. Sólo los droides con sistemas de locomoción mediante ruedas, piernas u orugas pueden ser equipados con este tipo de apéndices.</p><p class=\"ref\">Manual, pág. 414</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

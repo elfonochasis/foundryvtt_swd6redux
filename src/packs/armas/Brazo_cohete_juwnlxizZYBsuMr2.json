@@ -1,0 +1,57 @@
+{
+ "_id": "juwnlxizZYBsuMr2",
+ "_key": "!items!juwnlxizZYBsuMr2",
+ "name": "Brazo-cohete",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/missile-pod.svg",
+ "system": {
+  "clase": "explosivo",
+  "habilidad": "Armas de proyectiles",
+  "especializacion": "brazo-cohete",
+  "escala": "personaje",
+  "dano": "5D",
+  "danoTexto": "5D/3D",
+  "danoMax": "",
+  "tramos": "5D/3D",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 30,
+   "medio": 120,
+   "largo": 350
+  },
+  "alcanceTexto": "3-30/120/350",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "0-1/2",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Brazo-proyectil personalizado",
+  "precio": "2.000",
+  "disponibilidad": "2, X",
+  "notas": "<p>Un brazo-cohete es un brazo droide hueco con los servo-controles sustituidos por un motor de cohete de corto alcance y combustible. El brazo sufre una penalización de -3D para cualquier acción que requiera manipulación fina, pero puede ser apuntado y disparado contra un objetivo, actuando como un cohete. Su instalación requiere una tirada Difícil de programar/reparar droides. Si la tirada falla por 5 o más, el sistema de acople es defectuoso y, al dispararse, el cohete permanece unido, detonando en el siguiente turno.</p><p class=\"ref\">Manual, pág. 416</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oV5sGICTPGPaZ9eA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

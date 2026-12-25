@@ -1,0 +1,390 @@
+{
+ "_id": "BGmBs2xQWTF219Hg",
+ "_key": "!actors!BGmBs2xQWTF219Hg",
+ "name": "Oficial de la Armada Imperial típico",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/police-officer-head.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "3D"
+   },
+   "des": {
+    "valor": "2D+2"
+   },
+   "for": {
+    "valor": "2D+1"
+   },
+   "mec": {
+    "valor": "3D+2"
+   },
+   "per": {
+    "valor": "3D+1"
+   },
+   "tec": {
+    "valor": "3D"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "El Imperio Galáctico",
+  "notas": "<p class=\"ref\">Manual, pág. 283</p>"
+ },
+ "items": [
+  {
+   "name": "Burocracia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "XGC3GhGdEjUBkeVI",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.XGC3GhGdEjUBkeVI",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "pfGNu26rHhqGFvzf",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.pfGNu26rHhqGFvzf",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "GCHpQ7gfsfmFcOIf",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.GCHpQ7gfsfmFcOIf",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Mando",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "oH5KlCMJln8xuSvd",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.oH5KlCMJln8xuSvd",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Negociar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 min-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "y2vPzixDbPDuJ1gZ",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.y2vPzixDbPDuJ1gZ",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Ocultar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "6oGx49sD7sHY3wqe",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.6oGx49sD7sHY3wqe",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "aviEH6VzYeSQkRcu",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.aviEH6VzYeSQkRcu",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Pilotar naves capitales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "QdJGtrEdQTSKPyay",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.QdJGtrEdQTSKPyay",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Reparar naves capitales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "KPNFdFygjws7vmjC",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.KPNFdFygjws7vmjC",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Resistencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "J6usZAZYol2uUuAY",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.J6usZAZYol2uUuAY",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Sistemas planetarios",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "9XMHEkMdNxbz8ecb",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.9XMHEkMdNxbz8ecb",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  },
+  {
+   "name": "Tácticas: naves capitales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "Tácticas",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "L0iDMHvwf2fclLHE",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.L0iDMHvwf2fclLHE",
+   "effects": [],
+   "flags": {},
+   "sort": 110,
+   "folder": null
+  },
+  {
+   "name": "Tácticas: flotas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "Tácticas",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "LzOy4ONJzBH7st1M",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.LzOy4ONJzBH7st1M",
+   "effects": [],
+   "flags": {},
+   "sort": 120,
+   "folder": null
+  },
+  {
+   "name": "Pistola bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/blaster.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "pistola bláster",
+    "escala": "personaje",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 10,
+     "medio": 30,
+     "largo": 120
+    },
+    "alcanceTexto": "3-10/30/120",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 100,
+     "max": 100
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Pistola bláster",
+    "precio": "500 (cargador de energía: 25)",
+    "disponibilidad": "1, T, R o X",
+    "notas": "<p class=\"ref\">Manual, pág. 371</p>"
+   },
+   "_id": "xi8nm0orCe9bXp5m",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.xi8nm0orCe9bXp5m",
+   "effects": [],
+   "flags": {},
+   "sort": 130,
+   "folder": null
+  },
+  {
+   "name": "Intercomunicador personal",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/walkie-talkie.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "Intercomunicador personal de mano.",
+    "precio": "25",
+    "disponibilidad": "1",
+    "paqmed": false,
+    "notas": "<p>Habilidad: Comunicaciones. Alcance: 50 kilómetros por tierra y hasta una órbita baja con tiempo despejado.</p><p class=\"ref\">Manual, pág. 352</p>"
+   },
+   "_id": "IyF9Z9L5lgY5DZ1K",
+   "_key": "!actors.items!BGmBs2xQWTF219Hg.IyF9Z9L5lgY5DZ1K",
+   "effects": [],
+   "flags": {},
+   "sort": 140,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Oficial de la Armada Imperial típico",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/police-officer-head.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "GmDnQAm0mkIWkZPj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

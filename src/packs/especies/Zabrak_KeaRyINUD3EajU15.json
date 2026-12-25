@@ -1,0 +1,52 @@
+{
+ "_id": "KeaRyINUD3EajU15",
+ "_key": "!items!KeaRyINUD3EajU15",
+ "name": "Zabrak",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "des": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "for": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "1D+1",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,6 – 2,1 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Resistencia:</strong> Los personajes zabrak que vengan del duro mundo de Iridonia ganan un +1D en sus tiradas de voluntad y resistencia.</li></ul><p class=\"ref\">Manual, pág. 321</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

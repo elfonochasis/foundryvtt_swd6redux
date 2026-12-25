@@ -1,0 +1,57 @@
+{
+ "_id": "X9dRUvnQhk4IdbuY",
+ "_key": "!items!X9dRUvnQhk4IdbuY",
+ "name": "Cañón anti-orbital de iones pesado",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Artillería bláster",
+  "especializacion": "superficie-espacio",
+  "escala": "caza",
+  "dano": "14D",
+  "danoTexto": "14D (ionización) * Esto se refiere al número de “unidades espaciales” si se está dirigiendo una batalla espacial.",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "Atmósfera/Órbita Baja (1*)/Órbita Alta (3*)",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "1",
+  "control": "5D",
+  "angulo": "",
+  "artilleros": "27, mínimo 12: 12/+10",
+  "tipoDano": "energia",
+  "ionico": true,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "v-150 Planet Defender de KDY",
+  "precio": "500.000 (nuevo), 100.000 (usado)",
+  "disponibilidad": "3, X",
+  "notas": "<p class=\"ref\">Manual, pág. 373</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "R9FH7qH9B796MqGS",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

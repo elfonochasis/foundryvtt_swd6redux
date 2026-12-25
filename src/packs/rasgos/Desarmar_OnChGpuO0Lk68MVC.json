@@ -1,0 +1,19 @@
+{
+ "_id": "OnChGpuO0Lk68MVC",
+ "_key": "!items!OnChGpuO0Lk68MVC",
+ "name": "Desarmar",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Moderada</p><p>Si el ataque del personaje es exitoso (y no es bloqueado sin armas o esquivado) y la tirada de habilidad supera la dificultad, el objetivo es desarmado.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

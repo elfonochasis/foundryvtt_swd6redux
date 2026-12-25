@@ -1,0 +1,23 @@
+{
+ "_id": "0Gj9UAf5CAnXOMmJ",
+ "_key": "!items!0Gj9UAf5CAnXOMmJ",
+ "name": "Culturas",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/brain.svg",
+ "system": {
+  "atributo": "con",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-días",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Planeta o grupo social (Corellianos, familia real de Alderaan, Brentaal, Piratas de Prexiar).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G58Ypd0iywqzhJFs",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

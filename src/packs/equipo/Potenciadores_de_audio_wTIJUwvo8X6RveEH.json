@@ -1,0 +1,22 @@
+{
+ "_id": "wTIJUwvo8X6RveEH",
+ "_key": "!items!wTIJUwvo8X6RveEH",
+ "name": "Potenciadores de audio",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Amplificadores de audio",
+  "precio": "2.000",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Percepción.</p><p>Los potenciadores de audio incrementan la sensibilidad de los sensores auditivos del droide, permitiéndole percibir sonidos que normalmente no se captarían mediante sensores estándar. Cuando se espía o se intenta escuchar sonidos distantes o ambientales, un droide equipado con potenciadores de audio puede tirar dos veces su Percepción y quedarse con el mejor resultado. Todos los demás modificadores de Percepción se siguen aplicando.</p><p class=\"ref\">Manual, pág. 414</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

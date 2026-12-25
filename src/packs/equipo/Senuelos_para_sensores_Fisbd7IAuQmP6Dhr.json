@@ -1,0 +1,22 @@
+{
+ "_id": "Fisbd7IAuQmP6Dhr",
+ "_key": "!items!Fisbd7IAuQmP6Dhr",
+ "name": "Señuelos para sensores",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radar-sweep.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Señuelos Trickster de Corellian Engineering Corporation",
+  "precio": "2.000 créditos más costes de instalación",
+  "disponibilidad": "T",
+  "paqmed": false,
+  "notas": "<p>Peso: 2 toneladas métricas.</p><p>Los Drones Trickster añaden +2D a la dificultad para determinar qué lectura del sensor corresponde a la nave y cuál al señuelo. La posesión de este tipo de contramedida requiere una certificación oficial.</p><p class=\"ref\">Manual, pág. 483</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

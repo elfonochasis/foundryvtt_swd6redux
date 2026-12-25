@@ -1,0 +1,16 @@
+{
+ "_id": "DD9UqXljuGLTC2kW",
+ "_key": "!macros!DD9UqXljuGLTC2kW",
+ "name": "Pedir tirada (director)",
+ "type": "script",
+ "scope": "global",
+ "command": "game.swd6.pedirTirada();",
+ "img": "systems/swd6redux/icons/rasgo/public-speaker.svg",
+ "author": null,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 2
+ }
+}

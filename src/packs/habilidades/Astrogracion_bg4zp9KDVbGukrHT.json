@@ -1,0 +1,23 @@
+{
+ "_id": "bg4zp9KDVbGukrHT",
+ "_key": "!items!bg4zp9KDVbGukrHT",
+ "name": "Astrogración",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+ "system": {
+  "atributo": "mec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Ruta comercial específica (Corredor de Kessel, Tatooine a Coruscant, Ruta Comercial Corelliana).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3xVeFb90bv7I0uPK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

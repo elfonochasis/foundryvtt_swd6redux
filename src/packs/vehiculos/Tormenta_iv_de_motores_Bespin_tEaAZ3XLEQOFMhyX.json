@@ -1,0 +1,124 @@
+{
+ "_id": "tEaAZ3XLEQOFMhyX",
+ "_key": "!actors!tEaAZ3XLEQOFMhyX",
+ "name": "Tormenta iv de motores Bespin",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/aero-bike.svg",
+ "system": {
+  "modelo": "Tormenta IV de Motores Bespin",
+  "clase": "Coche de las nubes de doble cabina",
+  "escala": "deslizador",
+  "tamano": "7 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "coche de las nubes",
+  "tripulacion": "1, artilleros: 1 (pueden combinarse)",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "Varía mucho",
+  "pasajeros": "",
+  "carga": "10 kilogramos",
+  "precio": "75.000 (nuevo), 28.000 (usado)",
+  "cobertura": "Total",
+  "techo": "100 km (suele volar entre los 50 y los 100 km)",
+  "autonomia": "",
+  "maniobrabilidad": "2D+2",
+  "movimiento": 520,
+  "velocidad": "1.500 km/h",
+  "espacio": 0,
+  "resistencia": "4D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p>Varía mucho</p><p class=\"ref\">Manual, pág. 439</p>"
+ },
+ "items": [
+  {
+   "name": "Cañón bláster doble (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "deslizador",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 400,
+     "medio": 900,
+     "largo": 3000
+    },
+    "alcanceTexto": "50-400/900/3 km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Frontal",
+    "artilleros": "1 (copiloto)",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "O725wzPrualsOsPx",
+   "_key": "!actors.items!tEaAZ3XLEQOFMhyX.O725wzPrualsOsPx",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Tormenta iv de motores Bespin",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/aero-bike.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "sFA6G0UET3O9APQb",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

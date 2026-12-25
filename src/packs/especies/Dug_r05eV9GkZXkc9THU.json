@@ -1,0 +1,52 @@
+{
+ "_id": "r05eV9GkZXkc9THU",
+ "_key": "!items!r05eV9GkZXkc9THU",
+ "name": "Dug",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D+2",
+    "max": "4D+1"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D+2"
+   }
+  },
+  "movimiento": {
+   "base": 6,
+   "max": 8
+  },
+  "movimientoTexto": "6/8",
+  "tamano": "1,2 m",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Bonificación a trepar/ saltar:</strong> Debido a su fisionomía, los dugs ganan una bonificación de +1D para su habilidad trepar/saltar.</li><li><strong>Grito:</strong> Pueden emitir un profundo bramido audible hasta a 3 kilómetros de distancia.</li></ul><h4>Factores históricos</h4><ul><li><strong>Reputación:</strong> Son conocidos como abusones y matones por casi todas las demás razas pensantes y resultan casi universalmente desagradables para éstas. En cualquier caso, muchos señores del crimen los emplean como asesinos y guardaespaldas.</li></ul><p class=\"ref\">Manual, pág. 299</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

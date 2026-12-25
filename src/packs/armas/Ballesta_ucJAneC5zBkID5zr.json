@@ -1,0 +1,57 @@
+{
+ "_id": "ucJAneC5zBkID5zr",
+ "_key": "!items!ucJAneC5zBkID5zr",
+ "name": "Ballesta",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/crossbow.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Arcos",
+  "especializacion": "ballesta",
+  "escala": "personaje",
+  "dano": "2D+2",
+  "danoTexto": "2D+2",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 10,
+   "medio": 30,
+   "largo": 50
+  },
+  "alcanceTexto": "3-10/30/50",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 1,
+   "max": 1
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Ballesta típica",
+  "precio": "200 (10 saetas: 25 créditos)",
+  "disponibilidad": "1, T",
+  "notas": "<p class=\"ref\">Manual, pág. 368</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lDYZJzHMTRt3e9iw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "_id": "QKkcgMp3c8FPlPhZ",
+ "_key": "!items!QKkcgMp3c8FPlPhZ",
+ "name": "Falsificar",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+ "system": {
+  "atributo": "per",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-días",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo específico de documentación que falsificar (códigos de seguridad, documentos de escaneo de un datapad, permisos de una nave espacial).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5UlNnCyhsA2pqdKj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

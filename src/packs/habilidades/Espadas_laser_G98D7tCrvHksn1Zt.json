@@ -1,0 +1,23 @@
+{
+ "_id": "G98D7tCrvHksn1Zt",
+ "_key": "!items!G98D7tCrvHksn1Zt",
+ "name": "Espadas láser",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+ "system": {
+  "atributo": "des",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo específico de espada láser (espada láser de dos hojas, látigo láser).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "RvDsEBzmIS9S0Wec",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

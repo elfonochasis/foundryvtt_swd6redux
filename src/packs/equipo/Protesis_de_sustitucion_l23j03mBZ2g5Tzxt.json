@@ -1,0 +1,22 @@
+{
+ "_id": "l23j03mBZ2g5Tzxt",
+ "_key": "!items!l23j03mBZ2g5Tzxt",
+ "name": "Prótesis de sustitución",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/mechanical-arm.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Prótesis de sustitución Repli-Limb de BioTech.",
+  "precio": "Los precios siguientes incluyen la prótesis básica y la operación: • Mano 1.000 créditos • Brazo 2.000 créditos • Pierna 2.000 créditos • Rodilla 1.200 créditos • Ojo 2.750 créditos • Oído 2.750 créditos • Corazón 5.000 créditos • Riñón 4.500 créditos • Pulmones 4.000 créditos",
+  "disponibilidad": "4",
+  "paqmed": false,
+  "notas": "<p>Puntos cíber: 1 cada una.</p><p>: La prótesis no tiene capacidades especiales y es casi totalmente igual al miembro real. Es necesaria una tirada Difícil de Percepción para darse cuenta de que es artificial.</p><p class=\"ref\">Manual, pág. 359</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "IeHgPhTmfw8kYTjc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

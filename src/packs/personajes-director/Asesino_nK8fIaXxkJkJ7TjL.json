@@ -1,0 +1,356 @@
+{
+ "_id": "nK8fIaXxkJkJ7TjL",
+ "_key": "!actors!nK8fIaXxkJkJ7TjL",
+ "name": "Asesino",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/hooded-assassin.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "2D"
+   },
+   "mec": {
+    "valor": "2D"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "Los marginados",
+  "notas": "<p class=\"ref\">Manual, pág. 285</p>"
+ },
+ "items": [
+  {
+   "name": "Armas de fuego",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "yB6TMW2BcPZz8MvC",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.yB6TMW2BcPZz8MvC",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Bajos fondos",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "GLCAu72nWDYsQAkz",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.GLCAu72nWDYsQAkz",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "IWGOfu64URwVdowa",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.IWGOfu64URwVdowa",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "EZ06SwQdivNKh59z",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.EZ06SwQdivNKh59z",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "pH5oBsbyuiQNjU9Y",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.pH5oBsbyuiQNjU9Y",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Idiomas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "4W4MGlKAs3sQ8qcy",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.4W4MGlKAs3sQ8qcy",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Legislación",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "gbuNI7UVwFMqh3Yq",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.gbuNI7UVwFMqh3Yq",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Manejar vehículos repulsados",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "IZ2aGJDs4MRnoSEX",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.IZ2aGJDs4MRnoSEX",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "WpIMh7TTG6xQInZL",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.WpIMh7TTG6xQInZL",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Resistencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Gn4M0qtbVrNX6qfd",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.Gn4M0qtbVrNX6qfd",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "fBffp03tWMnWBFRO",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.fBffp03tWMnWBFRO",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  },
+  {
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "C7dk4AijIPdoEIU0",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.C7dk4AijIPdoEIU0",
+   "effects": [],
+   "flags": {},
+   "sort": 110,
+   "folder": null
+  },
+  {
+   "name": "Trepar / saltar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "tQTlzRgLZtPZtdk2",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.tQTlzRgLZtPZtdk2",
+   "effects": [],
+   "flags": {},
+   "sort": 120,
+   "folder": null
+  },
+  {
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "ICPtS9CxAaZ33yXT",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.ICPtS9CxAaZ33yXT",
+   "effects": [],
+   "flags": {},
+   "sort": 130,
+   "folder": null
+  },
+  {
+   "name": "El equipo varía mucho",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/cog.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "lpIFa5dev5QGTMp6",
+   "_key": "!actors.items!nK8fIaXxkJkJ7TjL.lpIFa5dev5QGTMp6",
+   "effects": [],
+   "flags": {},
+   "sort": 140,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Asesino",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/hooded-assassin.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "b1gmTSGIFtHD8f9t",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

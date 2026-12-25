@@ -1,0 +1,151 @@
+{
+ "_id": "6SNVRKsxK87e2m06",
+ "_key": "!actors!6SNVRKsxK87e2m06",
+ "name": "Guardia gamorreano",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/orc-head.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "4D"
+   },
+   "mec": {
+    "valor": "2D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 8,
+  "categoria": "Personajes de ejemplo",
+  "notas": "<p class=\"ref\">Manual, pág. 281</p>"
+ },
+ "items": [
+  {
+   "name": "Armas blancas: vibrohacha",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "Armas blancas",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "owvXeRvSFrnzFLfO",
+   "_key": "!actors.items!6SNVRKsxK87e2m06.owvXeRvSFrnzFLfO",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Bloquear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Bi2319MEid6DaODk",
+   "_key": "!actors.items!6SNVRKsxK87e2m06.Bi2319MEid6DaODk",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Vibrohacha",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/battle-axe.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Armas blancas",
+    "especializacion": "vibrohacha",
+    "escala": "personaje",
+    "dano": "FOR+3D+1",
+    "danoTexto": "Desde FOR+2D hasta FOR+3D+1 (dependiendo del modelo); (máximo: 7D)",
+    "danoMax": "7D",
+    "tramos": "",
+    "dificultad": "Moderada",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Vibrohacha estándar",
+    "precio": "500",
+    "disponibilidad": "2, R",
+    "notas": "<p class=\"ref\">Manual, pág. 368</p>"
+   },
+   "_id": "2jmNsGtbcHD3ghVC",
+   "_key": "!actors.items!6SNVRKsxK87e2m06.2jmNsGtbcHD3ghVC",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Guardia gamorreano",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/orc-head.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "nnujMTvnyYmZn7Qm",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,195 @@
+{
+ "_id": "fgvmKIQrxntqUAJT",
+ "_key": "!actors!fgvmKIQrxntqUAJT",
+ "name": "Caza espacial real N-1",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/starfighter.svg",
+ "system": {
+  "modelo": "Caza espacial Real N-1 del Cuerpo de Ingenieros de Naves Espaciales del Palacio de Theed",
+  "clase": "Caza de superioridad espacial",
+  "escala": "caza",
+  "tamano": "11 metros",
+  "habilidad": "Pilotar cazas espaciales",
+  "especializacion": "N-1",
+  "tripulacion": "1 (más droide astromecánico)",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "codigo": "4D+1"
+   },
+   {
+    "habilidad": "Escudos navales",
+    "especializacion": "",
+    "codigo": "4D+1"
+   },
+   {
+    "habilidad": "Pilotar cazas espaciales",
+    "especializacion": "",
+    "codigo": "4D+1"
+   }
+  ],
+  "tripulacionTexto": "Artillería naval 4D+1, escudos navales 4D+1, pilotar cazas espaciales 4D+1",
+  "pasajeros": "",
+  "carga": "65 kilogramos",
+  "precio": "No disponible para la venta",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "1 semana",
+  "maniobrabilidad": "2D",
+  "movimiento": 365,
+  "velocidad": "1.050 km/h",
+  "espacio": 8,
+  "resistencia": "2D",
+  "escudos": {
+   "total": "1D"
+  },
+  "hiperimpulsor": {
+   "principal": 1.0,
+   "emergencia": 0
+  },
+  "computadora": "Usa al astromecánico con 10 saltos programados",
+  "sensores": {
+   "pasivo": "20/0D",
+   "exploracion": "35/1D",
+   "busqueda": "40/2D",
+   "enfocados": "2/3D"
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 458</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones láser (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1200,
+     "largo": 2500
+    },
+    "alcanceAtmTexto": "100-300/1,2/2,5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "a055A76E5bLWDr3v",
+   "_key": "!actors.items!fgvmKIQrxntqUAJT.a055A76E5bLWDr3v",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Lanzador de torpedos de protones (10 torpedos)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/missile-pod.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "9D",
+    "danoTexto": "9D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 0,
+     "corto": 1,
+     "medio": 3,
+     "largo": 7
+    },
+    "alcanceTexto": "1/3/7",
+    "alcanceAtm": {
+     "min": 50,
+     "corto": 100,
+     "medio": 300,
+     "largo": 700
+    },
+    "alcanceAtmTexto": "50-100/300/700",
+    "radio": "",
+    "municion": {
+     "valor": 10,
+     "max": 10
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "U9EEt8Cvdvp6izCr",
+   "_key": "!actors.items!fgvmKIQrxntqUAJT.U9EEt8Cvdvp6izCr",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Caza espacial real N-1",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/starfighter.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "5I2PwAvx9CG47b13",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

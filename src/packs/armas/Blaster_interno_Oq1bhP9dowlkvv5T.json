@@ -1,0 +1,57 @@
+{
+ "_id": "Oq1bhP9dowlkvv5T",
+ "_key": "!items!Oq1bhP9dowlkvv5T",
+ "name": "Bláster interno",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Blásteres",
+  "especializacion": "",
+  "escala": "personaje",
+  "dano": "4D",
+  "danoTexto": "4D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 10,
+   "medio": 30,
+   "largo": 120
+  },
+  "alcanceTexto": "3-10/30/120",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 100,
+   "max": 100
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Muchos modelos disponibles",
+  "precio": "1.200 (básico), 1.600 (resistente a sensores), 25 créditos (cargador de energía)",
+  "disponibilidad": "3, X",
+  "notas": "<p>Los blásteres internos varían mucho; los valores mostrados son una media. Una versión básica está visiblemente montada en el droide y puede detectarse con facilidad. Una versión básica no posee enmascaramiento contra sensores ni camuflaje de ningún tipo (una tirada Fácil de sensores o Moderada de Percepción detectará el arma). También hay disponible una versión resistente a sensores que resulta mucho más difícil de detectar; se necesita una tirada Muy Difícil de sensores o una Heroica de Percepción para descubrir el bláster. Montar el bláster en el exterior del droide también es posible costando sólo 800 créditos, aunque el arma será detectada con facilidad a simple vista. El código de daño del arma puede incrementarse en +1D por cada 400 créditos extra (hasta un máximo de 6D).</p><p class=\"ref\">Manual, pág. 416</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oV5sGICTPGPaZ9eA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

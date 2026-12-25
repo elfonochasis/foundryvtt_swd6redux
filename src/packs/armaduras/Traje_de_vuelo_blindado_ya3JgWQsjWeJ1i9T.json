@@ -1,0 +1,26 @@
+{
+ "_id": "ya3JgWQsjWeJ1i9T",
+ "_key": "!items!ya3JgWQsjWeJ1i9T",
+ "name": "Traje de vuelo blindado",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/space-suit.svg",
+ "system": {
+  "fisico": "1D",
+  "energia": "1D",
+  "destreza": "0D",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "TX-3 Corelliano",
+  "precio": "4.000",
+  "disponibilidad": "2",
+  "dano": 0,
+  "notas": "<p>Proporciona +1D a la Fortaleza para resistir daño físico y energético y protección adicional contra el vacío por un tiempo limitado. Garantiza una bonificación de +1D+1 a resistencia para soportar temperaturas bajas. Un traje de vuelo blindado proporciona hasta 10 horas de soporte vital, permitiendo a su portador sobrevivir en el vacío espacial o cualquier otro entorno hostil. Cinturón multiusos: Bengalas de iones, raciones de supervivencia para una semana, intercomunicador de repuesto, agua, 1 paqmed.</p><p class=\"ref\">Manual, pág. 378</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

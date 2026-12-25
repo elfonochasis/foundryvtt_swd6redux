@@ -1,0 +1,22 @@
+{
+ "_id": "XKro9KUjjBKNUdi9",
+ "_key": "!items!XKro9KUjjBKNUdi9",
+ "name": "Construcción plegable",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Modificación plegable para droide",
+  "precio": "2.000",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Esta modificación estructural permite al droide doblarse y plegarse para poder ser guardado en lugares donde normalmente no cabría. Estando plegado, el tamaño del droide disminuye hasta un 45%, dejando al droide en un estado de espera.</p><p class=\"ref\">Manual, pág. 419</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

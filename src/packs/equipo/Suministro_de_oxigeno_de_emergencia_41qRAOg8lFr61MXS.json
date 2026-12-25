@@ -1,0 +1,22 @@
+{
+ "_id": "41qRAOg8lFr61MXS",
+ "_key": "!items!41qRAOg8lFr61MXS",
+ "name": "Suministro de oxígeno de emergencia",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/diving-helmet.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Sistema respiratorio de emergencia",
+  "precio": "200",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Ocasionalmente instalado en droides médicos o de rescate, un tanque de oxígeno de emergencia contiene suficiente aire respirable para 30 minutos. El oxígeno puede acoplarse a un personaje mediante una máscara respiratoria o usarse para recargar un traje de vacío.</p><p class=\"ref\">Manual, pág. 422</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

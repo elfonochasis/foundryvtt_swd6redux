@@ -1,0 +1,22 @@
+{
+ "_id": "Z6YC1O4ODGA4oJiL",
+ "_key": "!items!Z6YC1O4ODGA4oJiL",
+ "name": "Sistema de contramedidas para comunicaciones",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Dispositivo antiinterferencias",
+  "precio": "1.000",
+  "disponibilidad": "3, R",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Comunicaciones.</p><p>Un sistema de contramedidas para comunicaciones previene la interferencia en las comunicaciones de un droide. El sistema emite señales en múltiples frecuencias para contrarrestar interferencias, garantizando al droide una bonificación de +2D en comunicaciones para eludir la interferencia de comunicaciones.</p><p class=\"ref\">Manual, pág. 414</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "wIMEWhqRNFY8xNv7",
+ "_key": "!items!wIMEWhqRNFY8xNv7",
+ "name": "Hiperimpulsor X3",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rocket-thruster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Impulsor Espacial Ligero Horizon-Hopper de Incom",
+  "precio": "7.000 más costes de instalación",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Peso: 12 toneladas métricas.</p><p class=\"ref\">Manual, pág. 482</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

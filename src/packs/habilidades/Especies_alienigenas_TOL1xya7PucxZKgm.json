@@ -1,0 +1,23 @@
+{
+ "_id": "TOL1xya7PucxZKgm",
+ "_key": "!items!TOL1xya7PucxZKgm",
+ "name": "Especies alienígenas",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/brain.svg",
+ "system": {
+  "atributo": "con",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Conocimiento de una especie alienígena particular (wookiees, gamorreanos, ewoks, sullustanos).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G58Ypd0iywqzhJFs",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "tLSsAbAmzIBgZi3M",
+ "_key": "!items!tLSsAbAmzIBgZi3M",
+ "name": "Neutralizar veneno ajeno",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil, modificada por relación."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil para veneno muy suave, como el alcohol; Fácil para veneno suave; Moderado para veneno normal; Difícil para veneno virulento; Muy Difícil a Heroico para neurotoxina."
+  },
+  "requeridos": "Acelerar la curación, acelerar la curación ajena, controlar el dolor, controlar el dolor ajeno, neutralizar veneno",
+  "tiempo": "Cinco minutos",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": true,
+  "proximidad": false,
+  "notas": "<p>Elimina veneno del cuerpo del paciente, que es inmune a sus efectos mientras dure el contacto. Fallar o cortar el contacto le causa una herida.</p><p class=\"ref\">Manual, pág. 172</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

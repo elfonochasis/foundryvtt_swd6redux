@@ -1,0 +1,22 @@
+{
+ "_id": "bMNaNVnQ2RB9GL7a",
+ "_key": "!items!bMNaNVnQ2RB9GL7a",
+ "name": "Transceptor subespacial (grande)",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radio-tower.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Estación de radio subespacial de alta potencia.",
+  "precio": "1.000",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Comunicaciones: radio subespacial. Alcance: 200 años luz.</p><p class=\"ref\">Manual, pág. 353</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nGA2FMxPHtZKBAx2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

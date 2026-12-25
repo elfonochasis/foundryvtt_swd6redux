@@ -1,0 +1,52 @@
+{
+ "_id": "BEnk7IHE8fsZHYN0",
+ "_key": "!items!BEnk7IHE8fsZHYN0",
+ "name": "Geonosiano vasallo",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "2D+2"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 0
+  },
+  "movimientoTexto": "El suplemento no indica el Movimiento.",
+  "tamano": "1.6 a 1.8 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Alas:</strong> Sólo los de la casta de guerreros las tienen, pero a diferencia de las de los aristócratas, son permanentemente útiles. En los aristócratas solo es util hasta la adolescencia.</li><li><strong>Resistencia a radiación:</strong> Bonificación de 1D a FOR para resistir efectos de radiaciones dañinas.</li><li><strong>Especialización (Solo vasallo):</strong> Durante la creación de personaje, se debe elegir una Habilidad que sea apropiada a su labor en la sociedad geonosiana, a la cual se le puede asignar hasta 3D en lugar de los 2D máximos.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 29</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

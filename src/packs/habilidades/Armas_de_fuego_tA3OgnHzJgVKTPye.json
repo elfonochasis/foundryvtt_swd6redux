@@ -1,0 +1,23 @@
+{
+ "_id": "tA3OgnHzJgVKTPye",
+ "_key": "!items!tA3OgnHzJgVKTPye",
+ "name": "Armas de fuego",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+ "system": {
+  "atributo": "des",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de arma utilizada (pistolas, rifles, metralletas).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "RvDsEBzmIS9S0Wec",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

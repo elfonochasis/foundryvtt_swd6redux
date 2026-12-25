@@ -1,0 +1,60 @@
+{
+ "_id": "m4oPQ6prOvuhqMCm",
+ "_key": "!actors!m4oPQ6prOvuhqMCm",
+ "name": "Mynock",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/evil-bat.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "1D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 9,
+  "movimientoTexto": "9, 1 (unidades espaciales por turno).",
+  "tamano": "1,5 metros de ancho, 0,5 metros de alto.",
+  "categoria": "Parásito",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Drenaje de energía:</strong> Sobrevive “chupando” energía de naves espaciales.</li><li><strong>Vuelo:</strong> Los mynocks que drenan suficiente energía pueden volar.</li><li><strong>Forma de vida basada en el silicio:</strong> Pueden sobrevivir en el vacío espacial.</li></ul><p class=\"ref\">Manual, pág. 342</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Mynock",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/evil-bat.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

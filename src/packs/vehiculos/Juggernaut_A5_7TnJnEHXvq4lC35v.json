@@ -1,0 +1,250 @@
+{
+ "_id": "7TnJnEHXvq4lC35v",
+ "_key": "!actors!7TnJnEHXvq4lC35v",
+ "name": "Juggernaut A5",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/walking-turret.svg",
+ "system": {
+  "modelo": "Juggernaut A5 de Astilleros Kuat Drive",
+  "clase": "Vehículo pesado de asalto",
+  "escala": "caminante",
+  "tamano": "21,8 metros",
+  "habilidad": "Manejar vehículos terrestres",
+  "especializacion": "Juggernaut",
+  "tripulacion": "2; artilleros: 6",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Manejar vehículos terrestres",
+    "especializacion": "",
+    "codigo": "4D+2"
+   },
+   {
+    "habilidad": "Armas de proyectiles",
+    "especializacion": "",
+    "codigo": "4D"
+   },
+   {
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "codigo": "4D+1"
+   }
+  ],
+  "tripulacionTexto": "Manejar vehículos terrestres 4D+2, armas de proyectiles 4D, blásteres en vehículos 4D+1",
+  "pasajeros": "50 (tropas)",
+  "carga": "1 tonelada métrica",
+  "precio": "No disponible para la venta",
+  "cobertura": "Total",
+  "techo": "",
+  "autonomia": "",
+  "maniobrabilidad": "0D",
+  "movimiento": 70,
+  "velocidad": "200 km/h",
+  "espacio": 0,
+  "resistencia": "5D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p>El cañón láser pesado de la torreta del Juggernaut sólo puede dirigirse a los ángulos de disparo izquierdo, derecho y frontal. Puede pasar de un ángulo de disparo al siguiente en un turno (de izquierdo a frontal, de derecho a frontal y de frontal a izquierdo o derecho).</p><p class=\"ref\">Manual, pág. 441</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones láser pesados",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "6D",
+    "danoTexto": "6D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 100,
+     "medio": 1000,
+     "largo": 2000
+    },
+    "alcanceTexto": "50-100/1/2 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "1 torreta*, 1 izquierdo, 1 derecho",
+    "artilleros": "2",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 3,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "GGEVA5i9C0NZGA0B",
+   "_key": "!actors.items!7TnJnEHXvq4lC35v.GGEVA5i9C0NZGA0B",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Cañón bláster medio",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 250,
+     "medio": 750,
+     "largo": 1500
+    },
+    "alcanceTexto": "50-250/750/1,5 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Torreta",
+    "artilleros": "1",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "U9zI9knN3jcei3o5",
+   "_key": "!actors.items!7TnJnEHXvq4lC35v.U9zI9knN3jcei3o5",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Lanza granadas de impacto",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/missile-launcher.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Armas de proyectiles",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "8D+1",
+    "danoTexto": "8D+1",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 100,
+     "medio": 250,
+     "largo": 500
+    },
+    "alcanceTexto": "50-100/250/500",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Torreta",
+    "artilleros": "1",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "ZS4wdlAgGGFHBEZt",
+   "_key": "!actors.items!7TnJnEHXvq4lC35v.ZS4wdlAgGGFHBEZt",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Juggernaut A5",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/walking-turret.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "HXX17QjZHMEAstcY",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

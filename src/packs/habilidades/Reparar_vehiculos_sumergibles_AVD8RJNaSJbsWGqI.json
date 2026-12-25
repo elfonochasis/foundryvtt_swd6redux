@@ -1,0 +1,23 @@
+{
+ "_id": "AVD8RJNaSJbsWGqI",
+ "_key": "!items!AVD8RJNaSJbsWGqI",
+ "name": "Reparar vehículos sumergibles",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o clase particular de vehículo sumergible (bongo, submarino eléctrico).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

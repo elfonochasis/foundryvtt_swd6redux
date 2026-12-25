@@ -1,0 +1,52 @@
+{
+ "_id": "Cd7gGbMBDewofXrX",
+ "_key": "!items!Cd7gGbMBDewofXrX",
+ "name": "Kaminoano",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D+2",
+    "max": "4D"
+   },
+   "des": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "1D+2",
+    "max": "4D+1"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D+1"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D+1"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "2,3-2,6 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Resistentes:</strong> Debido a su dureza innata, ganan una bonificación permanente de +2 puntos en las tiradas de supervivencia y resistencia.</li></ul><h4>Factores históricos</h4><ul><li><strong>Clonadores:</strong> Son conocidos como técnicos clonadores. Los kaminoanos se orientaron a la clonación desde su historia temprana para ayudar a la supervivencia de su especie.</li></ul><p class=\"ref\">Manual, pág. 311</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

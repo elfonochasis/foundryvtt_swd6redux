@@ -1,0 +1,22 @@
+{
+ "_id": "v84B3rzu3T0N65IC",
+ "_key": "!items!v84B3rzu3T0N65IC",
+ "name": "Interfaz para recarga de bláster",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/battery-pack.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Acople de cargador de energía",
+  "precio": "300",
+  "disponibilidad": "1, T",
+  "paqmed": false,
+  "notas": "<p>Este dispositivo manual permite al droide recargar un cargador bláster estándar. El droide puede enchufarlo y transferir energía al cargador en 3 turnos. Recargar un cargador bláster drena energía del droide, que quedará agotando en 1 – 10 recargas, según el modelo de droide.</p><p class=\"ref\">Manual, pág. 417</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

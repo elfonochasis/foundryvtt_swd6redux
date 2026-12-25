@@ -1,0 +1,57 @@
+{
+ "_id": "tFplYEfA39XDAF8d",
+ "_key": "!items!tFplYEfA39XDAF8d",
+ "name": "Honda",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/slingshot.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Armas arrojadizas",
+  "especializacion": "honda",
+  "escala": "personaje",
+  "dano": "2D+1",
+  "danoTexto": "2D+1",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 7,
+   "medio": 15,
+   "largo": 30
+  },
+  "alcanceTexto": "3-7/15/30",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 1,
+   "max": 1
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Honda",
+  "precio": "No está a la venta",
+  "disponibilidad": "3, T",
+  "notas": "<p class=\"ref\">Manual, pág. 368</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lDYZJzHMTRt3e9iw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

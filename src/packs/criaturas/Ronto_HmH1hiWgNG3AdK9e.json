@@ -1,0 +1,101 @@
+{
+ "_id": "HmH1hiWgNG3AdK9e",
+ "_key": "!actors!HmH1hiWgNG3AdK9e",
+ "name": "Ronto",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/camel-head.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "5D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 10,
+  "movimientoTexto": "10",
+  "tamano": "4,25 metros de alto.",
+  "categoria": "Bestia de carga",
+  "escala": "personaje",
+  "terquedad": "1D",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Resistencia al calor:</strong> Los rontos están extremadamente bien adaptados a las condiciones del desierto, aunque siguen necesitando agua para sobrevivir.</li><li><strong>Sentido del olfato:</strong> Los rontos tienen un agudo sentido del olfato. Añade +1D a las tiradas de Percepción que impliquen olor.</li><li><strong>Asustadizo:</strong> Los rontos se asustan fácilmente con cualquier máquina que se mueva significativamente más rápido que ellos. Añade +3D a su terquedad cuando tengan cerca vehículos moviéndose rápidamente.</li></ul><p class=\"ref\">Manual, pág. 343</p>"
+ },
+ "items": [
+  {
+   "name": "Correr",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "mDXvFyWaq7MLWK6s",
+   "_key": "!actors.items!HmH1hiWgNG3AdK9e.mDXvFyWaq7MLWK6s",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Resistencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "wt4ic71gOQImhODD",
+   "_key": "!actors.items!HmH1hiWgNG3AdK9e.wt4ic71gOQImhODD",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Ronto",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/camel-head.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

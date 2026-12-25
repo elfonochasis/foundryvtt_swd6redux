@@ -1,0 +1,22 @@
+{
+ "_id": "4FcTOcbz7UNas9ZA",
+ "_key": "!items!4FcTOcbz7UNas9ZA",
+ "name": "Lanzador de baliza espacial",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Mecanismo de despliegue de baliza espacial",
+  "precio": "5.000 (balizas 300)",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Las balizas espaciales son dispositivos emisores, de 25 cm de longitud, utilizados para marcar localizaciones específicas para ayudar en la navegación por áreas del espacio peligrosas. La señal de una baliza puede ser captada dentro de todo un sistema solar con una tirada Fácil de sensores. El lanzador de baliza espacial permite a un droide colocar balizas espaciales rápidamente incluso durante el vuelo. El sistema puede portar hasta 12 balizas. Puede añadirse un almacenamiento adicional, incrementando el precio del lanzador en un 10% por cada baliza adicional (hasta un máximo de 24 balizas).</p><p class=\"ref\">Manual, pág. 413</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

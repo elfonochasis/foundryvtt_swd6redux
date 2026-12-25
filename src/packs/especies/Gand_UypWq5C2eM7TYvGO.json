@@ -1,0 +1,52 @@
+{
+ "_id": "UypWq5C2eM7TYvGO",
+ "_key": "!items!UypWq5C2eM7TYvGO",
+ "name": "Gand",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "des": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "mec": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "4D+2"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,6-1,9 metros de estatura",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Respiran amoniaco:</strong> La mayoría de los gand no respiran. Aun así, hay un pequeño número de ellos que provienen de un grupo evolutivo más antiguo que sí respiran en el sentido tradicional de la palabra. Estos respiran amoniaco, siendo tóxicos para ellos el resto de gases, incluido el oxígeno.</li><li><strong>Exoesqueleto:</strong> Los baños químicos ceremoniales de algunas iniciaciones de Buscadores promueven el crecimiento de pronunciadas protuberancias óseas en el exoesqueleto del gand. Esas protuberancias en brazos y piernas pueden usarse como duras armas aserradas en combate cuerpo a cuerpo y causarán un daño igual a Fortaleza+1 al pelear.</li><li><strong>Protección ocular:</strong> La mayoría de los gand tienen una doble capa de protección en los ojos. La primera está compuesta de una sustancia transparente parecida a la queratina: no sufren los efectos adversos de las tormentas de arena u otras condiciones que impliquen partículas arrastradas por el viento. La segunda está compuesta de una quitina excepcionalmente resistente que puede soportar un castigo sustancial. Para calcular el daño, esta capa exterior tiene la misma Fortaleza que el personaje.</li><li><strong>Ceremonias de Buscador:</strong> Usan elaborados rituales arcanos para encontrar a la presa. Siempre que el gand realice un ritual (que requiere al menos tres horas) gana +2D para rastrear al objetivo.</li><li><strong>Visión en la niebla:</strong> Habiendo evolucionado en un mundo nublado, reciben +2D en Percepción y en habilidades relevantes en entornos oscurecidos por humo, niebla u otros gases.</li><li><strong>Armadura natural:</strong> Tienen una cierta armadura clavicular que protege sus hombros y cuello, que proporciona +2 de protección física en esa parte (son inmunes a ataques contra nervios o puntos de presión en hombros y cuello).</li><li><strong>Regeneración:</strong> Muchos gand (particularmente aquellos que han permanecido en su mundo o pertenecen a las sectas más tradicionales) pueden regenerar extremidades perdidas. Una vez al día, puede hacer una tirada de</li><li><strong>Fortaleza o resistencia:</strong> Una tirada Muy Difícil causa un 20% de regeneración, una Difícil causa un 10% de regeneración, una Moderada no ayuda al proceso de curación acelerada y el personaje deberá esperar al siguiente día para volver a hacer la tirada.</li><li><strong>Reserva de sueño:</strong> La mayoría de los gand sólo necesitan una fracción del sueño necesario para otras especies. Pueden “almacenar” sueño para cuando no sea deseable estar inconsciente. Así, no necesita hacer tiradas de resistencia con la misma frecuencia que la mayoría de los personajes con el propósito de determinar los efectos de la privación de sueño. Salvo que se establezca lo contrario, esto se supone que es un rasgo asumido para un gand.</li><li><strong>Visión ultravioleta:</strong> Pueden ver en el espectro ultravioleta.</li></ul><h4>Factores históricos</h4><ul><li><strong>Artes marciales:</strong> Algunos gand están entrenados en un estilo especializado de combate desarrollado por un grupo de Buscadores hace siglos. Los principios del arte son complejos y no son entendidos del todo, pero hay algunos que han sido detallados. Dos de ellos se describen a continuación. Se cree que hay muchos más.</li><li><strong>Descripción del “Toque perforante”:</strong> El Buscador puede usar su puño quitinoso para perforar sustancias y materiales muy resistentes. Dificultad del efecto: Muy Difícil. Si el personaje tiene éxito en la tirada (y no es bloqueado o esquivado) el golpe causa un daño igual a Fortaleza+2D y puede penetrar hueso, quitina y diversas armaduras.</li><li><strong>Descripción de “Niebla golpeadora”:</strong> El Buscador puede aproximarse sigilosamente lo bastante cerca de un oponente para evitar que la víctima esquive o bloquee el ataque. Dificultad del efecto: Muy Difícil. Si el personaje tiene éxito en la tirada y también lo tiene en una enfrentada de sigilo contra la Percepción de la víctima, el golpe del Buscador no puede ser esquivado o bloqueado. El gand debe declarar si ataca con la intención de herir o inmovilizar a la víctima antes de hacer la tirada.</li></ul><p class=\"ref\">Manual, pág. 303</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

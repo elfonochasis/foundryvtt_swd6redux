@@ -1,0 +1,23 @@
+{
+ "_id": "EzsaKz4VeyG4aKvp",
+ "_key": "!items!EzsaKz4VeyG4aKvp",
+ "name": "(A) Ingeniería de vehículos repulsados",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": true,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "Reparar vehículos repulsados 4D",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

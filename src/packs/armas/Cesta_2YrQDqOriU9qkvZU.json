@@ -1,0 +1,57 @@
+{
+ "_id": "2YrQDqOriU9qkvZU",
+ "_key": "!items!2YrQDqOriU9qkvZU",
+ "name": "Cesta",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/sling.svg",
+ "system": {
+  "clase": "cuerpo",
+  "habilidad": "Armas blancas",
+  "especializacion": "cesta",
+  "escala": "personaje",
+  "dano": "FOR+1D+1",
+  "danoTexto": "FOR+1D+1 (máximo: 6D), 3D (daño de aturdimiento o ionización)",
+  "danoMax": "6D",
+  "tramos": "",
+  "dificultad": "Fácil",
+  "alcance": {
+   "min": 0,
+   "corto": 20,
+   "medio": 40,
+   "largo": 80
+  },
+  "alcanceTexto": "20/40/80 (bola de energía)",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 1,
+   "max": 1
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Arma cuerpo a cuerpo o arma arrojadiza (con bolas de energía).",
+  "precio": "100",
+  "disponibilidad": "3, R",
+  "notas": "<p>Habilidad alternativa: Armas arrojadizas: cesta.</p><p class=\"ref\">Manual, pág. 365</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z9dmU20iNZu2e1b8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

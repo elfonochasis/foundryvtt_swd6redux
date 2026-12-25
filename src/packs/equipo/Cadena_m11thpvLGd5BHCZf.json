@@ -1,0 +1,22 @@
+{
+ "_id": "m11thpvLGd5BHCZf",
+ "_key": "!items!m11thpvLGd5BHCZf",
+ "name": "Cadena",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/crossed-chains.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Cadena.",
+  "precio": "15",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p class=\"ref\">Manual, pág. 360</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Cw1PNxAsY3nty3Sj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "_id": "RzOBpqZECDgGsPvH",
+ "_key": "!items!RzOBpqZECDgGsPvH",
+ "name": "Cargador de energía para bláster",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "",
+  "especializacion": "",
+  "escala": "personaje",
+  "dano": "",
+  "danoTexto": "Según arma.",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Cargador de energía estándar para bláster",
+  "precio": "25",
+  "disponibilidad": "1",
+  "notas": "<p>Puede usarse en cualquier bláster de su tipo: los cargadores de pistola bláster encajan en la mayoría de las pistolas bláster, los cargadores de rifle bláster encajan en la mayoría de los rifles bláster, etc.</p><p class=\"ref\">Manual, pág. 361</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DCvYMEH1dhkH45vb",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

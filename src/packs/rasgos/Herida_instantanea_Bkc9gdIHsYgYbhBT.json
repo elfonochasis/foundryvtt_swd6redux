@@ -1,0 +1,19 @@
+{
+ "_id": "Bkc9gdIHsYgYbhBT",
+ "_key": "!items!Bkc9gdIHsYgYbhBT",
+ "name": "Herida instantánea",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Difícil</p><p>Si el ataque del personaje es exitoso (y no es bloqueado o esquivado) y la tirada de habilidad supera la dificultad, el objetivo sufre un nivel de Herida (los efectos de la herida son acumulativos).</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

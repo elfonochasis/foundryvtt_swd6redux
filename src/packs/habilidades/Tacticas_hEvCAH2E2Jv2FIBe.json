@@ -1,0 +1,23 @@
+{
+ "_id": "hEvCAH2E2Jv2FIBe",
+ "_key": "!items!hEvCAH2E2Jv2FIBe",
+ "name": "Tácticas",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/brain.svg",
+ "system": {
+  "atributo": "con",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-mins",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo de unidad militar (escuadrillas, flotas, naves capitales, asalto terrestre).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G58Ypd0iywqzhJFs",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

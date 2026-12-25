@@ -1,0 +1,169 @@
+{
+ "_id": "DAKmxCmSwDJWUSMa",
+ "_key": "!actors!DAKmxCmSwDJWUSMa",
+ "name": "Bantha",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/buffalo-head.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "8D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 5,
+  "movimientoTexto": "5",
+  "tamano": "2-3 metros hasta la cruz",
+  "categoria": "Animal doméstico de carga.",
+  "escala": "personaje",
+  "terquedad": "2D",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Cuernos:</strong> FOR de daño</li><li><strong>Pisotear:</strong> Daño igual a FOR.</li></ul><p class=\"ref\">Manual, pág. 337</p>"
+ },
+ "items": [
+  {
+   "name": "Cuernos",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bull-horns.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR",
+    "danoTexto": "FOR",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>FOR de daño</p>"
+   },
+   "_id": "BDhO9zvEaAtVJsFN",
+   "_key": "!actors.items!DAKmxCmSwDJWUSMa.BDhO9zvEaAtVJsFN",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Pisotear",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR",
+    "danoTexto": "FOR",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Daño igual a FOR.</p>"
+   },
+   "_id": "32ArlnVz7NTUTG8R",
+   "_key": "!actors.items!DAKmxCmSwDJWUSMa.32ArlnVz7NTUTG8R",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Bantha",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/buffalo-head.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

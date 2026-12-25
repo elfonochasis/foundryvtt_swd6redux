@@ -1,0 +1,39 @@
+{
+ "_id": "FiY0PUyFw4vHztWa",
+ "_key": "!items!FiY0PUyFw4vHztWa",
+ "name": "Reducir herida",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada para personajes incapacitados, Difícil para personajes mortalmente heridos, Muy Difícil para personajes muertos."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Controlar el dolor",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>En el turno de la herida o el siguiente, cualquier lesión se queda en herido. Cuesta un Punto de Fuerza; si la herida era mortal, deja una lesión permanente.</p><p class=\"ref\">Manual, pág. 163</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

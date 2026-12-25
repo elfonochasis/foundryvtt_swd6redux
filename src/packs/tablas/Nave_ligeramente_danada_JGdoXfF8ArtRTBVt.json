@@ -1,0 +1,108 @@
+{
+ "_id": "JGdoXfF8ArtRTBVt",
+ "_key": "!tables!JGdoXfF8ArtRTBVt",
+ "name": "Nave ligeramente dañada",
+ "img": "systems/swd6redux/icons/rasgo/rolling-dices.svg",
+ "description": "Manual, pág. 143.",
+ "results": [
+  {
+   "_id": "jxDoFTluCbwAk67H",
+   "_key": "!tables.results!JGdoXfF8ArtRTBVt.jxDoFTluCbwAk67H",
+   "type": "text",
+   "name": "",
+   "description": "-1D de maniobrabilidad (o -1 Movimiento si ya es 0D).",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "cUQ3nwIRCq2wWpfF",
+   "_key": "!tables.results!JGdoXfF8ArtRTBVt.cUQ3nwIRCq2wWpfF",
+   "type": "text",
+   "name": "",
+   "description": "Un arma al azar queda destruida; los artilleros reciben daño.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "6DnIBcA8SpdNEUFE",
+   "_key": "!tables.results!JGdoXfF8ArtRTBVt.6DnIBcA8SpdNEUFE",
+   "type": "text",
+   "name": "",
+   "description": "Un arma al azar queda inoperativa.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "gVnAFJ0jBYprL7Hq",
+   "_key": "!tables.results!JGdoXfF8ArtRTBVt.gVnAFJ0jBYprL7Hq",
+   "type": "text",
+   "name": "",
+   "description": "Hiperimpulsor dañado: el doble de tiempo de cálculo.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "1krN6zzAgKK8nL5n",
+   "_key": "!tables.results!JGdoXfF8ArtRTBVt.1krN6zzAgKK8nL5n",
+   "type": "text",
+   "name": "",
+   "description": "-1D de escudos (o controles ionizados si no quedan).",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "RHylfwEnZXyPmr02",
+   "_key": "!tables.results!JGdoXfF8ArtRTBVt.RHylfwEnZXyPmr02",
+   "type": "text",
+   "name": "",
+   "description": "-1 Movimiento.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

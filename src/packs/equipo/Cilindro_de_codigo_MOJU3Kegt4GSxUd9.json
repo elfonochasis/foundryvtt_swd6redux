@@ -1,0 +1,22 @@
+{
+ "_id": "MOJU3Kegt4GSxUd9",
+ "_key": "!items!MOJU3Kegt4GSxUd9",
+ "name": "Cilindro de código",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/key-card.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Cilindro de código estándar.",
+  "precio": "500",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Programar/reparar computadoras.</p><p>Los cilindros de código pueden programarse con computadoras apropiadamente equipadas realizando una tirada Fácil de programar/reparar computadoras. Sin ese sistema, la dificultad será Muy Difícil. Si la tirada de programar/reparar computadoras falla por 5 o más, el programa de autodestrucción del cilindro se activa y el dispositivo queda arruinado.</p><p class=\"ref\">Manual, pág. 354</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DfeqbRGRKqqpDPqO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

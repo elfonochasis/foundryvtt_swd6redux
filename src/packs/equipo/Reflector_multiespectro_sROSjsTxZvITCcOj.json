@@ -1,0 +1,22 @@
+{
+ "_id": "sROSjsTxZvITCcOj",
+ "_key": "!items!sROSjsTxZvITCcOj",
+ "name": "Reflector multiespectro",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Foco de espectro múltiple",
+  "precio": "100",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Este foco emite luz visible, infrarroja o ultravioleta, restando 1D a la penalización por iluminación escasa, con un alcance de 6 kilómetros. La luz también puede usarse para cegar objetivos en un cono de 10 metros. El droide hace una tirada de Destreza contra la Percepción del objetivo. Si el droide triunfa, el objetivo mira a la luz y queda cegado durante todo un turno (los personajes con protección ocular especializada no resultan afectados).</p><p class=\"ref\">Manual, pág. 421</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

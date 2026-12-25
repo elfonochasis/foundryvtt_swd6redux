@@ -1,0 +1,26 @@
+{
+ "_id": "uC1v0W3CtfHsWK28",
+ "_key": "!items!uC1v0W3CtfHsWK28",
+ "name": "Chaleco blindado",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/armor-vest.svg",
+ "system": {
+  "fisico": "1D",
+  "energia": "0D+1",
+  "destreza": "0D",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Chaleco blindado típico",
+  "precio": "300",
+  "disponibilidad": "1",
+  "dano": 0,
+  "notas": "<p>+1D contra ataques físicos, +1 contra ataques energéticos. Sólo protege el torso.</p><p class=\"ref\">Manual, pág. 378</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

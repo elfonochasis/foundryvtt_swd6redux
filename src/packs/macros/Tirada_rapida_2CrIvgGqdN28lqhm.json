@@ -1,0 +1,16 @@
+{
+ "_id": "2CrIvgGqdN28lqhm",
+ "_key": "!macros!2CrIvgGqdN28lqhm",
+ "name": "Tirada rápida",
+ "type": "script",
+ "scope": "global",
+ "command": "game.swd6.tiradaRapida();",
+ "img": "systems/swd6redux/icons/rasgo/rolling-dices.svg",
+ "author": null,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 2
+ }
+}

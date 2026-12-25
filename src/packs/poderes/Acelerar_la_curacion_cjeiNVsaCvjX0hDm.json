@@ -1,0 +1,39 @@
+{
+ "_id": "cjeiNVsaCvjX0hDm",
+ "_key": "!items!cjeiNVsaCvjX0hDm",
+ "name": "Acelerar la curación",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil para personajes heridos, Moderada para personajes incapacitados, Difícil para personajes mortalmente heridos."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un minuto",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Durante ese día se hacen dos tiradas de curación natural, separadas 12 horas, con +2 en cada una. Un intento por día.</p><p class=\"ref\">Manual, pág. 159</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

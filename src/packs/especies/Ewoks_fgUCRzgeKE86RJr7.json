@@ -1,0 +1,52 @@
+{
+ "_id": "fgUCRzgeKE86RJr7",
+ "_key": "!items!fgUCRzgeKE86RJr7",
+ "name": "Ewoks",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D+1",
+    "max": "2D+2"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "tec": {
+    "min": "1D+2",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 7,
+   "max": 9
+  },
+  "movimientoTexto": "7/9 (Manual)",
+  "tamano": "0.9 a 1.2 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Cultura primitiva:</strong> No pueden desarrollar Habilidades que tengan que ver con la tecnología, el manejo de equipo avanzado y la civilización galáctica durante la creación de personaje. En su lugar suelen tener Habilidades de DES de armas primitivas, de TEC de artesanía básica y a veces la Habilidad de MEC de pilotar planeador ewok. - Habilidades naturales: reciben el doble de los puntos que asignen durante la creación de personaje en esconderse/furtivo y buscar, pero como máximo pueden asignar 1D para recibir 2D</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 25</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

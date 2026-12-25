@@ -1,0 +1,23 @@
+{
+ "_id": "5okgUWyMj4Tst6sA",
+ "_key": "!items!5okgUWyMj4Tst6sA",
+ "name": "Trepar / saltar",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/fist.svg",
+ "system": {
+  "atributo": "for",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "6Y4lqwkgHnlheNtF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "_id": "f0WSEUIS7FGhl3JA",
+ "_key": "!items!f0WSEUIS7FGhl3JA",
+ "name": "Enemigo jurado",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "1D",
+  "notas": "<p>Dados: +1D (criatura), +3D (especie). Ataca a una persona, criatura (+1D) o especie (+3D) siempre que la encuentra.</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

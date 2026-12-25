@@ -1,0 +1,52 @@
+{
+ "_id": "HlkoMNc1qBTo0oib",
+ "_key": "!items!HlkoMNc1qBTo0oib",
+ "name": "Barabel",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "2D+1"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "per": {
+    "min": "1D+1",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "3D",
+    "max": "5D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "2D+1"
+   }
+  },
+  "movimiento": {
+   "base": 11,
+   "max": 14
+  },
+  "movimientoTexto": "11/14 (Manual)",
+  "tamano": "1.9 a 2.2 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Escamas:</strong> La piel de los barabel les proporciona +1D a FOR para resistir todo tipo de daño y +2D para resistir los efectos de radiaciones.</li><li><strong>Visión infrarroja:</strong> Los barabel pueden ver en el espectro infrarrojo únicamente (ven bien sin luz normal pero no pueden distinguir colores).</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 10</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

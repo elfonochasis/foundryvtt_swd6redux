@@ -1,0 +1,57 @@
+{
+ "_id": "fJC1NbMUZbJkjpTj",
+ "_key": "!items!fJC1NbMUZbJkjpTj",
+ "name": "Carabina bláster",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/bolter-gun.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Blásteres",
+  "especializacion": "carabina bláster",
+  "escala": "personaje",
+  "dano": "5D",
+  "danoTexto": "5D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 25,
+   "medio": 50,
+   "largo": 250
+  },
+  "alcanceTexto": "3-25/50/250",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 100,
+   "max": 100
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Carabina bláster",
+  "precio": "900 (cargador de energía: 25)",
+  "disponibilidad": "2, T, R o X",
+  "notas": "<p>A largo alcance, incrementa la dificultad en +5.</p><p class=\"ref\">Manual, pág. 371</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "m1MLrPmaIDUCvKwv",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

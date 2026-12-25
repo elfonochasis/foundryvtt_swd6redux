@@ -1,0 +1,200 @@
+{
+ "_id": "dmC9qOkXmhp02AcD",
+ "_key": "!actors!dmC9qOkXmhp02AcD",
+ "name": "Droide Treadwell WED 15",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/robot-golem.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "1D"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 8,
+  "movimientoTexto": "8",
+  "tamano": "1,6 metros",
+  "categoria": "Droide Treadwell WED 15 de Cybot Galactica",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Vídeo sensor</li><li>Banda de rodadura dual de locomoción</li><li>Brazos de manipulación fina (+1D a habilidades de reparar)</li><li>Videomicrobinoculares extensibles (+2D a buscar para trabajo a microescala)</li><li>Herramientas diversas</li><li>Señalizador acústico Cybot (idiomas droides)</li></ul><p>Precio: 3.000. Disponibilidad: 2, T</p><p class=\"ref\">Manual, pág. 397</p>"
+ },
+ "items": [
+  {
+   "name": "Idiomas: idiomas droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "Idiomas",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "BdQ356hdRZe7A9hZ",
+   "_key": "!actors.items!dmC9qOkXmhp02AcD.BdQ356hdRZe7A9hZ",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "SB1Mr6l1T8wAvC8K",
+   "_key": "!actors.items!dmC9qOkXmhp02AcD.SB1Mr6l1T8wAvC8K",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Programar / reparar computadoras",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "2D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "HVPvef5DlXkT6KHE",
+   "_key": "!actors.items!dmC9qOkXmhp02AcD.HVPvef5DlXkT6KHE",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Reparar cazas espaciales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "3D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "sxQs2HQwgEY4jr3h",
+   "_key": "!actors.items!dmC9qOkXmhp02AcD.sxQs2HQwgEY4jr3h",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Reparar vehículos repulsados",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "bT1ox67U7iafADmZ",
+   "_key": "!actors.items!dmC9qOkXmhp02AcD.bT1ox67U7iafADmZ",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Reparar transportes espaciales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "2D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "sdXN211KbIRm4Txn",
+   "_key": "!actors.items!dmC9qOkXmhp02AcD.sdXN211KbIRm4Txn",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Reparar maquinaria",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "4D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "n3S7PUeHYCFxGPaE",
+   "_key": "!actors.items!dmC9qOkXmhp02AcD.n3S7PUeHYCFxGPaE",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide Treadwell WED 15",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/robot-golem.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "2veouTR1JmXyQGty",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

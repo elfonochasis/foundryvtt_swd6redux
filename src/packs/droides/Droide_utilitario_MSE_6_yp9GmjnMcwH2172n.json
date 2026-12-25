@@ -1,0 +1,59 @@
+{
+ "_id": "yp9GmjnMcwH2172n",
+ "_key": "!actors!yp9GmjnMcwH2172n",
+ "name": "Droide utilitario MSE-6",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/mono-wheel-robot.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "1D"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 5,
+  "movimientoTexto": "5",
+  "tamano": "0,3 metros de alto",
+  "categoria": "Droide de propósito general MSE-6 de Rebaxan Columni",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Electro-fotorreceptor</li><li>Sensores auditivos</li><li>Holocámara</li><li>Orugas</li><li>Manipulador pesado retráctil (+2D en levantar)</li><li>Manipulador fin retráctil (+1D en levantar)</li><li>Una matriz de habilidad programada con una de las siguientes habilidades: burocracia 3D, buscar 3D, ocultar 3D, programar droides 3D, programar / reparar computadoras 3D, reparar armaduras 3D, reparar artillería de naves capitales 3D, reparar blásteres 3D, reparar cazas espaciales 3D, reparar droides 3D, reparar naves capitales 3D, seguridad 3D, sensores 3D</li></ul><p>Precio: 2.000 créditos. Disponibilidad: 3, R</p><p class=\"ref\">Manual, pág. 404</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide utilitario MSE-6",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/mono-wheel-robot.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "TWZQEPjWquYK8VNR",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

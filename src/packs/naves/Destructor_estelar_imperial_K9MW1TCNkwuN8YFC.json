@@ -1,0 +1,260 @@
+{
+ "_id": "K9MW1TCNkwuN8YFC",
+ "_key": "!actors!K9MW1TCNkwuN8YFC",
+ "name": "Destructor estelar imperial",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/spaceship.svg",
+ "system": {
+  "modelo": "Destructor Estelar Imperial I de Astilleros Kuat Drive",
+  "clase": "Destructor estelar",
+  "escala": "capital",
+  "tamano": "1.600 metros",
+  "habilidad": "Pilotar naves capitales",
+  "especializacion": "Destructor estelar",
+  "tripulacion": "36.810, artilleros: 275, tripulación mínima: 5.000/+20",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "codigo": "4D+2"
+   },
+   {
+    "habilidad": "Astrogración",
+    "especializacion": "",
+    "codigo": "4D"
+   },
+   {
+    "habilidad": "Escudos de naves capitales",
+    "especializacion": "",
+    "codigo": "4D+1"
+   },
+   {
+    "habilidad": "Pilotar naves capitales",
+    "especializacion": "",
+    "codigo": "5D+1"
+   },
+   {
+    "habilidad": "Sensores",
+    "especializacion": "",
+    "codigo": "4D"
+   }
+  ],
+  "tripulacionTexto": "Artillería naves capitales 4D+2, astrogración 4D, escudos naves capitales 4D+1, pilotar naves capitales 5D+1, sensores 4D",
+  "pasajeros": "9.700(tropas)",
+  "carga": "36.000 toneladas métricas",
+  "precio": "",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "6 años",
+  "maniobrabilidad": "1D",
+  "movimiento": 0,
+  "velocidad": "",
+  "espacio": 6,
+  "resistencia": "7D",
+  "escudos": {
+   "total": "3D"
+  },
+  "hiperimpulsor": {
+   "principal": 2.0,
+   "emergencia": 8.0
+  },
+  "computadora": "Sí",
+  "sensores": {
+   "pasivo": "50/1D",
+   "exploracion": "100/3D",
+   "busqueda": "200/4D",
+   "enfocados": "6/4D+2"
+  },
+  "notas": "<p>Complemento de cazas espaciales: 72 cazas TIE (cualquier variante), 8 lanzaderas clase Lambda</p><p>Complemento tierra/aire: 20 caminantes AT-AT y 30 AT-ST, varios vehículos de apoyo</p><p class=\"ref\">Manual, pág. 468</p>"
+ },
+ "items": [
+  {
+   "name": "Baterías turboláser",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-turret.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 15,
+     "medio": 35,
+     "largo": 75
+    },
+    "alcanceTexto": "3-15/35/75",
+    "alcanceAtm": {
+     "min": 6000,
+     "corto": 30000,
+     "medio": 70000,
+     "largo": 150000
+    },
+    "alcanceAtmTexto": "6-30/70/150 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "4D",
+    "angulo": "20 frontal, 20 izquierdo, 20 derecho",
+    "artilleros": "1 (20), 2 (40)",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 60,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "JlWwBPuxQMuR38Dt",
+   "_key": "!actors.items!K9MW1TCNkwuN8YFC.JlWwBPuxQMuR38Dt",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Cañones iónicos",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 10,
+     "medio": 25,
+     "largo": 50
+    },
+    "alcanceTexto": "1-10/25/50",
+    "alcanceAtm": {
+     "min": 2000,
+     "corto": 20000,
+     "medio": 50000,
+     "largo": 100000
+    },
+    "alcanceAtmTexto": "2-20/50/100 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D+2",
+    "angulo": "20 frontal, 15 izquierdo, 15 derecho, 10 trasero",
+    "artilleros": "1 (15), 2 (45)",
+    "tipoDano": "energia",
+    "ionico": true,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 60,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "OS1miB9PjIP9CC5v",
+   "_key": "!actors.items!K9MW1TCNkwuN8YFC.OS1miB9PjIP9CC5v",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Proyectores de rayos de tracción",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/magnet-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "6D",
+    "danoTexto": "6D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 5,
+     "medio": 15,
+     "largo": 30
+    },
+    "alcanceTexto": "1-5/15/30",
+    "alcanceAtm": {
+     "min": 2000,
+     "corto": 10000,
+     "medio": 30000,
+     "largo": 60000
+    },
+    "alcanceAtmTexto": "2-10/30/60 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "4D",
+    "angulo": "6 frontal, 2 izquierdo, 2 derecho",
+    "artilleros": "1 (2), 4 (2), 10 (6)",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 10,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "ZaO2xRRhch7gu05H",
+   "_key": "!actors.items!K9MW1TCNkwuN8YFC.ZaO2xRRhch7gu05H",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Destructor estelar imperial",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/spaceship.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "hNGCtugR4JgHglK5",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

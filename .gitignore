@@ -1,0 +1,9 @@
+node_modules/
+tools/node_modules/
+tools/capturas/
+/packs/
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

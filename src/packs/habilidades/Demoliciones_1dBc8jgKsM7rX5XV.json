@@ -1,0 +1,23 @@
+{
+ "_id": "1dBc8jgKsM7rX5XV",
+ "_key": "!items!1dBc8jgKsM7rX5XV",
+ "name": "Demoliciones",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-mins",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo específico de objetivo (puentes, muros, vehículos).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

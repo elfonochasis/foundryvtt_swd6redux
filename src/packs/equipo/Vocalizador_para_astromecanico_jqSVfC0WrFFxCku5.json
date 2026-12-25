@@ -1,0 +1,22 @@
+{
+ "_id": "jqSVfC0WrFFxCku5",
+ "_key": "!items!jqSVfC0WrFFxCku5",
+ "name": "Vocalizador para astromecánico",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Adaptador Vocalizador Serie-R de Industrial Automaton",
+  "precio": "250",
+  "disponibilidad": "",
+  "paqmed": false,
+  "notas": "<p>Permite a un droide de la serie-R hablar un idioma específico (los programas de idiomas van de los 25 a los 100 créditos), con tono, entonación y acento ajustables. La instalación requiere una tirada Moderada de reparar droides y se tarda 15 minutos. Retirarlo requiere una tirada Fácil de reparar droides y se tarda 15 minutos; el fracaso causa al droide 3D de daño por aturdimiento y elimina una habilidad al azar.</p><p class=\"ref\">Manual, pág. 414</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

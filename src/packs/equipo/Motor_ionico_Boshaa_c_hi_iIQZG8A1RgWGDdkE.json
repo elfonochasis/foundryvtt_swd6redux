@@ -1,0 +1,22 @@
+{
+ "_id": "iIQZG8A1RgWGDdkE",
+ "_key": "!items!iIQZG8A1RgWGDdkE",
+ "name": "Motor iónico Boshaa-c’hi",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rocket-thruster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Motor iónico Boshaa-C’hi de Astilleros Kuat Drive",
+  "precio": "100.000 más costes de instalación",
+  "disponibilidad": "X",
+  "paqmed": false,
+  "notas": "<p>Peso: 18 toneladas métricas.</p><p>El Boshaa es un modelo más viejo de motor iónico militar diseñado originalmente para usarse en cazas espaciales. Están disponibles en el mercado negro. Proporcionan una velocidad en unidades espaciales de 10. La posesión de uno de estos motores es una infracción seria en el espacio imperial. Dobla todas las dificultades para modificar este motor y dobla todos los modificadores cuando tires los contratiempos.</p><p class=\"ref\">Manual, pág. 480</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

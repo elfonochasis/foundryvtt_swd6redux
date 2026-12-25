@@ -1,0 +1,26 @@
+{
+ "_id": "spZ0NaDaB0WGzeTR",
+ "_key": "!items!spZ0NaDaB0WGzeTR",
+ "name": "Placas pesadas de laminanio",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/layered-armor.svg",
+ "system": {
+  "fisico": "3D",
+  "energia": "3D",
+  "destreza": "1D+2",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Armadura pesada de laminanio de Tendrandro Arms",
+  "precio": "20.000",
+  "disponibilidad": "3, R",
+  "dano": 0,
+  "notas": "<p>Añade una protección de +3D contra ataques físicos y energéticos, +4D contra ácidos corrosivos y peligros ambientales similares. Penalización de -1D+2 a la Destreza y habilidades relacionadas. La armadura droide va instalada e integrada en el chasis del droide, por lo que no puede ponerse o quitarse con facilidad antes o después de una batalla.</p><p class=\"ref\">Manual, pág. 412</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "WBgmkhkGxdcucnON",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

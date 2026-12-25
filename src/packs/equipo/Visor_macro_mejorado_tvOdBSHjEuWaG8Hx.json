@@ -1,0 +1,22 @@
+{
+ "_id": "tvOdBSHjEuWaG8Hx",
+ "_key": "!items!tvOdBSHjEuWaG8Hx",
+ "name": "Visor macro mejorado",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/steampunk-goggles.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Visor de adquisición de objetivos a distancia Merr-Sonn",
+  "precio": "750 (1.650 el de luz escasa)",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Sensores.</p><p>Añade +3D a los disparos de bláster y rifles o carabinas de balas realizados a medio o largo alcance. Requiere una tirada Moderada de sensores para seleccionar un objetivo.</p><p class=\"ref\">Manual, pág. 364</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "qUz1HMiTeNIfRKp7",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

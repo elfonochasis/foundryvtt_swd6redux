@@ -1,0 +1,22 @@
+{
+ "_id": "cekRPoDukfkQ2V7D",
+ "_key": "!items!cekRPoDukfkQ2V7D",
+ "name": "Motor iónico Boav de Sorosuub",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rocket-thruster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Motor Iónico Boav de SoroSuub",
+  "precio": "10.000 más costes de instalación",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Peso: 10 toneladas métricas.</p><p>Velocidad en unidades espaciales de 4. Los técnicos que instalen una unidad Boav afrontarán un aumento de un nivel en la dificultad en sus tiradas de reparar transportes espaciales.</p><p class=\"ref\">Manual, pág. 480</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

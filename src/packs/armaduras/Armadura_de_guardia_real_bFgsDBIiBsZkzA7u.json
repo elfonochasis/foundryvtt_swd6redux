@@ -1,0 +1,26 @@
+{
+ "_id": "bFgsDBIiBsZkzA7u",
+ "_key": "!items!bFgsDBIiBsZkzA7u",
+ "name": "Armadura de guardia real",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/custodian-helmet.svg",
+ "system": {
+  "fisico": "2D",
+  "energia": "1D",
+  "destreza": "1D",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Armadura de guardia real estándar",
+  "precio": "No está a la venta.",
+  "disponibilidad": "3, X",
+  "dano": 0,
+  "notas": "<p>Protección de la armadura: +2D contra ataques físicos, +1D contra ataques energéticos, -1D en Destreza y habilidades relacionadas. Intercomunicador: Intercomunicador activado verbalmente y con codificador de máxima seguridad. Envoltura corporal sellada: Una envoltura corporal de control climático y una máscara respiratoria permiten trabajar en climas extremadamente fríos o cálidos y en entornos con gases tóxicos. SMFAO: Sistema Multi-Frecuencia de Adquisición de Objetivos; añade +3D a las tiradas de Percepción y buscar en situaciones de baja visibilidad, +2D a las habilidades de armas a distancia usadas contra objetivos que se mueven a más de 10 metros por turno; lentes polarizadas que previenen ceguera por deslumbramiento. Cinturón multiusos: Cable de alta tensión, garfios, cargadores de bláster, bengalas de iones, raciones de supervivencia, intercomunicador de repuesto, agua, 2 paqmeds.</p><p class=\"ref\">Manual, pág. 376</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

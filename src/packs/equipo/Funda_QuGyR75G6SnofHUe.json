@@ -1,0 +1,22 @@
+{
+ "_id": "QuGyR75G6SnofHUe",
+ "_key": "!items!QuGyR75G6SnofHUe",
+ "name": "Funda",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cowboy-holster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Funda para arma típica.",
+  "precio": "25 (Cadera), 50 (Oculta)",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p class=\"ref\">Manual, pág. 364</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "qUz1HMiTeNIfRKp7",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

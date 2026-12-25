@@ -1,0 +1,232 @@
+{
+ "_id": "Mz3uKTmkXE3nNPJ8",
+ "_key": "!actors!Mz3uKTmkXE3nNPJ8",
+ "name": "Acklay",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/long-legged-spider.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "1D+1"
+   },
+   "for": {
+    "valor": "7D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "2D+1"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 12,
+  "movimientoTexto": "12",
+  "tamano": "6 metros de largo",
+  "categoria": "Depredador acuático",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Armadura:</strong> La armadura natural del acklay le proporciona una bonificación de +2D a la Fortaleza para resistir daño físico.</li><li><strong>Mordisco:</strong> Causa un daño igual a Fortaleza+2.</li><li><strong>Garras:</strong> Causa un daño igual a Fortaleza+1D.</li><li><strong>Reflejos excepcionales:</strong> Los acklays ganan una bonificación de +1D en todas las tiradas de Percepción hechas para determinar la iniciativa.</li><li><strong>Resistente a la radiación:</strong> Los acklays ganan una bonificación de +1D en Fortaleza para resistir los efectos de radiación dañina.</li></ul><p class=\"ref\">Manual, pág. 335</p>"
+ },
+ "items": [
+  {
+   "name": "Trepar / saltar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "3u19JC8nagSL4RNF",
+   "_key": "!actors.items!Mz3uKTmkXE3nNPJ8.3u19JC8nagSL4RNF",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "3D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "BvoxF1I7bDwGAJMS",
+   "_key": "!actors.items!Mz3uKTmkXE3nNPJ8.BvoxF1I7bDwGAJMS",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Armadura",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+   "system": {
+    "fisico": "2D",
+    "energia": "0D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>Armadura: La armadura natural del acklay le proporciona una bonificación de +2D a la Fortaleza para resistir daño físico.</p>"
+   },
+   "_id": "iWvohEwTUlblkmGY",
+   "_key": "!actors.items!Mz3uKTmkXE3nNPJ8.iWvohEwTUlblkmGY",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Mordisco",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+2",
+    "danoTexto": "FOR+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causa un daño igual a FOR+2.</p>"
+   },
+   "_id": "khOoK54Z39oMXOLG",
+   "_key": "!actors.items!Mz3uKTmkXE3nNPJ8.khOoK54Z39oMXOLG",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Garras",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/claw-slashes.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D",
+    "danoTexto": "FOR+1D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causa un daño igual a FOR+1D.</p>"
+   },
+   "_id": "aIDPtLy78xRkoU8g",
+   "_key": "!actors.items!Mz3uKTmkXE3nNPJ8.aIDPtLy78xRkoU8g",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Acklay",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/long-legged-spider.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

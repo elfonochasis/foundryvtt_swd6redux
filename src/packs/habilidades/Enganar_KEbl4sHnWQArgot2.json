@@ -1,0 +1,23 @@
+{
+ "_id": "KEbl4sHnWQArgot2",
+ "_key": "!items!KEbl4sHnWQArgot2",
+ "name": "Engañar",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+ "system": {
+  "atributo": "per",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-mins",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Método particular de engaño (disimular, embaucar).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5UlNnCyhsA2pqdKj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

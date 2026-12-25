@@ -1,0 +1,19 @@
+{
+ "_id": "TlrJAUDHSm60U7ne",
+ "_key": "!items!TlrJAUDHSm60U7ne",
+ "name": "Inversión",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Tiradas enfrentadas de Fortaleza o pelear: artes marciales (lo que sea más alto).</p><p>El personaje puede usar esta técnica sólo cuando le sujetan. Si rompe la sujeción del oponente, puede ser él quien inmovilice o aplique otra técnica al que trataba de sujetarle. Puede emplearse como habilidad de reacción.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

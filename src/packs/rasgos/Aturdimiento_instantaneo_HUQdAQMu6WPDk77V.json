@@ -1,0 +1,19 @@
+{
+ "_id": "HUQdAQMu6WPDk77V",
+ "_key": "!items!HUQdAQMu6WPDk77V",
+ "name": "Aturdimiento instantáneo",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Moderada</p><p>Si el personaje hace un ataque exitoso (y no es esquivado ni bloqueado) y la tirada de habilidad supera la dificultad, el objetivo queda aturdido durante un turno.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

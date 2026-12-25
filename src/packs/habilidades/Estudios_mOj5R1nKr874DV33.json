@@ -1,0 +1,23 @@
+{
+ "_id": "mOj5R1nKr874DV33",
+ "_key": "!items!mOj5R1nKr874DV33",
+ "name": "Estudios",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/brain.svg",
+ "system": {
+  "atributo": "con",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-días",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Campo particular de estudio (arqueología, tradición jedi, historia, geología, física).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G58Ypd0iywqzhJFs",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

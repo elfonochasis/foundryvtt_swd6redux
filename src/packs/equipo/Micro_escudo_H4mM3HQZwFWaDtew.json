@@ -1,0 +1,22 @@
+{
+ "_id": "H4mM3HQZwFWaDtew",
+ "_key": "!items!H4mM3HQZwFWaDtew",
+ "name": "Micro escudo",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/energy-shield.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Miniescudo energético abatible",
+  "precio": "600",
+  "disponibilidad": "3, T",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Bloquear desarmado.</p><p>Si el droide hace una tirada de bloquear desarmado más alta que la tirada de blásteres del atacante, el droide habrá interpuesto el escudo de fuerza en la trayectoria y gana un +1D para resistir el daño energético. El escudo está diseñado para instalarse en el brazo del droide, pero hay una versión para portar en la mano por 400 créditos que puede funcionar de modo continuo durante una hora con una única célula de energía.</p><p class=\"ref\">Manual, pág. 417</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

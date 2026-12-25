@@ -1,0 +1,22 @@
+{
+ "_id": "qSFwmPJxG7sQM5uC",
+ "_key": "!items!qSFwmPJxG7sQM5uC",
+ "name": "Escudos para droide",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/energy-shield.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Escudo protector",
+  "precio": "Ver tabla*",
+  "disponibilidad": "3, X",
+  "paqmed": false,
+  "notas": "<p>Una vez que el droide ha recibido daño hasta llegar a Dañado (el equivalente droide de Herido) o más, el escudo de energía se disipa. Puede ser reactivado con una tirada Moderada de programar droides. * La bonificación de Fortaleza para resistir daño físico o energético determina el precio del escudo.</p><p class=\"ref\">Manual, pág. 416</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

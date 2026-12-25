@@ -1,0 +1,26 @@
+{
+ "_id": "X4BsJmufAcoeM1Hg",
+ "_key": "!items!X4BsJmufAcoeM1Hg",
+ "name": "Armadura de soldado clon",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/custodian-helmet.svg",
+ "system": {
+  "fisico": "2D",
+  "energia": "1D",
+  "destreza": "1D",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Armadura de soldado clon de la República, mark I",
+  "precio": "No disponible para la venta",
+  "disponibilidad": "3, X",
+  "dano": 0,
+  "notas": "<p>Protección de armadura: +2D contra ataques físicos, +1D contra ataques energéticos, penalización de -1D en Destreza y habilidades relacionadas. Intercomunicador: Intercomunicador activado verbalmente en el casco. Termostato corporal: Controla el termostato corporal, permitiendo operar en climas incómodamente fríos o cálidos. SMFAO: Sistema Multi-Frecuencia de Adquisición de Objetivos; añade +1 a las tiradas de Percepción y buscar en situaciones de baja visibilidad, +1 a las habilidades de armas a distancia usadas contra objetivos que se mueven a más de 10 metros por turno. Cinturón multiusos: Cable de alta tensión, garfios, cargadores para bláster, bengalas de iones, raciones de supervivencia, intercomunicador de repuesto, agua, 2 paqmeds.</p><p class=\"ref\">Manual, pág. 376</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

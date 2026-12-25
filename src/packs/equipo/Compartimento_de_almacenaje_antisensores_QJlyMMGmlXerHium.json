@@ -1,0 +1,22 @@
+{
+ "_id": "QJlyMMGmlXerHium",
+ "_key": "!items!QJlyMMGmlXerHium",
+ "name": "Compartimento de almacenaje antisensores",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radar-sweep.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Módulo de almacenamiento droide de Utilitech ilegalmente modificado",
+  "precio": "500 créditos (compartimento externo), 8.000 (compartimento interno)",
+  "disponibilidad": "3, X",
+  "paqmed": false,
+  "notas": "<p>Los compartimentos de almacenaje Utilitech pueden albergar pequeñas cargas. Los “paquetes de almacenamiento” externos suelen estar unidos magnéticamente al droide, requiriendo una tirada Difícil de reparar droides para soltarlos. Estos paquetes son pequeños (20 cm de largo, 10 cm de ancho y 8 cm de profundidad) y pueden albergar objetos (como un intercomunicador, un bláster pequeño o un paqmed) que el propietario pudiera querer recuperar más adelante. Los compartimentos externos son visibles, pero su material antisensores hace prácticamente imposible detectar qué guardan dentro (requiere una tirada Muy Difícil de sensores). Los compartimentos internos pueden detectarse con una tirada Muy Difícil de buscar o de Percepción (o una tirada Difícil de sensores). La mayoría de los droides de tamaño moderado (1 metro de alto o más) pueden ir equipados con un máximo de dos compartimentos.</p><p class=\"ref\">Manual, pág. 419</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

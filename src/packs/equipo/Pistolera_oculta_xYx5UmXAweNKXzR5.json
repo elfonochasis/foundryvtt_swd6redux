@@ -1,0 +1,22 @@
+{
+ "_id": "xYx5UmXAweNKXzR5",
+ "_key": "!items!xYx5UmXAweNKXzR5",
+ "name": "Pistolera oculta",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cowboy-holster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Funda de bláster oculta",
+  "precio": "500",
+  "disponibilidad": "2, X",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Blásteres.</p><p>Instalada en la pierna del droide, la pistolera oculta puede albergar un arma pequeña. Como acción libre, el droide puede activar la pistolera, que se abrirá dando acceso al arma. Añade +2 a la habilidad blásteres del droide cuando intenta desenfundar rápido.</p><p class=\"ref\">Manual, pág. 417</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

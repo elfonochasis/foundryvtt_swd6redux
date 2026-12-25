@@ -1,0 +1,22 @@
+{
+ "_id": "wE6nw4TKTF5p8ob9",
+ "_key": "!items!wE6nw4TKTF5p8ob9",
+ "name": "Rejilla defensiva eléctrica",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Mecanismo externo defensivo para droide",
+  "precio": "3.000",
+  "disponibilidad": "2, R o X",
+  "paqmed": false,
+  "notas": "<p>La rejilla defensiva eléctrica se instala en la armadura o carcasa exterior del droide. Siempre que un arma de cuerpo a cuerpo o un ataque desarmado hace contacto con el droide, el atacante recibe 3D de daño energético.</p><p class=\"ref\">Manual, pág. 418</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

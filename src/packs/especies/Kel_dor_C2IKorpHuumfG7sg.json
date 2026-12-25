@@ -1,0 +1,52 @@
+{
+ "_id": "C2IKorpHuumfG7sg",
+ "_key": "!items!C2IKorpHuumfG7sg",
+ "name": "Kel dor",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D+2",
+    "max": "4D+1"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "tec": {
+    "min": "1D+1",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (Manual)",
+  "tamano": "1.4 a 2 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Visión de luz escasa:</strong> Reducen hasta en 2D las penalizaciones debidas a condiciones oscuras.</li><li><strong>Dependencia atmosférica:</strong> En atmósferas ricas en oxígeno, si el personaje pierde su equipo protector, quedará inmediatamente cegado y empezará a recibir daño cada 2 turnos, empezando por 1D e incrementándose en 1D más cada minuto (cada 12 turnos).</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 38</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,124 @@
+{
+ "_id": "4i143GwGPHidShAg",
+ "_key": "!actors!4i143GwGPHidShAg",
+ "name": "Transporte multi-tropa",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/battle-tank.svg",
+ "system": {
+  "modelo": "Transporte Multi-Tropa de Baktoid Armor Workshop",
+  "clase": "Transporte de tropas fuertemente blindado",
+  "escala": "caminante",
+  "tamano": "31 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "MTT",
+  "tripulacion": "1 piloto droide, 1 artillero droide",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "4D en todas las habilidades aplicables",
+  "pasajeros": "100 Droides de Batalla de Infantería, 10 Droides de Batalla de Seguridad, 2 Droides de Batalla Comandantes",
+  "carga": "10 kilogramos",
+  "precio": "",
+  "cobertura": "Total (Ninguna para pasajeros en el exterior)",
+  "techo": "4 metros",
+  "autonomia": "",
+  "maniobrabilidad": "0D",
+  "movimiento": 12,
+  "velocidad": "35 km/h",
+  "espacio": 0,
+  "resistencia": "4D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p>4D en todas las habilidades aplicables</p><p>Si es atacado por detrás, el MTT sólo tiene una resistencia efectiva de 1D debido al poco espesor del blindaje posterior (para permitir la ventilación del generador de energía). Si el MTT sufre daño grave o superior a consecuencia de un ataque por detrás, el generador de energía explotará en 2D turnos. La explosión destruirá cualquier droide y/o personaje a bordo y despedazará completamente el MTT.</p><p>Si es atacado por detrás, el MTT sólo tiene una resistencia efectiva de 1D debido al poco espesor del blindaje posterior (para permitir la ventilación del generador de energía). Si el MTT sufre daño grave o superior a consecuencia de un ataque por detrás, el generador de energía explotará en 2D turnos. La explosión destruirá cualquier droide y/o personaje a bordo y despedazará completamente el MTT.</p><p class=\"ref\">Manual, pág. 436</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones bláster duales (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "3D+2",
+    "danoTexto": "3D+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 400,
+     "medio": 900,
+     "largo": 3000
+    },
+    "alcanceTexto": "50-400/900/3 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "qphgJycFB2lkpIMe",
+   "_key": "!actors.items!4i143GwGPHidShAg.qphgJycFB2lkpIMe",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Transporte multi-tropa",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/battle-tank.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "gMHhePEC91Ez27FO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

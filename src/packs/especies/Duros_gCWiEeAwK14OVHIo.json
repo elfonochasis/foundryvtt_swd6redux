@@ -1,0 +1,52 @@
+{
+ "_id": "gCWiEeAwK14OVHIo",
+ "_key": "!items!gCWiEeAwK14OVHIo",
+ "name": "Duros",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D+1",
+    "max": "2D+2"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "tec": {
+    "min": "1D+2",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (Manual)",
+  "tamano": "1.6 a 1.9 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Intuición naval:</strong> Durante la creación de personaje, reciben el doble de los dados asignados a las Habilidades de sistemas planetarios, reparar naves espaciales y todas las de Mecánica referentes a naves espaciales, pero como máximo pueden asignar</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 24</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

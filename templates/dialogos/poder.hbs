@@ -1,0 +1,6 @@
+<div class="efecto">{{{notas}}}</div>
+{{#each habilidades}}<fieldset><legend>{{label}} <b class="led">{{codigo}}</b></legend><p class="nota">{{texto}}</p><div class="dos"><label class="campo"><span>Dificultad</span><select name="nivel_{{k}}">{{{niveles}}}</select></label><label class="campo"><span>Número</span><input type="number" name="numero_{{k}}" value="{{numero}}" min="0"></label></div></fieldset>{{/each}}
+<div class="dos">{{#if relacion}}<label class="campo"><span>Relación con el objetivo</span><select name="relacion">{{{relacion}}}</select></label>{{/if}}{{#if proximidad}}<label class="campo"><span>Proximidad</span><select name="proximidad">{{{proximidad}}}</select></label>{{/if}}</div>
+{{#if varias}}<label class="casilla"><input type="checkbox" name="junto" checked><span>Todas las habilidades en este turno (-{{penal}}D a cada una)</span></label>{{/if}}
+{{#if oscuros}}<label class="casilla"><input type="checkbox" name="bono" checked><span>Aceptar +{{oscuros}}D del Lado Oscuro. Si la rechazas, la dificultad sube un nivel</span></label>{{/if}}
+{{#if oscuro}}<p class="exceso">Usar este poder da {{oscuro}} Punto{{#if (gt oscuro 1)}}s{{/if}} del Lado Oscuro.</p>{{/if}}

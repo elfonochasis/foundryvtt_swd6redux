@@ -1,0 +1,23 @@
+{
+ "_id": "iO1vUUwVu2xwXdnj",
+ "_key": "!items!iO1vUUwVu2xwXdnj",
+ "name": "Sigilo",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+ "system": {
+  "atributo": "per",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo específico de terreno (jungla, urbano).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5UlNnCyhsA2pqdKj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

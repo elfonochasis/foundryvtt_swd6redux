@@ -1,0 +1,52 @@
+{
+ "_id": "gmFgGniD9gv5EOxR",
+ "_key": "!items!gmFgGniD9gv5EOxR",
+ "name": "Sullustano",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "2D+2"
+   },
+   "des": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "2D+2"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D+1"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D+2"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1-1,8 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Sentidos potenciados:</strong> Tienen oído y visión superiores. Siempre que hacen una tirada de Percepción o buscar que impliquen a la vista en condiciones de poca luz o al oído, reciben un +2D.</li><li><strong>Sentido de la orientación:</strong> Una vez que un sullustano ha visitado un área, siempre recordará cómo volver allí: no puede extraviarse en un lugar que haya visitado anteriormente. Esto es automático y no requiere tirada de dados. Al usar la habilidad astrogración para saltar a un lugar en el que ya haya estado, el astrogrador recibe una bonificación de +1D en su tirada.</li></ul><p class=\"ref\">Manual, pág. 315</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

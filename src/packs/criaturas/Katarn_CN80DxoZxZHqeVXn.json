@@ -1,0 +1,283 @@
+{
+ "_id": "CN80DxoZxZHqeVXn",
+ "_key": "!actors!CN80DxoZxZHqeVXn",
+ "name": "Katarn",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/lynx-head.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "4D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "4D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 15,
+  "movimientoTexto": "15",
+  "tamano": "0,6-0,8 metros de longitud",
+  "categoria": "Depredador de Kashyyyk",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Dientes:</strong> FOR+1D</li><li><strong>Garras:</strong> FOR+1D</li><li><strong>Cuernos:</strong> FOR+1</li></ul><p class=\"ref\">Manual, pág. 340</p>"
+ },
+ "items": [
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "3D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "kxxmVZOAdRrHDxK1",
+   "_key": "!actors.items!CN80DxoZxZHqeVXn.kxxmVZOAdRrHDxK1",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Buscar: cazar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "Buscar",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "U1qrgyCqO7tblCMf",
+   "_key": "!actors.items!CN80DxoZxZHqeVXn.U1qrgyCqO7tblCMf",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "oS5GvdMF4hBpF1Oi",
+   "_key": "!actors.items!CN80DxoZxZHqeVXn.oS5GvdMF4hBpF1Oi",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Dientes",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D",
+    "danoTexto": "FOR+1D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>FOR+1D</p>"
+   },
+   "_id": "yUwPpH6xcE0Wrk3A",
+   "_key": "!actors.items!CN80DxoZxZHqeVXn.yUwPpH6xcE0Wrk3A",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Garras",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/claw-slashes.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D",
+    "danoTexto": "FOR+1D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>FOR+1D</p>"
+   },
+   "_id": "g2aMzNiM8kxJSPvW",
+   "_key": "!actors.items!CN80DxoZxZHqeVXn.g2aMzNiM8kxJSPvW",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Cuernos",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bull-horns.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1",
+    "danoTexto": "FOR+1",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>FOR+1</p>"
+   },
+   "_id": "PnQDrSy0jugJeW1c",
+   "_key": "!actors.items!CN80DxoZxZHqeVXn.PnQDrSy0jugJeW1c",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Katarn",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/lynx-head.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

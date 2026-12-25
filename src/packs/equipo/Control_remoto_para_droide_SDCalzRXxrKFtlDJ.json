@@ -1,0 +1,22 @@
+{
+ "_id": "SDCalzRXxrKFtlDJ",
+ "_key": "!items!SDCalzRXxrKFtlDJ",
+ "name": "Control remoto para droide",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/dial-padlock.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Sistema de imposición de navegación",
+  "precio": "500",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Versión avanzada del cerrojo de seguridad, el control remoto permite al propietario usar el invocador para mover al droide a voluntad. Este no puede ser obligado a usar ninguno de sus sistemas o posesiones. Simplemente se mueve a velocidad cautelosa.</p><p class=\"ref\">Manual, pág. 424</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

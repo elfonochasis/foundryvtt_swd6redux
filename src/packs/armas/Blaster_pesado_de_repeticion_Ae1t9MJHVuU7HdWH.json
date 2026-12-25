@@ -1,0 +1,57 @@
+{
+ "_id": "Ae1t9MJHVuU7HdWH",
+ "_key": "!items!Ae1t9MJHVuU7HdWH",
+ "name": "Bláster pesado de repetición",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Blásteres",
+  "especializacion": "bláster de repetición",
+  "escala": "personaje",
+  "dano": "7D",
+  "danoTexto": "7D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 60,
+   "medio": 150,
+   "largo": 400
+  },
+  "alcanceTexto": "3-60/150/400",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 20,
+   "max": 20
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Bláster pesado de repetición",
+  "precio": "3.000",
+  "disponibilidad": "2, X",
+  "notas": "<p class=\"ref\">Manual, pág. 371</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "m1MLrPmaIDUCvKwv",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

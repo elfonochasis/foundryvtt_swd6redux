@@ -1,0 +1,19 @@
+{
+ "_id": "ATlcMQc1Hr0va2bt",
+ "_key": "!items!ATlcMQc1Hr0va2bt",
+ "name": "Bloquear un arma",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Tiradas opuestas de artes marciales contra armas blancas.</p><p>Si el personaje supera la tirada, bloquea el ataque con éxito.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

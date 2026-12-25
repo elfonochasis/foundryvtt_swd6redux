@@ -1,0 +1,23 @@
+{
+ "_id": "VOw8iw9wZh9iX9b8",
+ "_key": "!items!VOw8iw9wZh9iX9b8",
+ "name": "Transportes espaciales",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+ "system": {
+  "atributo": "mec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de transporte (transporte YT-1300, transporte medio Gallofree, transporte Corellian Action VI).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3xVeFb90bv7I0uPK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

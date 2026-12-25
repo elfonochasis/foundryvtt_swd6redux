@@ -1,0 +1,57 @@
+{
+ "_id": "24qJ4Bgp8GlKr1uN",
+ "_key": "!items!24qJ4Bgp8GlKr1uN",
+ "name": "Bláster de bolsillo",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/ray-gun.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Blásteres",
+  "especializacion": "bláster de bolsillo",
+  "escala": "personaje",
+  "dano": "3D",
+  "danoTexto": "3D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 4,
+   "medio": 8,
+   "largo": 12
+  },
+  "alcanceTexto": "3-4/8/12",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 6,
+   "max": 6
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Bláster ocultable",
+  "precio": "275 (cargador de energía: 25)",
+  "disponibilidad": "2, R o X",
+  "notas": "<p class=\"ref\">Manual, pág. 370</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "m1MLrPmaIDUCvKwv",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

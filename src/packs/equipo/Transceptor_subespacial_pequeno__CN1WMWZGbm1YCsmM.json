@@ -1,0 +1,22 @@
+{
+ "_id": "CN1WMWZGbm1YCsmM",
+ "_key": "!items!CN1WMWZGbm1YCsmM",
+ "name": "Transceptor subespacial (pequeño)",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radio-tower.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Radio subespacial de sobremesa.",
+  "precio": "300",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Comunicaciones: radio subespacial. Alcance: 3 años-luz.</p><p class=\"ref\">Manual, pág. 353</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nGA2FMxPHtZKBAx2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

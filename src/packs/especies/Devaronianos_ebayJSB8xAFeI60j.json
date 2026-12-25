@@ -1,0 +1,52 @@
+{
+ "_id": "ebayJSB8xAFeI60j",
+ "_key": "!items!ebayJSB8xAFeI60j",
+ "name": "Devaronianos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D"
+   }
+  },
+  "movimiento": {
+   "base": 8,
+   "max": 10
+  },
+  "movimientoTexto": "8/10 (Manual)",
+  "tamano": "",
+  "capacidades": "<p class=\"ref\">Razas de la Galaxia, pág. 22</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

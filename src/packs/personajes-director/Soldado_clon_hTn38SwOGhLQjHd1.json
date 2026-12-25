@@ -1,0 +1,348 @@
+{
+ "_id": "hTn38SwOGhLQjHd1",
+ "_key": "!actors!hTn38SwOGhLQjHd1",
+ "name": "Soldado clon",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/spartan-helmet.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "3D+1"
+   },
+   "for": {
+    "valor": "3D+1"
+   },
+   "mec": {
+    "valor": "2D+1"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "República Galáctica",
+  "notas": "<p class=\"ref\">Manual, pág. 285</p>"
+ },
+ "items": [
+  {
+   "name": "Artillería bláster",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "HEScwJdoiReQMSXl",
+   "_key": "!actors.items!hTn38SwOGhLQjHd1.HEScwJdoiReQMSXl",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "VkbBpGIUqNiFTHhR",
+   "_key": "!actors.items!hTn38SwOGhLQjHd1.VkbBpGIUqNiFTHhR",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Bloquear desarmado",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "O7UCHE9cpJIFVK1F",
+   "_key": "!actors.items!hTn38SwOGhLQjHd1.O7UCHE9cpJIFVK1F",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Rn7561vdZv8xqYYs",
+   "_key": "!actors.items!hTn38SwOGhLQjHd1.Rn7561vdZv8xqYYs",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Granadas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "cT3Pd0tKBdkFH1GU",
+   "_key": "!actors.items!hTn38SwOGhLQjHd1.cT3Pd0tKBdkFH1GU",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "duMRYpMHRhdbgZg9",
+   "_key": "!actors.items!hTn38SwOGhLQjHd1.duMRYpMHRhdbgZg9",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Resistencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "XJcwCr8j5LAGIjxK",
+   "_key": "!actors.items!hTn38SwOGhLQjHd1.XJcwCr8j5LAGIjxK",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "5owh1x1rD5HVd0ju",
+   "_key": "!actors.items!hTn38SwOGhLQjHd1.5owh1x1rD5HVd0ju",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Pistola bláster DC-15s",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/blaster.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 10,
+     "medio": 30,
+     "largo": 120
+    },
+    "alcanceTexto": "3-10/30/120",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": ""
+   },
+   "_id": "U9s0FsfmCu0CKmur",
+   "_key": "!actors.items!hTn38SwOGhLQjHd1.U9s0FsfmCu0CKmur",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Rifle bláster DC-15",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bolter-gun.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "5D+1",
+    "danoTexto": "5D+1",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 30,
+     "medio": 100,
+     "largo": 300
+    },
+    "alcanceTexto": "3-30/100/300",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": ""
+   },
+   "_id": "lBs6aUY20l16Y4Hs",
+   "_key": "!actors.items!hTn38SwOGhLQjHd1.lBs6aUY20l16Y4Hs",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Armadura de soldado clon",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/custodian-helmet.svg",
+   "system": {
+    "fisico": "2D",
+    "energia": "2D",
+    "destreza": "1D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "Armadura de soldado clon de la República, mark I",
+    "precio": "No disponible para la venta",
+    "disponibilidad": "3, X",
+    "dano": 0,
+    "notas": "<p>Protección de armadura: +2D contra ataques físicos, +1D contra ataques energéticos, penalización de -1D en Destreza y habilidades relacionadas. Intercomunicador: Intercomunicador activado verbalmente en el casco. Termostato corporal: Controla el termostato corporal, permitiendo operar en climas incómodamente fríos o cálidos. SMFAO: Sistema Multi-Frecuencia de Adquisición de Objetivos; añade +1 a las tiradas de Percepción y buscar en situaciones de baja visibilidad, +1 a las habilidades de armas a distancia usadas contra objetivos que se mueven a más de 10 metros por turno. Cinturón multiusos: Cable de alta tensión, garfios, cargadores para bláster, bengalas de iones, raciones de supervivencia, intercomunicador de repuesto, agua, 2 paqmeds.</p><p class=\"ref\">Manual, pág. 376</p>"
+   },
+   "_id": "TSUiLtwUu1zRfDUA",
+   "_key": "!actors.items!hTn38SwOGhLQjHd1.TSUiLtwUu1zRfDUA",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Soldado clon",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/spartan-helmet.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "lBKAy0DJrtVGwRQu",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

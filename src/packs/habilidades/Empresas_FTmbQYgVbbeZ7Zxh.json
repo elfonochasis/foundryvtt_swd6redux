@@ -1,0 +1,23 @@
+{
+ "_id": "FTmbQYgVbbeZ7Zxh",
+ "_key": "!items!FTmbQYgVbbeZ7Zxh",
+ "name": "Empresas",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/brain.svg",
+ "system": {
+  "atributo": "con",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-días",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Campo u organización. Compañía, conglomerado, asociación comercial (naves espaciales, armas, droides, Sistemas de Flotas Sienar, Autoridad del Sector Corporativo, Armas Golan).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G58Ypd0iywqzhJFs",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

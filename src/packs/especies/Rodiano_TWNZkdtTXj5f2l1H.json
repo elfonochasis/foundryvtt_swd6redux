@@ -1,0 +1,52 @@
+{
+ "_id": "TWNZkdtTXj5f2l1H",
+ "_key": "!items!TWNZkdtTXj5f2l1H",
+ "name": "Rodiano",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "des": {
+    "min": "1D+2",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "1D",
+    "max": "4D+1"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "2D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "2D+1"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,5-1,7 metros de estatura.",
+  "capacidades": "<h4>Factores históricos</h4><ul><li><strong>Reputación:</strong> Son famosos por su tenacidad y su entusiasmo para matar seres inteligentes a cambio de unos pocos créditos. Ciertas facciones de la civilización galáctica (mayormente organizaciones criminales, gobiernos planetarios autoritarios/dictatoriales y el Imperio) encuentran que los rodianos son empleados indispensables, a pesar del hecho de que inspiran una desconfianza casi universal a las otras especies. La mayoría de los seres, siempre que se encuentran con un rodiano desconocido, asumen que está envuelto en una caza y procuran evitarlo.</li></ul><p class=\"ref\">Manual, pág. 314</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

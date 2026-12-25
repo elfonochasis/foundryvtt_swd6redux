@@ -1,0 +1,23 @@
+{
+ "_id": "iW7eNhvaMXDm1lWt",
+ "_key": "!items!iW7eNhvaMXDm1lWt",
+ "name": "Primeros auxilios",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Especie del paciente (humanos, ewoks, wookiees).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

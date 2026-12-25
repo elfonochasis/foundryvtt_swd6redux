@@ -1,0 +1,19 @@
+{
+ "_id": "8aCDAHF5xPYlTAuA",
+ "_key": "!items!8aCDAHF5xPYlTAuA",
+ "name": "Voltear",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Moderada</p><p>Una tirada de habilidad exitosa indica que el objetivo es arrojado al suelo (suponiendo que el ataque no es esquivado o bloqueado). El objetivo sufre 3D de daño. Esta técnica puede usarse como habilidad de reacción.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

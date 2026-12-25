@@ -1,0 +1,22 @@
+{
+ "_id": "TPIcLyXaVuU2CleV",
+ "_key": "!items!TPIcLyXaVuU2CleV",
+ "name": "Automapa",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/compass.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Escáner de terreno",
+  "precio": "1.000",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Buscar.</p><p>Un sistema automapa escanea activamente el área en un radio de 20 metros alrededor de donde se halla el droide, garantizando una bonificación de +2D a buscar. El escáner revela el terreno, las condiciones atmosféricas, rastros electromagnéticos y formas de vida. Aun así, un escaneo del automapa no puede penetrar objetos sólidos como paredes y puertas cerradas. El escaneo también incluye información de navegación, como la dirección del droide y su velocidad cuando fueron tomadas las lecturas, así como coordenadas globales si el droide puede establecer una conexión con un satélite en órbita o una nave espacial.</p><p class=\"ref\">Manual, pág. 415</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

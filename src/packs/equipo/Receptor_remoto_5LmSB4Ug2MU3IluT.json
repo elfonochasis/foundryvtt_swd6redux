@@ -1,0 +1,22 @@
+{
+ "_id": "5LmSB4Ug2MU3IluT",
+ "_key": "!items!5LmSB4Ug2MU3IluT",
+ "name": "Receptor remoto",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/dial-padlock.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Receptor TX-191 de Baktoid Combat Automata",
+  "precio": "70",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>Los receptores remotos permiten al droide recibir instrucciones de un procesador remoto.</p><p class=\"ref\">Manual, pág. 421</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "_id": "8PzbkhAOY5BZVHvH",
+ "_key": "!actors!8PzbkhAOY5BZVHvH",
+ "name": "Razalon FC-20",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/aero-bike.svg",
+ "system": {
+  "modelo": "Moto deslizadora FC-20 de Razalon",
+  "clase": "Moto deslizadora",
+  "escala": "deslizador",
+  "tamano": "1,5 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "moto deslizadora",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "",
+  "pasajeros": "",
+  "carga": "2 kilogramos",
+  "precio": "4.000 (nueva), 1.000 (usada)",
+  "cobertura": "1/4",
+  "techo": "0,8 metros",
+  "autonomia": "",
+  "maniobrabilidad": "2D+2",
+  "movimiento": 60,
+  "velocidad": "180 km/h",
+  "espacio": 0,
+  "resistencia": "2D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 434</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Razalon FC-20",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/aero-bike.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "DhzjjizlPWyPWBR3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

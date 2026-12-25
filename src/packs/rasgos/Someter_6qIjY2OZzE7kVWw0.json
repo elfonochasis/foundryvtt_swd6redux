@@ -1,0 +1,19 @@
+{
+ "_id": "6qIjY2OZzE7kVWw0",
+ "_key": "!items!6qIjY2OZzE7kVWw0",
+ "name": "Someter",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Moderada más una tirada de Fortaleza contra una de artes marciales.</p><p>El personaje que trata de someter a su oponente debe superar una tirada de artes marciales de dificultad Moderada para sujetar a su oponente. Cada turno en que se sujeta al contrario, éste hará una tirada de Fortaleza o de levantar. Si supera la tirada de artes marciales (o de Fortaleza o levantar si lo prefiere), rompe la presa y se libera.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

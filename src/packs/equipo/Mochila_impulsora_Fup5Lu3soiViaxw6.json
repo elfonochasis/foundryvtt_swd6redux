@@ -1,0 +1,22 @@
+{
+ "_id": "Fup5Lu3soiViaxw6",
+ "_key": "!items!Fup5Lu3soiViaxw6",
+ "name": "Mochila impulsora",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/jet-pack.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Hush-About AJP-400 de Arakyd Aerodynes, Inc.",
+  "precio": "1.800, 150 (recarga), 150 (caja de transporte portátil).",
+  "disponibilidad": "3, T o R",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Manejar mochilas impulsoras.</p><p>El modelo Hush-About AJP-400 de Arakyd es capaz de levantar hasta 300 kg totales. Se desplaza verticalmente 20m por carga, y 50 metros en horizontal por carga. Una unidad cargada totalmente cuenta con 10 cargas que también pueden ser usadas de modo continuo una tras otra. Durante el manejo normal produce muy poco ruido. Cualquier intento de localizar a uno usando micrófonos requiere tener éxito en una tirada de buscar con una penalización de +10 a la dificultad.</p><p class=\"ref\">Manual, pág. 361</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Cw1PNxAsY3nty3Sj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

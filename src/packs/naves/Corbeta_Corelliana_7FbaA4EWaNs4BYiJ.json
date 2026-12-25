@@ -1,0 +1,150 @@
+{
+ "_id": "7FbaA4EWaNs4BYiJ",
+ "_key": "!actors!7FbaA4EWaNs4BYiJ",
+ "name": "Corbeta Corelliana",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/starfighter.svg",
+ "system": {
+  "modelo": "Corbeta CR90 de Corellian Engineering Corporation",
+  "clase": "Nave multipropósito de tamaño medio",
+  "escala": "capital",
+  "tamano": "150 metros",
+  "habilidad": "Pilotar naves capitales",
+  "especializacion": "Corbeta Corelliana",
+  "tripulacion": "30 a 165, según configuración",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "codigo": "4D+1"
+   },
+   {
+    "habilidad": "Astrogración",
+    "especializacion": "",
+    "codigo": "3D"
+   },
+   {
+    "habilidad": "Escudos de naves capitales",
+    "especializacion": "",
+    "codigo": "3D"
+   },
+   {
+    "habilidad": "Pilotar naves capitales",
+    "especializacion": "",
+    "codigo": "3D+2"
+   },
+   {
+    "habilidad": "Sensores",
+    "especializacion": "",
+    "codigo": "3D+1"
+   }
+  ],
+  "tripulacionTexto": "Artillería naves capitales 4D+1, astrogración 3D, escudos naves capitales 3D, pilotar naves capitales 3D+2, sensores 3D+1",
+  "pasajeros": "Hasta 600, según configuración",
+  "carga": "3.000 toneladas métricas",
+  "precio": "3,5 millones (nuevo), 1,5 millones (usado)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "1 año",
+  "maniobrabilidad": "2D",
+  "movimiento": 330,
+  "velocidad": "950 km/h",
+  "espacio": 6,
+  "resistencia": "4D",
+  "escudos": {
+   "total": "2D"
+  },
+  "hiperimpulsor": {
+   "principal": 2.0,
+   "emergencia": 0
+  },
+  "computadora": "Sí",
+  "sensores": {
+   "pasivo": "40/1D",
+   "exploracion": "80/2D",
+   "busqueda": "100/3D",
+   "enfocados": "5/4D"
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 463</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones turboláser dobles",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-turret.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "4D+2",
+    "danoTexto": "4D+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 15,
+     "medio": 35,
+     "largo": 75
+    },
+    "alcanceTexto": "3-15/35/75",
+    "alcanceAtm": {
+     "min": 6000,
+     "corto": 30000,
+     "medio": 70000,
+     "largo": 150000
+    },
+    "alcanceAtmTexto": "6-30/70/150 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "3D",
+    "angulo": "3 frontal, 1 izquierdo, 1 derecho, 1 trasero",
+    "artilleros": "1 (3), 3 (3)",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 6,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "BbRakUbu41ey1tWN",
+   "_key": "!actors.items!7FbaA4EWaNs4BYiJ.BbRakUbu41ey1tWN",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Corbeta Corelliana",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/starfighter.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "hNGCtugR4JgHglK5",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

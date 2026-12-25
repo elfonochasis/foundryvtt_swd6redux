@@ -1,0 +1,124 @@
+{
+ "_id": "97FOypYYqt4rEI5A",
+ "_key": "!actors!97FOypYYqt4rEI5A",
+ "name": "Halcón nocturno de Ikas-Adno",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/aero-bike.svg",
+ "system": {
+  "modelo": "Halcón Nocturno 22-B de Ikas-Adno",
+  "clase": "Moto deslizadora",
+  "escala": "deslizador",
+  "tamano": "4,87 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "moto deslizadora",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "",
+  "pasajeros": "1",
+  "carga": "4 kilogramos",
+  "precio": "6.250 (nueva), 1.000 (usada)",
+  "cobertura": "1/4",
+  "techo": "10 metros",
+  "autonomia": "",
+  "maniobrabilidad": "3D+1",
+  "movimiento": 160,
+  "velocidad": "400 km/h",
+  "espacio": 0,
+  "resistencia": "1D+2",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 433</p>"
+ },
+ "items": [
+  {
+   "name": "Cañón láser",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "deslizador",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 30,
+     "corto": 50,
+     "medio": 100,
+     "largo": 200
+    },
+    "alcanceTexto": "30-50/100/200",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "seFWht5D8AHa668A",
+   "_key": "!actors.items!97FOypYYqt4rEI5A.seFWht5D8AHa668A",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Halcón nocturno de Ikas-Adno",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/aero-bike.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "DhzjjizlPWyPWBR3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "NTPMyr9EDCCGboPv",
+ "_key": "!items!NTPMyr9EDCCGboPv",
+ "name": "Umbarano",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "1D+1",
+    "max": "3D+2"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,5-2 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Visión en la oscuridad:</strong> Pueden ver en la oscuridad hasta a 20 metros. No verán en color, pero por lo demás es igual que con luz normal.</li><li><strong>Visión con poca luz:</strong> Ganan 1D en condiciones de luz escasa (las condiciones exactas a discreción del director de juego), y retienen la capacidad de distinguir los colores y detalles bajo esas condiciones.</li><li><strong>Sensibilidad a la luz:</strong> Una exposición repentina a luz brillante (luz del sol) los ciega durante 1 turno. Además, sufren una penalización de -1 punto mientras operan bajo luz brillante sin protección ocular.</li><li><strong>Perspicaces:</strong> Tienen una bonificación de +2 puntos en Percepción contra tiradas de engañar y negociar.</li></ul><h4>Factores históricos</h4><ul><li><strong>Influencia:</strong> En situaciones donde la reputación de un personaje pueda ser un factor, ganan una bonificación de +2 puntos en sus tiradas de engañar, negociar, convencer, investigar e intimidar.</li></ul><p class=\"ref\">Manual, pág. 318</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

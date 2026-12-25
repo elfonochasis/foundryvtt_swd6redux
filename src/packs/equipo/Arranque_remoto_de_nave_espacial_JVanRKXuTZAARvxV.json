@@ -1,0 +1,22 @@
+{
+ "_id": "JVanRKXuTZAARvxV",
+ "_key": "!items!JVanRKXuTZAARvxV",
+ "name": "Arranque remoto de nave espacial",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/dial-padlock.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Controlador remoto de vehículo",
+  "precio": "2.800",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>Tiene un alcance de 2 kilómetros. Permite al droide realizar un diagnóstico básico y las rutinas de arranque pre-vuelo en remoto en 5 minutos. Esto permite un despegue inmediato en cuanto el personaje aborde la nave.</p><p class=\"ref\">Manual, pág. 418</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

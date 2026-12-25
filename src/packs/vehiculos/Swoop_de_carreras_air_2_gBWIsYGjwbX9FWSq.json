@@ -1,0 +1,68 @@
+{
+ "_id": "gBWIsYGjwbX9FWSq",
+ "_key": "!actors!gBWIsYGjwbX9FWSq",
+ "name": "Swoop de carreras air-2",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/aero-bike.svg",
+ "system": {
+  "modelo": "Swoop de Carreras Air-2 de TaggeCo",
+  "clase": "Swoop",
+  "escala": "deslizador",
+  "tamano": "2,35 metros",
+  "habilidad": "Manejar swoops",
+  "especializacion": "",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "Varía",
+  "pasajeros": "Ninguno",
+  "carga": "1,75 kilogramos",
+  "precio": "7.000 (nuevo), 2.500 (usado)",
+  "cobertura": "1/4",
+  "techo": "1 km",
+  "autonomia": "",
+  "maniobrabilidad": "2D+1",
+  "movimiento": 242,
+  "velocidad": "700 km/h",
+  "espacio": 0,
+  "resistencia": "1D+1",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p>Varía</p><p class=\"ref\">Manual, pág. 435</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Swoop de carreras air-2",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/aero-bike.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "KiQVuW1lg0XAL47E",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

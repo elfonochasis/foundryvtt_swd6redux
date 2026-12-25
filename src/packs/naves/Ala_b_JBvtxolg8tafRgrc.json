@@ -1,0 +1,300 @@
+{
+ "_id": "JBvtxolg8tafRgrc",
+ "_key": "!actors!JBvtxolg8tafRgrc",
+ "name": "Ala-b",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/starfighter.svg",
+ "system": {
+  "modelo": "Ala-B de Slayn & Korpil",
+  "clase": "Caza espacial pesado de asalto",
+  "escala": "caza",
+  "tamano": "16,9 metros",
+  "habilidad": "Pilotar cazas espaciales",
+  "especializacion": "Ala-B",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "codigo": "4D+2"
+   },
+   {
+    "habilidad": "Escudos navales",
+    "especializacion": "",
+    "codigo": "3D+1"
+   }
+  ],
+  "tripulacionTexto": "Artillería naval 4D+2, escudos navales 3D+1, pilotar cazas espaciales 5D,",
+  "pasajeros": "",
+  "carga": "45 kilogramos",
+  "precio": "220.000 (nuevo) 120.000 (usado)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "1 semana",
+  "maniobrabilidad": "1D+1",
+  "movimiento": 330,
+  "velocidad": "950 km/h",
+  "espacio": 6,
+  "resistencia": "3D",
+  "escudos": {
+   "total": "2D"
+  },
+  "hiperimpulsor": {
+   "principal": 2.0,
+   "emergencia": 0
+  },
+  "computadora": "Sí (limitado a 2 saltos)",
+  "sensores": {
+   "pasivo": "30/0D",
+   "exploracion": "50/1D",
+   "busqueda": "75/2D",
+   "enfocados": "4/4D+1"
+  },
+  "notas": "<p>Artillería naval 4D+2, escudos navales 3D+1, pilotar cazas espaciales 5D,</p><p class=\"ref\">Manual, pág. 452</p>"
+ },
+ "items": [
+  {
+   "name": "Cañón láser",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "7D",
+    "danoTexto": "7D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1200,
+     "largo": 2500
+    },
+    "alcanceAtmTexto": "100-300/1,2/2,5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "c0F49SZerrKcgyve",
+   "_key": "!actors.items!JBvtxolg8tafRgrc.c0F49SZerrKcgyve",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Lanzadores de torpedos de protones (8 torpedos cada uno)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/missile-pod.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "9D",
+    "danoTexto": "9D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 0,
+     "corto": 1,
+     "medio": 3,
+     "largo": 7
+    },
+    "alcanceTexto": "1/3/7",
+    "alcanceAtm": {
+     "min": 50,
+     "corto": 100,
+     "medio": 300,
+     "largo": 700
+    },
+    "alcanceAtmTexto": "50-100/300/700",
+    "radio": "",
+    "municion": {
+     "valor": 8,
+     "max": 8
+    },
+    "cadencia": "",
+    "control": "3D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "iGFO9ISK4bOm1FZQ",
+   "_key": "!actors.items!JBvtxolg8tafRgrc.iGFO9ISK4bOm1FZQ",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Cañones iónicos medios",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 7,
+     "largo": 15
+    },
+    "alcanceTexto": "1-3/7/15",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 700,
+     "largo": 3600
+    },
+    "alcanceAtmTexto": "100-300/700/3,6 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "4D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": true,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 3,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "ujWJbrhLBNUDg1CP",
+   "_key": "!actors.items!JBvtxolg8tafRgrc.ujWJbrhLBNUDg1CP",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Auto blásteres",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 8,
+     "medio": 25,
+     "largo": 40
+    },
+    "alcanceTexto": "1-8/25/40",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 800,
+     "medio": 2500,
+     "largo": 4000
+    },
+    "alcanceAtmTexto": "100-800/2,5/4 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "JZVTgmdd6C02yc9j",
+   "_key": "!actors.items!JBvtxolg8tafRgrc.JZVTgmdd6C02yc9j",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Ala-b",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/starfighter.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "5I2PwAvx9CG47b13",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

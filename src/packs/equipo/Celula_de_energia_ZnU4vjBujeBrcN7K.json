@@ -1,0 +1,22 @@
+{
+ "_id": "ZnU4vjBujeBrcN7K",
+ "_key": "!items!ZnU4vjBujeBrcN7K",
+ "name": "Célula de energía",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/battery-pack.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Célula de energía 4200 de Hortex",
+  "precio": "10",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p class=\"ref\">Manual, pág. 362</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "7fkpJ5iAjZDixpFn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

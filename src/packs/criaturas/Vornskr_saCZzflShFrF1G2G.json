@@ -1,0 +1,135 @@
+{
+ "_id": "saCZzflShFrF1G2G",
+ "_key": "!actors!saCZzflShFrF1G2G",
+ "name": "Vornskr",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/lynx-head.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "4D"
+   },
+   "for": {
+    "valor": "3D+2"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "2D+2"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 15,
+  "movimientoTexto": "15",
+  "tamano": "0,8 metros hasta la cruz, hasta 1,6 metros de longitud (incluida la cola)",
+  "categoria": "Depredador que percibe la Fuerza",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Dientes:</strong> Causan un daño igual a FOR+2D</li><li><strong>Percibe la Fuerza:</strong> Los vornskrs pueden detectar a los usuarios de la Fuerza. Se considera que tienen 3D en esta capacidad. Ante un usuario de la Fuerza se alteran mucho y se vuelven muy agresivos: confunden a cualquier usuario de la Fuerza con los ysalamiri. Un usuario de la Fuerza a 10 metros puede ser detectado y rastreado por un vornskr con una tirada Muy Fácil; a 11-25 metros con una tirada Fácil; a 26-50 metros con una tirada Difícil; a 51-100 metros con una tirada Muy Difícil; a más de 100 metros la dificultad es Heroica.</li></ul><p class=\"ref\">Manual, pág. 346</p>"
+ },
+ "items": [
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "gB79X3fwSNcR6meK",
+   "_key": "!actors.items!saCZzflShFrF1G2G.gB79X3fwSNcR6meK",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Dientes",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+2D",
+    "danoTexto": "FOR+2D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causan un daño igual a FOR+2D</p>"
+   },
+   "_id": "T15r9lbI9sOlIBKC",
+   "_key": "!actors.items!saCZzflShFrF1G2G.T15r9lbI9sOlIBKC",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Vornskr",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/lynx-head.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

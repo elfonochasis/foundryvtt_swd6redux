@@ -1,0 +1,268 @@
+{
+ "_id": "ELkt5fecAPg7lew2",
+ "_key": "!actors!ELkt5fecAPg7lew2",
+ "name": "Droide astromecánico R2",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/tracked-robot.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "1D"
+   },
+   "for": {
+    "valor": "1D"
+   },
+   "mec": {
+    "valor": "2D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 5,
+  "movimientoTexto": "5",
+  "tamano": "Un metro de alto",
+  "categoria": "Droide astromecánico R2 de Industrial Automaton",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Tres patas con ruedas (pata central retráctil)</li><li>Brazo de sujeción pesada retráctil (levantar a 2D)</li><li>Brazo de sujeción pesada para trabajos delicados</li><li>Sensor de vídeo extensible hasta 0,3 metros (360 grados de rotación)</li><li>Pequeño soldador eléctrico de arco (1D hasta 5D, según convenga, 0,3 metros de alcance)</li><li>Pequeña sierra circular (4D, 0,3 metros de alcance)</li><li>Pantalla de reproducción de vídeo</li><li>Proyector/grabador holográfico</li><li>Extintor antiincendios</li><li>Espacio de “carga” pequeño (20 x 8 cm)</li><li>Algunas herramientas y equipo pequeño adicional</li></ul><p>Precio: 4.500. Disponibilidad: 2, T</p><p class=\"ref\">Manual, pág. 395</p><p>Los droides astromecánicos, si actúan como copilotos, pueden intentar reparar la nave en vuelo.</p>"
+ },
+ "items": [
+  {
+   "name": "Astrogración",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "GXvnnM1if7evcPwZ",
+   "_key": "!actors.items!ELkt5fecAPg7lew2.GXvnnM1if7evcPwZ",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Pilotar cazas espaciales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "ON7aNnf9ERouWGG0",
+   "_key": "!actors.items!ELkt5fecAPg7lew2.ON7aNnf9ERouWGG0",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Transportes espaciales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "YvtCu2MtBp5jDUaA",
+   "_key": "!actors.items!ELkt5fecAPg7lew2.YvtCu2MtBp5jDUaA",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Programar / reparar computadoras",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "5OSmaaMg1crzlsAY",
+   "_key": "!actors.items!ELkt5fecAPg7lew2.5OSmaaMg1crzlsAY",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Reparar cazas espaciales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "FxnsyrGt5vXnBax9",
+   "_key": "!actors.items!ELkt5fecAPg7lew2.FxnsyrGt5vXnBax9",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Pequeño soldador eléctrico de arco",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bow-arrow.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "1D",
+    "danoTexto": "1D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Pequeño soldador eléctrico de arco (1D hasta 5D, según convenga, 0,3 metros de alcance)</p>"
+   },
+   "_id": "eAmXVodN56tRvVl2",
+   "_key": "!actors.items!ELkt5fecAPg7lew2.eAmXVodN56tRvVl2",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Pequeña sierra circular",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Pequeña sierra circular (4D, 0,3 metros de alcance)</p>"
+   },
+   "_id": "xYgBsswBlD3F1N84",
+   "_key": "!actors.items!ELkt5fecAPg7lew2.xYgBsswBlD3F1N84",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide astromecánico R2",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/tracked-robot.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "2veouTR1JmXyQGty",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

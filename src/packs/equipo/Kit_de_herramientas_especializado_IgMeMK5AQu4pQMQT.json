@@ -1,0 +1,22 @@
+{
+ "_id": "IgMeMK5AQu4pQMQT",
+ "_key": "!items!IgMeMK5AQu4pQMQT",
+ "name": "Kit de herramientas especializado",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/toolbox.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Kit de herramientas especializado.",
+  "precio": "500 (+1 punto), 750 (+2 puntos), 1.000 (+1D)",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Habilidad de reparación específica.</p><p>Este kit da al usuario una bonificación para los trabajos de reparación con una habilidad de reparación específica (reparar cazas espaciales, reparar vehículos acuáticos, reparar blásteres, reparar droides, reparar equipos, reparar caminantes, reparar vehículos repulsados, etc.) que irá de +1 hasta +1D según el precio. Requiere todas las herramientas del kit de herramientas estándar expuesto anteriormente.</p><p class=\"ref\">Manual, pág. 363</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "7fkpJ5iAjZDixpFn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

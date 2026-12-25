@@ -1,0 +1,39 @@
+{
+ "_id": "AoR34AqCK9Z8CZYh",
+ "_key": "!items!AoR34AqCK9Z8CZYh",
+ "name": "Transferir Fuerza",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil. Modificada por relación."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada."
+  },
+  "requeridos": "Controlar el dolor, controlar el dolor ajeno",
+  "tiempo": "Un minuto",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": true,
+  "proximidad": false,
+  "notas": "<p>Evita que muera un mortalmente herido durante un máximo de seis semanas, en hibernación. Cuesta un Punto de Fuerza y se considera heroico. Requiere contacto.</p><p class=\"ref\">Manual, pág. 174</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

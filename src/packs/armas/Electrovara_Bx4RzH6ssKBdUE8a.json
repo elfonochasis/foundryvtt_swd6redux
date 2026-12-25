@@ -1,0 +1,57 @@
+{
+ "_id": "Bx4RzH6ssKBdUE8a",
+ "_key": "!items!Bx4RzH6ssKBdUE8a",
+ "name": "Electrovara",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/electric-whip.svg",
+ "system": {
+  "clase": "cuerpo",
+  "habilidad": "Armas blancas",
+  "especializacion": "electrovara",
+  "escala": "personaje",
+  "dano": "FOR+3D",
+  "danoTexto": "FOR+3D (máximo: 6D)",
+  "danoMax": "6D",
+  "tramos": "",
+  "dificultad": "Difícil",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Bastón eléctrico doble.",
+  "precio": "5.750",
+  "disponibilidad": "3",
+  "notas": "<p>Los personajes con la especialización armas blancas: electrovara ganan una bonificación de +5 en las tiradas de bloquear. Esta arma puede parar espadas láser sin recibir daño.</p><p class=\"ref\">Manual, pág. 365</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z9dmU20iNZu2e1b8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

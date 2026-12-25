@@ -1,0 +1,39 @@
+{
+ "_id": "jEJlKcyOK7LCakGy",
+ "_key": "!items!jEJlKcyOK7LCakGy",
+ "name": "Mejorar la memoria de corto plazo",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Hibernar",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Recupera detalles percibidos sin darse cuenta. Margen 1-8: episodio actual; 9-20: el anterior; 21+: los dos anteriores.</p><p class=\"ref\">Manual, pág. 161</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

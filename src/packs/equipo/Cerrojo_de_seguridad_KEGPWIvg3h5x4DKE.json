@@ -1,0 +1,22 @@
+{
+ "_id": "KEGPWIvg3h5x4DKE",
+ "_key": "!items!KEGPWIvg3h5x4DKE",
+ "name": "Cerrojo de seguridad",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/handcuffs.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "",
+  "precio": "50 créditos",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Reparar droides.</p><p>Un droide equipado con un cerrojo de seguridad debe obedecer las órdenes enviadas por un “invocador”. El droide no puede resistirse a los efectos del cerrojo.</p><p class=\"ref\">Manual, pág. 424</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

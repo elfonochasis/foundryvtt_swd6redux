@@ -1,0 +1,23 @@
+{
+ "_id": "5XO4schwqMi8xhZx",
+ "_key": "!items!5XO4schwqMi8xhZx",
+ "name": "(A) Ingeniería de transportes espaciales",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": true,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "Reparar transportes espaciales 5D",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

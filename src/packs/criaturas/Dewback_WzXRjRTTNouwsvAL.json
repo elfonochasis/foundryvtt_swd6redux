@@ -1,0 +1,81 @@
+{
+ "_id": "WzXRjRTTNouwsvAL",
+ "_key": "!actors!WzXRjRTTNouwsvAL",
+ "name": "Dewback",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/gecko.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "4D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 35,
+  "movimientoTexto": "35; 100 km/h (durante el día), 7; 20 km/h (por la noche)",
+  "tamano": "1,3-2,1 metros hasta la cruz",
+  "categoria": "Lagarto desértico",
+  "escala": "personaje",
+  "terquedad": "3D",
+  "notas": "<p class=\"ref\">Manual, pág. 338</p>"
+ },
+ "items": [
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "o0Ddk8hMDcm7QMrj",
+   "_key": "!actors.items!WzXRjRTTNouwsvAL.o0Ddk8hMDcm7QMrj",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Dewback",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/gecko.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

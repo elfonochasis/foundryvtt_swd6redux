@@ -1,0 +1,52 @@
+{
+ "_id": "WfVGXkNG2eezLZQr",
+ "_key": "!items!WfVGXkNG2eezLZQr",
+ "name": "Snivvianos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "con": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "per": {
+    "min": "2D+1",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 0
+  },
+  "movimientoTexto": "El suplemento no indica el Movimiento.",
+  "tamano": "1.2 y 1.6 metros",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Piel:</strong> Los snivvianos pueden subsistir con normalidad con temperaturas de entre -30 y 45oC. Además no sudan, por lo que son poco vulnerables a la deshidratación.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 49</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

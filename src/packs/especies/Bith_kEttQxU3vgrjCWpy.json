@@ -1,0 +1,52 @@
+{
+ "_id": "kEttQxU3vgrjCWpy",
+ "_key": "!items!kEttQxU3vgrjCWpy",
+ "name": "Bith",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "con": {
+    "min": "2D",
+    "max": "6D"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "2D"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "5D"
+   }
+  },
+  "movimiento": {
+   "base": 5,
+   "max": 8
+  },
+  "movimientoTexto": "5/8 (Manual)",
+  "tamano": "1.6 a 1.8 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Visión microscópica:</strong> Los bith tienen una gran capacidad para ver objetos muy cercanos, recibiendo un +1D a las tiradas de percepción visual para menos de 30 cm. Sin embargo, su visión macroscópica es muy defectuosa, tienen una penalización de -1D a las tiradas que impliquen ver un objeto a más de 20 metros y normalmente encuentran imposible pilotar un vehículo sin los controles de representación visual adecuados.</li><li><strong>Olfato:</strong> +1D a las tiradas de PER que impliquen el olfato, no acumulable con la bonificación de visión microscópica.</li><li><strong>Pericia manual:</strong> +1D a todas las tiradas de TEC que impliquen manipulación cuidadosa (prácticamente las de reparación, seguridad y medicina) esto es extensible a Habilidades de DES apropiadas (no las básicas de la hoja de personaje estándar).</li><li><strong>Sin necesidad de sueño:</strong> Los bith no necesitan dormir, aunque no pueden estar activos constantemente, si no dedican varias horas al día a reposar o meditar, sufrirán las mismas consecuencias que si tuvieran falta de sueño.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 11</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

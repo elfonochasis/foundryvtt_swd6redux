@@ -1,0 +1,23 @@
+{
+ "_id": "lF3OsQrqZs3LYgN0",
+ "_key": "!items!lF3OsQrqZs3LYgN0",
+ "name": "Supervivencia",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/brain.svg",
+ "system": {
+  "atributo": "con",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-hrs",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo de entorno (volcán, jungla, desierto, atmósfera venenosa).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G58Ypd0iywqzhJFs",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

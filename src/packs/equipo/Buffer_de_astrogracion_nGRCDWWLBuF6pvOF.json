@@ -1,0 +1,22 @@
+{
+ "_id": "nGRCDWWLBuF6pvOF",
+ "_key": "!items!nGRCDWWLBuF6pvOF",
+ "name": "Buffer de astrogración",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/canned-fish.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Buffer de astrogración “Línea de vida” de Cybot Galactica",
+  "precio": "1.300",
+  "disponibilidad": "2, T",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Programar/reparar computadoras.</p><p>Un buffer de astrogración puede almacenar un conjunto de coordenadas de navegación indefinidamente; ten en cuenta que cualquier intento de cargar más de un conjunto de coordenadas en el buffer fracasará, sobrescribiéndose los nuevos datos sobre la anterior información. Un enlace scomp (y una tirada Moderada de programar/reparar computadoras permite descargar esos datos en una computadora de navegación, tras lo cual la información es borrada.</p><p class=\"ref\">Manual, pág. 415</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "h33WRabWR246zdZ6",
+ "_key": "!items!h33WRabWR246zdZ6",
+ "name": "Aparato multifunción",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/toolbox.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Apéndice multiherramienta para droide",
+  "precio": "80",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Este apéndice puede incorporar hasta 3 herramientas o armas. Sólo puede usarse una de las mismas al mismo tiempo, pero cambiar de una a otra es una acción libre.</p><p class=\"ref\">Manual, pág. 415</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

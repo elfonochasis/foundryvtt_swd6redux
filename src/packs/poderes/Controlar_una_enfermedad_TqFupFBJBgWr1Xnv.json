@@ -1,0 +1,39 @@
+{
+ "_id": "TqFupFBJBgWr1Xnv",
+ "_key": "!items!TqFupFBJBgWr1Xnv",
+ "name": "Controlar una enfermedad",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil para una infección leve, como un resfriado; Fácil para una infección o enfermedad poco grave, como fiebre alta o gripe fuerte; Moderada para una enfermedad grave, como gangrena o un virus colmena; Difícil para una enfermedad que amenace la vida; Muy Difícil para una enfermedad masiva de larga duración; Heroica para enfermedad letal de desarrollo rápido."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Acelerar la curación",
+  "tiempo": "30 minutos para muchos usos durante el transcurso de semanas",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Combate una infección o enfermedad con media hora de meditación. Las graves requieren tiradas repetidas durante semanas o meses.</p><p class=\"ref\">Manual, pág. 160</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,101 @@
+# Cada commit en main publica una release nueva del sistema:
+#   1. comprueba módulos, plantillas, manifiesto y compendios
+#   2. compila los compendios (src/packs → packs, LevelDB)
+#   3. versión = MAYOR.MENOR de system.json + número de ejecución
+#   4. escribe en system.json las URL de manifiesto y descarga de esa versión
+#   5. publica la release con swd6redux.zip y system.json
+# Foundry instala y actualiza desde:
+#   https://github.com/<usuario>/<repo>/releases/latest/download/system.json
+# Para no publicar un commit concreto, incluye [skip release] en su mensaje.
+name: Release
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  comprobar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Instalar herramientas
+        working-directory: tools
+        run: npm install --no-audit --no-fund
+      - name: Comprobaciones
+        working-directory: tools
+        run: npm run comprobar
+      - name: Pruebas del código real
+        working-directory: tools
+        run: npm run prueba
+
+  publicar:
+    needs: comprobar
+    if: ${{ !contains(github.event.head_commit.message, '[skip release]') }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Instalar herramientas
+        working-directory: tools
+        run: npm install --no-audit --no-fund
+      - name: Compilar compendios
+        working-directory: tools
+        run: npm run packs
+      - name: Calcular versión y URLs
+        id: version
+        run: |
+          BASE=$(node -p "require('./system.json').version.split('.').slice(0,2).join('.')")
+          VERSION="${BASE}.${GITHUB_RUN_NUMBER}"
+          echo "version=${VERSION}" >> "$GITHUB_OUTPUT"
+          node -e '
+            const fs = require("fs");
+            const s = JSON.parse(fs.readFileSync("system.json", "utf8"));
+            const [v, repo] = process.argv.slice(1);
+            s.version = v;
+            s.url = `https://github.com/${repo}`;
+            s.manifest = `https://github.com/${repo}/releases/latest/download/system.json`;
+            s.download = `https://github.com/${repo}/releases/download/v${v}/swd6redux.zip`;
+            s.bugs = `https://github.com/${repo}/issues`;
+            s.changelog = `https://github.com/${repo}/releases`;
+            fs.writeFileSync("system.json", JSON.stringify(s, null, 2) + "\n");
+          ' "$VERSION" "$GITHUB_REPOSITORY"
+      - name: Empaquetar
+        run: |
+          zip -qr swd6redux.zip system.json README.md CREDITOS.md LICENSE module templates styles fonts icons lang packs
+          ls -lh swd6redux.zip
+      - name: Notas de la versión
+        run: |
+          PREV=$(git describe --tags --abbrev=0 2>/dev/null || true)
+          {
+            echo "## Cambios"
+            if [ -n "$PREV" ]; then git log --no-merges --pretty='- %s (%h)' "${PREV}..HEAD"; else git log --no-merges --pretty='- %s (%h)' -n 30; fi
+            echo
+            echo "## Instalación"
+            echo "En Foundry: *Sistemas de juego → Instalar sistema* y pega esta URL de manifiesto:"
+            echo
+            echo '```'
+            echo "https://github.com/${GITHUB_REPOSITORY}/releases/latest/download/system.json"
+            echo '```'
+          } > NOTAS.md
+      - name: Publicar release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v${{ steps.version.outputs.version }}" swd6redux.zip system.json \
+            --title "SWD6 Redux v${{ steps.version.outputs.version }}" \
+            --notes-file NOTAS.md --target "${GITHUB_SHA}"

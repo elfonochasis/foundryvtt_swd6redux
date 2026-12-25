@@ -1,0 +1,23 @@
+{
+ "_id": "SrNI3zisSgaeVCz3",
+ "_key": "!items!SrNI3zisSgaeVCz3",
+ "name": "Reparar armaduras",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo de armadura (armadura de soldado de asalto).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

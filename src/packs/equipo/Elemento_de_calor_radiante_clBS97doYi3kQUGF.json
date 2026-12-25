@@ -1,0 +1,22 @@
+{
+ "_id": "clBS97doYi3kQUGF",
+ "_key": "!items!clBS97doYi3kQUGF",
+ "name": "Elemento de calor radiante",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Calefactor droide",
+  "precio": "200",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Esto permite al droide irradiar calor desde su torso, proporcionando un ambiente cálido a seres vivos para que sobrevivan en condiciones de frío extremo. El calor puede ajustarse hasta poder hervir agua o cocinar en el exterior del droide. En su punto más alto, causa 2D+1 de daño a cualquiera que esté junto al droide, o 3D+1 si está en contacto con el calefactor.</p><p class=\"ref\">Manual, pág. 420</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "HUZh6cX7DtpUUJSA",
+ "_key": "!items!HUZh6cX7DtpUUJSA",
+ "name": "Sierra circular",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/circular-saw.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Sierra de corte Tipo 10 de Industrial Automaton",
+  "precio": "500 (para modelo externo), 1.200 (para modelo interno retráctil; el droide debe medir un mínimo de 0,3 metros de longitud o altura)",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Cualquier habilidad de reparación apropiada; usa armas blancas: sierra circular en combate.</p><p>La sierra circular Tipo 10 hace 4D de daño y tiene un alcance de 0,3 metros. Puede usarse en combate, aunque el limitado alcance del dispositivo y su daño la convierten, en el mejor de los casos, en un arma poco práctica.</p><p class=\"ref\">Manual, pág. 416</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

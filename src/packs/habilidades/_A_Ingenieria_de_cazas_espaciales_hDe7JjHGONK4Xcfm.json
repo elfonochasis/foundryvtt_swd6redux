@@ -1,0 +1,23 @@
+{
+ "_id": "hDe7JjHGONK4Xcfm",
+ "_key": "!items!hDe7JjHGONK4Xcfm",
+ "name": "(A) Ingeniería de cazas espaciales",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": true,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "Reparar cazas espaciales 5D",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

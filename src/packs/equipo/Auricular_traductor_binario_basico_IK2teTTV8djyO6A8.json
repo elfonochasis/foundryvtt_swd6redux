@@ -1,0 +1,22 @@
+{
+ "_id": "IK2teTTV8djyO6A8",
+ "_key": "!items!IK2teTTV8djyO6A8",
+ "name": "Auricular traductor binario-básico",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/speaker.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Traductor de idioma para droide",
+  "precio": "20 (cascos), 100 (auricular insertable)",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Este traductor va instalado en el conector de salida básico y convierte el binario audible en básico audible, transmitiendo las palabras habladas a un receptor auricular. La versión más económica requiere un auricular grande, mientras que la versión más cara transmite a un auricular insertado en el oído que sólo puede detectarse con una tirada Difícil de buscar.</p><p class=\"ref\">Manual, pág. 418</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

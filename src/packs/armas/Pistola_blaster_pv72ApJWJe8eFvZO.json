@@ -1,0 +1,57 @@
+{
+ "_id": "pv72ApJWJe8eFvZO",
+ "_key": "!items!pv72ApJWJe8eFvZO",
+ "name": "Pistola bláster",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/blaster.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Blásteres",
+  "especializacion": "pistola bláster",
+  "escala": "personaje",
+  "dano": "4D",
+  "danoTexto": "4D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 10,
+   "medio": 30,
+   "largo": 120
+  },
+  "alcanceTexto": "3-10/30/120",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 100,
+   "max": 100
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Pistola bláster",
+  "precio": "500 (cargador de energía: 25)",
+  "disponibilidad": "1, T, R o X",
+  "notas": "<p class=\"ref\">Manual, pág. 371</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "m1MLrPmaIDUCvKwv",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

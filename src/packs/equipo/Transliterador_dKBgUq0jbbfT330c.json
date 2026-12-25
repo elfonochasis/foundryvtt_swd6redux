@@ -1,0 +1,22 @@
+{
+ "_id": "dKBgUq0jbbfT330c",
+ "_key": "!items!dKBgUq0jbbfT330c",
+ "name": "Transliterador",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/speaker.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Transliterador Estándar.",
+  "precio": "1.200 (incluye 500 de los idiomas más comunes), 500 (módulo con otros 500 idiomas adicionales).",
+  "disponibilidad": "3",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Comunicaciones.</p><p>Se requiere una tirada Fácil de comunicaciones para seleccionar adecuadamente hasta 20 idiomas para ser rastreados. El dispositivo es efectivo hasta un alcance de 10 metros, pero los receptores aurales se centran primero en los sonidos más próximos. Visualizaciones individuales de traducciones de frases o palabras pueden mantenerse fijos hasta ser retirados manualmente por el usuario o eliminados tras una espera preestablecida de 15 segundos. La base de datos de esta unidad contiene 500 idiomas y dialectos “comunes” en concreto.</p><p class=\"ref\">Manual, pág. 353</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nGA2FMxPHtZKBAx2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

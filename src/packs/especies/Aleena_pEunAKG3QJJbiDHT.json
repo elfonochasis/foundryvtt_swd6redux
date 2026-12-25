@@ -1,0 +1,52 @@
+{
+ "_id": "pEunAKG3QJJbiDHT",
+ "_key": "!items!pEunAKG3QJJbiDHT",
+ "name": "Aleena",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D+2",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "per": {
+    "min": "3D",
+    "max": "4D+2"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "2D"
+   },
+   "mec": {
+    "min": "1D+2",
+    "max": "3D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 0
+  },
+  "movimientoTexto": "El suplemento no indica el Movimiento.",
+  "tamano": "0.5 a 0.8 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Reflejos e iniciativa excepcional:</strong> +1D a las habilidades de reaccion e iniciativa</li><li><strong>Ataque en Masa:</strong> Cuando atacan en masa, ganan +2 por cada Aleena que ataque</li><li><strong>Habilidades intuitivas:</strong> Las papilas de los aleena no sirven para distinguir olores ni sabores. Fallan automáticamente toda tirada de Percepción que se base únicamente en el olfato o el gusto</li><li>Los aleena reciben el doble de los puntos que asignen durante la creación de personaje en esconderse/furtivo y buscar, pero como máximo pueden asignar 1D para recibir 2D.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 6</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "O0pxmGr7OLiWSWF6",
+ "_key": "!items!O0pxmGr7OLiWSWF6",
+ "name": "Incrementar un atributo",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Aumenta un atributo y sus habilidades según el margen: 0-13, +1D durante 3 turnos; 14-25, +2D durante 2 turnos; 26+, +3D durante 1 turno. Cada Punto de Personaje añade 1 turno. Solo un atributo a la vez.</p><p class=\"ref\">Manual, pág. 161</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "_id": "YAC3PXcY3BThhOhh",
+ "_key": "!actors!YAC3PXcY3BThhOhh",
+ "name": "Droide de trabajo ASP-7",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/robot-golem.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "1D"
+   },
+   "for": {
+    "valor": "1D"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 6,
+  "movimientoTexto": "6",
+  "tamano": "1,6 metros de estatura",
+  "categoria": "Droide de trabajo ASP-7 de Industrial Automaton",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Cuerpo humanoide (dos brazos, dos piernas, cabeza)</li><li>Un fotorreceptor</li><li>Dos receptores auditivos</li></ul><p>Precio: 1.000 créditos (nuevo), de 300 a 3.000 créditos (usado/ modificado). Disponibilidad: 2, T</p><p class=\"ref\">Manual, pág. 404</p>"
+ },
+ "items": [
+  {
+   "name": "Levantar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "fheILdmGFhORXA4O",
+   "_key": "!actors.items!YAC3PXcY3BThhOhh.fheILdmGFhORXA4O",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "COpkEhuaHadQxbQN",
+   "_key": "!actors.items!YAC3PXcY3BThhOhh.COpkEhuaHadQxbQN",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide de trabajo ASP-7",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/robot-golem.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "TWZQEPjWquYK8VNR",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

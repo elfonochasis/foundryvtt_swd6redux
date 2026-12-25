@@ -1,0 +1,23 @@
+{
+ "_id": "AHp0QzYKgxdNhQqv",
+ "_key": "!items!AHp0QzYKgxdNhQqv",
+ "name": "(A) Ingeniería de vehículos sumergibles",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": true,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "Reparar vehículos sumergibles 4D",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "5F2Yx8AcCqeBxwQz",
+ "_key": "!items!5F2Yx8AcCqeBxwQz",
+ "name": "Soldador láser",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/laser-precision.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Soldador láser asistido HLAutomata de Drever Corporation",
+  "precio": "1.200 créditos",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Cualquier habilidad de reparación apropiada; usa blásteres: soldador láser en combate.</p><p>El soldador láser HL es una herramienta pequeña y versátil diseñada para los trabajos de reparación en naves. El láser es pequeño (5 cm de longitud), acoplado a una célula de energía bláster externa que puede ser sujetada al droide. El láser tiene un alcance corto (3 centímetros) pero es extremadamente potente (5D+2 de daño); el rayo de soldadura dura 10 turnos. Si no hay célula de energía disponible, el láser puede ser alimentado por cortos periodos de tiempo por la propia fuente de energía del droide; esta conexión requiere 1D turnos y una tirada Moderada de reparar droides. El láser durará 5 turnos si está alimentado por el droide. Si el droide intenta alargar la duración del rayo, deberá hacer una tirada Moderada de resistencia o Fortaleza (lo que tenga más alto); si falla la tirada, recibe 2D de daño cada turno hasta que el rayo sea desactivado (en cualquier caso, el rayo sólo durará un máximo de 10 turnos).</p><p class=\"ref\">Manual, pág. 416</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

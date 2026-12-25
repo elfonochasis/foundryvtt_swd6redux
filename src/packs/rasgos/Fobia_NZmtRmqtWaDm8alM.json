@@ -1,0 +1,19 @@
+{
+ "_id": "NZmtRmqtWaDm8alM",
+ "_key": "!items!NZmtRmqtWaDm8alM",
+ "name": "Fobia",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "1D",
+  "notas": "<p>Dados: +1D a +3D. De evitar aquello que teme (+1D) a quedar paralizado ante ello (+3D).</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

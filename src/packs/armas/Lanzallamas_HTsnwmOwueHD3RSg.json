@@ -1,0 +1,57 @@
+{
+ "_id": "HTsnwmOwueHD3RSg",
+ "_key": "!items!HTsnwmOwueHD3RSg",
+ "name": "Lanzallamas",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/flamethrower.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Lanzallamas",
+  "especializacion": "",
+  "escala": "personaje",
+  "dano": "5D+1",
+  "danoTexto": "5D+1 (1er turno), 4D (cada turno adicional)",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 5,
+   "medio": 7,
+   "largo": 10
+  },
+  "alcanceTexto": "3-5/7/10",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 25,
+   "max": 25
+  },
+  "cadencia": "1/2",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Lanzallamas",
+  "precio": "700",
+  "disponibilidad": "4, X",
+  "notas": "<p class=\"ref\">Manual, pág. 372</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "BJg3I7H8WBbDeJLp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

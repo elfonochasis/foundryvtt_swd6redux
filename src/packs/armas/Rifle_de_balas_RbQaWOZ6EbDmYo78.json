@@ -1,0 +1,57 @@
+{
+ "_id": "RbQaWOZ6EbDmYo78",
+ "_key": "!items!RbQaWOZ6EbDmYo78",
+ "name": "Rifle de balas",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/winchester-rifle.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Armas de fuego",
+  "especializacion": "rifle de balas",
+  "escala": "personaje",
+  "dano": "3D+1",
+  "danoTexto": "3D+1",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 30,
+   "medio": 100,
+   "largo": 300
+  },
+  "alcanceTexto": "3-30/100/300",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 15,
+   "max": 15
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Rifle de balas típico",
+  "precio": "360 (cargador de munición: 10 créditos)",
+  "disponibilidad": "2, R",
+  "notas": "<p>-1D al daño cuando se usan contra un objetivo que lleve armadura corporal.</p><p class=\"ref\">Manual, pág. 369</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lDYZJzHMTRt3e9iw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

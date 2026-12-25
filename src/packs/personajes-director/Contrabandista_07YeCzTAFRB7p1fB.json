@@ -1,0 +1,271 @@
+{
+ "_id": "07YeCzTAFRB7p1fB",
+ "_key": "!actors!07YeCzTAFRB7p1fB",
+ "name": "Contrabandista",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/bandit.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D+1"
+   },
+   "des": {
+    "valor": "2D+1"
+   },
+   "for": {
+    "valor": "2D"
+   },
+   "mec": {
+    "valor": "2D+2"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "1D+1"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "Los marginados",
+  "notas": "<p class=\"ref\">Manual, pág. 285</p>"
+ },
+ "items": [
+  {
+   "name": "Artillería naval",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "HtbIhXAB6VeCDzw4",
+   "_key": "!actors.items!07YeCzTAFRB7p1fB.HtbIhXAB6VeCDzw4",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Astrogración",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "gsQtJeNsZm1fiSjv",
+   "_key": "!actors.items!07YeCzTAFRB7p1fB.gsQtJeNsZm1fiSjv",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Bajos fondos",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "3D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "lo187EDot7D1PvTi",
+   "_key": "!actors.items!07YeCzTAFRB7p1fB.lo187EDot7D1PvTi",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Q11vKVOkc4BjsnWU",
+   "_key": "!actors.items!07YeCzTAFRB7p1fB.Q11vKVOkc4BjsnWU",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Engañar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "l5XCLoclC9wI4qiw",
+   "_key": "!actors.items!07YeCzTAFRB7p1fB.l5XCLoclC9wI4qiw",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "1UYiwuvgo4oZ87te",
+   "_key": "!actors.items!07YeCzTAFRB7p1fB.1UYiwuvgo4oZ87te",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Negociar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 min-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "XBhirnHnaHlUkooW",
+   "_key": "!actors.items!07YeCzTAFRB7p1fB.XBhirnHnaHlUkooW",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Transportes espaciales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Qvc42qziXElcutcl",
+   "_key": "!actors.items!07YeCzTAFRB7p1fB.Qvc42qziXElcutcl",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Pistola bláster pesada",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/desert-eagle.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "pistola bláster pesada",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 7,
+     "medio": 25,
+     "largo": 50
+    },
+    "alcanceTexto": "3-7/25/50",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 25,
+     "max": 25
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Pistola bláster pesada",
+    "precio": "750 (cargador de energía: 25)",
+    "disponibilidad": "1, T, R o X",
+    "notas": "<p class=\"ref\">Manual, pág. 371</p>"
+   },
+   "_id": "TDSsqYXxJ9uAFR3m",
+   "_key": "!actors.items!07YeCzTAFRB7p1fB.TDSsqYXxJ9uAFR3m",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Contrabandista",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/bandit.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "b1gmTSGIFtHD8f9t",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

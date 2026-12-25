@@ -1,0 +1,57 @@
+{
+ "_id": "UBunRouLiDlXYrCF",
+ "_key": "!items!UBunRouLiDlXYrCF",
+ "name": "Espada láser de dos hojas",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/light-sabers.svg",
+ "system": {
+  "clase": "cuerpo",
+  "habilidad": "Espadas láser",
+  "especializacion": "espadas de dos hojas",
+  "escala": "personaje",
+  "dano": "5D",
+  "danoTexto": "5D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "Difícil",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Arma cuerpo a cuerpo",
+  "precio": "No está a la venta",
+  "disponibilidad": "4, X",
+  "notas": "<p>El uso adecuado de una espada láser de dos hojas requiere la especialización espadas láser: espadas de dos hojas. Sin esa especialización, la dificultad para usarlo es un nivel por encima de lo normal (Muy Difícil), y no puede obtenerse ningún beneficio especial por usar una espada de dos hojas. Si se usa sacando sólo una hoja, se trata como si fuera una espada láser normal. Si está debidamente entrenado, un jedi que porta una espada láser de dos hojas gana una bonificación de +5 en todas las tiradas de bloquear hechas cuando ambas hojas están extendidas. Si un personaje atacante falla el número de dificultad por más de 10 puntos (la dificultad base, no el total de parada del oponente), se habrá herido a sí mismo con la hoja de la espada láser. Aplica el daño normal sobre el portador de la espada.</p><p class=\"ref\">Manual, pág. 366</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z9dmU20iNZu2e1b8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

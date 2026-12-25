@@ -1,0 +1,52 @@
+{
+ "_id": "NJgFnprHs9kN8CD4",
+ "_key": "!items!NJgFnprHs9kN8CD4",
+ "name": "Chiss",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (Manual)",
+  "tamano": "1.6 a 2.1 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Visión de luz escasa:</strong> Compensan penalizaciones de hasta -2D por falta de luz.</li><li><strong>Mente táctica:</strong> Durante la creación de personaje, reciben el doble de los dados asignados a las Habilidades de mando y las de Conocimientos referentes a tácticas, pero como máximo pueden asignar 1D para recibir 2D.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 18</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

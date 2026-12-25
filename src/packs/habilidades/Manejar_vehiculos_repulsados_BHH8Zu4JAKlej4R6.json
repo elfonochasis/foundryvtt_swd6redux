@@ -1,0 +1,23 @@
+{
+ "_id": "BHH8Zu4JAKlej4R6",
+ "_key": "!items!BHH8Zu4JAKlej4R6",
+ "name": "Manejar vehículos repulsados",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+ "system": {
+  "atributo": "mec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de vehículo repulsado (deslizador terrestre XP-38, Saltacielos T-16 de Incom, deslizadores de combate en nieve de la Alianza Rebelde).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3xVeFb90bv7I0uPK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

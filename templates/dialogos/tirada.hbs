@@ -1,0 +1,29 @@
+<div class="visor"><span class="led" data-total>{{total}}</span><p>Parte de {{base}}{{#each mods}}<br>{{etiqueta}} {{codigo}}{{/each}}{{#if pf}}<br>Punto de Fuerza: se dobla{{/if}}</p></div>
+{{#if texto}}<p>{{texto}}</p>{{/if}}
+{{#if ataque}}
+{{#if ataque.resumen}}<p class="blanco">Objetivo: <strong>{{ataque.resumen}}</strong>{{#if ataque.distancia}}, a {{ataque.distancia}}{{/if}}</p>{{else}}<p class="blanco">Sin objetivo fijado. Se compara con la dificultad que elijas.</p>{{/if}}
+<div class="dos">
+  {{#unless ataque.cuerpo}}<label class="campo"><span>Alcance</span><select name="alcance">{{{sel.alcance}}}</select></label>{{/unless}}
+  <label class="campo"><span>Apuntar a</span><select name="localizacion">{{{sel.localizacion}}}</select></label>
+  <label class="campo"><span>Cobertura del objetivo</span><select name="cobertura">{{{sel.cobertura}}}</select></label>
+  <label class="campo"><span>Visibilidad</span><select name="visibilidad">{{{sel.visibilidad}}}</select></label>
+  <label class="campo"><span>Situación</span><select name="situacion">{{{sel.situacion}}}</select></label>
+  <label class="campo"><span>Otros dados a la dificultad</span><input type="text" name="modDif" placeholder="+1D"></label>
+</div>
+{{#if ataque.aturdible}}<label class="casilla"><input type="checkbox" name="aturdir" {{checked ataque.aturdidor}}><span>Fijado en aturdir</span></label>{{/if}}
+{{/if}}
+{{#if extra.angulos}}<label class="campo"><span>Ángulo del impacto</span><select name="angulo"><option value="">Sin escudo</option>{{#each extra.angulos}}<option value="{{k}}">{{k}} ({{v}}D)</option>{{/each}}</select></label>{{/if}}
+{{#if extra.combinada}}<label class="campo"><span>Personajes que combinan acciones</span><input type="number" name="combinada" value="0" min="0"></label>{{/if}}
+{{#unless reaccion}}
+<div class="dos">
+  <label class="campo"><span>Dificultad</span><select name="nivel">{{{niveles}}}</select></label>
+  <label class="campo"><span>Número</span><input type="number" name="numero" value="{{numero}}" min="0"></label>
+</div>
+{{#if ultima}}{{#unless ataque}}<button type="button" class="enlace" data-ultima="{{ultima.total}}">Enfrentar a la última tirada: {{ultima.nombre}}, {{ultima.total}}</button>{{/unless}}{{/if}}
+{{else}}<label class="casilla"><input type="checkbox" name="total"><span>Reacción total: única acción del turno, se suma a la dificultad</span></label>{{/unless}}
+<div class="dos">
+  {{#unless sinAcciones}}<label class="campo"><span>Acciones este turno</span><input type="number" name="acciones" value="{{acciones}}" min="1"></label>{{/unless}}
+  <label class="campo"><span>Preparación</span><select name="preparacion"><option value="0">Sin preparar</option><option value="1">Doble de tiempo (+1D)</option><option value="2">Cuádruple (+2D)</option><option value="3">Óctuple (+3D)</option></select></label>
+  <label class="campo"><span>Dados extra</span><input type="text" name="dados" placeholder="+1D"></label>
+  <label class="campo"><span>Modificador al resultado</span><input type="number" name="plano" value="0"></label>
+</div>

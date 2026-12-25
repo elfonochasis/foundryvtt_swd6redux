@@ -1,0 +1,22 @@
+{
+ "_id": "ovVf7anzWW2ZJvIY",
+ "_key": "!items!ovVf7anzWW2ZJvIY",
+ "name": "Respirador Aquata",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/scuba-tanks.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Respirador Aquata A99.",
+  "precio": "350",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Proporciona hasta 2 horas de aire respirable a través de su boquilla. El A99 tiene filtros avanzados que le permiten funcionar bajo el agua, en el vacío y en ciertos ambientes venenosos.</p><p class=\"ref\">Manual, pág. 357</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mt3O2D68CbdQMllT",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

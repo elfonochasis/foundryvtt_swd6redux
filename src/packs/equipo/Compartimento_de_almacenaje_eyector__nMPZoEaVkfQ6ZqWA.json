@@ -1,0 +1,22 @@
+{
+ "_id": "nMPZoEaVkfQ6ZqWA",
+ "_key": "!items!nMPZoEaVkfQ6ZqWA",
+ "name": "Compartimento de almacenaje (eyector)",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/locked-chest.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Sistema de Eyección F-9 de Rim Securities",
+  "precio": "150",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Los droides con compartimento de almacenaje (normal o antisensores) puede también tener dicho compartimento con sistema de eyección. Uno de este tipo, permite al droide lanzar un pequeño objeto (de no más de 4 kilogramos) hasta a 8 metros. Para enviar el objeto al lugar deseado, el droide tira su habilidad armas arrojadizas.</p><p class=\"ref\">Manual, pág. 419</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

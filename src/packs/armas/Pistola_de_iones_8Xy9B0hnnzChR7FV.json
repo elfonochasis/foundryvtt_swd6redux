@@ -1,0 +1,57 @@
+{
+ "_id": "8Xy9B0hnnzChR7FV",
+ "_key": "!items!8Xy9B0hnnzChR7FV",
+ "name": "Pistola de iones",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Blásteres",
+  "especializacion": "pistola de iones",
+  "escala": "personaje",
+  "dano": "4D",
+  "danoTexto": "4D de daño por ionización",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 8,
+   "medio": 16,
+   "largo": 24
+  },
+  "alcanceTexto": "3-8/16/24",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 30,
+   "max": 30
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": true,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Pistola de iones genérica",
+  "precio": "250",
+  "disponibilidad": "2, R",
+  "notas": "<p class=\"ref\">Manual, pág. 373</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "BJg3I7H8WBbDeJLp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

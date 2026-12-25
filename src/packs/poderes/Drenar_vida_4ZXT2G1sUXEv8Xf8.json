@@ -1,0 +1,39 @@
+{
+ "_id": "4ZXT2G1sUXEv8Xf8",
+ "_key": "!items!4ZXT2G1sUXEv8Xf8",
+ "name": "Drenar vida",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/lightning-storm.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muydificil",
+   "texto": "Muy Difícil, inversamente modificado por relación. Por ejemplo, un pariente cercano añadirá +30 a la dificultad, mientras que un completo extraño de una especie alienígena no añadirá nada."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "",
+   "texto": "1 a 5 víctimas, Muy Fácil; 6 a 50, Fácil; 51 a 1.000, Moderada; 1.001 a 50.000, Difícil; 50.001 a 1 millón, Muy Difícil; 1 a 10 millones, Heroica."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil para sujetos que están de acuerdo. Difícil para sujetos ambivalentes o apáticos. Heroica para enemigos. Añade +10 a la dificultad si los individuos están imbuidos del Lado Luminoso de la Fuerza."
+  },
+  "requeridos": "Atenuar sentidos ajenos, controlar el dolor, controlar el dolor ajeno, controlar mente, clarividencia, detectar vida, hibernar, incrementar los sentidos, nublar la mente, sentir la Fuerza, sentir vida, telepatía proyectiva, telepatía receptiva, telequinesis, transferir Fuerza",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 1,
+  "relacion": true,
+  "proximidad": false,
+  "notas": "<p>Extrae energía vital de quienes rodean al usuario para usarla en sus propios fines.</p><p class=\"ref\">Manual, pág. 176</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rjsLtKLv7Kt51OaW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

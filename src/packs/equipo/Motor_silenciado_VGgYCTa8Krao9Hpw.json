@@ -1,0 +1,22 @@
+{
+ "_id": "VGgYCTa8Krao9Hpw",
+ "_key": "!items!VGgYCTa8Krao9Hpw",
+ "name": "Motor silenciado",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rocket-thruster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "WhisperThrust de Rendili StarDrive",
+  "precio": "100.000 mínimo en el mercado negro",
+  "disponibilidad": "4, X",
+  "paqmed": false,
+  "notas": "<p>Peso: 20 toneladas métricas; tanque extra: 2 toneladas métricas.</p><p>El Whisper es un motor silenciado altamente ilegal utilizado en naves militares sigilosas. Permite a una nave moverse en silencio a una velocidad base de 2. El movimiento cauteloso no es más detectable que flotar a la deriva; el movimiento de crucero añade +5 a la tirada de sensores del operador; Al máximo añade +15. Un motor WhisperThrust tiene una capacidad de almacenamiento limitada para los gases necesarios para el movimiento: tiene el suficiente para desplazar la nave 100 unidades espaciales. Un tanque extra o de repuesto cuesta 7.000 créditos. Sintetizar el combustible necesario requiere 120 litros de gas tibanna sellado por rotación y 2 kilogramos de hiperbaridio de alta calidad y un generador de potencia estándar. El proceso de refinado del combustible dura alrededor de tres días estándar.</p><p class=\"ref\">Manual, pág. 481</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

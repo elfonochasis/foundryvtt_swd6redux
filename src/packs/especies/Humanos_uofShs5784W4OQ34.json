@@ -1,0 +1,52 @@
+{
+ "_id": "uofShs5784W4OQ34",
+ "_key": "!items!uofShs5784W4OQ34",
+ "name": "Humanos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,5-2,0 metros de estatura",
+  "capacidades": "<p class=\"ref\">Manual, pág. 289</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

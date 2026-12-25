@@ -1,0 +1,68 @@
+{
+ "_id": "sW5H5LGUqC3CieDI",
+ "_key": "!actors!sW5H5LGUqC3CieDI",
+ "name": "Crucero de la República",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/spaceship.svg",
+ "system": {
+  "modelo": "Crucero espacial Clase Consular de Corellian Engineering Corporation",
+  "clase": "Transporte diplomático",
+  "escala": "capital",
+  "tamano": "115 metros",
+  "habilidad": "Pilotar naves capitales",
+  "especializacion": "Crucero espacial Corelliano",
+  "tripulacion": "8",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "Típicamente 6D en las habilidades aplicables",
+  "pasajeros": "16",
+  "carga": "1.000 toneladas métricas",
+  "precio": "1,25 millones",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "6 meses",
+  "maniobrabilidad": "1D+2",
+  "movimiento": 330,
+  "velocidad": "950 km/h",
+  "espacio": 6,
+  "resistencia": "3D+1",
+  "escudos": {
+   "total": "2D"
+  },
+  "hiperimpulsor": {
+   "principal": 2.0,
+   "emergencia": 0
+  },
+  "computadora": "Sí",
+  "sensores": {
+   "pasivo": "40/1D",
+   "exploracion": "80/2D",
+   "busqueda": "100/3D",
+   "enfocados": "5/4D"
+  },
+  "notas": "<p>Típicamente 6D en las habilidades aplicables</p><p class=\"ref\">Manual, pág. 465</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Crucero de la República",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/spaceship.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "hNGCtugR4JgHglK5",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

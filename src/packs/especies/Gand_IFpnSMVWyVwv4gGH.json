@@ -1,0 +1,52 @@
+{
+ "_id": "IFpnSMVWyVwv4gGH",
+ "_key": "!items!IFpnSMVWyVwv4gGH",
+ "name": "Gand",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "4D+2"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (Manual)",
+  "tamano": "1.5 a 1.7 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Rasgos variables:</strong> Los gand evolucionados en distintas colonias son muy diferentes entre sí. Al crear el personaje se deben elegir 3 de los siguientes rasgos (si se trata de un PJ, con la aprobación del DJ o asignados directamente por éste). - Sin sistema respiratorio: Algunos gand han evolucionado de forma que los gases no les afectan en ningún sentido. Los que no tienen este rasgo respiran compuestos amónicos, las atmósferas ricas en oxígeno son muy dañinas para ellos y deben utilizar aparatos respiratorios.</li><li><strong>Exoesqueleto:</strong> Una ceremonia concreta de los Buscadores altera el exoesqueleto del buscador que se somete a ella, afilando las protuberancias de los brazos y piernas haciendo que el daño de atacar sin armas sea FOR+1.</li><li><strong>Protección ocular:</strong> Los ojos del gand tienen una cubierta que los protege de peligros, por ejemplo tormentas de arena. Para resistir daño específicamente dirigido a los ojos, tirará FOR como si fuera cualquier otra parte del cuerpo.</li><li><strong>Visión nebulosa:</strong> Compensa una penalización de hasta -2D por gases espesos o humo entorpeciendo la visión.</li><li><strong>Armadura natural:</strong> Algunos gand tienen el exoesqueleto particularmente duro, +2 a la FOR para resistir daño.</li><li><strong>Regeneración:</strong> El personaje puede regenerar miembros amputados tardando varios días o semanas.</li><li><strong>Sueño de reserva:</strong> Permite permanecer días seguidos activo a cambio de acumular el sueño días antes.</li><li><strong>Visión ultravioleta:</strong> El personaje distingue este espectro de luz además del normal.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 28</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

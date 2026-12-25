@@ -1,0 +1,23 @@
+{
+ "_id": "MwBSmPDqyh14Y0Hb",
+ "_key": "!items!MwBSmPDqyh14Y0Hb",
+ "name": "Voluntad",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/brain.svg",
+ "system": {
+  "atributo": "con",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo de coerción que hay que resistir (convencer, intimidar).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G58Ypd0iywqzhJFs",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

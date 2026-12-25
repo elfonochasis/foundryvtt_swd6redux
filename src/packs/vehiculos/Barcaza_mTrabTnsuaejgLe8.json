@@ -1,0 +1,124 @@
+{
+ "_id": "mTrabTnsuaejgLe8",
+ "_key": "!actors!mTrabTnsuaejgLe8",
+ "name": "Barcaza",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/sailboat.svg",
+ "system": {
+  "modelo": "Barcaza lujosa de Ubrikkian",
+  "clase": "Barcaza",
+  "escala": "caminante",
+  "tamano": "30 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "barcaza",
+  "tripulacion": "26, artilleros: 1, mínimo: 10/+10",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "Varía mucho",
+  "pasajeros": "500",
+  "carga": "2.000 toneladas métricas",
+  "precio": "285.000 (nueva), 150.000 (usada)",
+  "cobertura": "Total",
+  "techo": "10 metros",
+  "autonomia": "",
+  "maniobrabilidad": "0D",
+  "movimiento": 35,
+  "velocidad": "100 km/h",
+  "espacio": 0,
+  "resistencia": "2D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p>Varía mucho</p><p class=\"ref\">Manual, pág. 440</p>"
+ },
+ "items": [
+  {
+   "name": "Cañón bláster pesado",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "deslizador",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 100,
+     "medio": 500,
+     "largo": 1000
+    },
+    "alcanceTexto": "50-100/500/1 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Torreta",
+    "artilleros": "1",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "t9rtcUb0qJRLwJMm",
+   "_key": "!actors.items!mTrabTnsuaejgLe8.t9rtcUb0qJRLwJMm",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Barcaza",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/sailboat.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "x0jRu2sI5bR9qpb4",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

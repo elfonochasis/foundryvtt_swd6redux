@@ -1,0 +1,57 @@
+{
+ "_id": "OUdTQlT5TDNiO5q5",
+ "_key": "!items!OUdTQlT5TDNiO5q5",
+ "name": "Bayoneta",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/bayonet.svg",
+ "system": {
+  "clase": "cuerpo",
+  "habilidad": "Armas blancas",
+  "especializacion": "bayoneta",
+  "escala": "personaje",
+  "dano": "FOR+1D",
+  "danoTexto": "FOR+1D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "Fácil",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Bayoneta típica.",
+  "precio": "75",
+  "disponibilidad": "2, T",
+  "notas": "<p class=\"ref\">Manual, pág. 365</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z9dmU20iNZu2e1b8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

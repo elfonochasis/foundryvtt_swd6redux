@@ -1,0 +1,19 @@
+{
+ "_id": "yTnB6jDenwIUFY0U",
+ "_key": "!items!yTnB6jDenwIUFY0U",
+ "name": "Extremadamente competitivo",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "1D",
+  "notas": "<p>No puede rechazar un desafío.</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "cmxLkGEotLposenv",
+ "_key": "!items!cmxLkGEotLposenv",
+ "name": "Aristócrata geonosiano",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D+1"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "1D+2",
+    "max": "4D+1"
+   },
+   "tec": {
+    "min": "1D+1",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (caminando), 16 (volando)",
+  "tamano": "1,7 metros de estatura",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Vuelo:</strong> Los aristócratas geonosianos tienen alas y son capaces de volar.</li><li><strong>Armadura natural:</strong> Debido a sus gruesos caparazones quitinosos, los aristócratas geonosianos ganan una bonificación de +2 puntos a las tiradas de Fortaleza hechas para resistir cualquier tipo de daño.</li><li><strong>Resistencia a la radiación:</strong> Ganan una bonificación de +2 puntos en las tiradas de Fortaleza hechas para resistir los efectos de radiaciones dañinas.</li></ul><h4>Factores históricos</h4><ul><li><strong>Sociedad de castas:</strong> Nacen en una sociedad de castas. Cualquier obrero geonosiano que desee liberarse de las penurias de su casta puede hacerlo participando en un combate de gladiadores, con un riesgo real de morir. Los aristócratas geonosianos mantienen el poder dentro de su sociedad, mientras que los obreros son considerados más o menos reemplazables.</li></ul><p class=\"ref\">Manual, pág. 304</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

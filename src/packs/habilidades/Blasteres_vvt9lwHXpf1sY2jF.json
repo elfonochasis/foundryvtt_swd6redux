@@ -1,0 +1,23 @@
+{
+ "_id": "vvt9lwHXpf1sY2jF",
+ "_key": "!items!vvt9lwHXpf1sY2jF",
+ "name": "Blásteres",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+ "system": {
+  "atributo": "des",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Un tipo o modelo específico de bláster a escala de personaje (pistola bláster, pistola bláster pesada, rifle bláster, BlasTech DL-44, bláster de bolsillo).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "RvDsEBzmIS9S0Wec",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

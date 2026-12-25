@@ -1,0 +1,69 @@
+# SWD6 Redux para Foundry VTT
+
+Sistema en español para **SWD6 Redux (REUP)** en Foundry VTT 13 y 14. Necesitas el manual para jugar: aquí están las reglas automatizadas y los datos de juego, con la página donde consultarlos.
+
+![Hoja de personaje](docs/personaje.webp)
+
+## Instalar
+
+En Foundry, *Sistemas de juego → Instalar sistema*, pega esta dirección:
+
+```
+https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/system.json
+```
+
+Cada commit en `main` publica una versión nueva y Foundry la ofrece como actualización.
+
+## Hojas
+
+| Hoja | Contenido |
+| --- | --- |
+| Personaje | Habilidades, combate, equipo, Fuerza, historial y creación con recuento de dados |
+| Personaje del director, droide y criatura | La misma hoja, reducida, en gris imperial |
+| Vehículo y nave | Computadora de puntería con escudos por ángulo, velocidades, sensores, armas y tripulación |
+| Objetos | Habilidad, arma, armadura, equipo, poder, especie y rasgo |
+
+![Nave espacial](docs/nave.webp)
+
+## Automatizaciones
+
+- **Dado salvaje:** explota con 6. Con un 1, el director decide en la propia tarjeta: sumarlo, complicación o quitar el dado más alto.
+- **Acciones múltiples, heridas, aturdimiento, armadura y poderes activos** restan dados sin que nadie lleve la cuenta.
+- **Puntos de Personaje** desde la tarjeta, después de ver el resultado, con el límite de cada tirada. **Puntos de Fuerza** que doblan los códigos hasta el final del turno.
+- **Ataques:** fija objetivos y el sistema mide el alcance, aplica escala, cobertura, visibilidad y localización, y compara con la defensa. Si el objetivo reacciona después, un botón vuelve a comparar.
+- **Daño:** resistencia con armadura o escudos, herida resultante, inconsciencia, daños de la armadura, sistemas averiados e ionización.
+- **Combate:** iniciativa por bandos cada turno, defensas que caducan y tiradas de los mortalmente heridos.
+- **Curación, movimiento, embestidas, escudos, astrogración, poderes, Lado Oscuro y progreso** con sus dificultades y costes.
+
+![Tarjetas del chat](docs/chat.webp)
+
+## Atajos para jugadores
+
+- Mayúsculas y clic tira sin abrir la ventana.
+- Arrastra una habilidad, un atributo, un arma o un poder a la barra de macros.
+- Buscador de habilidades y reacciones con su código a la vista.
+- El compendio de macros trae tirada rápida, esquivar, limpiar el turno, pedir una tirada y repartir Puntos de Personaje.
+- La ventana de tirada muestra el código final mientras cambias las opciones y puede enfrentar tu tirada a la última del chat.
+
+## Compendios
+
+26 plantillas, 107 especies (59 de Razas de la Galaxia), 110 habilidades, 56 ventajas, desventajas y técnicas, 77 poderes, 66 armas, 30 armaduras, 153 objetos, 29 personajes del director, 30 criaturas, 22 droides, 24 vehículos, 34 naves, tablas, planetas y reglas de referencia.
+
+## Decisiones donde el manual calla o admite varias lecturas
+
+- El Punto de Fuerza dobla el código propio, no los dados del equipo (control de disparo, maniobrabilidad, escala).
+- Si llevas varias piezas de armadura, cuenta la mejor protección de cada tipo. No se suman.
+- El número propuesto para cada dificultad es el central de su intervalo. El director puede cambiarlo en los ajustes o en cada tirada.
+- Razas de la Galaxia no da el Movimiento de la mayoría de especies. En esas no se toca el del personaje.
+- Los efectos de los poderes están resumidos. Consulta la página indicada para el texto completo.
+
+## Desarrollo
+
+```
+cd tools && npm install
+npm run comprobar   # sintaxis, plantillas, manifiesto y compendios
+npm run prueba      # código real contra una imitación de Foundry 13 y 14
+npm run packs       # compila src/packs en packs
+```
+
+Licencia MIT para el código. Fuentes, iconos y procedencia de los datos en [CREDITOS.md](CREDITOS.md).

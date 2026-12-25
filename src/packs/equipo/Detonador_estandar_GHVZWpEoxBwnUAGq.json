@@ -1,0 +1,22 @@
+{
+ "_id": "GHVZWpEoxBwnUAGq",
+ "_key": "!items!GHVZWpEoxBwnUAGq",
+ "name": "Detonador estándar",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/dial-padlock.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "",
+  "precio": "50",
+  "disponibilidad": "1, R",
+  "paqmed": false,
+  "notas": "<p class=\"ref\">Manual, pág. 374</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oyog7I10gHMapWQH",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

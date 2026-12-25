@@ -1,0 +1,39 @@
+{
+ "_id": "WYEJv4ByK2QT1zvX",
+ "_key": "!items!WYEJv4ByK2QT1zvX",
+ "name": "Armonizar con la Fuerza",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil. Modificada por proximidad."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil. Modificada por relación."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada."
+  },
+  "requeridos": "Detectar vida, sentir vida, telepatía proyectiva, telepatía receptiva",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": true,
+  "proximidad": true,
+  "notas": "<p>Varios jedi manifiestan juntos el Lado Luminoso: +5D por participante para resistir poderes del Lado Oscuro.</p><p class=\"ref\">Manual, pág. 174</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rjsLtKLv7Kt51OaW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

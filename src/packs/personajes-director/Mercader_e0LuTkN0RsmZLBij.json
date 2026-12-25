@@ -1,0 +1,214 @@
+{
+ "_id": "e0LuTkN0RsmZLBij",
+ "_key": "!actors!e0LuTkN0RsmZLBij",
+ "name": "Mercader",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/cash.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "2D"
+   },
+   "mec": {
+    "valor": "2D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "Los marginados",
+  "notas": "<p class=\"ref\">Manual, pág. 286</p>"
+ },
+ "items": [
+  {
+   "name": "Bajos fondos",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "hbq9zZGk81oqDGmF",
+   "_key": "!actors.items!e0LuTkN0RsmZLBij.hbq9zZGk81oqDGmF",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Convencer",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "3Q5gJPCOf2a94ljp",
+   "_key": "!actors.items!e0LuTkN0RsmZLBij.3Q5gJPCOf2a94ljp",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Engañar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "0SIVEy843EyjfZpH",
+   "_key": "!actors.items!e0LuTkN0RsmZLBij.0SIVEy843EyjfZpH",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Manejar vehículos repulsados",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "IEmoMxGihlzESUj4",
+   "_key": "!actors.items!e0LuTkN0RsmZLBij.IEmoMxGihlzESUj4",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Negociar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 min-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "WILXsIeGxal3h9ms",
+   "_key": "!actors.items!e0LuTkN0RsmZLBij.WILXsIeGxal3h9ms",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Ropa",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/cog.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "dJpidnruGkbuVTjo",
+   "_key": "!actors.items!e0LuTkN0RsmZLBij.dJpidnruGkbuVTjo",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Datapad",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/tablet.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "Datapad estándar.",
+    "precio": "100; (1.000 con proyector holográfico e intercomunicador integrado).",
+    "disponibilidad": "1",
+    "paqmed": false,
+    "notas": "<p>Habilidad: Programar/reparar computadoras.</p><p>Los datapads pueden usarse para acceder a redes públicas de información o a la HoloRed si se combina con un intercomunicador u otro dispositivo de conexión. Puede cargarse con hasta 5 datacards simultáneamente.</p><p class=\"ref\">Manual, pág. 355</p>"
+   },
+   "_id": "6gPKFAtDLxT4IZT2",
+   "_key": "!actors.items!e0LuTkN0RsmZLBij.6gPKFAtDLxT4IZT2",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Diversas mercancías a la venta",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/cog.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "qmn2ckUpO8skFZ2A",
+   "_key": "!actors.items!e0LuTkN0RsmZLBij.qmn2ckUpO8skFZ2A",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Mercader",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/cash.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "b1gmTSGIFtHD8f9t",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

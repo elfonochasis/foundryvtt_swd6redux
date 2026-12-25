@@ -1,0 +1,26 @@
+{
+ "_id": "mbJ86iqaWUDuH96b",
+ "_key": "!items!mbJ86iqaWUDuH96b",
+ "name": "Traje potenciador Corelliano",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/mecha-head.svg",
+ "system": {
+  "fisico": "1D+2",
+  "energia": "1D",
+  "destreza": "1D",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Traje potenciador corelliano",
+  "precio": "10.000",
+  "disponibilidad": "2, R",
+  "dano": 0,
+  "notas": "<p>+1D+2 contra ataques físicos, +1D contra ataques energéticos, -1D a la Destreza y habilidades relacionadas. Los servos proporcionan una bonificación de +1D a la Fortaleza para tiradas de levantar y para el daño de ataques con armas cuerpo a cuerpo o sin armas. Si el portador no logra una tirada Fácil de manejar trajes potenciadores, o si la armadura queda deshabilitada o sin energía, esta bonificación no se aplica y el portador sufre además una penalización de -1D en Fortaleza y Destreza.</p><p class=\"ref\">Manual, pág. 378</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

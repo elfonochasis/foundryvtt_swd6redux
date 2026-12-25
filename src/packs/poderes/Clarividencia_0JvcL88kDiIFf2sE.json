@@ -1,0 +1,39 @@
+{
+ "_id": "0JvcL88kDiIFf2sE",
+ "_key": "!items!0JvcL88kDiIFf2sE",
+ "name": "Clarividencia",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil, modificada por proximidad. Añade de +5 a +20 a la dificultad si el personaje desea ver algo del pasado. Añade de +10 a +30 para algo del futuro."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "",
+   "texto": "0 – 10 50% 10% 11 – 20 75% 25% 21 – 30 90% 50% 31+ 100% 75% El pasado y el presente están establecidos y es cuestión básicamente de que el jedi tenga percepciones correctas. En cambio, el futuro siempre es fluido, en movimiento, nunca está establecido hasta que se convierte en presente, por eso mismo es mucho más difícil de predecir. Los porcentajes de la tabla son una forma simple de medir la cantidad de información correcta que el personaje recibe de su visión. Por ejemplo, 10% significa que el personaje sólo obtendrá los detalles más básicos de una situación, como “mis amigos están en peligro”. 25% significa que obtiene una visión algo más precisa, pero la mayoría de los detalles importantes no saldrán en la visión. 50% significa que la visión muestra más o menos la mitad. 75% significa que tiene entendimiento de los hechos críticos, pero todavía ignora uno o dos detalles importantes, lo que, por supuesto, puede complicar las cosas. 90% significa tiene una visión bastante precisa de lo que ha pasado o pasará. 100% significa que la visión es precisa y detallada, completada con detalles menores casi triviales. Cuando un personaje usa clarividencia para saber el futuro, el director ha de hacer un esfuerzo honesto para representar correctamente lo que sucederá: si los personajes consiguen un 75%, el director debe tratar de predecir lo que cree que harán y cuál será el resultado. Desde luego, como el futuro es tan fluido, las cosas son susceptibles de cambiar. Clarividencia es una gran herramienta para que el director revele parte de la historia (lo suficiente para estimular a los jugadores sin arruinarla)."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Sentir vida",
+  "tiempo": "Al menos un minuto",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Ve a una persona o lugar en el presente, pasado o futuro. Requiere calma. Porcentaje correcto por margen (pasado o presente / futuro): 0-10, 50/10; 11-20, 75/25; 21-30, 90/50; 31+, 100/75.</p><p class=\"ref\">Manual, pág. 169</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "kv99JeJv2A75WPc1",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

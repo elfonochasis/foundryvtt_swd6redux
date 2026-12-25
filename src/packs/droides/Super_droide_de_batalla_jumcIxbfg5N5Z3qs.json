@@ -1,0 +1,257 @@
+{
+ "_id": "jumcIxbfg5N5Z3qs",
+ "_key": "!actors!jumcIxbfg5N5Z3qs",
+ "name": "Súper droide de batalla",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/android-mask.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "2D"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 10,
+  "movimientoTexto": "10",
+  "tamano": "1,8 metros de estatura",
+  "categoria": "Droide de batalla serie B2 de Baktoid Combat Automata",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Rifle bláster montado (5D de daño, alcance: 3-30/100/300)</li><li>Receptor remoto (5.000 km de alcance, con procesador local de respaldo)</li><li>Armadura ligera (+1D a la Fortaleza para resistir daño)</li><li>Vocalizador (el droide puede replicar el habla de seres orgánicos)</li></ul><p>Precio: 3.300 créditos. Disponibilidad: 3, X</p><p class=\"ref\">Manual, pág. 399</p>"
+ },
+ "items": [
+  {
+   "name": "Armas blancas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Rq9vmqArTtBzfmEm",
+   "_key": "!actors.items!jumcIxbfg5N5Z3qs.Rq9vmqArTtBzfmEm",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "YqGXD8KJ7vIWqceG",
+   "_key": "!actors.items!jumcIxbfg5N5Z3qs.YqGXD8KJ7vIWqceG",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Blásteres: rifle bláster",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "Blásteres",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "QAmJ3SHuumD66rsN",
+   "_key": "!actors.items!jumcIxbfg5N5Z3qs.QAmJ3SHuumD66rsN",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Blásteres en vehículos",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "RQxThBNb8M8wcSiv",
+   "_key": "!actors.items!jumcIxbfg5N5Z3qs.RQxThBNb8M8wcSiv",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "TSbHbLNTJiuaKdzy",
+   "_key": "!actors.items!jumcIxbfg5N5Z3qs.TSbHbLNTJiuaKdzy",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "8LXRkKKjbi93rVqd",
+   "_key": "!actors.items!jumcIxbfg5N5Z3qs.8LXRkKKjbi93rVqd",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Rifle bláster montado",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bolter-gun.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 3,
+     "corto": 30,
+     "medio": 100,
+     "largo": 300
+    },
+    "alcanceTexto": "3-30/100/300",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Rifle bláster montado (5D de daño, alcance: 3-30/100/300)</p>"
+   },
+   "_id": "6o3XLyyGimkGsAeh",
+   "_key": "!actors.items!jumcIxbfg5N5Z3qs.6o3XLyyGimkGsAeh",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Armadura ligera",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+   "system": {
+    "fisico": "1D",
+    "energia": "1D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>Armadura ligera (+1D a la Fortaleza para resistir daño)</p>"
+   },
+   "_id": "84bxuCzYbDhapr5j",
+   "_key": "!actors.items!jumcIxbfg5N5Z3qs.84bxuCzYbDhapr5j",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Súper droide de batalla",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/android-mask.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "FJLHiGJjIxbPJXN9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

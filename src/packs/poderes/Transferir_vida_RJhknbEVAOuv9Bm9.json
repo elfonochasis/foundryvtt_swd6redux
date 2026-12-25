@@ -1,0 +1,39 @@
+{
+ "_id": "RJhknbEVAOuv9Bm9",
+ "_key": "!items!RJhknbEVAOuv9Bm9",
+ "name": "Transferir vida",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/lightning-storm.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "heroica",
+   "texto": "Heroica, modificada por relación. Si la víctima no está de acuerdo, aumenta la dificultad en +15."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "heroica",
+   "texto": "Heroica, modificada por proximidad. Si el objetivo no está de acuerdo, aumenta la dificultad en +15."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Variable, dependiendo de si está de acuerdo y de la afinidad con la Fuerza."
+  },
+  "requeridos": "Absorber/disipar energía, acelerar la curación, acelerar la curación ajena, alimentarse del Lado Oscuro, atenuar sentidos ajenos, clarividencia, controlar el dolor, controlar el dolor ajeno, detectar vida, devolver la consciencia, herir/matar, hibernar, incrementar los sentidos, infligir dolor, neutralizar veneno, nublar la mente, permanecer consciente, reducir herida, resistir aturdimiento, sentir la Fuerza, sentir vida, telepatía proyectiva, telepatía receptiva, telequinesis, transferir Fuerza, vacío",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 2,
+  "relacion": true,
+  "proximidad": true,
+  "notas": "<p>Traslada la energía vital del usuario a otro cuerpo.</p><p class=\"ref\">Manual, pág. 178</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rjsLtKLv7Kt51OaW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

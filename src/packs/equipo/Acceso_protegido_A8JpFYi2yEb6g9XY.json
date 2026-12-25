@@ -1,0 +1,22 @@
+{
+ "_id": "A8JpFYi2yEb6g9XY",
+ "_key": "!items!A8JpFYi2yEb6g9XY",
+ "name": "Acceso protegido",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Desconexión Sesura de Kalibac Industries",
+  "precio": "50",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>El acceso protegido a los circuitos evita que cualquiera tenga acceso al interruptor de desconexión del droide. Este sistema mueve los interruptores de activación y desactivación del exterior al interior del chasis del droide. Por tanto, hay que deshabilitar o someter al droide antes de poder apagarlo.</p><p class=\"ref\">Manual, pág. 418</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

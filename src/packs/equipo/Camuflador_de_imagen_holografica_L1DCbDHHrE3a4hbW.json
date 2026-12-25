@@ -1,0 +1,22 @@
+{
+ "_id": "L1DCbDHHrE3a4hbW",
+ "_key": "!items!L1DCbDHHrE3a4hbW",
+ "name": "Camuflador de imagen holográfica",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/holosphere.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Sistema de camuflaje holográfico",
+  "precio": "20.000",
+  "disponibilidad": "3, R o X",
+  "paqmed": false,
+  "notas": "<p>Los camufladores son una serie de proyectores holográficos instalados en varios puntos del exterior del droide. Los proyectores le permiten disfrazarse proyectando una serie de imágenes capaces de ajustarse a sus movimientos e incluso de sincronizarse con su vocalizador. Se requiere una tirada Muy Difícil de buscar para detectar la ilusión, aunque sensores, cámaras y droides tienen una bonificación de +2D para detectarla. Un modelo avanzado, al doble de precio, incluye nodos sensores que rastrean otros diversos factores, como la temperatura ambiente y las condiciones climáticas, haciendo que la imagen reaccione a esas variables. Esto aumenta la dificultad de buscar a Heroica y disminuye a +1D la bonificación de los examinadores electrónicos (cámaras, sensores y droides).</p><p class=\"ref\">Manual, pág. 418</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

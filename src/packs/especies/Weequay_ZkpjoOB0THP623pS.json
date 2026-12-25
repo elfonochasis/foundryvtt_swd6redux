@@ -1,0 +1,52 @@
+{
+ "_id": "ZkpjoOB0THP623pS",
+ "_key": "!items!ZkpjoOB0THP623pS",
+ "name": "Weequay",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D+1"
+   },
+   "mec": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D+2"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (Manual)",
+  "tamano": "1.6 a 1.8 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Comunicación por feromonas:</strong> Los weequay del mismo clan pueden comunicarse entre ellos a una distancia de algunos metros expresando ideas sencillas a través de sus feromonas para que los otros weequay presentes que sean del mismo clan puedan oler el mensaje.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 59</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

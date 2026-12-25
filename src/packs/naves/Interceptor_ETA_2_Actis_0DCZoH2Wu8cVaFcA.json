@@ -1,0 +1,185 @@
+{
+ "_id": "0DCZoH2Wu8cVaFcA",
+ "_key": "!actors!0DCZoH2Wu8cVaFcA",
+ "name": "Interceptor ETA-2 Actis",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/starfighter.svg",
+ "system": {
+  "modelo": "Interceptor Eta-2 Clase Actis de Kuat Systems Engineering",
+  "clase": "Interceptor",
+  "escala": "caza",
+  "tamano": "5,47 metros",
+  "habilidad": "Pilotar cazas espaciales",
+  "especializacion": "Eta-2",
+  "tripulacion": "1 y droide astromecánico (pueden combinarse)",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "*",
+    "especializacion": "",
+    "codigo": "4D"
+   }
+  ],
+  "tripulacionTexto": "Todas las habilidades típicamente a 4D",
+  "pasajeros": "",
+  "carga": "60 kilogramos",
+  "precio": "290.000 (nuevo), 140.000 (usado)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "2 días (1 semana con anillo propulsor)",
+  "maniobrabilidad": "4D",
+  "movimiento": 450,
+  "velocidad": "1.300 km/h",
+  "espacio": 12,
+  "resistencia": "2D+1",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 1.0,
+   "emergencia": 0
+  },
+  "computadora": "Usa un droide astromecánico programado con 10 saltos",
+  "sensores": {
+   "pasivo": "10/0D",
+   "exploracion": "15/1D",
+   "busqueda": "20/2D",
+   "enfocados": "2/2D+1"
+  },
+  "notas": "<p>Todas las habilidades típicamente a 4D</p><p>El Eta-7 requiere un módulo hiperespacial aparte en forma de anillo propulsor (el anillo propulsor hiperimpulsor de TransGalMeg Industries). Acoplarse con el anillo cuesta 3 turnos y requiere una tirada Difícil de pilotar cazas espaciales (la maniobrabilidad del caza cuenta para esta tirada).</p><p class=\"ref\">Manual, pág. 458</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones láser (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1200,
+     "largo": 2500
+    },
+    "alcanceAtmTexto": "100-300/1,2/2,5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "3D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "qIJPjM44lrH1Nqa4",
+   "_key": "!actors.items!0DCZoH2Wu8cVaFcA.qIJPjM44lrH1Nqa4",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Cañones iónicos ligeros (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 10,
+     "largo": 20
+    },
+    "alcanceTexto": "1-3/10/20",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1000,
+     "largo": 2000
+    },
+    "alcanceAtmTexto": "100-300/1/2 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "3D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": true,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "NN5kzkBmEWWz1x08",
+   "_key": "!actors.items!0DCZoH2Wu8cVaFcA.NN5kzkBmEWWz1x08",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Interceptor ETA-2 Actis",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/starfighter.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "5I2PwAvx9CG47b13",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,458 @@
+{
+ "_id": "uxoALIjAMgMwQG6E",
+ "_key": "!actors!uxoALIjAMgMwQG6E",
+ "name": "Soldado de asalto de las nieves",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/spartan-helmet.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "2D"
+   },
+   "mec": {
+    "valor": "2D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "El Imperio Galáctico",
+  "notas": "<p class=\"ref\">Manual, pág. 282</p>"
+ },
+ "items": [
+  {
+   "name": "Artillería bláster",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "xTKcR9ycd2EMZ9Va",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.xTKcR9ycd2EMZ9Va",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "JJnDaMJGi4E9r4Dd",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.JJnDaMJGi4E9r4Dd",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Bloquear desarmado",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "X0eiFnTs7kYPgcNM",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.X0eiFnTs7kYPgcNM",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "xus7LQK47dAqpm1L",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.xus7LQK47dAqpm1L",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "JXLihUbee06GZjca",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.JXLihUbee06GZjca",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "eA6dXQIsFwnvNsxa",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.eA6dXQIsFwnvNsxa",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Supervivencia: ártico",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "Supervivencia",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "KQW6E9RAqpbiinfM",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.KQW6E9RAqpbiinfM",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Pistola bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/blaster.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "pistola bláster",
+    "escala": "personaje",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 10,
+     "medio": 30,
+     "largo": 120
+    },
+    "alcanceTexto": "3-10/30/120",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 100,
+     "max": 100
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Pistola bláster",
+    "precio": "500 (cargador de energía: 25)",
+    "disponibilidad": "1, T, R o X",
+    "notas": "<p class=\"ref\">Manual, pág. 371</p>"
+   },
+   "_id": "QJ05YhHkUayI2lH6",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.QJ05YhHkUayI2lH6",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Rifle bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bolter-gun.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "rifle bláster",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 30,
+     "medio": 100,
+     "largo": 300
+    },
+    "alcanceTexto": "3-30/100/300",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 100,
+     "max": 100
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Rifle bláster",
+    "precio": "1.000 (cargador de energía: 25)",
+    "disponibilidad": "2, X",
+    "notas": "<p>Si se pasa un turno para apuntar utilizando la culata retráctil y el visor, el personaje recibe una bonificación de +1D en blásteres.</p><p class=\"ref\">Manual, pág. 371</p>"
+   },
+   "_id": "fJ6er4vswouOspBE",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.fJ6er4vswouOspBE",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Granada de fragmentación",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/grenade.svg",
+   "system": {
+    "clase": "explosivo",
+    "habilidad": "Granadas",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D/4D/3D/2D",
+    "danoMax": "",
+    "tramos": "5D/4D/3D/2D",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 7,
+     "medio": 20,
+     "largo": 40
+    },
+    "alcanceTexto": "3-7/20/40",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "0-2/4/6/10",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Granada",
+    "precio": "200",
+    "disponibilidad": "1, R",
+    "notas": "<p class=\"ref\">Manual, pág. 375</p>"
+   },
+   "_id": "WoRl9Axe2DFAciMS",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.WoRl9Axe2DFAciMS",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Raciones de comida y bebida",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/canned-fish.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "IJ80yfFmofu2BFOv",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.IJ80yfFmofu2BFOv",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  },
+  {
+   "name": "Bengalas iónicas",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/cog.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "AtV6n8Yj1ie951H9",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.AtV6n8Yj1ie951H9",
+   "effects": [],
+   "flags": {},
+   "sort": 110,
+   "folder": null
+  },
+  {
+   "name": "Armadura de explorador",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+   "system": {
+    "fisico": "1D",
+    "energia": "1D",
+    "destreza": "1D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>+1D físicos y energía, -1D Destreza y habilidades relacionadas</p>"
+   },
+   "_id": "AAO4qZBdQmwUWrFX",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.AAO4qZBdQmwUWrFX",
+   "effects": [],
+   "flags": {},
+   "sort": 120,
+   "folder": null
+  },
+  {
+   "name": "Botas de agarre al terreno",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/cog.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": "<p>+1D a trepar</p>"
+   },
+   "_id": "nPiUC9YFL5ri93yy",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.nPiUC9YFL5ri93yy",
+   "effects": [],
+   "flags": {},
+   "sort": 130,
+   "folder": null
+  },
+  {
+   "name": "Kit de supervivencia",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/light-backpack.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "Kit de supervivencia de Chedak.",
+    "precio": "1.000",
+    "disponibilidad": "2",
+    "paqmed": false,
+    "notas": "<p>Un kit de supervivencia contiene: • 2 cantimploras de condensación con purificación de agua. Se requiere una tirada Muy Fácil de supervivencia para su uso. El tiempo medio de filtración es de 5 minutos. La unidad avisará al usuario cuando el proceso de limpieza se haya completado. • Un saco de dormir. • Raciones de comida para una semana. • Dos varas luminosas. • Dos máscaras para respirar, 24 filtros y 12 cartuchos de aire. • Una capa todo-clima.</p><p class=\"ref\">Manual, pág. 360</p>"
+   },
+   "_id": "ZLgoksio1uOejwRo",
+   "_key": "!actors.items!uxoALIjAMgMwQG6E.ZLgoksio1uOejwRo",
+   "effects": [],
+   "flags": {},
+   "sort": 140,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Soldado de asalto de las nieves",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/spartan-helmet.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "GmDnQAm0mkIWkZPj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

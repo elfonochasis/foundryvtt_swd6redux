@@ -1,0 +1,19 @@
+{
+ "_id": "ojtS8OfWLlSxgnpa",
+ "_key": "!items!ojtS8OfWLlSxgnpa",
+ "name": "Objetivo de asesinato",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "3D",
+  "notas": "<p>Alguien ha puesto precio a su vida.</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

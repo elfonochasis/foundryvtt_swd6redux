@@ -1,0 +1,23 @@
+{
+ "_id": "68ku5EGMzBpZzc9S",
+ "_key": "!items!68ku5EGMzBpZzc9S",
+ "name": "Reparar vehículos terrestres",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de vehículo terrestre (Vehículo Compacto de Asalto, Juggernaut).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

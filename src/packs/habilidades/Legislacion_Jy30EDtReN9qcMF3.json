@@ -1,0 +1,23 @@
+{
+ "_id": "Jy30EDtReN9qcMF3",
+ "_key": "!items!Jy30EDtReN9qcMF3",
+ "name": "Legislación",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/brain.svg",
+ "system": {
+  "atributo": "con",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Leyes y procedimientos de planetas u organizaciones particulares (Alderaan, Tatooine, el Imperio, la Alianza Rebelde).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G58Ypd0iywqzhJFs",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

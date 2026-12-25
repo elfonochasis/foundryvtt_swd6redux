@@ -1,0 +1,22 @@
+{
+ "_id": "dDAQVxfoGe0DpSFJ",
+ "_key": "!items!dDAQVxfoGe0DpSFJ",
+ "name": "Hiperimpulsor X4",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rocket-thruster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "ATX-5 de Rendili StarDrive",
+  "precio": "4.000 más costes de instalación",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Peso: 10 toneladas métricas.</p><p class=\"ref\">Manual, pág. 482</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

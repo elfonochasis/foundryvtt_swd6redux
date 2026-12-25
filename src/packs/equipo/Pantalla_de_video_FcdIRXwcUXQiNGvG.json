@@ -1,0 +1,22 @@
+{
+ "_id": "FcdIRXwcUXQiNGvG",
+ "_key": "!items!FcdIRXwcUXQiNGvG",
+ "name": "Pantalla de vídeo",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/holosphere.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Pantalla de vídeo integrada",
+  "precio": "10 créditos por centímetro cuadrado de pantalla.",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>La pantalla de vídeo integrada muestra texto, traducciones, diagnósticos, programación, imágenes y otra información. El tamaño de la pantalla estará entre los 5 cm y los 25 cm de lado.</p><p class=\"ref\">Manual, pág. 421</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

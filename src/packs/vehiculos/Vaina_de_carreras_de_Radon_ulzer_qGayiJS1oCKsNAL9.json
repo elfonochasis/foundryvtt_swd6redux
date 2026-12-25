@@ -1,0 +1,68 @@
+{
+ "_id": "qGayiJS1oCKsNAL9",
+ "_key": "!actors!qGayiJS1oCKsNAL9",
+ "name": "Vaina de carreras de Radon-ulzer",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/rocket.svg",
+ "system": {
+  "modelo": "620C de Radon-Ulzer",
+  "clase": "Vaina de carreras",
+  "escala": "deslizador",
+  "tamano": "7 metros",
+  "habilidad": "",
+  "especializacion": "",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "",
+  "pasajeros": "Ninguno",
+  "carga": "5 kilogramos",
+  "precio": "8.000 (nueva), 6.000 (usada)",
+  "cobertura": "1/2",
+  "techo": "105 metros",
+  "autonomia": "",
+  "maniobrabilidad": "1D",
+  "movimiento": 325,
+  "velocidad": "945 km/h",
+  "espacio": 0,
+  "resistencia": "2D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 439</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Vaina de carreras de Radon-ulzer",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/rocket.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "5m9g3O1FXX3C3cYJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,399 @@
+{
+ "_id": "hPTu6MLO25u6cHyG",
+ "_key": "!actors!hPTu6MLO25u6cHyG",
+ "name": "Fragata del Clan Bancario",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/spaceship.svg",
+ "system": {
+  "modelo": "Fragata Estelar Clase Munificente de Hoersch-Kessel Drive / Gwori Revolutionary Industries",
+  "clase": "Fragata",
+  "escala": "capital",
+  "tamano": "825 metros",
+  "habilidad": "Pilotar naves capitales",
+  "especializacion": "Fragata de Clan Bancario",
+  "tripulacion": "200, artilleros: 114, tripulación mínima: 75/+15",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "",
+  "pasajeros": "150.000 (droides de batalla desactivados, no pueden estar activados a bordo más de 2.000 al mismo tiempo)",
+  "carga": "40.000 toneladas métricas",
+  "precio": "No disponible para la venta (valorado en 57 millones)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "2 años",
+  "maniobrabilidad": "2D",
+  "movimiento": 0,
+  "velocidad": "",
+  "espacio": 6,
+  "resistencia": "3D+2",
+  "escudos": {
+   "total": "2D+1"
+  },
+  "hiperimpulsor": {
+   "principal": 1.0,
+   "emergencia": 10.0
+  },
+  "computadora": "Sí",
+  "sensores": {
+   "pasivo": "40/1D",
+   "exploracion": "70/2D",
+   "busqueda": "100/3D",
+   "enfocados": "4/3D+2"
+  },
+  "notas": "<p>Complemento de cazas espaciales: 12 naves de desembarco / lanzaderas</p><p class=\"ref\">Manual, pág. 470</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones turboláser pesados (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-turret.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "8D",
+    "danoTexto": "8D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 15,
+     "medio": 35,
+     "largo": 75
+    },
+    "alcanceTexto": "3-15/35/75",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "35",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "3FBWEtFO4qdhLVQp",
+   "_key": "!actors.items!hPTu6MLO25u6cHyG.3FBWEtFO4qdhLVQp",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Cañones iónicos pesados (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "6D",
+    "danoTexto": "6D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 15,
+     "medio": 35,
+     "largo": 75
+    },
+    "alcanceTexto": "3-15/35/75",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "3D",
+    "angulo": "Frontal",
+    "artilleros": "20",
+    "tipoDano": "energia",
+    "ionico": true,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "9nOaJuFUBLdXBPfP",
+   "_key": "!actors.items!hPTu6MLO25u6cHyG.9nOaJuFUBLdXBPfP",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Cañones turboláser gemelos",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-turret.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 15,
+     "medio": 35,
+     "largo": 75
+    },
+    "alcanceTexto": "3-15/35/75",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "4D",
+    "angulo": "5 baterías izquierdas, 5 baterías derechas, 3 baterías traseras",
+    "artilleros": "2",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 26,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "OasC9rFsT5YE0XXB",
+   "_key": "!actors.items!hPTu6MLO25u6cHyG.OasC9rFsT5YE0XXB",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Turboláseres ligeros",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-turret.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "2D",
+    "danoTexto": "2D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 15,
+     "medio": 35,
+     "largo": 75
+    },
+    "alcanceTexto": "3-15/35/75",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "4D",
+    "angulo": "Torreta parcial (2 baterías frontal / izquierda, 2 baterías frontal / derecha)",
+    "artilleros": "1",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 20,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "X14Y23kVftNXfeGj",
+   "_key": "!actors.items!hPTu6MLO25u6cHyG.X14Y23kVftNXfeGj",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Cañones láser de defensa de punto",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 10,
+     "largo": 20
+    },
+    "alcanceTexto": "1-3/10/20",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "4D",
+    "angulo": "4 baterías frontales, 5 baterías izquierdas, 5 baterías derechas, 5 baterías traseras",
+    "artilleros": "1",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 38,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "GUBRCRLwYY77SCNk",
+   "_key": "!actors.items!hPTu6MLO25u6cHyG.GUBRCRLwYY77SCNk",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Inhibidor de hiperonda",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Comunicaciones",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "2D",
+    "danoTexto": "El poderoso equipo de comunicaciones puede usarse también para ofuscar a las naves enemigas en el espacio cercano, causándoles una penalización a las tiradas de sensores y de comunicaciones (-2D a los cazas espaciales, -1D+1 a los transportes espaciales y -2 a las naves capitales). La misma penalización se aplica al control de disparo de cualquier arma que dispare contra la fragata (aunque el control de disparo no puede bajarse de 0D). El inhibidor es lo bastante selectivo para no afectar a naves amigas, pero no lo bastante potente para afectar a estaciones espaciales.",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 15,
+     "medio": 35,
+     "largo": 75
+    },
+    "alcanceTexto": "3-15/35/75",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "Todos",
+    "artilleros": "10",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "y4eEIinHejhbbmPb",
+   "_key": "!actors.items!hPTu6MLO25u6cHyG.y4eEIinHejhbbmPb",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Fragata del Clan Bancario",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/spaceship.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "hNGCtugR4JgHglK5",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

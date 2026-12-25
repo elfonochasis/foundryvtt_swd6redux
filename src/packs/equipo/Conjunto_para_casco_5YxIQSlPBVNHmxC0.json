@@ -1,0 +1,22 @@
+{
+ "_id": "5YxIQSlPBVNHmxC0",
+ "_key": "!items!5YxIQSlPBVNHmxC0",
+ "name": "Conjunto para casco",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/full-motorcycle-helmet.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "HTP-40 de Corellian Engineering",
+  "precio": "4.000",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>El casco contiene un intercomunicador de activación por voz. El sistema de adquisición de objetivos añade +1D a las tiradas de Percepción en situaciones de baja visibilidad y +1D a las habilidades de armas a distancia contra objetivos que se mueven a más de 10 metros por turno.</p><p class=\"ref\">Manual, pág. 363</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "qUz1HMiTeNIfRKp7",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

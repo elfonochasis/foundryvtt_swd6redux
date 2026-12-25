@@ -1,0 +1,39 @@
+{
+ "_id": "STS8UmUOakfvS7d4",
+ "_key": "!items!STS8UmUOakfvS7d4",
+ "name": "Grito de Fuerza",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Un jedi oscuro furioso debe superar voluntad Difícil o liberarlo: causa un daño igual a su alterar a todos los seres a 50 metros, incluido él. Quienes perciben la Fuerza resisten con alterar. Los códigos del jedi oscuro bajan 2D durante una hora.</p><p class=\"ref\">Manual, pág. 178</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rjsLtKLv7Kt51OaW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

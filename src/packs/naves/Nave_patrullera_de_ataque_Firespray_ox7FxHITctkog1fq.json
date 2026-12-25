@@ -1,0 +1,124 @@
+{
+ "_id": "ox7FxHITctkog1fq",
+ "_key": "!actors!ox7FxHITctkog1fq",
+ "name": "Nave patrullera / de ataque Firespray",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/spaceship.svg",
+ "system": {
+  "modelo": "Nave patrullera clase Firespray de Kuat Systems Engineering",
+  "clase": "",
+  "escala": "caza",
+  "tamano": "21,5 metros",
+  "habilidad": "Transportes espaciales",
+  "especializacion": "Nave patrullera / de ataque Firespray",
+  "tripulacion": "1; artilleros: 2",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "",
+  "pasajeros": "4",
+  "carga": "70 toneladas métricas",
+  "precio": "120.000 (nuevo); 45.000 (usado)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "1 mes",
+  "maniobrabilidad": "1D",
+  "movimiento": 295,
+  "velocidad": "850 km/h",
+  "espacio": 5,
+  "resistencia": "4D",
+  "escudos": {
+   "total": "1D"
+  },
+  "hiperimpulsor": {
+   "principal": 3.0,
+   "emergencia": 15.0
+  },
+  "computadora": "Sí",
+  "sensores": {
+   "pasivo": "10/0D",
+   "exploracion": "25/1D",
+   "busqueda": "50/1D+1",
+   "enfocados": "2/2D"
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 477</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones bláster gemelos (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 10,
+     "largo": 20
+    },
+    "alcanceTexto": "1-3/10/20",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1000,
+     "largo": 2000
+    },
+    "alcanceAtmTexto": "100-300/1/2 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Torreta",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "xY3Ufvwvqne8SYeQ",
+   "_key": "!actors.items!ox7FxHITctkog1fq.xY3Ufvwvqne8SYeQ",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Nave patrullera / de ataque Firespray",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/spaceship.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "I8zPO1WcMi9nubkz",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

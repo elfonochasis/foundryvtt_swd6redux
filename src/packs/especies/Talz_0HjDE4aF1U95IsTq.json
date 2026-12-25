@@ -1,0 +1,52 @@
+{
+ "_id": "0HjDE4aF1U95IsTq",
+ "_key": "!items!0HjDE4aF1U95IsTq",
+ "name": "Talz",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "11D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D+2",
+    "max": "4D+2"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "per": {
+    "min": "2D+1",
+    "max": "4D+1"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D"
+   }
+  },
+  "movimiento": {
+   "base": 8,
+   "max": 10
+  },
+  "movimientoTexto": "8/10",
+  "tamano": "2-2,2 metros de estatura",
+  "capacidades": "<h4>Factores históricos</h4><ul><li><strong>Esclavitud:</strong> Una de las pocas cosas que enojarán a un talz es la esclavitud de su pueblo. Si tienen una causa que se toman como algo personal, esa es la emancipación de su pueblo.</li></ul><p class=\"ref\">Manual, pág. 315</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

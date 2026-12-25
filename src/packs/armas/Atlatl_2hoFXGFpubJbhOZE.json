@@ -1,0 +1,57 @@
+{
+ "_id": "2hoFXGFpubJbhOZE",
+ "_key": "!items!2hoFXGFpubJbhOZE",
+ "name": "Atlatl",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/thrown-spear.svg",
+ "system": {
+  "clase": "cuerpo",
+  "habilidad": "Armas blancas",
+  "especializacion": "atlatl",
+  "escala": "personaje",
+  "dano": "FOR+1D",
+  "danoTexto": "FOR+1D (máximo: 5D), 3D (daño aturdidor o de ionización, bola de energía)",
+  "danoMax": "5D",
+  "tramos": "",
+  "dificultad": "Muy Fácil",
+  "alcance": {
+   "min": 0,
+   "corto": 10,
+   "medio": 20,
+   "largo": 40
+  },
+  "alcanceTexto": "10/20/40 (bola de energía)",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 1,
+   "max": 1
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Arma de cuerpo a cuerpo o arrojadiza (con bolas de energía).",
+  "precio": "50",
+  "disponibilidad": "3, R",
+  "notas": "<p>Habilidad alternativa: Armas arrojadizas: atlatl.</p><p class=\"ref\">Manual, pág. 365</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z9dmU20iNZu2e1b8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

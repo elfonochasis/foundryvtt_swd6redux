@@ -1,0 +1,19 @@
+{
+ "_id": "Fn6KK6OlSssev6d9",
+ "_key": "!items!Fn6KK6OlSssev6d9",
+ "name": "Derribo inmediato",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Moderada</p><p>Si el ataque del personaje es exitoso (y no es esquivado ni bloqueado) y si la tirada de habilidad supera el número de dificultad requerido, el objetivo es derribado contra el suelo. El personaje que cae debe esperar al turno siguiente para levantarse o bien hacerlo en el mismo turno, sufriendo penalización por acción múltiple.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

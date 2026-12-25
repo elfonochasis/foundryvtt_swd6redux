@@ -1,0 +1,724 @@
+{
+ "_id": "8mcDX2Sr8q50EMOG",
+ "_key": "!actors!8mcDX2Sr8q50EMOG",
+ "name": "Tahúr",
+ "type": "personaje",
+ "img": "systems/swd6redux/icons/actor/poker-hand.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "3D"
+   },
+   "mec": {
+    "valor": "2D+1"
+   },
+   "des": {
+    "valor": "3D+2"
+   },
+   "per": {
+    "valor": "4D"
+   },
+   "for": {
+    "valor": "2D+2"
+   },
+   "tec": {
+    "valor": "2D+1"
+   }
+  },
+  "movimiento": 10,
+  "puntos": {
+   "personaje": 5
+  },
+  "fuerza": {
+   "percibe": false,
+   "puntos": 1,
+   "controlar": "0D",
+   "sentir": "0D",
+   "alterar": "0D"
+  },
+  "creditos": 1000,
+  "detalles": {
+   "tipo": "Tahúr",
+   "especie": "",
+   "cita": ""
+  },
+  "capacidades": "",
+  "notas": "<p>Equipo de la plantilla: Baraja de cartas de sabacc, bláster de bolsillo (3D), ropas que cuestan una semana de trabajo, 1.000 créditos, datapad con más de 2.000 juegos de azar.</p><p class=\"ref\">Manual, pág. 535</p><p>Reparte 7D entre las habilidades de la plantilla (máximo 2D en cada una) desde la pestaña Creación.</p>"
+ },
+ "items": [
+  {
+   "name": "Bajos fondos",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "zU9XJAELnwJ75ak6",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.zU9XJAELnwJ75ak6",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Artillería naval",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "pXKDv8yqtfHjLhOd",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.pXKDv8yqtfHjLhOd",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Burocracia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "7sPsM8MRMlNEJnbn",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.7sPsM8MRMlNEJnbn",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Astrogración",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "dtUat6XIIb5zkjGe",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.dtUat6XIIb5zkjGe",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Empresas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "PxmRxbEhAosE873a",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.PxmRxbEhAosE873a",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Manejar vehículos repulsados",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "BNBKLdFq4YLMEFMz",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.BNBKLdFq4YLMEFMz",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Especies alienígenas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "T9dnyRkZZLhEg1e8",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.T9dnyRkZZLhEg1e8",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Transportes espaciales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "lHcEKH283wyDPfwt",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.lHcEKH283wyDPfwt",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Idiomas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "xJenjO4GAavYetzN",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.xJenjO4GAavYetzN",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Tasar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "ke7UFhNpny5UzPEj",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.ke7UFhNpny5UzPEj",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Armas blancas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "xSOFVqg2lZ1erok1",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.xSOFVqg2lZ1erok1",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  },
+  {
+   "name": "Convencer",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Kz7nYXTofz3OhKGy",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.Kz7nYXTofz3OhKGy",
+   "effects": [],
+   "flags": {},
+   "sort": 110,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "BED4wSwAZod777Ds",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.BED4wSwAZod777Ds",
+   "effects": [],
+   "flags": {},
+   "sort": 120,
+   "folder": null
+  },
+  {
+   "name": "Engañar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "AyinmeRXLTThbFvD",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.AyinmeRXLTThbFvD",
+   "effects": [],
+   "flags": {},
+   "sort": 130,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "6IVaf08knuevKyhX",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.6IVaf08knuevKyhX",
+   "effects": [],
+   "flags": {},
+   "sort": 140,
+   "folder": null
+  },
+  {
+   "name": "Falsificar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "hfiHbI18OrAIOueV",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.hfiHbI18OrAIOueV",
+   "effects": [],
+   "flags": {},
+   "sort": 150,
+   "folder": null
+  },
+  {
+   "name": "Bloquear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "kEkKzsHp10VnENiZ",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.kEkKzsHp10VnENiZ",
+   "effects": [],
+   "flags": {},
+   "sort": 160,
+   "folder": null
+  },
+  {
+   "name": "Juegos de azar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "mlSPFHrsrIeEUIjP",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.mlSPFHrsrIeEUIjP",
+   "effects": [],
+   "flags": {},
+   "sort": 170,
+   "folder": null
+  },
+  {
+   "name": "Bloquear desarmado",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Y9g2hOkelyrGGUkk",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.Y9g2hOkelyrGGUkk",
+   "effects": [],
+   "flags": {},
+   "sort": 180,
+   "folder": null
+  },
+  {
+   "name": "Negociar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 min-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "FFO0GA9hegFjpyVN",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.FFO0GA9hegFjpyVN",
+   "effects": [],
+   "flags": {},
+   "sort": 190,
+   "folder": null
+  },
+  {
+   "name": "Levantar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "mktfH5bVHb6ICmqH",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.mktfH5bVHb6ICmqH",
+   "effects": [],
+   "flags": {},
+   "sort": 200,
+   "folder": null
+  },
+  {
+   "name": "Primeros auxilios",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "5ebZPcEKBGqgxbHo",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.5ebZPcEKBGqgxbHo",
+   "effects": [],
+   "flags": {},
+   "sort": 210,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "hYAX79Tc01AApQgC",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.hYAX79Tc01AApQgC",
+   "effects": [],
+   "flags": {},
+   "sort": 220,
+   "folder": null
+  },
+  {
+   "name": "Programar droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "664s4ZdXzt6aDZXE",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.664s4ZdXzt6aDZXE",
+   "effects": [],
+   "flags": {},
+   "sort": 230,
+   "folder": null
+  },
+  {
+   "name": "Resistencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "GR9DJxl075sy4sTE",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.GR9DJxl075sy4sTE",
+   "effects": [],
+   "flags": {},
+   "sort": 240,
+   "folder": null
+  },
+  {
+   "name": "Reparar droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "enoLfYcJ8XjSgnd0",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.enoLfYcJ8XjSgnd0",
+   "effects": [],
+   "flags": {},
+   "sort": 250,
+   "folder": null
+  },
+  {
+   "name": "Reparar vehículos repulsados",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "0D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "5JSW7c46klQZxmae",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.5JSW7c46klQZxmae",
+   "effects": [],
+   "flags": {},
+   "sort": 260,
+   "folder": null
+  },
+  {
+   "name": "Baraja de cartas de sabacc",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/cog.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "u0R0jdxdXNX2qHKd",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.u0R0jdxdXNX2qHKd",
+   "effects": [],
+   "flags": {},
+   "sort": 270,
+   "folder": null
+  },
+  {
+   "name": "Bláster de bolsillo",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/ray-gun.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "bláster de bolsillo",
+    "escala": "personaje",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 4,
+     "medio": 8,
+     "largo": 12
+    },
+    "alcanceTexto": "3-4/8/12",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 6,
+     "max": 6
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Bláster ocultable",
+    "precio": "275 (cargador de energía: 25)",
+    "disponibilidad": "2, R o X",
+    "notas": "<p class=\"ref\">Manual, pág. 370</p>"
+   },
+   "_id": "iK0o3DhehqIyKI1t",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.iK0o3DhehqIyKI1t",
+   "effects": [],
+   "flags": {},
+   "sort": 280,
+   "folder": null
+  },
+  {
+   "name": "Ropas que cuestan una semana de trabajo",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/cog.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "3wKcifPCTN2CyynX",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.3wKcifPCTN2CyynX",
+   "effects": [],
+   "flags": {},
+   "sort": 290,
+   "folder": null
+  },
+  {
+   "name": "Datapad con más de 2.000 juegos de azar",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/tablet.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "H1utcYAqXSoFFhWN",
+   "_key": "!actors.items!8mcDX2Sr8q50EMOG.H1utcYAqXSoFFhWN",
+   "effects": [],
+   "flags": {},
+   "sort": 300,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Tahúr",
+  "displayName": 20,
+  "actorLink": true,
+  "disposition": 1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/poker-hand.svg"
+  },
+  "sight": {
+   "enabled": true
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

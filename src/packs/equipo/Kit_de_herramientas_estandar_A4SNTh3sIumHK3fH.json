@@ -1,0 +1,22 @@
+{
+ "_id": "A4SNTh3sIumHK3fH",
+ "_key": "!items!A4SNTh3sIumHK3fH",
+ "name": "Kit de herramientas estándar",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/toolbox.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Kit de herramientas típico.",
+  "precio": "650 (el precio individual de cada herramienta se indica a continuación).",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Diversas habilidades de reparación.</p><p>Es necesario este kit de herramientas (o un conjunto de herramientas similar) para usar cualquier habilidad de “reparar”. • Vibrosoldador (50 créditos): Para conectar componentes electrónicos o soldar cables. El contacto accidental causa 1D de daño. • Cortador de fusión (75 créditos): Diseñado para cortar duracero y materiales similares. El contacto accidental causa 5D de daño. • Linterna de trabajo (25 créditos): Ilumina lugares de trabajo donde haya poca luz. Se alimenta con una célula de energía (12 horas). • Llave hidráulica (50 créditos): Aprieta o afloja todo tipo de tornillería. • Soldador de plasma (50 créditos): Une dos superficies. Hace soldaduras desde 0,2 hasta 20 cm de diámetro. • Taladro de rayo (50 créditos): Para perforar agujeros precisos a través de duracero y materiales similares. • Escáner de potencia (150 créditos): Para analizar circuitería. • Palanca de potencia (30 créditos): Para forzar la apertura de cosas. Al usarse para levantar, abrir o apartar cosas, esta herramienta añade desde +1D hasta +3D a la Fortaleza del personaje, dependiendo del modelo. • Repuestos (50 créditos): Varios circuitos, cables y pequeños componentes. • Vibrosierra (75 créditos): Diseñada para cosas que no requieren un cortador de fusión. FOR+1D de daño. • Gafas para soldar (35 créditos): Evitar que te quemes los ojos. • Arnés portaherramientas (10 créditos): Para portar encima las herramientas.</p><p class=\"ref\">Manual, pág. 362</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "7fkpJ5iAjZDixpFn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "gd8T7FXKl6FHcH2z",
+ "_key": "!items!gd8T7FXKl6FHcH2z",
+ "name": "Whiphid",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "11D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 0
+  },
+  "movimientoTexto": "El suplemento no indica el Movimiento.",
+  "tamano": "2 a 2.6 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Garras:</strong> En combate causan FOR+1D de daño.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 60</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

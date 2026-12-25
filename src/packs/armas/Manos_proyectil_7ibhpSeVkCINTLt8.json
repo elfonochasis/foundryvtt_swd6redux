@@ -1,0 +1,57 @@
+{
+ "_id": "7ibhpSeVkCINTLt8",
+ "_key": "!items!7ibhpSeVkCINTLt8",
+ "name": "Manos-proyectil",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Armas de proyectiles",
+  "especializacion": "mano-proyectil",
+  "escala": "personaje",
+  "dano": "3D+2",
+  "danoTexto": "3D+2",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 0,
+   "corto": 2,
+   "medio": 7,
+   "largo": 12
+  },
+  "alcanceTexto": "2/7/12",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Apéndice-proyectil para droide",
+  "precio": "200 (instalación: 250)",
+  "disponibilidad": "2, T",
+  "notas": "<p>Las manos-proyectil pueden usarse para atacar a un objetivo o para apartar un bláster.</p><p class=\"ref\">Manual, pág. 417</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oV5sGICTPGPaZ9eA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "_id": "JkktcKvcF3iBYbXt",
+ "_key": "!items!JkktcKvcF3iBYbXt",
+ "name": "Golpear nervios",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Muy Difícil</p><p>Si tiene éxito, el ataque deja inutilizable una extremidad (brazo o pierna, hay que decidirlo antes de hacer el ataque) durante 3D turnos. Cualquier objeto sujetado por esa extremidad es dejado caer. Si el personaje supera el número de dificultad por 15 o más, el objetivo queda inconsciente.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

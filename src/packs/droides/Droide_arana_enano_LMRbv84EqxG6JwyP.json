@@ -1,0 +1,197 @@
+{
+ "_id": "LMRbv84EqxG6JwyP",
+ "_key": "!actors!LMRbv84EqxG6JwyP",
+ "name": "Droide araña enano",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/spider-bot.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "3D+1"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 10,
+  "movimientoTexto": "10, 4 (excavando)",
+  "tamano": "1,6 metros de alto",
+  "categoria": "Droide araña enano del Gremio de Comercio",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Cañón bláster (9D de daño, alcance: 5-20,100, 200)</li><li>Armadura ligera (+2 a la Fortaleza para resistir daño)</li><li>Intercomunicador</li><li>Garras cavadoras</li><li>Acceso protegido (el interruptor de desconexión del droide está ubicado en el interior)</li><li>Pies magnéticos</li><li>Cerrojo de seguridad</li><li>Equipo sensor mejorado (+2 a todas las tiradas de la habilidad buscar)</li><li>Visión infrarroja (puede ver en la oscuridad hasta a 30 metros)</li><li>Sistema de auto-destrucción</li></ul><p>Precio: 3.500. Disponibilidad: 3, X</p><p class=\"ref\">Manual, pág. 401</p>"
+ },
+ "items": [
+  {
+   "name": "Artillería bláster: cañón bláster",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "Artillería bláster",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "lBVAZyqR8Tst8jgD",
+   "_key": "!actors.items!LMRbv84EqxG6JwyP.lBVAZyqR8Tst8jgD",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Trepar / saltar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "e2RxZHGp7FHkwcLQ",
+   "_key": "!actors.items!LMRbv84EqxG6JwyP.e2RxZHGp7FHkwcLQ",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "UTc2zxi0TlKjWjxN",
+   "_key": "!actors.items!LMRbv84EqxG6JwyP.UTc2zxi0TlKjWjxN",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Cañón bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "9D",
+    "danoTexto": "9D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Cañón bláster (9D de daño, alcance: 5-20,100, 200)</p>"
+   },
+   "_id": "FWR3rQ0aXUjjYk1e",
+   "_key": "!actors.items!LMRbv84EqxG6JwyP.FWR3rQ0aXUjjYk1e",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Armadura ligera",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+   "system": {
+    "fisico": "0D+2",
+    "energia": "0D+2",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>Armadura ligera (+2 a la Fortaleza para resistir daño)</p>"
+   },
+   "_id": "fD0zvGBO83G6j9NW",
+   "_key": "!actors.items!LMRbv84EqxG6JwyP.fD0zvGBO83G6j9NW",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide araña enano",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/spider-bot.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "FJLHiGJjIxbPJXN9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "QK4gh4O1g9YwnZyx",
+ "_key": "!items!QK4gh4O1g9YwnZyx",
+ "name": "Barra de grabación",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/old-microphone.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Dispositivo de almacenamiento de datos.",
+  "precio": "25 (grabadora de audio), 50 (grabadora de vídeo), 100 (grabadora holográfica).",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Audio alcance: 15 metros.</p><p>Puede almacenar hasta 100 horas estándar de audio, 10 horas de vídeo o 1 hora de holografía.</p><p class=\"ref\">Manual, pág. 355</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lBHhA67hGbFrpFeg",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

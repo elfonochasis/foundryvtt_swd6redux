@@ -1,0 +1,52 @@
+{
+ "_id": "lroCfcIcobqQJGa6",
+ "_key": "!items!lroCfcIcobqQJGa6",
+ "name": "Kel dor",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "des": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D+2",
+    "max": "4D+1"
+   },
+   "tec": {
+    "min": "1D+1",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,6 a 2 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Visión con luz escasa:</strong> Pueden ver el doble de lejos que un humano normal en condiciones de poca luz. El director de juego puede permitir a los personajes kel dor hacer las tiradas apropiadas de habilidades basadas en Percepción a una dificultad menor que la de los personajes humanos normales.</li></ul><h4>Factores históricos</h4><ul><li><strong>Dependencia atmosférica:</strong> No pueden sobrevivir sin su atmósfera nativa, y deben portar máscaras respiratorias y gafas protectoras. Sin la máscara y las gafas, un kel dor estará ciego en 5 turnos y deberá hacer una tirada Moderada de Fortaleza o resistencia para permanecer consciente. Cada turno a partir de ahí hace que la dificultad aumente en +3. Una vez inconsciente, recibirá un nivel de daño por turno hasta que se le brinde su atmósfera nativa.</li></ul><p class=\"ref\">Manual, pág. 312</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

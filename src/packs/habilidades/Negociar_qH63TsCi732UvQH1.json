@@ -1,0 +1,23 @@
+{
+ "_id": "qH63TsCi732UvQH1",
+ "_key": "!items!qH63TsCi732UvQH1",
+ "name": "Negociar",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+ "system": {
+  "atributo": "per",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 min-hrs",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo de mercancía que hay que comprar o vender (especia, armas, droides, datapads).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5UlNnCyhsA2pqdKj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

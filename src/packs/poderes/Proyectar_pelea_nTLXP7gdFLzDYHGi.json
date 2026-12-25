@@ -1,0 +1,39 @@
+{
+ "_id": "nTLXP7gdFLzDYHGi",
+ "_key": "!items!nTLXP7gdFLzDYHGi",
+ "name": "Proyectar pelea",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada. Modificada por proximidad."
+  },
+  "requeridos": "Concentración, telequinesis. El objetivo debe estar a la vista del jedi",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Golpea a distancia usando la Fuerza. Puede limitarse a aturdir; causar más daño, o usarlo sin proteger vidas inocentes, da un Punto del Lado Oscuro.</p><p class=\"ref\">Manual, pág. 177</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rjsLtKLv7Kt51OaW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

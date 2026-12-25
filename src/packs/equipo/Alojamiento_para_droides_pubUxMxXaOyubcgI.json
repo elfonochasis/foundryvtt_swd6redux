@@ -1,0 +1,22 @@
+{
+ "_id": "pubUxMxXaOyubcgI",
+ "_key": "!items!pubUxMxXaOyubcgI",
+ "name": "Alojamiento para droides",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/block-house.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Alojamiento interfaz caza espacial/droide",
+  "precio": "10.000 (usualmente incluido en el precio de la nave)",
+  "disponibilidad": "3, R",
+  "paqmed": false,
+  "notas": "<p>Los alojamientos para droides permiten a los astromecánicos combinar copilotaje, monitorización de sistemas, astrogración y operaciones de control de daños para naves con tripulaciones mínimas. Los alojamientos se encuentran mayormente en cazas espaciales, pero pueden hallarse en lanzaderas y en unos pocos deslizadores aéreos selectos. Suelen venir preinstalados, pero ocasionalmente los técnicos se las han arreglado para recuperar o retirar alojamientos de unas naves e instalarlos en otras que normalmente no los portan. Instalar un alojamiento droide en una nave que no fue diseñada para tener uno requiere una tirada Muy Difícil de reparar cazas espaciales, reparar transportes espaciales u otra habilidad de reparación apropiada. Los alojamientos para droide generalmente permiten al droide realizar las siguientes acciones: • Pilotar o copilotar la nave con permiso del piloto, o pilotar la nave si el piloto queda inconsciente. • Levantar, retirar, recargar o variar el ángulo de los escudos deflectores. • Dirigir la potencia a diferentes sistemas. • Hacer tiradas relacionadas con reparaciones según determine el director. • Operar sistemas de comunicaciones y de sensores. • Introducir coordenadas hiperespaciales y activar el hiperimpulsor. • Manejar los sistemas de eyección del droide y del piloto, con permiso del piloto. Las siguientes acciones suelen estar prohibidas, pero dicha prohibición puede ser anulada por el piloto: • Activación y disparo de armas. • Saltar al hiperespacio sin aprobación.</p><p class=\"ref\">Manual, pág. 426</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,260 @@
+{
+ "_id": "CrdAdqMoXHfmbrhG",
+ "_key": "!actors!CrdAdqMoXHfmbrhG",
+ "name": "Fragata Nebulon-b",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/spaceship.svg",
+ "system": {
+  "modelo": "Fragata Nebulon-B de Astilleros Kuat Drive",
+  "clase": "Nave espacial de escolta",
+  "escala": "capital",
+  "tamano": "300 metros",
+  "habilidad": "Pilotar naves capitales",
+  "especializacion": "Nebulon-B",
+  "tripulacion": "854, artilleros: 66, tripulación mínima: 307/+10",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "codigo": "4D+1"
+   },
+   {
+    "habilidad": "Astrogración",
+    "especializacion": "",
+    "codigo": "3D"
+   },
+   {
+    "habilidad": "Escudos de naves capitales",
+    "especializacion": "",
+    "codigo": "3D"
+   },
+   {
+    "habilidad": "Pilotar naves capitales",
+    "especializacion": "",
+    "codigo": "3D+2"
+   },
+   {
+    "habilidad": "Sensores",
+    "especializacion": "",
+    "codigo": "3D+1"
+   }
+  ],
+  "tripulacionTexto": "Artillería naves capitales 4D+1, astrogración 3D, escudos naves capitales 3D, pilotar naves capitales 3D+2, sensores 3D+1",
+  "pasajeros": "75 (tropas)",
+  "carga": "6.000 toneladas métricas",
+  "precio": "No disponible para la venta",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "2 años",
+  "maniobrabilidad": "1D",
+  "movimiento": 280,
+  "velocidad": "850 km/h",
+  "espacio": 4,
+  "resistencia": "3D+2",
+  "escudos": {
+   "total": "2D"
+  },
+  "hiperimpulsor": {
+   "principal": 2.0,
+   "emergencia": 12.0
+  },
+  "computadora": "Sí",
+  "sensores": {
+   "pasivo": "40/1D",
+   "exploracion": "75/2D",
+   "busqueda": "150/3D",
+   "enfocados": "4/4D+2"
+  },
+  "notas": "<p>Complemento de cazas espaciales: 24 cazas</p><p class=\"ref\">Manual, pág. 471</p>"
+ },
+ "items": [
+  {
+   "name": "Baterías turboláser",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-turret.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 15,
+     "medio": 35,
+     "largo": 75
+    },
+    "alcanceTexto": "3-15/35/75",
+    "alcanceAtm": {
+     "min": 6000,
+     "corto": 30000,
+     "medio": 70000,
+     "largo": 150000
+    },
+    "alcanceAtmTexto": "6-30/70/150 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "3D",
+    "angulo": "6 frontal, 3 izquierdo, 3 derecho",
+    "artilleros": "1 (2), 2 (8), 4 (2)",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 12,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "El1TFBBFOfncbfky",
+   "_key": "!actors.items!CrdAdqMoXHfmbrhG.El1TFBBFOfncbfky",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Cañones láser",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "2D",
+    "danoTexto": "2D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 2000,
+     "corto": 6000,
+     "medio": 24000,
+     "largo": 50000
+    },
+    "alcanceAtmTexto": "2-6/24/50 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "6 frontal, 2 izquierdo, 2 derecho, 2 trasero",
+    "artilleros": "1 (8), 2 (4)",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 12,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "8aVKqaAT9pImFv1C",
+   "_key": "!actors.items!CrdAdqMoXHfmbrhG.8aVKqaAT9pImFv1C",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Proyectores de rayos de tracción",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/magnet-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 5,
+     "medio": 15,
+     "largo": 30
+    },
+    "alcanceTexto": "1-5/15/30",
+    "alcanceAtm": {
+     "min": 2000,
+     "corto": 10000,
+     "medio": 30000,
+     "largo": 60000
+    },
+    "alcanceAtmTexto": "2-10/30/60 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "12",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "lIh1HGcL9qT6NnGe",
+   "_key": "!actors.items!CrdAdqMoXHfmbrhG.lIh1HGcL9qT6NnGe",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Fragata Nebulon-b",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/spaceship.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "hNGCtugR4JgHglK5",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

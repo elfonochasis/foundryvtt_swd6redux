@@ -1,0 +1,169 @@
+{
+ "_id": "d2vqYfQwWKN3BGYV",
+ "_key": "!actors!d2vqYfQwWKN3BGYV",
+ "name": "Dragón krayt",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/dragon-head.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "12D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "1D+2"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 15,
+  "movimientoTexto": "15",
+  "tamano": "10 metros de altura, 15-30 metros de longitud.",
+  "categoria": "Carnívoro grande",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Garras:</strong> 8D de daño</li><li><strong>Dientes:</strong> 15D de daño</li><li><strong>Detectar movimiento:</strong> El dragón krayt rastrea a su presa detectando el movimiento. El dragón recibe una bonificación de +1D a la Percepción para detectar objetivos en movimiento. Los personajes que tengan éxito en una tirada Difícil de sigilo podrán permanecer lo bastante quietos para engañar al dragón krayt.</li></ul><p class=\"ref\">Manual, pág. 339</p>"
+ },
+ "items": [
+  {
+   "name": "Garras",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/claw-slashes.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "8D",
+    "danoTexto": "8D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>8D de daño</p>"
+   },
+   "_id": "ZjCD2vh8ibY9W7KN",
+   "_key": "!actors.items!d2vqYfQwWKN3BGYV.ZjCD2vh8ibY9W7KN",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Dientes",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "15D",
+    "danoTexto": "15D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>15D de daño</p>"
+   },
+   "_id": "qDlmvYJsSlISb2L2",
+   "_key": "!actors.items!d2vqYfQwWKN3BGYV.qDlmvYJsSlISb2L2",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Dragón krayt",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/dragon-head.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

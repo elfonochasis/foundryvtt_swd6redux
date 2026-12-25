@@ -1,0 +1,22 @@
+{
+ "_id": "Swj7nQ6f87JJezcY",
+ "_key": "!items!Swj7nQ6f87JJezcY",
+ "name": "Circuitería de coordinación mejorada",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Sistema de coordinación entre droides",
+  "precio": "1.000",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Varias.</p><p>Los cerebros droides trabajan bien sincronizados unos con otros, y la circuitería de coordinación mejorada mejora esta capacidad. Este elemento enlaza rutinas de habilidad de los droides, permitiéndoles cooperar en tareas con mayor efectividad. Cada circuito está codificado para una habilidad concreta. Cuando un droide con circuitería de coordinación mejorada la usa para ayudar a otro droide, ambos ganan una bonificación de +1D+2 en esa habilidad concreta.</p><p class=\"ref\">Manual, pág. 418</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

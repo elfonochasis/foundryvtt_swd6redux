@@ -1,0 +1,39 @@
+{
+ "_id": "pUxCU2gVfH2LU8dg",
+ "_key": "!items!pUxCU2gVfH2LU8dg",
+ "name": "Redirigir energía",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "muydificil",
+   "texto": "Muy Difícil o tirada de esquivar del objetivo."
+  },
+  "requeridos": "Absorber/disipar energía",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Tras absorber un ataque de energía de la Fuerza, lo devuelve. Si falla alterar, sale sin control.</p><p class=\"ref\">Manual, pág. 173</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

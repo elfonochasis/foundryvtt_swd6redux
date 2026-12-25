@@ -1,0 +1,39 @@
+{
+ "_id": "CLn2Ax8pujNQ55rO",
+ "_key": "!items!CLn2Ax8pujNQ55rO",
+ "name": "Sentir el sendero",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada"
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Hibernar, vacío",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Muestra visiones alegóricas sobre si los actos presentes o futuros conducen al Lado Oscuro.</p><p class=\"ref\">Manual, pág. 166</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

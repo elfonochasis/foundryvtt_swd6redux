@@ -1,0 +1,100 @@
+{
+ "_id": "WxdjyIvmkmUqaFQI",
+ "_key": "!actors!WxdjyIvmkmUqaFQI",
+ "name": "Droide de protocolo 3PO",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/vintage-robot.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "3D"
+   },
+   "des": {
+    "valor": "1D"
+   },
+   "for": {
+    "valor": "1D"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 8,
+  "movimientoTexto": "8",
+  "tamano": "1,7 metros de estatura",
+  "categoria": "Droide de relaciones cibernético-humanas 3PO de Cybot Galactica",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Cuerpo humanoide (dos brazos, dos piernas, cabeza)</li><li>Dos sensores visuales y de audio, alcance humano</li><li>Sistema vocalizador de habla/sonidos</li><li>VerboCerebro AA-1</li><li>Módulo de Comunicaciones TransLang III con más de siete millones de idiomas</li></ul><p>Precio: 3.000 (nuevo). Disponibilidad: 2, T</p><p class=\"ref\">Manual, pág. 397</p><p>El sistema vocalizador de palabras/sonidos del droide le hace ser capaz de reproducir virtualmente cualquier sonido que escuche o que esté programado para reproducir.</p>"
+ },
+ "items": [
+  {
+   "name": "Culturas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "4FzgQrXrJ89sqhJd",
+   "_key": "!actors.items!WxdjyIvmkmUqaFQI.4FzgQrXrJ89sqhJd",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Idiomas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "7D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "geDY5o9MpG32E02Z",
+   "_key": "!actors.items!WxdjyIvmkmUqaFQI.geDY5o9MpG32E02Z",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide de protocolo 3PO",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/vintage-robot.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "XtofiKEMMJ0Hk7h9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

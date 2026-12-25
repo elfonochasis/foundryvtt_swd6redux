@@ -1,0 +1,57 @@
+{
+ "_id": "RADu9n2XOmLu9lnV",
+ "_key": "!items!RADu9n2XOmLu9lnV",
+ "name": "Lanza",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/barbed-spear.svg",
+ "system": {
+  "clase": "cuerpo",
+  "habilidad": "Armas blancas",
+  "especializacion": "lanza",
+  "escala": "personaje",
+  "dano": "FOR+1D+1",
+  "danoTexto": "FOR+1D+1, 2D+2 (arrojándola)",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "Fácil",
+  "alcance": {
+   "min": 3,
+   "corto": 10,
+   "medio": 20,
+   "largo": 30
+  },
+  "alcanceTexto": "3-10/20/30",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Lanza típica.",
+  "precio": "60",
+  "disponibilidad": "1",
+  "notas": "<p>Habilidad alternativa: Armas arrojadizas: lanza.</p><p class=\"ref\">Manual, pág. 367</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z9dmU20iNZu2e1b8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

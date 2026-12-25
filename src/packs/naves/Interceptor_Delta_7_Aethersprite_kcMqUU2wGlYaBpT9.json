@@ -1,0 +1,130 @@
+{
+ "_id": "kcMqUU2wGlYaBpT9",
+ "_key": "!actors!kcMqUU2wGlYaBpT9",
+ "name": "Interceptor Delta-7 Aethersprite",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/starfighter.svg",
+ "system": {
+  "modelo": "Caza espacial Delta-7 Clase Aethersprite de Kuat Systems Engineering",
+  "clase": "Caza espacial",
+  "escala": "caza",
+  "tamano": "8 metros",
+  "habilidad": "Pilotar cazas espaciales",
+  "especializacion": "Delta-7",
+  "tripulacion": "1 y droide astromecánico modificado (puede combinar)",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "*",
+    "especializacion": "",
+    "codigo": "4D"
+   }
+  ],
+  "tripulacionTexto": "Todas las habilidades típicamente a 4D",
+  "pasajeros": "",
+  "carga": "60 kilogramos",
+  "precio": "180.000 (nuevo), 145.000 (usado), ambos precios son del mercado negro.",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "1 semana",
+  "maniobrabilidad": "3D",
+  "movimiento": 415,
+  "velocidad": "1.200 km/h",
+  "espacio": 10,
+  "resistencia": "2D",
+  "escudos": {
+   "total": "1D"
+  },
+  "hiperimpulsor": {
+   "principal": 1.0,
+   "emergencia": 0
+  },
+  "computadora": "Usa un droide astromecánico modificado programado con 10 saltos",
+  "sensores": {
+   "pasivo": "25/1D",
+   "exploracion": "45/2D",
+   "busqueda": "65/2D+2",
+   "enfocados": "3/3D+1"
+  },
+  "notas": "<p>Todas las habilidades típicamente a 4D</p><p>El Delta-7 requiere un módulo hiperimpulsor aparte en forma de anillo propulsor (el anillo propulsor hiperimpulsor de TransGalMeg Industries). Acoplarse al anillo requiere 3 turnos y hacer con éxito una tirada de pilotar cazas espaciales (la maniobrabilidad del caza cuenta para esta tirada). Además, el Delta-7 incorpora un droide astromecánico de la serie R4-P, que iba integrado en el caza. Sin el droide apropiado, el piloto sufre una penalización de -1D a sus tiradas de astrogración. El droide inapropiado sufre la misma penalización a sus tiradas de astrogración y de reparar cazas espaciales.</p><p class=\"ref\">Manual, pág. 457</p>"
+ },
+ "items": [
+  {
+   "name": "Láseres duales (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1200,
+     "largo": 2500
+    },
+    "alcanceAtmTexto": "100-300/1,2/2,5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "p6JtWgL5QaS5Gdy2",
+   "_key": "!actors.items!kcMqUU2wGlYaBpT9.p6JtWgL5QaS5Gdy2",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Interceptor Delta-7 Aethersprite",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/starfighter.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "5I2PwAvx9CG47b13",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

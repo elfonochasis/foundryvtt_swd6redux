@@ -1,0 +1,22 @@
+{
+ "_id": "aFiChwVTn2p8FWvy",
+ "_key": "!items!aFiChwVTn2p8FWvy",
+ "name": "Mochila cohete",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/jet-pack.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Mochila cohete DSP-5 de Zanclraman.",
+  "precio": "400",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Manejar mochila cohete.</p><p>La mochila cohete DSP-5 puede cargar hasta 600 kg y moverse hasta 70 metros verticalmente o 160 horizontalmente con una carga. La unidad contiene 12 cargas.</p><p class=\"ref\">Manual, pág. 361</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Cw1PNxAsY3nty3Sj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

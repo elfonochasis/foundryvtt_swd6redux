@@ -1,0 +1,22 @@
+{
+ "_id": "P6KcF3A2Qo7nrQB3",
+ "_key": "!items!P6KcF3A2Qo7nrQB3",
+ "name": "Lector de créditos",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/credits-currency.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Analizador de créditos para droide",
+  "precio": "50",
+  "disponibilidad": "2, T",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Empresas.</p><p>Ya sea una línea de crédito o dinero físico, un lector de créditos determina si los créditos del objetivo son reales o si esa línea de crédito existe. El lector de créditos da al droide una bonificación de +2D contra cualquier tirada de falsificar hecha para falsificar cuentas de crédito o documentos financieros. El droide también puede contar instantáneamente cualquier suma de dinero físico como acción libre.</p><p class=\"ref\">Manual, pág. 420</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

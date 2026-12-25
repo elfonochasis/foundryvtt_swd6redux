@@ -1,0 +1,39 @@
+{
+ "_id": "3sTvF59n5EhxDBG4",
+ "_key": "!items!3sTvF59n5EhxDBG4",
+ "name": "Disipar la fatiga ajena",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada. Modificada por relación."
+  },
+  "requeridos": "Acelerar la curación, acelerar la curación ajena, controlar el dolor, controlar el dolor ajeno, disipar la fatiga",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": true,
+  "proximidad": false,
+  "notas": "<p>Quita la fatiga ya sufrida a otro personaje. Requiere contacto.</p><p class=\"ref\">Manual, pág. 172</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

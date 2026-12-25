@@ -1,0 +1,22 @@
+{
+ "_id": "dcjD6J3e3yVLCugm",
+ "_key": "!items!dcjD6J3e3yVLCugm",
+ "name": "Núcleo oculto",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Sistema de respaldo de las funciones del núcleo",
+  "precio": "200",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>Un núcleo oculto permite al droide conservar toda su programación, mejoras de habilidades y personalidad tras un borrado de memoria. 1D días tras el borrado de memoria, el droide puede intentar hacer una tirada Difícil de programar droides para restaurar su copia de seguridad. Si la tirada falla, el droide puede volver a intentarlo cada 1D días. Para descubrir un núcleo oculto, un personaje debe buscar activamente algo sospechoso en el droide y tener éxito en una tirada de programar droides contra la tirada de voluntad del droide, o bien contra una dificultad Heroica si el droide lleva instalada la versión de lujo (200 créditos más).</p><p class=\"ref\">Manual, pág. 421</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

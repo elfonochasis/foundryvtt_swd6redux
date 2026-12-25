@@ -1,0 +1,57 @@
+{
+ "_id": "2yza3NkH30pK0Zvh",
+ "_key": "!items!2yza3NkH30pK0Zvh",
+ "name": "Granada aturdidora",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/stun-grenade.svg",
+ "system": {
+  "clase": "explosivo",
+  "habilidad": "Granadas",
+  "especializacion": "",
+  "escala": "personaje",
+  "dano": "6D",
+  "danoTexto": "6D/5D/3D/2D (Aturdir)",
+  "danoMax": "",
+  "tramos": "6D/5D/3D/2D",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 7,
+   "medio": 20,
+   "largo": 40
+  },
+  "alcanceTexto": "3-7/20/40",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "0-2/4/6/8",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": true,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Granada aturdidora",
+  "precio": "400",
+  "disponibilidad": "2, R",
+  "notas": "<p>Las granadas aturdidoras son recargables.</p><p class=\"ref\">Manual, pág. 375</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "GwkTD79Cx5iwc9to",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

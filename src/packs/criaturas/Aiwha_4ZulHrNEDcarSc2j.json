@@ -1,0 +1,135 @@
+{
+ "_id": "4ZulHrNEDcarSc2j",
+ "_key": "!actors!4ZulHrNEDcarSc2j",
+ "name": "Aiwha",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/manta-ray.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "1D+1"
+   },
+   "for": {
+    "valor": "6D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "2D+1"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 20,
+  "movimientoTexto": "20 (nadando o volando)",
+  "tamano": "20-30 metros de envergadura Terquedad: 1D",
+  "categoria": "Animal gregario acuático",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Golpear:</strong> Los aiwhas pueden golpear a un oponente, causando un daño igual a Fortaleza+2D.</li></ul><p class=\"ref\">Manual, pág. 335</p>"
+ },
+ "items": [
+  {
+   "name": "Nadar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "tLquVM8bFGPBURTI",
+   "_key": "!actors.items!4ZulHrNEDcarSc2j.tLquVM8bFGPBURTI",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Golpear",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+2D",
+    "danoTexto": "FOR+2D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Los aiwhas pueden golpear a un oponente, causando un daño igual a FOR+2D.</p>"
+   },
+   "_id": "pVfWTR7ijlgL5rS5",
+   "_key": "!actors.items!4ZulHrNEDcarSc2j.pVfWTR7ijlgL5rS5",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Aiwha",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/manta-ray.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

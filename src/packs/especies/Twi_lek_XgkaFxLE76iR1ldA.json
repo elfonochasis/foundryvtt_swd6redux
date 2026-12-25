@@ -1,0 +1,52 @@
+{
+ "_id": "XgkaFxLE76iR1ldA",
+ "_key": "!items!XgkaFxLE76iR1ldA",
+ "name": "Twi’lek",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,6-2,0 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Tentáculos:</strong> Pueden usar sus tentáculos para comunicarse entre sí, incluso en una habitación llena de individuos. El complejo movimiento de los tentáculos es, en realidad, un idioma “secreto” que todos los twi’leks usan con soltura.</li><li><strong>Bonificación de habilidad:</strong> En el momento de generación del personaje, éste recibe 2D por cada 1D colocado en la habilidad convencer.</li></ul><h4>Factores históricos</h4><ul><li><strong>Esclavitud:</strong> La esclavitud está tan asumida como principal comercio de Ryloth, que se piensa que la mayoría de los twi’leks son esclavos o algo parecido, y a menudo son tratados como ciudadanos de segunda (esto es especialmente cierto en el espacio hutt).</li></ul><p class=\"ref\">Manual, pág. 317</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

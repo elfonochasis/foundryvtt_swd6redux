@@ -1,0 +1,22 @@
+{
+ "_id": "hTmE0tCCgdE4tFg0",
+ "_key": "!items!hTmE0tCCgdE4tFg0",
+ "name": "Compartimento de mensajes",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/locked-chest.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Espacio de carga oculto",
+  "precio": "200 (más 200 para un sistema opcional de quemador)",
+  "disponibilidad": "2, X",
+  "paqmed": false,
+  "notas": "<p>Los compartimentos de mensajes son espacios ocultos de almacenaje que pueden instalarse en el torso, la cabeza o las extremidades del droide. El espacio de carga varía con el tamaño del droide. Detectar el compartimento de mensajes requiere una tirada Muy Difícil de buscar. Un elemento común en ese tipo de compartimentos es un quemador, el cual destruye el contenido del compartimento con una breve ráfaga de rayo de plasma disparada por el droide.</p><p class=\"ref\">Manual, pág. 419</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

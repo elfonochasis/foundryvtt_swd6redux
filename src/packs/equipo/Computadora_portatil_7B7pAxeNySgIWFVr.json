@@ -1,0 +1,22 @@
+{
+ "_id": "7B7pAxeNySgIWFVr",
+ "_key": "!items!7B7pAxeNySgIWFVr",
+ "name": "Computadora portátil",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/tablet.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Computadora portátil estándar",
+  "precio": "Varía (ver tabla).",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Programar/reparar computadoras.</p><p>Las computadoras portátiles pueden usarse para acceder a redes de información públicas o para infiltrarse en la HoloRed o en otras redes seguras. Puede cargarse con hasta 5 datacards simultáneamente. Estas computadoras garantizan una bonificación en las tiradas de programar/reparar computadoras relacionadas con cálculos o que impliquen descarga de información. La bonificación depende de la potencia de la computadora. Precio según bonificación: +1: 500, +1D+1: 1.500, +2: 750, +1D+2: 3.000, +1D: 1.000, +2D: 6.000.</p><p class=\"ref\">Manual, pág. 355</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DfeqbRGRKqqpDPqO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

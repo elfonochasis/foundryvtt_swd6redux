@@ -1,0 +1,26 @@
+{
+ "_id": "1C4xlsHJ7NL0GcPi",
+ "_key": "!items!1C4xlsHJ7NL0GcPi",
+ "name": "Armadura caparazón Vonduun",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+ "system": {
+  "fisico": "1D+1",
+  "energia": "1D+1",
+  "destreza": "1D",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Armadura caparazón de los guerreros vonduun",
+  "precio": "No está a la venta",
+  "disponibilidad": "4, X",
+  "dano": 0,
+  "notas": "<p>Brinda una bonificación de +1D+1 a las tiradas de Fortaleza para resistir toda clase de daños, pero reduce la puntuación de la Destreza del portador en -1D.</p><p class=\"ref\">Manual, pág. 376</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "_id": "w0KX7owX87m3EfGl",
+ "_key": "!actors!w0KX7owX87m3EfGl",
+ "name": "Aerodeslizador T-47i de Incom",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/jet-fighter.svg",
+ "system": {
+  "modelo": "Aerodeslizador (civil) T-47I de Incom",
+  "clase": "Aerodeslizador",
+  "escala": "deslizador",
+  "tamano": "4,5 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "aerodeslizador",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "Varía mucho",
+  "pasajeros": "",
+  "carga": "10 kilogramos",
+  "precio": "38.000 (nuevo), 10.000 (usado)",
+  "cobertura": "Total",
+  "techo": "250 metros",
+  "autonomia": "",
+  "maniobrabilidad": "3D",
+  "movimiento": 225,
+  "velocidad": "650 km/h",
+  "espacio": 0,
+  "resistencia": "2D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p>Varía mucho</p><p class=\"ref\">Manual, pág. 437</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Aerodeslizador T-47i de Incom",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/jet-fighter.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "d9EnyvcyF7VIWusF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

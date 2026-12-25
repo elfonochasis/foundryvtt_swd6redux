@@ -1,0 +1,39 @@
+{
+ "_id": "G1wqGkEQRsiDJK6I",
+ "_key": "!items!G1wqGkEQRsiDJK6I",
+ "name": "Telequinesis asesina",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/lightning-storm.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil, modificada por proximidad."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil, modificada por proximidad."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Tirada de controlar o de Percepción del objetivo."
+  },
+  "requeridos": "Controlar el dolor, herir/matar, infligir dolor, sentir vida",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 1,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>La tirada de alterar actúa como daño contra el controlar o la Percepción del objetivo.</p><p class=\"ref\">Manual, pág. 178</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rjsLtKLv7Kt51OaW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

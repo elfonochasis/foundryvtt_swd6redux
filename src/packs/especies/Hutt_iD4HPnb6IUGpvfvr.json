@@ -1,0 +1,52 @@
+{
+ "_id": "iD4HPnb6IUGpvfvr",
+ "_key": "!items!iD4HPnb6IUGpvfvr",
+ "name": "Hutt",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "14D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "0D+1",
+    "max": "3D"
+   },
+   "con": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 4
+  },
+  "movimientoTexto": "0/4 (Manual)",
+  "tamano": "3 a 5 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Resistencia a la Fuerza:</strong> Los hutt doblan su Percepción a la hora de resistir poderes de la Fuerza que utilicen sentir.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 32</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

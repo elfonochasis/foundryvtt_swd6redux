@@ -1,0 +1,39 @@
+{
+ "_id": "afcGD6jEwWjWcxZR",
+ "_key": "!items!afcGD6jEwWjWcxZR",
+ "name": "Devolver la consciencia",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil. Modificada por relación."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil para personajes incapacitados; Difícil para personajes mortalmente heridos."
+  },
+  "requeridos": "Controlar el dolor, permanecer consciente",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": true,
+  "proximidad": false,
+  "notas": "<p>El objetivo recupera la consciencia, con las mismas restricciones que permanecer consciente. Requiere contacto.</p><p class=\"ref\">Manual, pág. 172</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

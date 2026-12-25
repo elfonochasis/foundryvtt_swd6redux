@@ -1,0 +1,57 @@
+{
+ "_id": "ZKtebqGZzhRbCBt6",
+ "_key": "!items!ZKtebqGZzhRbCBt6",
+ "name": "Vibrohacha",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/battle-axe.svg",
+ "system": {
+  "clase": "cuerpo",
+  "habilidad": "Armas blancas",
+  "especializacion": "vibrohacha",
+  "escala": "personaje",
+  "dano": "FOR+2D",
+  "danoTexto": "Desde FOR+2D hasta FOR+3D+1 (dependiendo del modelo); (máximo: 7D)",
+  "danoMax": "7D",
+  "tramos": "",
+  "dificultad": "Moderada",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Vibrohacha estándar",
+  "precio": "500",
+  "disponibilidad": "2, R",
+  "notas": "<p class=\"ref\">Manual, pág. 368</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z9dmU20iNZu2e1b8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

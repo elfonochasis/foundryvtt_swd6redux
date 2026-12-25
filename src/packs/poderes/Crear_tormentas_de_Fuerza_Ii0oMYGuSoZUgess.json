@@ -1,0 +1,39 @@
+{
+ "_id": "Ii0oMYGuSoZUgess",
+ "_key": "!items!Ii0oMYGuSoZUgess",
+ "name": "Crear tormentas de Fuerza",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/lightning-storm.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "heroica",
+   "texto": "Heroica."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "heroica",
+   "texto": "Heroica."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "heroica",
+   "texto": "Heroica modificada por proximidad. Modificada por el diámetro de la tormenta deseada: +5 para 100 metros o menos; +10 para 100 metros a 1 kilómetro; +15 para una base de 1 kilómetro y +2 por cada kilómetro adicional. Modificada por daño: +5 por cada 1D de daño. El usuario debe hacer tiradas Heroicas sucesivamente cada turno para controlar la tormenta. También debe hacer una tirada Muy Difícil para disiparla."
+  },
+  "requeridos": "astrogración instintiva, clarividencia, detectar vida, hibernar, incrementar los sentidos, rabia, sentir la Fuerza, sentir vida, telepatía proyectiva, telepatía receptiva, telequinesis",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 1,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Abre tormentas capaces de destruir flotas o arrasar la superficie de un mundo.</p><p class=\"ref\">Manual, pág. 175</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rjsLtKLv7Kt51OaW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

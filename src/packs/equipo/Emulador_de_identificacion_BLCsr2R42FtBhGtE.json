@@ -1,0 +1,22 @@
+{
+ "_id": "BLCsr2R42FtBhGtE",
+ "_key": "!items!BLCsr2R42FtBhGtE",
+ "name": "Emulador de identificación",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Contramedida ante seguridad biométrica",
+  "precio": "5.000",
+  "disponibilidad": "3, X",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Seguridad.</p><p>Algunos sistemas de seguridad automatizados comprueban datos biométricos antes de permitir el acceso a un lugar. Los droides no pueden proporcionar escáneres de retina, huellas dactilares u otros rasgos biológicos únicos. El emulador de identificación simula dicha información, dando una bonificación de +2D+2 en seguridad para superar los sistemas biométricos de seguridad.</p><p class=\"ref\">Manual, pág. 420</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

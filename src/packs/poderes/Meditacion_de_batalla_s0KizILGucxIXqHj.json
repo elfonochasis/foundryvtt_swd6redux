@@ -1,0 +1,39 @@
+{
+ "_id": "s0KizILGucxIXqHj",
+ "_key": "!items!s0KizILGucxIXqHj",
+ "name": "Meditación de batalla",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Según los objetivos: 1 a 2, Muy Fácil; 3 a 20, Fácil; 21 a 100, Moderada; 101 a 1.000, Difícil; 1.001 a 10.000, Muy Difícil; más de 10.000, Heroica."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Según los objetivos: 1 a 2, Muy Fácil; 3 a 20, Fácil; 21 a 100, Moderada; 101 a 1.000, Difícil; 1.001 a 10.000, Muy Difícil; más de 10.000, Heroica."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Según los objetivos: 1 a 2, Muy Fácil; 3 a 20, Fácil; 21 a 100, Moderada; 101 a 1.000, Difícil; 1.001 a 10.000, Muy Difícil; más de 10.000, Heroica."
+  },
+  "requeridos": "",
+  "tiempo": "Cinco minutos",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Altera el curso de una batalla: fortalece aliados y debilita enemigos, o hace que el enemigo abandone el asalto.</p><p class=\"ref\">Manual, pág. 176</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rjsLtKLv7Kt51OaW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "_id": "8L7gimt4FHABQgQp",
+ "_key": "!tables!8L7gimt4FHABQgQp",
+ "name": "Desviación de granada",
+ "img": "systems/swd6redux/icons/rasgo/rolling-dices.svg",
+ "description": "Distancia: 1D metros a quemarropa o corto, 2D a medio, 3D a largo. Manual, pág. 96.",
+ "results": [
+  {
+   "_id": "Mg2sL0frdoQFVlBE",
+   "_key": "!tables.results!8L7gimt4FHABQgQp.Mg2sL0frdoQFVlBE",
+   "type": "text",
+   "name": "",
+   "description": "Se pasa de largo",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "abHX5QjqhbbxOEFC",
+   "_key": "!tables.results!8L7gimt4FHABQgQp.abHX5QjqhbbxOEFC",
+   "type": "text",
+   "name": "",
+   "description": "Se pasa hacia la derecha",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "7UpPdkO1NGIUMSAh",
+   "_key": "!tables.results!8L7gimt4FHABQgQp.7UpPdkO1NGIUMSAh",
+   "type": "text",
+   "name": "",
+   "description": "Se va a la derecha",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "kg2j6uMhNkL550AM",
+   "_key": "!tables.results!8L7gimt4FHABQgQp.kg2j6uMhNkL550AM",
+   "type": "text",
+   "name": "",
+   "description": "Se queda corta",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "EAXjgXCM9eQRNeD8",
+   "_key": "!tables.results!8L7gimt4FHABQgQp.EAXjgXCM9eQRNeD8",
+   "type": "text",
+   "name": "",
+   "description": "Se va a la izquierda",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "nav5Fh90kRhZvJld",
+   "_key": "!tables.results!8L7gimt4FHABQgQp.nav5Fh90kRhZvJld",
+   "type": "text",
+   "name": "",
+   "description": "Se pasa hacia la izquierda",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

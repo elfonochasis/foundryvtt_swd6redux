@@ -1,0 +1,52 @@
+{
+ "_id": "pa6L1SikVLARzxo2",
+ "_key": "!items!pa6L1SikVLARzxo2",
+ "name": "Quarren",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D+2",
+    "max": "4D+2"
+   },
+   "con": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "for": {
+    "min": "1D",
+    "max": "4D+1"
+   },
+   "tec": {
+    "min": "1D+2",
+    "max": "5D"
+   }
+  },
+  "movimiento": {
+   "base": 9,
+   "max": 12
+  },
+  "movimientoTexto": "9/12 (Manual)",
+  "tamano": "1.7 a 1.8 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Medio propicio:</strong> Bonificación de +1D a las tiradas de supervivencia cuando están en un medio acuático y a todas las tiradas de nadar.</li><li><strong>Anfibios:</strong> Los quarren pueden respirar con normalidad tanto dentro como fuera del agua y son resistentes a las altas presiones de los fondos oceánicos.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 46</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

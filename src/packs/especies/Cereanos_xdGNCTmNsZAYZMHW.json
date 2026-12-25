@@ -1,0 +1,52 @@
+{
+ "_id": "xdGNCTmNsZAYZMHW",
+ "_key": "!items!xdGNCTmNsZAYZMHW",
+ "name": "Cereanos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "des": {
+    "min": "1D",
+    "max": "3D+1"
+   },
+   "for": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "1D+2",
+    "max": "4D+1"
+   },
+   "tec": {
+    "min": "1D+1",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 11,
+   "max": 12
+  },
+  "movimientoTexto": "11/12",
+  "tamano": "1,8-2,22 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Bonificación a la iniciativa:</strong> Debido a su excepcional velocidad cognitiva, ganan una bonificación de +1D a todas las tiradas de iniciativa.</li><li><strong>Corazones dobles:</strong> Pueden funcionar con sólo uno de esos corazones, pero la exigencia puesta sobre el sistema circulatorio por parte de sus cerebros binarios no es asunto de risa. Un cereano que está limitado a un solo corazón debe dormir las dos terceras partes del día para mantener su rendimiento mental.</li></ul><p class=\"ref\">Manual, pág. 296</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

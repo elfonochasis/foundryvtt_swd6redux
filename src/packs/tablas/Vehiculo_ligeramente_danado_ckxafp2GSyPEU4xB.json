@@ -1,0 +1,63 @@
+{
+ "_id": "ckxafp2GSyPEU4xB",
+ "_key": "!tables!ckxafp2GSyPEU4xB",
+ "name": "Vehículo ligeramente dañado",
+ "img": "systems/swd6redux/icons/rasgo/rolling-dices.svg",
+ "description": "Manual, pág. 120.",
+ "results": [
+  {
+   "_id": "gphMFq7tTNeWLatG",
+   "_key": "!tables.results!ckxafp2GSyPEU4xB.gphMFq7tTNeWLatG",
+   "type": "text",
+   "name": "",
+   "description": "-1D de maniobrabilidad (o -1 Movimiento si ya es 0D).",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 3,
+   "range": [
+    1,
+    3
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "DWYIaJ08Km5hEzBG",
+   "_key": "!tables.results!ckxafp2GSyPEU4xB.DWYIaJ08Km5hEzBG",
+   "type": "text",
+   "name": "",
+   "description": "Un arma al azar queda destruida; el artillero recibe daño.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "wrHdnfZR9IBz7c6l",
+   "_key": "!tables.results!ckxafp2GSyPEU4xB.wrHdnfZR9IBz7c6l",
+   "type": "text",
+   "name": "",
+   "description": "-1 Movimiento.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 2,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

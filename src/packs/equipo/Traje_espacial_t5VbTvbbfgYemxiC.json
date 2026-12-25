@@ -1,0 +1,22 @@
+{
+ "_id": "t5VbTvbbfgYemxiC",
+ "_key": "!items!t5VbTvbbfgYemxiC",
+ "name": "Traje espacial",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/space-suit.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Traje espacial Modelo 11 de LifeLine Technologies.",
+  "precio": "2.000",
+  "disponibilidad": "2, T",
+  "paqmed": false,
+  "notas": "<p>El Modelo 11 de LifeLine contiene una unidad calefactora, reciclado de deshechos y suministro de alimento. La fuente de energía, aire y alimento del traje mantendrá al personaje durante 24 días estándar. El portador sufre una penalización de -2D en todas las tiradas relacionadas con Destreza.</p><p class=\"ref\">Manual, pág. 357</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ev3Mo4ECnDEDyNQh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

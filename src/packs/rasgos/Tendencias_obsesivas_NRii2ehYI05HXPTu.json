@@ -1,0 +1,19 @@
+{
+ "_id": "NRii2ehYI05HXPTu",
+ "_key": "!items!NRii2ehYI05HXPTu",
+ "name": "Tendencias obsesivas",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "2D",
+  "notas": "<p>Cuando se decide por una acción, ignora todo lo demás.</p><p class=\"ref\">Manual, pág. 32</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

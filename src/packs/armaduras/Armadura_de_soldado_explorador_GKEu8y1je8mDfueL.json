@@ -1,0 +1,26 @@
+{
+ "_id": "GKEu8y1je8mDfueL",
+ "_key": "!items!GKEu8y1je8mDfueL",
+ "name": "Armadura de soldado explorador",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/custodian-helmet.svg",
+ "system": {
+  "fisico": "2D",
+  "energia": "2D",
+  "destreza": "0D",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Armadura estándar de soldado de asalto explorador",
+  "precio": "No está a la venta",
+  "disponibilidad": "3, X",
+  "dano": 0,
+  "notas": "<p>Protección de armadura: +2D contra ataques físicos, +2D contra ataques energéticos. Intercomunicador: Intercomunicador activado verbalmente en el casco. SMFAO: Sistema Multi-Frecuencia de Adquisición de Objetivos; añade +2D a las tiradas de Percepción y buscar en situaciones de baja visibilidad, +2D a las habilidades de armas a distancia usadas contra objetivos que se mueven a más de 10 metros por turno; lentes polarizadas para prevenir quedar cegado por deslumbramiento. Termostato corporal: Controla el termostato corporal, permitiendo operar en climas moderadamente fríos o cálidos. Visor: Equipo macrobinocular de imagen (alcance de 100- 250/500/1.000 metros) con enlace al sensor. Equipo de sensores: Permite al usuario realizar escáneres pasivos (sin bonificación); al avanzar enfoca las marcas del escáner en el visor del piloto para proporcionar ayuda de navegación (+2D en manejar vehículos repulsados). Cinturón multiusos: Cable de alta tensión, garfios, cargadores para bláster, bengalas de iones, raciones de supervivencia, intercomunicador de repuesto, agua, 2 paqmeds, tienda de campaña de camuflaje, purificador de agua.</p><p class=\"ref\">Manual, pág. 377</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

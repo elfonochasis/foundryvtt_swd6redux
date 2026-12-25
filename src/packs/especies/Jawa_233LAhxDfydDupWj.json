@@ -1,0 +1,52 @@
+{
+ "_id": "233LAhxDfydDupWj",
+ "_key": "!items!233LAhxDfydDupWj",
+ "name": "Jawa",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "3D+1"
+   },
+   "des": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "2D+2"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D+2"
+   }
+  },
+  "movimiento": {
+   "base": 8,
+   "max": 10
+  },
+  "movimientoTexto": "8/10",
+  "tamano": "0,8-1,2 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Aptitud técnica:</strong> Sólo en el momento de crear al personaje, el jawa recibe 2D por cada 1D que ponga en habilidades de Técnica orientadas a las reparaciones.</li></ul><h4>Factores históricos</h4><ul><li><strong>Idioma “jawa comercial”:</strong> Han desarrollado un idioma comercial muy flexible que resulta más inteligible para las otras especies… cuando los jawas quieren ser inteligibles.</li></ul><p class=\"ref\">Manual, pág. 311</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

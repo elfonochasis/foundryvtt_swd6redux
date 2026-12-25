@@ -1,0 +1,260 @@
+{
+ "_id": "D6ZLPSZmKBxiZYHX",
+ "_key": "!actors!D6ZLPSZmKBxiZYHX",
+ "name": "Crucero estelar Mon Calamari MC80",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/spaceship.svg",
+ "system": {
+  "modelo": "Crucero Estelar MC80 de los Mon Calamari",
+  "clase": "Crucero estelar",
+  "escala": "capital",
+  "tamano": "1.200 metros",
+  "habilidad": "Pilotar naves capitales",
+  "especializacion": "Crucero Mon Calamari",
+  "tripulacion": "5.156, artilleros 246, tripulación mínima: 1.230/+10",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "codigo": "5D"
+   },
+   {
+    "habilidad": "Astrogración",
+    "especializacion": "",
+    "codigo": "4D"
+   },
+   {
+    "habilidad": "Escudos de naves capitales",
+    "especializacion": "",
+    "codigo": "5D"
+   },
+   {
+    "habilidad": "Pilotar naves capitales",
+    "especializacion": "",
+    "codigo": "5D+2"
+   },
+   {
+    "habilidad": "Sensores",
+    "especializacion": "",
+    "codigo": "3D+1"
+   }
+  ],
+  "tripulacionTexto": "Artillería naves capitales 5D, astrogración 4D, escudos naves capitales 5D, pilotar naves capitales 5D+2, sensores 3D+1",
+  "pasajeros": "1.200 (tropas)",
+  "carga": "20.000 toneladas métricas; 5.000 metros cúbicos",
+  "precio": "",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "2 años",
+  "maniobrabilidad": "2D",
+  "movimiento": 0,
+  "velocidad": "",
+  "espacio": 6,
+  "resistencia": "6D",
+  "escudos": {
+   "total": "3D"
+  },
+  "hiperimpulsor": {
+   "principal": 1.0,
+   "emergencia": 9.0
+  },
+  "computadora": "Sí",
+  "sensores": {
+   "pasivo": "40/1D",
+   "exploracion": "60/2D",
+   "busqueda": "120/3D",
+   "enfocados": "5/4D"
+  },
+  "notas": "<p>Complemento de cazas espaciales: 36 cazas (entre Ala-A, Ala-B, Ala-X y/o Ala-Y), dos cargueros ligeros o lanzaderas</p><p class=\"ref\">Manual, pág. 467</p>"
+ },
+ "items": [
+  {
+   "name": "Baterías turboláser (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-turret.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 15,
+     "medio": 35,
+     "largo": 75
+    },
+    "alcanceTexto": "3-15/35/75",
+    "alcanceAtm": {
+     "min": 6000,
+     "corto": 30000,
+     "medio": 70000,
+     "largo": 150000
+    },
+    "alcanceAtmTexto": "6-30/70/150 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "12 frontal, 12 izquierdo, 12 derecho, 12 trasero",
+    "artilleros": "de 1 a 3",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 48,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "rG6QN7qbCRQmwWM9",
+   "_key": "!actors.items!D6ZLPSZmKBxiZYHX.rG6QN7qbCRQmwWM9",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Cañones iónicos (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 10,
+     "medio": 25,
+     "largo": 50
+    },
+    "alcanceTexto": "1-10/25/50",
+    "alcanceAtm": {
+     "min": 2000,
+     "corto": 20000,
+     "medio": 50000,
+     "largo": 100000
+    },
+    "alcanceAtmTexto": "2-20/50/100 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "3D",
+    "angulo": "8 frontal, 4 izquierdo, 4 derecho, 4 trasero",
+    "artilleros": "de 1 a 7",
+    "tipoDano": "energia",
+    "ionico": true,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 20,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "mzP2VCNFPUONaHKF",
+   "_key": "!actors.items!D6ZLPSZmKBxiZYHX.mzP2VCNFPUONaHKF",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Proyectores de rayos de tracción (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/magnet-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 5,
+     "medio": 15,
+     "largo": 30
+    },
+    "alcanceTexto": "1-5/15/30",
+    "alcanceAtm": {
+     "min": 2000,
+     "corto": 10000,
+     "medio": 30000,
+     "largo": 60000
+    },
+    "alcanceAtmTexto": "2-10/30/60 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D+2",
+    "angulo": "4 frontal, 1 izquierdo, 1 derecho",
+    "artilleros": "de 1 a 10",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 6,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "MSBThGAiHBM0taDA",
+   "_key": "!actors.items!D6ZLPSZmKBxiZYHX.MSBThGAiHBM0taDA",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Crucero estelar Mon Calamari MC80",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/spaceship.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "hNGCtugR4JgHglK5",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

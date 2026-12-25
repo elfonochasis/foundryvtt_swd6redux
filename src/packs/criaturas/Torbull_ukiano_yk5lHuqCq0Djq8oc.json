@@ -1,0 +1,104 @@
+{
+ "_id": "yk5lHuqCq0Djq8oc",
+ "_key": "!actors!yk5lHuqCq0Djq8oc",
+ "name": "Torbull ukiano",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/bull.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "4D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 10,
+  "movimientoTexto": "10, 15 (nadando)",
+  "tamano": "2 metros hasta la cruz; 5 metros de longitud.",
+  "categoria": "Bestia de carga dócil",
+  "escala": "personaje",
+  "terquedad": "1D",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Piel dura:</strong> El resistente pellejo del torbull proporciona +1D de protección contra ataques físicos.</li><li><strong>Manso:</strong> El torbull no es de naturaleza agresiva; al montarlo, el jinete recibe una bonificación de +1D a cabalgar.</li><li><strong>Apetito:</strong> Debe recibir alimento y agua al menos cuatro veces cada día estándar; son necesarios un mínimo de 20 litros de agua y 10 kilogramos de grano (u otro alimento) para mantenerlo. Pastar constantemente suele bastar, pero al operar en condiciones desérticas hay que llevar bastante alimento. El código de terquedad de un torbull que se ha saltado una comida aumenta en 3D. Uno que pierda más de dos comidas consecutivas muere de hambre.</li></ul><p class=\"ref\">Manual, pág. 345</p>"
+ },
+ "items": [
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "TPkhMXWl9v5goWlo",
+   "_key": "!actors.items!yk5lHuqCq0Djq8oc.TPkhMXWl9v5goWlo",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Piel dura",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+   "system": {
+    "fisico": "1D",
+    "energia": "0D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>Piel dura: El resistente pellejo del torbull proporciona +1D de protección contra ataques físicos.</p>"
+   },
+   "_id": "Yu1HZB6YcbIs64Lc",
+   "_key": "!actors.items!yk5lHuqCq0Djq8oc.Yu1HZB6YcbIs64Lc",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Torbull ukiano",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/bull.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "RaeMAHkvW6O3x9hS",
+ "_key": "!items!RaeMAHkvW6O3x9hS",
+ "name": "Motor iónico Evader-gt",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rocket-thruster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Motor iónico Evader-GT de Corellian Engineering Corporation",
+  "precio": "50.000 más costes de instalación",
+  "disponibilidad": "T",
+  "paqmed": false,
+  "notas": "<p>Peso: 16 toneladas métricas.</p><p>El motor iónico Evader-GT es una versión reducida de un motor iónico militar. Está disponible en el mercado legal, pero requiere un permiso imperial que cuesta 5.000 créditos para poder poseerlo legalmente. Proporciona una velocidad en unidades espaciales de 8. Dobla todas las dificultades para modificar este motor y dobla todos los modificadores cuando tires los contratiempos para aquellas mejores que +1.</p><p class=\"ref\">Manual, pág. 480</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

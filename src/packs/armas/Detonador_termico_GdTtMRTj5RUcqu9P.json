@@ -1,0 +1,57 @@
+{
+ "_id": "GdTtMRTj5RUcqu9P",
+ "_key": "!items!GdTtMRTj5RUcqu9P",
+ "name": "Detonador térmico",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/bundle-grenade.svg",
+ "system": {
+  "clase": "explosivo",
+  "habilidad": "Granadas",
+  "especializacion": "",
+  "escala": "personaje",
+  "dano": "10D",
+  "danoTexto": "10D/8D/5D/2D",
+  "danoMax": "",
+  "tramos": "10D/8D/5D/2D",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 4,
+   "medio": 7,
+   "largo": 12
+  },
+  "alcanceTexto": "3-4/7/12",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "0-2/8/12/20",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Detonador térmico",
+  "precio": "2.000",
+  "disponibilidad": "2, X",
+  "notas": "<p class=\"ref\">Manual, pág. 374</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "GwkTD79Cx5iwc9to",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

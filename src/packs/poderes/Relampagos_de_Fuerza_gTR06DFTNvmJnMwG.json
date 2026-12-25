@@ -1,0 +1,39 @@
+{
+ "_id": "gTR06DFTNvmJnMwG",
+ "_key": "!items!gTR06DFTNvmJnMwG",
+ "name": "Relámpagos de Fuerza",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/lightning-storm.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil, modificada por proximidad, limitada a campo visual."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Tirada de controlar o Percepción del objetivo."
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 1,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Causan 1D de daño por cada 2D de alterar (redondeando hacia abajo). La armadura no protege. Pueden repelerse con absorber/disipar energía.</p><p class=\"ref\">Manual, pág. 173</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

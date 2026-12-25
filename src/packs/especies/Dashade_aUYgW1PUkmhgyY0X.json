@@ -1,0 +1,52 @@
+{
+ "_id": "aUYgW1PUkmhgyY0X",
+ "_key": "!items!aUYgW1PUkmhgyY0X",
+ "name": "Dashade",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D+1",
+    "max": "5D"
+   },
+   "con": {
+    "min": "1D+2",
+    "max": "3D+2"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D+2",
+    "max": "3D+2"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 0
+  },
+  "movimientoTexto": "El suplemento no indica el Movimiento.",
+  "tamano": "1.7 a 2 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Disipar calor:</strong> Los dashade irradian poco calor y por tanto niegan las bonificaciones de los sentidos naturales y sensores artificiales que perciben infrarrojos.</li><li><strong>Resistencia a la Fuerza:</strong> Bonificación de +2D a la PER para resistir poderes de la Fuerza que utilicen sentir.</li><li><strong>Resistencia a la radiación:</strong> Bonificación de +1D a la FOR para resistir los efectos de radiaciones dañinas.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 21</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

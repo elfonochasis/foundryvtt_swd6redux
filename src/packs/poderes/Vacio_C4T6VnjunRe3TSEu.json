@@ -1,0 +1,39 @@
+{
+ "_id": "C4T6VnjunRe3TSEu",
+ "_key": "!items!C4T6VnjunRe3TSEu",
+ "name": "Vacío",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Hibernar",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Meditación que aísla al personaje: la tirada se suma a la dificultad de afectarlo con la Fuerza. Al salir (controlar Difícil), +6 a las tiradas de la Fuerza durante el mismo tiempo, -1 por cada Punto del Lado Oscuro.</p><p class=\"ref\">Manual, pág. 163</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

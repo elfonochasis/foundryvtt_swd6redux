@@ -1,0 +1,22 @@
+{
+ "_id": "chOu4vG8CLkeskyY",
+ "_key": "!items!chOu4vG8CLkeskyY",
+ "name": "Computadora central",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/processor.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Computadora central estándar.",
+  "precio": "Varía (ver tabla).",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Programar/reparar computadoras.</p><p>Las computadoras centrales son computadoras de procesado y almacenamiento de información capaces de dar soporte a múltiples usuarios simultáneamente. Su seguridad varía según el tipo de corporación al que pertenecen. Las computadoras centrales garantizan una bonificación en las tiradas de programar/reparar computadoras que impliquen la descarga de información. La bonificación depende de la potencia de la computadora central. Ten en cuenta que el precio es por un único terminal, no por la computadora central entera. Precio según bonificación: +1: 2.500, +1D+1: 8.500, +2: 3.900, +1D+2: 17.000, +1D: 5.200, +2D: 43.000.</p><p class=\"ref\">Manual, pág. 354</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DfeqbRGRKqqpDPqO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

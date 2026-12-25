@@ -1,0 +1,39 @@
+{
+ "_id": "djJ4Dhd8qdET63nk",
+ "_key": "!items!djJ4Dhd8qdET63nk",
+ "name": "Sentir el combate",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada para un oponente, +3 por cada oponente adicional del que el jedi quiera defenderse."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Detectar vida, sentir el peligro",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>El jedi elige cuándo actuar en el turno sin tirar iniciativa y suma +2 a sus tiradas de ataque y defensa. Dura diez turnos y no cuenta como uso de habilidad para las penalizaciones.</p><p class=\"ref\">Manual, pág. 166</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

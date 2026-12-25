@@ -1,0 +1,39 @@
+{
+ "_id": "JrD1mnTeUGExvFjp",
+ "_key": "!items!JrD1mnTeUGExvFjp",
+ "name": "Telequinesis",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/psychic-waves.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil para objetos de 1 kilogramo o menos; Fácil para objetos de 1 a 10 kg; Moderada para objetos de 11 a 100 kg; Difícil para objetos de 101 kg a 1 tonelada; Muy difícil para objetos de 1.001 kg a 10 toneladas; Heroico para objetos de 10.001 kg a 100 toneladas. El objeto puede ser movido a 10 metros por turno; añade +5 a la dificultad por cada 10 metros por turno adicional. El objetivo debe estar a la vista del jedi. La dificultad aumenta para mover el objeto de un modo que no sea simple y rectilíneo: + 1 a +5 para giros suaves. + 6 a +10 para maniobras sencillas. +11 a +25 para maniobras complejas como usar una espada láser levitante para atacar. Modificada por proximidad."
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Levita y mueve objetos, a uno mismo o a otros. Cada objeto adicional requiere otra tirada.</p><p class=\"ref\">Manual, pág. 169</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xjdtuzUg1N8qbP7R",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

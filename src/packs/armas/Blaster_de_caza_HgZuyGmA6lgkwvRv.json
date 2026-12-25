@@ -1,0 +1,57 @@
+{
+ "_id": "HgZuyGmA6lgkwvRv",
+ "_key": "!items!HgZuyGmA6lgkwvRv",
+ "name": "Bláster de caza",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/bolter-gun.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Blásteres",
+  "especializacion": "bláster de caza",
+  "escala": "personaje",
+  "dano": "4D",
+  "danoTexto": "4D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 30,
+   "medio": 100,
+   "largo": 300
+  },
+  "alcanceTexto": "3-30/100/300",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 50,
+   "max": 50
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Bláster de caza",
+  "precio": "500 (cargador de energía: 25)",
+  "disponibilidad": "2 o T",
+  "notas": "<p class=\"ref\">Manual, pág. 370</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "m1MLrPmaIDUCvKwv",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

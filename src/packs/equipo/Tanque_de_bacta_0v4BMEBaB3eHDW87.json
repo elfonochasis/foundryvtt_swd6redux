@@ -1,0 +1,22 @@
+{
+ "_id": "0v4BMEBaB3eHDW87",
+ "_key": "!items!0v4BMEBaB3eHDW87",
+ "name": "Tanque de bacta",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/chemical-tank.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Tanque de bacta de Corporación Zaltin y Xucphra.",
+  "precio": "100.000 (vacío), (100 por litro de bacta, el tanque contiene hasta 300 litros).",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: (A) medicina.</p><p>Sana completamente a un paciente mediante una tirada Fácil de (A) medicina o una tirada Heroica de primeros auxilios o Técnica. El tiempo de curación es de 1D horas para pacientes heridos, 4D horas para pacientes incapacitados y 1D días para pacientes mortalmente heridos. Si la tirada falla, el estado del paciente empeora 2 niveles.</p><p class=\"ref\">Manual, pág. 359</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nk3GmvyopM4MXver",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

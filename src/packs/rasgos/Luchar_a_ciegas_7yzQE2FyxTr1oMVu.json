@@ -1,0 +1,19 @@
+{
+ "_id": "7yzQE2FyxTr1oMVu",
+ "_key": "!items!7yzQE2FyxTr1oMVu",
+ "name": "Luchar a ciegas",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Muy Difícil</p><p>Si el personaje hace la tirada de habilidad requerida y está en distancia de poder golpear al objetivo, podrá ignorar los efectos de la ceguera. No puede ver, pero puede oír u oler a un objetivo lo suficientemente bien para poder golpearlo. Puede ser usada como habilidad de reacción.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

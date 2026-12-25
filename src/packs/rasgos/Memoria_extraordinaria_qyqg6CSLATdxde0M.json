@@ -1,0 +1,19 @@
+{
+ "_id": "qyqg6CSLATdxde0M",
+ "_key": "!items!qyqg6CSLATdxde0M",
+ "name": "Memoria extraordinaria",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/laurel-crown.svg",
+ "system": {
+  "tipo": "ventaja",
+  "dados": "-1D",
+  "notas": "<p>+1D en la mayoría de tiradas de habilidades de Conocimiento.</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "0Vb10MojIWYqzSS9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

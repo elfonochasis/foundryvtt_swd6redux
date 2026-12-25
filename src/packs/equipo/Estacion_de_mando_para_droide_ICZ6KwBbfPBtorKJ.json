@@ -1,0 +1,22 @@
+{
+ "_id": "ICZ6KwBbfPBtorKJ",
+ "_key": "!items!ICZ6KwBbfPBtorKJ",
+ "name": "Estación de mando para droide",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/block-house.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Estación de mando para droide",
+  "precio": "10.000",
+  "disponibilidad": "1, T",
+  "paqmed": false,
+  "notas": "<p>Una estación de mando para droide puede instalarse en grandes áreas de trabajo con una gran plantilla de droides de trabajo, en naves espaciales grandes y a veces en espaciopuertos importantes. La estación de mando suele estar protegida por contraseña, ya sea ingresada manualmente o mediante un cilindro. Esto permite al supervisor realizar unas ciertas funciones presuponiendo que todos los droides tienen un intercomunicador o un receptor remoto. La estación de mando puede: • Mantener comunicación activa con los droides, dándoles instrucciones para tareas específicas. • Coordinar acciones entre los droides, dando una bonificación de +2D a la habilidad mando del supervisor. • Localizar cualquier droide de la plantilla dentro del alcance operativo normal del droide, presuponiendo que este tiene instalado un dispositivo de rastreo o un cerrojo de seguridad. • Recibir información detallada del estado de un droide de la plantilla de trabajo. • Realizar reprogramación básica de un droide dentro del sistema. • Traducir automáticamente entre los idiomas binario y común.</p><p class=\"ref\">Manual, pág. 425</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

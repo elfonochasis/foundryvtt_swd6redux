@@ -1,0 +1,383 @@
+{
+ "_id": "rSFB8moA9hB1UKOd",
+ "_key": "!actors!rSFB8moA9hB1UKOd",
+ "name": "Magnaguard IG-100",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/android-mask.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "5D"
+   },
+   "for": {
+    "valor": "4D+2"
+   },
+   "mec": {
+    "valor": "2D"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "1D+2"
+   }
+  },
+  "movimiento": 13,
+  "movimientoTexto": "13",
+  "tamano": "1,95 metros de estatura",
+  "categoria": "Droide guardaespaldas serie IG de Holowan Mechanicals",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Cuerpo humanoide (dos brazos, dos piernas, cabeza)</li><li>Armadura corporal (+1D a resistir daño)</li><li>Sensor de largo alcance (+2D a buscar para objetos a 50-750 metros de distancia)</li><li>Sensor de movimiento (+2D a buscar para objetos en movimiento hasta a 400 metros de distancia)</li><li>Electrovara (Fortaleza+2D, desvía las espadas láser)</li></ul><p>Precio: 19.000 créditos. Disponibilidad: 4, X</p><p class=\"ref\">Manual, pág. 402</p>"
+ },
+ "items": [
+  {
+   "name": "Armas blancas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "4D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "MoSKANSeXofN6Ev9",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.MoSKANSeXofN6Ev9",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Armas de proyectiles",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "dyVSnMiMjNLQdcVk",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.dyVSnMiMjNLQdcVk",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "L2PQYkH2IZ4Vdooq",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.L2PQYkH2IZ4Vdooq",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Bloquear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "3D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "BuvhjTLXYSEzCs8J",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.BuvhjTLXYSEzCs8J",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Bloquear desarmado",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "iPBAgEYkhluXiZvA",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.iPBAgEYkhluXiZvA",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "jM2vxNPIpgIabB16",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.jM2vxNPIpgIabB16",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Levantar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "ZC9MGeFUgs8pKCIs",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.ZC9MGeFUgs8pKCIs",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "k0Ivr6i2eBVS7WRv",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.k0Ivr6i2eBVS7WRv",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Trepar / saltar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "PMJZ0vjAPuQrY0p0",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.PMJZ0vjAPuQrY0p0",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "aW8nl5FTf3qCNtIJ",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.aW8nl5FTf3qCNtIJ",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Buscar: rastrear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "5D",
+    "avanzada": false,
+    "padre": "Buscar",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "9mV48RnurUDDds6A",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.9mV48RnurUDDds6A",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  },
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "txkopeRKSD32w9X3",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.txkopeRKSD32w9X3",
+   "effects": [],
+   "flags": {},
+   "sort": 110,
+   "folder": null
+  },
+  {
+   "name": "Programar / reparar computadoras",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "c55Ggn9fuiVU6Uq6",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.c55Ggn9fuiVU6Uq6",
+   "effects": [],
+   "flags": {},
+   "sort": 120,
+   "folder": null
+  },
+  {
+   "name": "Programar droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "FP8IGGWgC49dpGc9",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.FP8IGGWgC49dpGc9",
+   "effects": [],
+   "flags": {},
+   "sort": 130,
+   "folder": null
+  },
+  {
+   "name": "Reparar droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "ZhkSjM2uCLcAgs9X",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.ZhkSjM2uCLcAgs9X",
+   "effects": [],
+   "flags": {},
+   "sort": 140,
+   "folder": null
+  },
+  {
+   "name": "Armadura corporal",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+   "system": {
+    "fisico": "1D",
+    "energia": "1D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>Armadura corporal (+1D a resistir daño)</p>"
+   },
+   "_id": "GathMYCQpOpbAMDM",
+   "_key": "!actors.items!rSFB8moA9hB1UKOd.GathMYCQpOpbAMDM",
+   "effects": [],
+   "flags": {},
+   "sort": 150,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Magnaguard IG-100",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/android-mask.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "FJLHiGJjIxbPJXN9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

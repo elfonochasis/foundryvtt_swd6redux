@@ -1,0 +1,39 @@
+{
+ "_id": "fTGyZLzVigKxCpFz",
+ "_key": "!items!fTGyZLzVigKxCpFz",
+ "name": "Controlar una mente",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/lightning-storm.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada, modificada por relación. Los objetivos con afinidad con la Fuerza (esto es, tienen alguna habilidad de la Fuerza o Puntos de Fuerza) pueden realizar tiradas de oposición usando controlar o Percepción, seleccionando indistintamente su tirada o la dificultad base para resistir."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil para un jedi que ha pasado al Lado Oscuro o Moderada para un jedi que está en el Lado Luminoso, ambas modificadas por proximidad."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Variable, dependiendo del número de objetivos controlados y de si son colaboradores o no. Los objetivos que perciben la Fuerza pueden hacer tiradas enfrentadas, escogiendo indistintamente sus tiradas o la dificultad, sea cual sea la mayor. Para un jedi que ha pasado al Lado Oscuro: Número Colaborador No colaborador 1 Muy Fácil Fácil 2 Fácil Moderada 3 Moderada Difícil 4 – 5 Difícil Muy Difícil 6 – 8 Muy Difícil Heroica (31+) Para un jedi que está en el Lado Luminoso: Número Colaborador No colaborador 1 Moderada Difícil 2 Difícil Muy Difícil 3 Muy Difícil Heroica (31+)"
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 1,
+  "relacion": true,
+  "proximidad": true,
+  "notas": "<p>Convierte al objetivo en un títere. Cada objetivo nuevo exige otra tirada; quien tiene habilidades de la Fuerza puede resistirse.</p><p class=\"ref\">Manual, pág. 174</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rjsLtKLv7Kt51OaW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

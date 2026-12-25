@@ -1,0 +1,52 @@
+{
+ "_id": "XlvXZf2UhW3AtifP",
+ "_key": "!items!XlvXZf2UhW3AtifP",
+ "name": "Aqualish",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "mec": {
+    "min": "1D+2",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "1D+2",
+    "max": "3D"
+   }
+  },
+  "movimiento": {
+   "base": 9,
+   "max": 12
+  },
+  "movimientoTexto": "9/12 (andando), 5/7 (nadando, sólo los aquala) (Manual)",
+  "tamano": "1.8 a 2 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Aletas:</strong> Sólo los aquala tienen esta capacidad. Otorga una bonificación de +2D a las tiradas de nadar y acciones relacionadas y al código de velocidad en el agua. En contrapartida, los aquala tienen una penalización de -2D a la hora de manejar equipo que no sea apropiado para sus manos.</li><li><strong>Anfibios:</strong> Ambas sub-especies son anfibias y aunque los quara no reciben la bonificación de las aletas, pueden pasar largo tiempo bajo el agua de igual manera que los aquala.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 7</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

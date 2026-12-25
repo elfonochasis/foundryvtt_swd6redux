@@ -1,0 +1,23 @@
+{
+ "_id": "63WX5t2BtPYzGKFF",
+ "_key": "!items!63WX5t2BtPYzGKFF",
+ "name": "Bajos fondos",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/brain.svg",
+ "system": {
+  "atributo": "con",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-días",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Planeta específico u organización criminal concreta (Celanon, Corellia, organización de Jabba el Hutt, Sol Negro, organización de Talon Karrde).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G58Ypd0iywqzhJFs",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

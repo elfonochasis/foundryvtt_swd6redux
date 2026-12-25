@@ -1,0 +1,191 @@
+<div class="hoja">
+  <header class="cabina">
+    <button type="button" class="retrato" data-action="retrato" aria-label="Cambiar el retrato"><img src="{{actor.img}}" alt=""></button>
+    <div class="identidad">
+      <input class="nombre" type="text" name="name" value="{{actor.name}}" aria-label="Nombre" placeholder="Nombre">
+      <div class="subtitulo">
+        {{#if pj}}
+        <input type="text" name="system.detalles.tipo" value="{{system.detalles.tipo}}" aria-label="Tipo" placeholder="Tipo de personaje">
+        <button type="button" class="enlace" data-action="especie" title="Ver la especie">{{#if system.detalles.especie}}{{system.detalles.especie}}{{else}}Elegir especie{{/if}}</button>
+        {{else}}
+        <input type="text" name="system.categoria" value="{{system.categoria}}" aria-label="Categoría" placeholder="Categoría">
+        {{/if}}
+      </div>
+      <div class="consola-salud" role="group" aria-label="Estado de salud">
+        <button type="button" class="luz ambar {{#if aturdido}}encendida{{/if}}" data-action="aturdido" aria-pressed="{{aturdido}}">Aturdido</button>
+        {{#each heridas}}<button type="button" class="luz {{#if on}}encendida{{/if}}" data-action="herida" data-n="{{n}}" aria-pressed="{{on}}">{{label}}</button>{{/each}}
+        <button type="button" class="luz ambar {{#if system.salud.inconsciente}}encendida{{/if}}" data-action="inconsciente" aria-pressed="{{system.salud.inconsciente}}">Inconsciente</button>
+      </div>
+    </div>
+    <div class="marcadores">
+      {{#unless criatura}}
+      <div class="marcador"><span>Puntos de Personaje</span><div><button type="button" data-action="contador" data-campo="system.puntos.personaje" data-paso="-1" aria-label="Restar un Punto de Personaje">−</button><input class="led" type="number" name="system.puntos.personaje" value="{{system.puntos.personaje}}" min="0" aria-label="Puntos de Personaje"><button type="button" data-action="contador" data-campo="system.puntos.personaje" data-paso="1" aria-label="Sumar un Punto de Personaje">+</button></div></div>
+      <div class="marcador"><span>Puntos de Fuerza</span><div><button type="button" data-action="contador" data-campo="system.fuerza.puntos" data-paso="-1" aria-label="Restar un Punto de Fuerza">−</button><input class="led" type="number" name="system.fuerza.puntos" value="{{system.fuerza.puntos}}" min="0" aria-label="Puntos de Fuerza"><button type="button" data-action="contador" data-campo="system.fuerza.puntos" data-paso="1" aria-label="Sumar un Punto de Fuerza">+</button></div></div>
+      {{/unless}}
+      <div class="marcador"><span>Acciones este turno</span><div><button type="button" data-action="contador" data-campo="system.turno.acciones" data-paso="-1" data-min="1" aria-label="Una acción menos">−</button><output class="led">{{system.turno.acciones}}</output><button type="button" data-action="contador" data-campo="system.turno.acciones" data-paso="1" aria-label="Una acción más">+</button></div></div>
+      <div class="turno">
+        {{#unless criatura}}<button type="button" class="tecla {{#if system.turno.fuerza}}pulsada{{/if}}" data-action="puntoFuerza" aria-pressed="{{system.turno.fuerza}}" title="Dobla tus códigos de dados este turno">{{#if system.turno.fuerza}}Códigos doblados{{else}}Gastar Punto de Fuerza{{/if}}</button>{{/unless}}
+        <button type="button" class="tecla menor" data-action="limpiarTurno" title="Quita acciones, defensas y Punto de Fuerza activo">Nuevo turno</button>
+      </div>
+    </div>
+    {{#if penal}}<p class="aviso-penal"><b class="led">{{penal}}</b> a todas las tiradas: {{penalTexto}}</p>{{/if}}
+  </header>
+
+  <nav class="pestanas" role="tablist">{{#each pestanas}}<button type="button" role="tab" data-action="pestana" data-tab="{{id}}" class="{{#if activa}}activa{{/if}}" aria-selected="{{activa}}">{{label}}</button>{{/each}}</nav>
+
+  <div class="cuerpo">
+    <section data-tab="habilidades" class="hoja-tab {{tab.habilidades}}">
+      <div class="barra">
+        <input type="search" data-filtro placeholder="Buscar habilidad" aria-label="Buscar habilidad">
+        {{#if pj}}<button type="button" class="tecla menor {{#if mejora}}pulsada{{/if}}" data-action="modo" aria-pressed="{{mejora}}">{{#if mejora}}Terminar de mejorar{{else}}Mejorar con Puntos de Personaje{{/if}}</button>{{/if}}
+      </div>
+      <div class="atributos">
+        {{#each atributos}}
+        <article class="atributo">
+          <h3 data-arrastre data-k="{{k}}" data-label="{{label}}">
+            <button type="button" data-action="atributo" data-k="{{k}}" title="Tirar {{label}}">{{label}}</button>
+            <input class="led" type="text" name="system.atributos.{{k}}.valor" value="{{valor}}" aria-label="Código de {{label}}">
+            {{#if @root.mejora}}<button type="button" class="mas" data-action="mejorar" data-atributo="{{k}}" aria-label="Mejorar {{label}}">+1</button>{{/if}}
+          </h3>
+          {{#if filas}}<ul>
+            {{#each filas}}
+            {{> "systems/swd6redux/templates/actor/fila.hbs" this mejora=@root.mejora editable=@root.editable}}
+            {{#each esp}}{{> "systems/swd6redux/templates/actor/fila.hbs" this mejora=@root.mejora editable=@root.editable especial=true}}{{/each}}
+            {{/each}}
+          </ul>{{/if}}
+          {{#if @root.editable}}<button type="button" class="anadir" data-action="anadirHabilidad" data-k="{{k}}">Añadir habilidad</button>{{/if}}
+        </article>
+        {{/each}}
+      </div>
+    </section>
+
+    <section data-tab="combate" class="hoja-tab {{tab.combate}}">
+      <div class="reacciones">
+        {{#each reacciones}}<button type="button" class="tecla" data-action="reaccion" data-k="{{k}}"><span>{{label}}</span><b>{{codigo}}</b></button>{{/each}}
+        <button type="button" class="tecla" data-action="mover"><span>Moverse</span><b>{{system.movimiento}} m</b></button>
+        <button type="button" class="tecla" data-action="curar"><span>Curar</span></button>
+      </div>
+      {{#if defensas}}<p class="defensas">{{#each defensas}}<span>{{label}}: <b class="led">{{valor}}</b> {{tipo}}{{#if total}}, total{{/if}}</span>{{/each}}</p>{{/if}}
+
+      <div class="titulo-lista"><h3>Armas</h3><button type="button" class="tecla menor" data-action="pelear">Pelear sin armas</button>{{#if editable}}<button type="button" class="tecla menor" data-action="compendio" data-pack="armas">Abrir compendio</button><button type="button" class="tecla menor" data-action="crear" data-tipo="arma" data-nombre="arma">Crear</button>{{/if}}</div>
+      <ul class="objetos">
+        {{#each armas}}
+        <li class="objeto arma" data-item="{{i.id}}" data-item-id="{{i.id}}">
+          <img src="{{i.img}}" alt="">
+          <button type="button" class="nombre-obj" data-action="desplegar" aria-expanded="false"><strong>{{i.name}}</strong><small>{{#if s.alcanceTexto}}{{s.alcanceTexto}}{{else}}{{s.dificultad}}{{/if}}{{#if s.radio}}, radio {{s.radio}}{{/if}}</small></button>
+          <span class="dato"><small>Ataque</small><b>{{ataque}}</b></span>
+          <span class="dato"><small>Daño</small><b>{{dano}}</b></span>
+          {{#if cargas}}<button type="button" class="dato" data-action="recargar" title="Recargar (una acción)"><small>Munición</small><b>{{s.municion.valor}}/{{s.municion.max}}</b></button>{{else}}<span class="dato"></span>{{/if}}
+          <button type="button" class="tecla fuego" data-action="atacar">Atacar</button>
+          <div class="detalle">{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button><button type="button" class="enlace" data-action="editar">Editar</button><button type="button" class="enlace" data-action="borrar">Eliminar</button></div></div>
+        </li>
+        {{else}}<li class="vacio">Sin armas. Arrástralas desde el compendio.</li>{{/each}}
+      </ul>
+
+      <div class="titulo-lista"><h3>Armadura</h3><p>Resiste <b>{{proteccion.fisico}}</b> físico y <b>{{proteccion.energia}}</b> energético</p>{{#if editable}}<button type="button" class="tecla menor" data-action="compendio" data-pack="armaduras">Abrir compendio</button>{{/if}}</div>
+      <ul class="objetos">
+        {{#each armaduras}}
+        <li class="objeto" data-item="{{i.id}}" data-item-id="{{i.id}}">
+          <img src="{{i.img}}" alt="">
+          <button type="button" class="nombre-obj" data-action="desplegar" aria-expanded="false"><strong>{{i.name}}</strong><small>{{estado}}</small></button>
+          <span class="dato"><small>Físico</small><b>{{s.fisico}}</b></span><span class="dato"><small>Energía</small><b>{{s.energia}}</b></span>{{#if (ne s.destreza "0D")}}<span class="dato"><small>Destreza</small><b>-{{s.destreza}}</b></span>{{/if}}
+          <button type="button" class="tecla menor {{#if s.equipada}}pulsada{{/if}}" data-action="equipar" aria-pressed="{{s.equipada}}">{{#if s.equipada}}Puesta{{else}}Ponerse{{/if}}</button>
+          <div class="detalle">{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button><button type="button" class="enlace" data-action="editar">Editar</button><button type="button" class="enlace" data-action="borrar">Eliminar</button></div></div>
+        </li>
+        {{else}}<li class="vacio">Sin armadura.</li>{{/each}}
+      </ul>
+    </section>
+
+    {{#unless criatura}}
+    <section data-tab="equipo" class="hoja-tab {{tab.equipo}}">
+      <div class="titulo-lista"><h3>Equipo</h3>
+        {{#if pj}}<label class="creditos">Créditos <input class="led" type="number" name="system.creditos" value="{{system.creditos}}"></label>{{/if}}
+        <p class="{{#if carga.exceso}}exceso{{/if}}" title="Un objeto de tamaño medio por cada punto de Fortaleza (pág. 112)">Lleva {{carga.lleva}} de {{carga.max}} objetos</p>
+        {{#if editable}}<button type="button" class="tecla menor" data-action="compendio" data-pack="equipo">Abrir compendio</button><button type="button" class="tecla menor" data-action="crear" data-tipo="equipo" data-nombre="equipo">Crear</button>{{/if}}</div>
+      <ul class="objetos">
+        {{#each equipo}}
+        <li class="objeto" data-item="{{i.id}}" data-item-id="{{i.id}}">
+          <img src="{{i.img}}" alt="">
+          <button type="button" class="nombre-obj" data-action="desplegar" aria-expanded="false"><strong>{{i.name}}</strong><small>{{s.precio}}</small></button>
+          <span class="cantidad"><button type="button" data-action="cantidad" data-paso="-1" aria-label="Quitar uno">−</button><b>{{s.cantidad}}</b><button type="button" data-action="cantidad" data-paso="1" aria-label="Añadir uno">+</button></span>
+          <button type="button" class="tecla menor" data-action="usarEquipo">{{#if s.paqmed}}Usar{{else}}Mostrar{{/if}}</button>
+          <div class="detalle">{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="editar">Editar</button><button type="button" class="enlace" data-action="borrar">Eliminar</button></div></div>
+        </li>
+        {{else}}<li class="vacio">Sin equipo. Arrástralo desde el compendio.</li>{{/each}}
+      </ul>
+    </section>
+    {{/unless}}
+
+    <section data-tab="fuerza" class="hoja-tab {{tab.fuerza}}">
+      <div class="fuerza-cabecera">
+        <label class="casilla"><input type="checkbox" name="system.fuerza.percibe" {{checked system.fuerza.percibe}}><span>Percibe la Fuerza</span></label>
+        <label class="casilla"><input type="checkbox" name="system.fuerza.consumido" {{checked system.fuerza.consumido}}><span>Consumido por el Lado Oscuro</span></label>
+        <div class="marcador oscuro"><span>Puntos del Lado Oscuro</span><div><button type="button" data-action="contador" data-campo="system.fuerza.oscuros" data-paso="-1" aria-label="Expiar un punto">−</button><output class="led">{{system.fuerza.oscuros}}</output><button type="button" data-action="oscuro" aria-label="Ganar un punto y tirar la tentación">+</button></div></div>
+        <button type="button" class="tecla peligro" data-action="invocar">Invocar al Lado Oscuro</button>
+      </div>
+      <div class="fuerza-habilidades">
+        {{#each fuerza}}<div class="atributo"><h3><button type="button" data-action="fuerzaTirar" data-k="{{k}}" {{#unless tiene}}disabled{{/unless}}>{{label}}</button><input class="led" type="text" name="system.fuerza.{{k}}" value="{{valor}}" aria-label="Código de {{label}}">{{#if @root.mejora}}<button type="button" class="mas" data-action="mejorar" data-fuerza="{{k}}" aria-label="Mejorar {{label}}">+1</button>{{/if}}</h3></div>{{/each}}
+      </div>
+      <div class="titulo-lista"><h3>Poderes</h3>{{#if editable}}<button type="button" class="tecla menor" data-action="compendio" data-pack="poderes">Abrir compendio</button>{{/if}}</div>
+      <ul class="objetos">
+        {{#each poderes}}
+        <li class="objeto" data-item="{{i.id}}" data-item-id="{{i.id}}">
+          <img src="{{i.img}}" alt="">
+          <button type="button" class="nombre-obj" data-action="desplegar" aria-expanded="false"><strong>{{i.name}}</strong><small>{{usa}}</small></button>
+          {{#if s.mantener}}<button type="button" class="tecla menor {{#if s.activo}}pulsada{{/if}}" data-action="activo" aria-pressed="{{s.activo}}">{{#if s.activo}}Activo{{else}}Inactivo{{/if}}</button>{{/if}}
+          <button type="button" class="tecla" data-action="poder">Usar</button>
+          <div class="detalle">{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button><button type="button" class="enlace" data-action="editar">Editar</button><button type="button" class="enlace" data-action="borrar">Eliminar</button></div></div>
+        </li>
+        {{else}}<li class="vacio">Sin poderes. Arrástralos desde el compendio.</li>{{/each}}
+      </ul>
+    </section>
+
+    <section data-tab="ficha" class="hoja-tab {{tab.ficha}}">
+      {{#if pj}}
+      <div class="datos">
+        <label class="campo"><span>Género</span><input type="text" name="system.detalles.genero" value="{{system.detalles.genero}}"></label>
+        <label class="campo"><span>Edad</span><input type="text" name="system.detalles.edad" value="{{system.detalles.edad}}"></label>
+        <label class="campo"><span>Altura</span><input type="text" name="system.detalles.altura" value="{{system.detalles.altura}}"></label>
+        <label class="campo"><span>Peso</span><input type="text" name="system.detalles.peso" value="{{system.detalles.peso}}"></label>
+        <label class="campo ancho"><span>Una cita</span><input type="text" name="system.detalles.cita" value="{{system.detalles.cita}}"></label>
+      </div>
+      {{else}}
+      <div class="datos">
+        <label class="campo"><span>Movimiento</span><input type="number" name="system.movimiento" value="{{system.movimiento}}"></label>
+        <label class="campo"><span>Tamaño</span><input type="text" name="system.tamano" value="{{system.tamano}}"></label>
+        <label class="campo"><span>Escala</span><select name="system.escala">{{{escalas}}}</select></label>
+        {{#if criatura}}<label class="campo"><span>Terquedad</span><input type="text" name="system.terquedad" value="{{system.terquedad}}"></label>{{/if}}
+      </div>
+      {{/if}}
+      <label class="campo fatiga"><span>Tiradas de resistencia falladas (fatiga)</span><input type="number" name="system.salud.fatiga" min="0" max="3" value="{{system.salud.fatiga}}"></label>
+      {{#if rasgos}}<div class="titulo-lista"><h3>Ventajas, desventajas y técnicas</h3></div>
+      <ul class="objetos">{{#each rasgos}}<li class="objeto" data-item="{{i.id}}"><img src="{{i.img}}" alt=""><button type="button" class="nombre-obj" data-action="desplegar" aria-expanded="false"><strong>{{i.name}}</strong><small>{{clase}}</small></button><div class="detalle">{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button><button type="button" class="enlace" data-action="editar">Editar</button><button type="button" class="enlace" data-action="borrar">Eliminar</button></div></div></li>{{/each}}</ul>{{/if}}
+      {{#each textos}}
+      <div class="texto"><h3>{{label}}</h3>
+      {{#if @root.editable}}<prose-mirror name="{{k}}" toggled="true" collaborate="false" value="{{valor}}">{{{html}}}</prose-mirror>{{else}}{{{html}}}{{/if}}</div>
+      {{/each}}
+    </section>
+
+    {{#if pj}}
+    <section data-tab="creacion" class="hoja-tab {{tab.creacion}}">
+      <div class="reparto-dados">
+        <div class="{{#if recuento.atributos.mal}}mal{{/if}} {{#if recuento.atributos.bien}}bien{{/if}}"><h3>Atributos</h3><p><b class="led">{{recuento.atributos.usados}}</b> de {{recuento.atributos.total}}</p><small>{{#if recuento.atributos.bien}}Repartidos{{else}}{{#if recuento.atributos.mal}}Sobran{{else}}Quedan{{/if}} {{recuento.atributos.resto}}{{/if}}</small></div>
+        <div class="{{#if recuento.habilidades.mal}}mal{{/if}} {{#if recuento.habilidades.bien}}bien{{/if}}"><h3>Habilidades</h3><p><b class="led">{{recuento.habilidades.usados}}</b> de {{recuento.habilidades.total}}</p><small>{{#if recuento.habilidades.bien}}Repartidos{{else}}{{#if recuento.habilidades.mal}}Sobran{{else}}Quedan{{/if}} {{recuento.habilidades.resto}}{{/if}}</small></div>
+        <button type="button" class="tecla" data-action="creditos">Tirar créditos iniciales</button>
+        <button type="button" class="tecla" data-action="compendio" data-pack="especies">Elegir especie</button>
+        <button type="button" class="tecla" data-action="compendio" data-pack="rasgos">Ventajas y desventajas</button>
+      </div>
+      {{#if recuento.avisos}}<ul class="avisos">{{#each recuento.avisos}}<li>{{this}}</li>{{/each}}</ul>{{/if}}
+      <h3>Atributos</h3>
+      <table class="tabla"><thead><tr><th>Atributo</th><th>Valor</th><th>Mínimo</th><th>Máximo</th></tr></thead><tbody>
+        {{#each limites}}<tr><td>{{label}}</td><td>{{valor}}</td><td>{{min}}</td><td>{{max}}</td></tr>{{/each}}</tbody></table>
+      <h3>Dados sumados a cada habilidad</h3>
+      <p class="nota">Reparte los dados iniciales: como máximo 2D por habilidad. Con 1D puedes comprar tres especializaciones con +1D cada una.</p>
+      <div class="mejoras">
+        {{#each atributos}}<div><h4>{{label}}</h4>{{#each filas}}<label data-item="{{i.id}}"><span>{{i.name}}</span><input type="text" data-item-campo="system.mejora" data-codigo value="{{i.system.mejora}}"></label>{{#each esp}}<label data-item="{{i.id}}"><span>{{i.name}}</span><input type="text" data-item-campo="system.mejora" data-codigo value="{{i.system.mejora}}"></label>{{/each}}{{else}}<p class="nota">Sin habilidades</p>{{/each}}</div>{{/each}}
+      </div>
+      <div class="titulo-lista"><h3>Movimiento</h3><input class="led" type="number" name="system.movimiento" value="{{system.movimiento}}" aria-label="Movimiento"><button type="button" class="tecla menor" data-action="mejorar" data-movimiento="1">Mejorar con Puntos de Personaje</button></div>
+    </section>
+    {{/if}}
+  </div>
+</div>

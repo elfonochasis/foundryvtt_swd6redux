@@ -1,0 +1,3 @@
+<div class="visor"><span class="led">{{base}}</span><p>{{texto}}{{#if fuerza}}<br>Incluye tu Fortaleza{{/if}}</p></div>
+{{#if tramos}}<label class="campo"><span>Distancia al centro de la explosión</span><select name="tramo">{{#each tramos}}<option value="{{x}}">{{x}}, {{d}}</option>{{/each}}</select></label>{{/if}}
+<div class="dos"><label class="campo"><span>Dados extra</span><input type="text" name="dados" placeholder="+1D"></label><label class="campo"><span>Modificador al resultado</span><input type="number" name="plano" value="0"></label></div>

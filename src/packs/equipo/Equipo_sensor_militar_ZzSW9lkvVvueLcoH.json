@@ -1,0 +1,22 @@
+{
+ "_id": "ZzSW9lkvVvueLcoH",
+ "_key": "!items!ZzSW9lkvVvueLcoH",
+ "name": "Equipo sensor militar",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radar-sweep.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Equipo sensor potenciado NeuroSaav 4100/Mil.",
+  "precio": "1.500",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Sensores.</p><p>Capaz de escanear a una distancia de 1.000 metros (aunque más de 1 metro de roca o metal lo bloquea). Puede detectar movimiento, hallar formas de vida, monitorizar señales de intercomunicador y dar el rumbo aproximado de la fuente de una transmisión de comunicaciones o una forma de vida. El dispositivo da una bonificación de +1D a las tiradas de sensores o de buscar, según las circunstancias.</p><p class=\"ref\">Manual, pág. 356</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lBHhA67hGbFrpFeg",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

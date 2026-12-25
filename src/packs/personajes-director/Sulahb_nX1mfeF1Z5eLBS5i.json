@@ -1,0 +1,205 @@
+{
+ "_id": "nX1mfeF1Z5eLBS5i",
+ "_key": "!actors!nX1mfeF1Z5eLBS5i",
+ "name": "Sulahb",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/person.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "1D"
+   },
+   "for": {
+    "valor": "1D+1"
+   },
+   "mec": {
+    "valor": "2D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "3D+2"
+   }
+  },
+  "movimiento": 10,
+  "movimientoTexto": "10",
+  "tamano": "",
+  "categoria": "Mecánica sullustana",
+  "notas": "<p>Sulahb es una mecánica sullustana que repara la nave de los personajes jugadores. Es tranquila, trabaja duro y es muy meticulosa en su trabajo. Sulahb es el tipo de personaje que puede utilizarse al principio o al final de una aventura. Mientras sale de debajo del tren de aterrizaje dañado, puede decir a los personajes lo que está reparando, enseñarles las piezas estropeadas y avisarles de que deberían tratar a su nave, y a ellos mismos, con más cuidado.</p><h4>Capacidades especiales</h4><ul><li><strong>Sentidos agudizados:</strong> Los sullustanos tienen la vista y el oído muy agudos. Siempre que hacen tiradas de Percepción o buscar que impliquen el uso del oído o la vista en situaciones de baja luminosidad, reciben una bonificación de +2D.</li><li><strong>Sentido de la orientación:</strong> Una vez que un sullustano ha visitado un lugar, siempre recordará cómo volver allí. No puede extraviarse en un sitio que ya ha visitado con anterioridad. Esto es automático y no requiere tirada de dados. Al usar la habilidad astrogración para saltar a un lugar en el que el sullustano haya estado, el astrogrador recibe una bonificación de +1D a su tirada.</li></ul><p class=\"ref\">Manual, pág. 281</p>",
+  "puntos": {
+   "personaje": 3
+  },
+  "fuerza": {
+   "puntos": 0
+  }
+ },
+ "items": [
+  {
+   "name": "Tasar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "D2386H2wdc8OrgAn",
+   "_key": "!actors.items!nX1mfeF1Z5eLBS5i.D2386H2wdc8OrgAn",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "ohpBoxodx3k0EQSN",
+   "_key": "!actors.items!nX1mfeF1Z5eLBS5i.ohpBoxodx3k0EQSN",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "7ATTqWUsS4AX5dgz",
+   "_key": "!actors.items!nX1mfeF1Z5eLBS5i.7ATTqWUsS4AX5dgz",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Transportes espaciales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "zhl3Ti6MsagI0X7Q",
+   "_key": "!actors.items!nX1mfeF1Z5eLBS5i.zhl3Ti6MsagI0X7Q",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Negociar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 min-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "HniXB1W4HD6U8QCR",
+   "_key": "!actors.items!nX1mfeF1Z5eLBS5i.HniXB1W4HD6U8QCR",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Reparar droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "MrluGmagyncZPcLA",
+   "_key": "!actors.items!nX1mfeF1Z5eLBS5i.MrluGmagyncZPcLA",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Reparar transportes espaciales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "2D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "vigCZR0yF5bf8ogf",
+   "_key": "!actors.items!nX1mfeF1Z5eLBS5i.vigCZR0yF5bf8ogf",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Sulahb",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/person.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "nnujMTvnyYmZn7Qm",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

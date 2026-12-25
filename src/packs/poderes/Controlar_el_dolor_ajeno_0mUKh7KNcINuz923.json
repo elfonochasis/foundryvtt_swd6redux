@@ -1,0 +1,39 @@
+{
+ "_id": "0mUKh7KNcINuz923",
+ "_key": "!items!0mUKh7KNcINuz923",
+ "name": "Controlar el dolor ajeno",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil. Modificada por relación."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil para personajes heridos, Moderada para personajes incapacitados, Difícil para personajes mortalmente heridos."
+  },
+  "requeridos": "Controlar el dolor",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": true,
+  "proximidad": false,
+  "notas": "<p>Aplica controlar el dolor a otro personaje. Requiere contacto.</p><p class=\"ref\">Manual, pág. 172</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "FO0ml0OLWLdXb86s",
+ "_key": "!items!FO0ml0OLWLdXb86s",
+ "name": "Alimentarse del Lado Oscuro",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/lightning-storm.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada al activarlo. Muy Fácil cada turno a continuación."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada al activarlo; no se requieren tiradas para los siguientes turnos."
+  },
+  "requeridos": "Sentir la Fuerza",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 1,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Obtiene un Punto de Fuerza y un Punto del Lado Oscuro cuando alguien cercano que percibe la Fuerza gana un Punto del Lado Oscuro.</p><p class=\"ref\">Manual, pág. 171</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

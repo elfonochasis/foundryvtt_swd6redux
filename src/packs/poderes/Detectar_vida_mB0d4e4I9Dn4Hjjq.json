@@ -1,0 +1,39 @@
+{
+ "_id": "mB0d4e4I9Dn4Hjjq",
+ "_key": "!items!mB0d4e4I9Dn4Hjjq",
+ "name": "Detectar vida",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil si el sujeto tiene habilidades de la Fuerza o la percibe; Moderada si no lo es. Modificada por la relación."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": true,
+  "proximidad": false,
+  "notas": "<p>Localiza seres inteligentes a 10 metros o menos, con tirada enfrentada contra controlar o Percepción. Si supera por 10 o más, sabe si perciben la Fuerza, si tienen habilidades de la Fuerza y si los conocía.</p><p class=\"ref\">Manual, pág. 164</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

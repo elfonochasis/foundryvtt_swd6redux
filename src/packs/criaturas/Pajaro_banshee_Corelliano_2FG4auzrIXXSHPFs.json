@@ -1,0 +1,135 @@
+{
+ "_id": "2FG4auzrIXXSHPFs",
+ "_key": "!actors!2FG4auzrIXXSHPFs",
+ "name": "Pájaro banshee Corelliano",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/hummingbird.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "4D+1"
+   },
+   "for": {
+    "valor": "2D+1"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 20,
+  "movimientoTexto": "20 (volando)",
+  "tamano": "2 metros de envergadura",
+  "categoria": "Ave de presa",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Garras:</strong> Hacen un daño igual a FOR+2</li><li><strong>Visión con luz escasa:</strong> Un pájaro banshee puede ver el doble de lejos que un humano normal en condiciones de luz escasa. El director podría permitir a los pájaros banshee corellianos hacer las tiradas de habilidades basadas en Percepción con una dificultad menor que para los personajes humanos normales.</li><li><strong>Gemido:</strong> El ave puede emitir un fuerte gemido que desorienta a los oponentes. Los objetivos cercanos deben hacer una tirada Difícil de voluntad o sufrir una penalización acumulativa de -1 en todas sus acciones. Es un efecto que afecta a la mente de forma temporal.</li></ul><p class=\"ref\">Manual, pág. 342</p>"
+ },
+ "items": [
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "e8W5fqX6tr3glLCT",
+   "_key": "!actors.items!2FG4auzrIXXSHPFs.e8W5fqX6tr3glLCT",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Garras",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/claw-slashes.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+2",
+    "danoTexto": "FOR+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Hacen un daño igual a FOR+2</p>"
+   },
+   "_id": "dhP0KDlrh9vvqMvD",
+   "_key": "!actors.items!2FG4auzrIXXSHPFs.dhP0KDlrh9vvqMvD",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Pájaro banshee Corelliano",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/hummingbird.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

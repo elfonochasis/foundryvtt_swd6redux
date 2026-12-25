@@ -1,0 +1,19 @@
+{
+ "_id": "noTwUjt3srh7z3Sq",
+ "_key": "!items!noTwUjt3srh7z3Sq",
+ "name": "Vista extraordinaria",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/laurel-crown.svg",
+ "system": {
+  "tipo": "ventaja",
+  "dados": "-2D",
+  "notas": "<p>Ve hasta tres veces más lejos que un miembro normal de su especie.</p><p class=\"ref\">Manual, pág. 32</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "0Vb10MojIWYqzSS9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

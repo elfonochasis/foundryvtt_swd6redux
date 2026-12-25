@@ -1,0 +1,22 @@
+{
+ "_id": "gAHRsbqOW3ziDeDs",
+ "_key": "!items!gAHRsbqOW3ziDeDs",
+ "name": "Baño de aceite para droide",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/oil-drum.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Baño serie TD de Fryil Industries",
+  "precio": "50-1.000 créditos (servicio), 1.500 créditos (nuevo, escala personaje), 5.000 créditos (nuevo, escala deslizador)",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Ninguna.</p><p>Los baños de aceite se usan para ayudar a la limpieza de las válvulas de control de movimiento del droide. Dar a un droide un baño de aceite retira todos los modificadores negativos que pudiera haber adquirido debido a su permanencia en un ambiente agresivo durante un periodo largo de tiempo.</p><p class=\"ref\">Manual, pág. 423</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

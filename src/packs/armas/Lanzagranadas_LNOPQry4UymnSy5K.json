@@ -1,0 +1,57 @@
+{
+ "_id": "LNOPQry4UymnSy5K",
+ "_key": "!items!LNOPQry4UymnSy5K",
+ "name": "Lanzagranadas",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/missile-launcher.svg",
+ "system": {
+  "clase": "explosivo",
+  "habilidad": "Armas de proyectiles",
+  "especializacion": "lanzagranadas",
+  "escala": "personaje",
+  "dano": "",
+  "danoTexto": "Según tipo de granada.",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 0,
+   "corto": 250,
+   "medio": 350,
+   "largo": 500
+  },
+  "alcanceTexto": "0-250/350/500",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "Según tipo de granada.",
+  "municion": {
+   "valor": 4,
+   "max": 4
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Lanzagranadas",
+  "precio": "500",
+  "disponibilidad": "2, X",
+  "notas": "<p class=\"ref\">Manual, pág. 375</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "GwkTD79Cx5iwc9to",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

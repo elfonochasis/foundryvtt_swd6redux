@@ -1,0 +1,22 @@
+{
+ "_id": "sk8xnTVkJMoCMfZy",
+ "_key": "!items!sk8xnTVkJMoCMfZy",
+ "name": "Generador de burbuja de silencio",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Generador de barrera de sonido",
+  "precio": "3.500",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>Los generadores de burbuja de silencio producen una barrera amortiguadora de sonido de 5 metros de radio alrededor del droide. Alguien fuera de la burbuja tratando de oír lo que pasa dentro, y viceversa, tiene una penalización de -3D en las tiradas de buscar.</p><p class=\"ref\">Manual, pág. 420</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

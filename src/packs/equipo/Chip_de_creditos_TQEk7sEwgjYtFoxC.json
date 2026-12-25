@@ -1,0 +1,22 @@
+{
+ "_id": "TQEk7sEwgjYtFoxC",
+ "_key": "!items!TQEk7sEwgjYtFoxC",
+ "name": "Chip de créditos",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/credits-currency.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Chip estándar de créditos.",
+  "precio": "100",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Para un chip recién adquirido, se necesita una tirada Muy Fácil de programar/reparar computadoras para codificar una contraseña, haciendo que el chip sólo sea accesible para el dueño.</p><p class=\"ref\">Manual, pág. 354</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DfeqbRGRKqqpDPqO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

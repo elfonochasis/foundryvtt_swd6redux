@@ -1,0 +1,22 @@
+{
+ "_id": "P7pAg21lhIZiFFro",
+ "_key": "!items!P7pAg21lhIZiFFro",
+ "name": "Objeto oculto",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Modificación de ocultación de elemento para droide",
+  "precio": "Precio del objeto + precio del compartimento x2",
+  "disponibilidad": "2, X",
+  "paqmed": false,
+  "notas": "<p>Los objetos ocultos son objetos funcionales instalados en un droide, pero que están ocultos o disimulados para parecer otra cosa. Por ejemplo, un bláster puede ocultarse dentro de un brazo o disfrazarse de cortador de rayo. Descubrir un objeto oculto requiere una tirada Muy Difícil de buscar.</p><p class=\"ref\">Manual, pág. 421</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

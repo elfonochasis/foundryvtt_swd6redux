@@ -1,0 +1,22 @@
+{
+ "_id": "TsRtMqxJ4PonVYLz",
+ "_key": "!items!TsRtMqxJ4PonVYLz",
+ "name": "Lanzallamas interno",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Muchos modelos disponibles",
+  "precio": "600 créditos (básico), 1.000 créditos (resistente a sensores), 200 créditos (recargas de munición adicionales)",
+  "disponibilidad": "3, X",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Lanzallamas. Alcance: 3-4/5/7. Munición: 10.</p><p>La versión básica del lanzallamas es detectable con una tirada Fácil de sensores o Percepción. La versión resistente a sensores puede detectarse con una tirada Difícil de sensores o Percepción. Un droide equipado con este tipo de arma es susceptible a sufrir daño por corrosión si el tanque de producto químico que alimenta al lanzallamas resulta dañado (el producto químico causa 3D de daño cada turno hasta que es limpiado). Los tanques internos pueden ser dañados si el droide es incapacitado. Los tanques externos pueden romperse por disparos de bláster o golpes físicos; trátalos como si tuvieran 3D de Fortaleza para resistir el daño.</p><p class=\"ref\">Manual, pág. 417</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "_id": "XcWbL4SblSB0MF0K",
+ "_key": "!actors!XcWbL4SblSB0MF0K",
+ "name": "Serpiente dragón",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/sea-serpent.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "5D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 5,
+  "movimientoTexto": "5 (nadando)",
+  "tamano": "Hasta 4 metros de longitud.",
+  "categoria": "Depredador subacuático",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Mordisco:</strong> Hace un daño igual a FOR+2D. Si la tirada de ataque de la serpiente dragón es el doble que la del intento de nadar o defensa del objetivo, este es tragado entero. Si es tragado, el objetivo recibe un daño igual a Fortaleza y tiene que infligir a la serpiente un daño no aturdidor para que lo escupa; las armas aturdidoras no resultan efectivas en esta situación.</li><li><strong>Aletas afiladas:</strong> Causan un daño igual a FOR+3D.</li><li><strong>Espiral constrictora:</strong> Si la serpiente dragón impacta con un ataque Moderado de pelear, el objetivo es atrapado. Este recibe un daño igual a Fortaleza cada turno hasta que quede liberado. El objetivo debe dejar a la serpiente dragón incapacitada para poder liberarse.</li></ul><p class=\"ref\">Manual, pág. 344</p>"
+ },
+ "items": [
+  {
+   "name": "Mordisco",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+2D",
+    "danoTexto": "FOR+2D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Hace un daño igual a FOR+2D. Si la tirada de ataque de la serpiente dragón es el doble que la del intento de nadar o defensa del objetivo, este es tragado entero. Si es tragado, el objetivo recibe un daño igual a Fortaleza y tiene que infligir a la serpiente un daño no aturdidor para que lo escupa; las armas aturdidoras no resultan efectivas en esta situación.</p>"
+   },
+   "_id": "PhluZLUvKew8YQHF",
+   "_key": "!actors.items!XcWbL4SblSB0MF0K.PhluZLUvKew8YQHF",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Serpiente dragón",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/sea-serpent.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

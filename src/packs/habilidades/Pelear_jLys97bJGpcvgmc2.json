@@ -1,0 +1,23 @@
+{
+ "_id": "jLys97bJGpcvgmc2",
+ "_key": "!items!jLys97bJGpcvgmc2",
+ "name": "Pelear",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/fist.svg",
+ "system": {
+  "atributo": "for",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Estilo específico de combate (boxeo, artes marciales).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "6Y4lqwkgHnlheNtF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

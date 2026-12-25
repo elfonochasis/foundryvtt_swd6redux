@@ -1,0 +1,23 @@
+{
+ "_id": "2r0GaIe9clUKRBlB",
+ "_key": "!items!2r0GaIe9clUKRBlB",
+ "name": "Reparar / Ingeniería espadas láser",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo específico de espada láser (espada láser de dos hojas, látigo láser).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

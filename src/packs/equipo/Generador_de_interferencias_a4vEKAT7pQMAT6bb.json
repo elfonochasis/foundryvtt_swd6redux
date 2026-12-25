@@ -1,0 +1,22 @@
+{
+ "_id": "a4vEKAT7pQMAT6bb",
+ "_key": "!items!a4vEKAT7pQMAT6bb",
+ "name": "Generador de interferencias",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radar-cross-section.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Dispositivo droide antiescucha",
+  "precio": "2.500 (versión de lujo: 6.000)",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>Un droide con generador de interferencias emite un sonido de baja frecuencia en forma de burbuja de 3 metros de ancho que interfiere con cualquier dispositivo de escucha como dispositivos de comunicación intervenidos, micrófonos o cualquier otro dispositivo de grabación. La versión de lujo también interfiere con dispositivos de grabación de vídeo u holográficos. Cualquiera que esté espiando o revisando grabaciones de objetivos protegidos por un generador de interferencias debe haber una tirada Heroica de buscar o comunicaciones para captar siquiera palabras y frases entrecortadas.</p><p class=\"ref\">Manual, pág. 413</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

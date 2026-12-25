@@ -1,0 +1,52 @@
+{
+ "_id": "BZ7NmN03AMPIgMeb",
+ "_key": "!items!BZ7NmN03AMPIgMeb",
+ "name": "Rodianos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D+2",
+    "max": "4D+2"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "2D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "for": {
+    "min": "1D",
+    "max": "4D+1"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "2D+1"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (Manual)",
+  "tamano": "1.5 a 1.7 metros.",
+  "capacidades": "<p class=\"ref\">Razas de la Galaxia, pág. 47</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

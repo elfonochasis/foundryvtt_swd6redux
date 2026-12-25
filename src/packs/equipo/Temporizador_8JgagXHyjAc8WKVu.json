@@ -1,0 +1,22 @@
+{
+ "_id": "8JgagXHyjAc8WKVu",
+ "_key": "!items!8JgagXHyjAc8WKVu",
+ "name": "Temporizador",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/dial-padlock.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "",
+  "precio": "50",
+  "disponibilidad": "1, R",
+  "paqmed": false,
+  "notas": "<p>El usuario puede prepararlo con una tirada Fácil de demoliciones. El tiempo puede ir desde algunos segundos hasta horas o días.</p><p class=\"ref\">Manual, pág. 374</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oyog7I10gHMapWQH",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

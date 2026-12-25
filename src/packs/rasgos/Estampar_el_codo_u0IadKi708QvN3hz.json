@@ -1,0 +1,19 @@
+{
+ "_id": "u0IadKi708QvN3hz",
+ "_key": "!items!u0IadKi708QvN3hz",
+ "name": "Estampar el codo",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Muy Fácil</p><p>El personaje puede añadir +1D a la tirada de daño si la tirada de habilidad es exitosa.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

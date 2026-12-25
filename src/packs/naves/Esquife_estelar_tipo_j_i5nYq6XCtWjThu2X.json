@@ -1,0 +1,124 @@
+{
+ "_id": "i5nYq6XCtWjThu2X",
+ "_key": "!actors!i5nYq6XCtWjThu2X",
+ "name": "Esquife estelar tipo-j",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/space-shuttle.svg",
+ "system": {
+  "modelo": "Esquife estelar Tipo-J del Cuerpo de Ingenieros de Naves Estelares del Palacio de Theed",
+  "clase": "Nave personal",
+  "escala": "caza",
+  "tamano": "29,2 metros",
+  "habilidad": "Transportes espaciales",
+  "especializacion": "Esquife estelar tipo-J",
+  "tripulacion": "3, tripulación mínima: 1/+5",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "",
+  "pasajeros": "3",
+  "carga": "10 toneladas métricas",
+  "precio": "No disponible para la venta (5.000.000 usado, en el mercado negro)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "1 mes",
+  "maniobrabilidad": "2D+1",
+  "movimiento": 350,
+  "velocidad": "1.050 km/h",
+  "espacio": 7,
+  "resistencia": "5D",
+  "escudos": {
+   "total": "2D+1"
+  },
+  "hiperimpulsor": {
+   "principal": 0.5,
+   "emergencia": 5.0
+  },
+  "computadora": "Sí",
+  "sensores": {
+   "pasivo": "30/1D",
+   "exploracion": "70/2D",
+   "busqueda": "80/3D+1",
+   "enfocados": "5/3D+2"
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 475</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones láser (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1200,
+     "largo": 2500
+    },
+    "alcanceAtmTexto": "100-300/1,2/2,5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D+2",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "wFWZ2xfJe8i2qWaA",
+   "_key": "!actors.items!i5nYq6XCtWjThu2X.wFWZ2xfJe8i2qWaA",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Esquife estelar tipo-j",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/space-shuttle.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "I8zPO1WcMi9nubkz",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

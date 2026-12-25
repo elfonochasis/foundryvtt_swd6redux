@@ -1,0 +1,52 @@
+{
+ "_id": "yrHtF9I6CqHWiyTn",
+ "_key": "!items!yrHtF9I6CqHWiyTn",
+ "name": "Duros",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D+1",
+    "max": "2D+2"
+   },
+   "des": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "tec": {
+    "min": "1D+2",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,8-2,2 metros de estatura",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Intuición naval:</strong> Son, por naturaleza, pilotos y navegantes espaciales extremadamente hábiles. Cuando se crea un personaje duros, el primer dado gastado en las habilidades pilotar naves arcaicas, astrogración, artillería de naves capitales, escudos de naves capitales, sensores, pilotar cazas espaciales, transportes espaciales, artillería naval y escudos navales genera 2D en dicha habilidad. También se aplica esta bonificación a cualquier especialización de estas. A partir de entonces, si se quiere tener más de 2D en una de las habilidades indicadas, el coste será el normal.</li></ul><p class=\"ref\">Manual, pág. 300</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

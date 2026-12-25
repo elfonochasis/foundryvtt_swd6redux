@@ -1,0 +1,23 @@
+{
+ "_id": "WCz85x2SOBBvFtf9",
+ "_key": "!items!WCz85x2SOBBvFtf9",
+ "name": "Reparar transportes espaciales",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de transporte (transporte YT-1300, transporte medio Gallofree, transporte Corellian Action VI).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

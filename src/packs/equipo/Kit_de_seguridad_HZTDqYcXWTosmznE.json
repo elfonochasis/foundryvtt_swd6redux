@@ -1,0 +1,22 @@
+{
+ "_id": "HZTDqYcXWTosmznE",
+ "_key": "!items!HZTDqYcXWTosmznE",
+ "name": "Kit de seguridad",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/lockpicks.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Kit de seguridad típico",
+  "precio": "750, 1.500 (categoría superior).",
+  "disponibilidad": "2, R o X",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Seguridad.</p><p>Este elemento da al usuario una bonificación de +1D en todas las tiradas de seguridad. También proporciona +1D de bonificación a cualquier tirada de reparación relacionada con sistemas de seguridad. Un kit de seguridad de categoría superior proporciona una bonificación de +2D en seguridad y contiene un intercomunicador que monitoriza las frecuencias típicamente usadas por alarmas silenciosas, por lo que el usuario puede saber si ha saltado alguna alarma durante la operación.</p><p class=\"ref\">Manual, pág. 363</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "7fkpJ5iAjZDixpFn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

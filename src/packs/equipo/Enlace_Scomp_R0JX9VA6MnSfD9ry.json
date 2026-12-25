@@ -1,0 +1,22 @@
+{
+ "_id": "R0JX9VA6MnSfD9ry",
+ "_key": "!items!R0JX9VA6MnSfD9ry",
+ "name": "Enlace Scomp",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Enlace Scomp Nexus de Cybot Galactica",
+  "precio": "800",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Programar/reparar computadoras.</p><p>El enlace scomp permite transferir información desde un droide hasta prácticamente cualquier tipo de dispositivo de almacenamiento de datos (como una computadora, una dataplaca o un datapad). Además, el enlace scomp permite al droide buscar redes computarizadas para sacar información (añadiendo +1D a las tiradas de programar/ reparar computadoras).</p><p class=\"ref\">Manual, pág. 413</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

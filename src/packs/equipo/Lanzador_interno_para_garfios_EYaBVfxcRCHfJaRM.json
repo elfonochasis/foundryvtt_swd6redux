@@ -1,0 +1,22 @@
+{
+ "_id": "EYaBVfxcRCHfJaRM",
+ "_key": "!items!EYaBVfxcRCHfJaRM",
+ "name": "Lanzador interno para garfios",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rope-coil.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Lanzador de garfio magnético de enganche",
+  "precio": "200",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Armas de proyectiles. Alcance: 2-15/35/100.</p><p>Permite al droide disparar un garfio magnético con 15 metros de cable ultra-delgado. Un cargador externo permite al droide portar 100 metros de cable adicionales. El droide puede soltarse del cable como acción libre.</p><p class=\"ref\">Manual, pág. 416</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

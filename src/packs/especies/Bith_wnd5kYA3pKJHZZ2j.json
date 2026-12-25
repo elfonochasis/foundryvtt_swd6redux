@@ -1,0 +1,52 @@
+{
+ "_id": "wnd5kYA3pKJHZZ2j",
+ "_key": "!items!wnd5kYA3pKJHZZ2j",
+ "name": "Bith",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "2D",
+    "max": "6D"
+   },
+   "des": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "2D"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "5D"
+   }
+  },
+  "movimiento": {
+   "base": 5,
+   "max": 8
+  },
+  "movimientoTexto": "5/8",
+  "tamano": "1,6-1,9 metros de estatura",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Visión:</strong> Tienen la capacidad de enfocar objetos microscópicos, dándoles +1D a las habilidades de Percepción que impliquen objetos que estén a menos de 30 centímetros. Por otra parte, son extremadamente miopes. Sufren una penalización de -1D a cualquier acción basada en la vista que implique mirar a más de 20 metros de distancia y no puede ver a más de 40 metros bajo ninguna circunstancia.</li><li><strong>Olfato:</strong> Tienen un olfato bien desarrollado, dándoles +1D a las habilidades de Percepción respecto a acciones y personas a no más de tres metros de distancia.</li><li><strong>Destreza manual:</strong> Aunque en general tienen baja puntuación en Destreza, ganan +1D para la realización de habilidades de motricidad fina (vaciar bolsillos, cirugía, manejo de herramientas de precisión, etc.) pero no para habilidades de motricidad gruesa como blásteres o esquivar.</li></ul><p class=\"ref\">Manual, pág. 293</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

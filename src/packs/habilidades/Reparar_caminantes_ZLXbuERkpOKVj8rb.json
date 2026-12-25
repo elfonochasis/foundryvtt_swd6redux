@@ -1,0 +1,23 @@
+{
+ "_id": "ZLXbuERkpOKVj8rb",
+ "_key": "!items!ZLXbuERkpOKVj8rb",
+ "name": "Reparar caminantes",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo particular de caminante (AT-AT, AT-ST, AT-PT).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

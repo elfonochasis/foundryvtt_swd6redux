@@ -1,0 +1,22 @@
+{
+ "_id": "nBrjjrpyhFXQY9dH",
+ "_key": "!items!nBrjjrpyhFXQY9dH",
+ "name": "Datacard",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/microchip.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Datacard estándar.",
+  "precio": "10",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Programar/reparar computadoras.</p><p class=\"ref\">Manual, pág. 355</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DfeqbRGRKqqpDPqO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "zD4jCkWJYI77SFke",
+ "_key": "!items!zD4jCkWJYI77SFke",
+ "name": "Intercomunicador de vehículo",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/walkie-talkie.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Equipo de comunicaciones multi-señal para vehículos o en mochila.",
+  "precio": "250",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Comunicaciones. Alcance: 200 kilómetros de alcance en superficie y superficieórbita con cualquier clima.</p><p>Este equipo de comunicaciones debe instalarse en un vehículo o portarse a modo de mochila.</p><p class=\"ref\">Manual, pág. 352</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nGA2FMxPHtZKBAx2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

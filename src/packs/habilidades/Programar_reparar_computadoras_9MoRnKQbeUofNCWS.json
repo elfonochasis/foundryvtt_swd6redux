@@ -1,0 +1,23 @@
+{
+ "_id": "9MoRnKQbeUofNCWS",
+ "_key": "!items!9MoRnKQbeUofNCWS",
+ "name": "Programar / reparar computadoras",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-días",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de computadora (portátil, central, datapad, computadora de un YT1300).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

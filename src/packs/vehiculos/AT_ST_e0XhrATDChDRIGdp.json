@@ -1,0 +1,250 @@
+{
+ "_id": "e0XhrATDChDRIGdp",
+ "_key": "!actors!e0XhrATDChDRIGdp",
+ "name": "AT-ST",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/walking-turret.svg",
+ "system": {
+  "modelo": "Transporte explorador todoterreno",
+  "clase": "Caminante medio",
+  "escala": "caminante",
+  "tamano": "6,4 metros de longitud, 8,6 metros de altura",
+  "habilidad": "Manejar caminantes",
+  "especializacion": "AT-ST",
+  "tripulacion": "2, mínimo: 1/+15",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Armas de proyectiles",
+    "especializacion": "",
+    "codigo": "4D"
+   },
+   {
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "codigo": "4D+2"
+   },
+   {
+    "habilidad": "Manejar caminantes",
+    "especializacion": "",
+    "codigo": "5D"
+   }
+  ],
+  "tripulacionTexto": "Armas de proyectiles 4D, blásteres en vehículos 4D+2, manejar caminantes 5D",
+  "pasajeros": "",
+  "carga": "200 kilogramos",
+  "precio": "No disponible para la venta",
+  "cobertura": "Total",
+  "techo": "",
+  "autonomia": "",
+  "maniobrabilidad": "1D",
+  "movimiento": 30,
+  "velocidad": "90 km/h",
+  "espacio": 0,
+  "resistencia": "3D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 430</p>"
+ },
+ "items": [
+  {
+   "name": "Cañón bláster gemelo",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 200,
+     "medio": 1000,
+     "largo": 2000
+    },
+    "alcanceTexto": "50-200/1/2 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Frontal",
+    "artilleros": "1 (piloto)",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "xIPxRwuQbVGXhrlR",
+   "_key": "!actors.items!e0XhrATDChDRIGdp.xIPxRwuQbVGXhrlR",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Cañón bláster ligero gemelo",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "2D",
+    "danoTexto": "2D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 300,
+     "medio": 500,
+     "largo": 1000
+    },
+    "alcanceTexto": "50-300/500/1 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Frontal",
+    "artilleros": "1 (copiloto)",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "cHyOsukLWNdsApF5",
+   "_key": "!actors.items!e0XhrATDChDRIGdp.cHyOsukLWNdsApF5",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Lanzador de granadas de impacto",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/missile-launcher.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Armas de proyectiles",
+    "especializacion": "lanzagranadas",
+    "escala": "caminante",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 10,
+     "corto": 50,
+     "medio": 100,
+     "largo": 200
+    },
+    "alcanceTexto": "10-50/100/200",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Frontal",
+    "artilleros": "1 (copiloto)",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "vNcWqml5y0tcCWQL",
+   "_key": "!actors.items!e0XhrATDChDRIGdp.vNcWqml5y0tcCWQL",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "AT-ST",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/walking-turret.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "IwKJIfh7CiFUmbMr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

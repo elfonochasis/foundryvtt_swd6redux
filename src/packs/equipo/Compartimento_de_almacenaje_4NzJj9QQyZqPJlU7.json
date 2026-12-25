@@ -1,0 +1,22 @@
+{
+ "_id": "4NzJj9QQyZqPJlU7",
+ "_key": "!items!4NzJj9QQyZqPJlU7",
+ "name": "Compartimento de almacenaje",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/locked-chest.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Módulo de almacenaje droide de Utilitech",
+  "precio": "200 créditos (compartimento externo), 4.000 (compartimento interno)",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Los compartimentos de almacenaje Utilitech pueden albergar pequeñas cargas. Los “paquetes de almacenamiento” externos suelen estar unidos magnéticamente al droide, requiriendo una tirada Difícil de reparar droides para soltarlos. Estos paquetes son pequeños (20 cm de largo, 10 cm de ancho y 8 cm de profundidad) y pueden albergar objetos (como un intercomunicador, un bláster pequeño o un paqmed) que el propietario pudiera querer recuperar más adelante. Los compartimentos externos son visibles; los internos pueden detectarse con una tirada Moderada de buscar o de Percepción (o una tirada Fácil de sensores). La mayoría de los droides de tamaño moderado (1 metro de alto o más) pueden ir equipados con un máximo de dos compartimentos; los más pequeños pueden ir equipados con uno solo (Utilitech fabrica a medida compartimentos más pequeños al precio de un compartimento interno).</p><p class=\"ref\">Manual, pág. 419</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

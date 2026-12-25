@@ -1,0 +1,60 @@
+{
+ "_id": "ThseIzThmOyydmTf",
+ "_key": "!actors!ThseIzThmOyydmTf",
+ "name": "Beldon",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/jellyfish.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "1D"
+   },
+   "for": {
+    "valor": "9D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "4D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 70,
+  "movimientoTexto": "70; 200 km/h",
+  "tamano": "De 800 metros a 10 kilómetros",
+  "categoria": "Flotador atmosférico",
+  "escala": "caminante",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Electrolocomoción:</strong> Generan un campo eléctrico que les permite maniobrar en las nubes de Bespin.</li><li><strong>Electrolocalización:</strong> Son sensibles a perturbaciones en el campo eléctrico que les rodea. Tienen efectivos sensores de detección de 2km / 1D.</li></ul><p class=\"ref\">Manual, pág. 337</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Beldon",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/jellyfish.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "XgM0mlGd6Gl0zHRW",
+ "_key": "!items!XgM0mlGd6Gl0zHRW",
+ "name": "Estación de recarga para droides",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/battery-pack.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Dispositivo de recarga y análisis para droides",
+  "precio": "4.000",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Las estaciones de recarga para droides permiten cargarlo completamente de energía en una hora. Muchos puertos espaciales y otros lugares públicos tienen estaciones de recarga droide y permiten que las use el público por 20 créditos. La mayoría de las estaciones de recarga proporcionan un diagnóstico básico (tirada Fácil de reparar droides) del droide incluyendo su estado actual en términos de daño, y el estado operativo de todos los apéndices, sistemas y herramientas.</p><p class=\"ref\">Manual, pág. 425</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,179 @@
+{
+ "_id": "uXOTZhsuYoBe3CGz",
+ "_key": "!actors!uXOTZhsuYoBe3CGz",
+ "name": "Deslizador de nieve de la Alianza Rebelde",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/jet-fighter.svg",
+ "system": {
+  "modelo": "Deslizador de nieve de la Alianza Rebelde (generador de energía y chasis diseñados a medida)",
+  "clase": "Aerodeslizador de combate modificado",
+  "escala": "deslizador",
+  "tamano": "5,5 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "aerodeslizador",
+  "tripulacion": "1, artilleros: 1 (pueden coordinarse)",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "Varía mucho",
+  "pasajeros": "",
+  "carga": "10 kilogramos",
+  "precio": "50.000 (sólo usados; sólo en el mercado negro)",
+  "cobertura": "Total",
+  "techo": "250 metros",
+  "autonomia": "",
+  "maniobrabilidad": "3D",
+  "movimiento": 350,
+  "velocidad": "1.000 km/h",
+  "espacio": 0,
+  "resistencia": "3D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p>Varía mucho</p><p class=\"ref\">Manual, pág. 438</p>"
+ },
+ "items": [
+  {
+   "name": "Cañón láser doble (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "deslizador",
+    "dano": "4D+2",
+    "danoTexto": "4D+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 300,
+     "medio": 800,
+     "largo": 1500
+    },
+    "alcanceTexto": "50-300/800/1,5 km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "1DZQuByoMGRGLopF",
+   "_key": "!actors.items!uXOTZhsuYoBe3CGz.1DZQuByoMGRGLopF",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Arpón potencia",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Armas de proyectiles",
+    "especializacion": "",
+    "escala": "deslizador",
+    "dano": "3D",
+    "danoTexto": "3D (ninguno si el cable de remolque y el disco de fusión son usados)",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 25,
+     "corto": 50,
+     "medio": 100,
+     "largo": 200
+    },
+    "alcanceTexto": "25-50/100/200",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Trasero",
+    "artilleros": "1 (copiloto)",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>do</p>",
+    "agrupado": false
+   },
+   "_id": "jWVJc4Om33ztVtHl",
+   "_key": "!actors.items!uXOTZhsuYoBe3CGz.jWVJc4Om33ztVtHl",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Deslizador de nieve de la Alianza Rebelde",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/jet-fighter.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "d9EnyvcyF7VIWusF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

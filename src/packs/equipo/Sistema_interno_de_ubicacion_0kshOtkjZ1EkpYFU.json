@@ -1,0 +1,22 @@
+{
+ "_id": "0kshOtkjZ1EkpYFU",
+ "_key": "!items!0kshOtkjZ1EkpYFU",
+ "name": "Sistema interno de ubicación",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/compass.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Módulo GPS “AutoTracker” para droide de SoroSuub",
+  "precio": "4.000 créditos",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Programar/reparar computadoras.</p><p>Es prácticamente imposible perderse para un personaje que usa un Sistema Interno de Ubicación. Mientras el dispositivo esté vinculado a una fuente de datos en órbita (como los sensores de una nave o un satélite climático) el dispositivo transmite datos precisos acerca de la localización del usuario, las condiciones climáticas, otros objetos móviles y riesgos de navegación. El enlace requiere una tirada Moderada de programar/reparar computadoras una vez por hora para mantenerlo. El droide que usa el enlace del sistema interno de ubicación puede mostrar la información automáticamente en un datapad (con un enlace scomp) o proyectarla en cualquier sistema de imagen que porte.</p><p class=\"ref\">Manual, pág. 415</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

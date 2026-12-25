@@ -1,0 +1,39 @@
+{
+ "_id": "vVm6evpyhGwL5vy4",
+ "_key": "!items!vVm6evpyhGwL5vy4",
+ "name": "Determinación",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Suma voluntad a controlar o Percepción como número de protección contra poderes que afectan directamente al objetivo. Si el ataque queda entre ambos valores, protege pero la voluntad pierde 1D (se recupera 1D al día, o 1D por hora en vacío o rabia). No sirve contra efectos físicos externos.</p><p class=\"ref\">Manual, pág. 160</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

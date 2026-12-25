@@ -1,0 +1,22 @@
+{
+ "_id": "vapIex9vAFUYtg7X",
+ "_key": "!items!vapIex9vAFUYtg7X",
+ "name": "Grilletes",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/handcuffs.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Grilletes Loris de Merr-Sonn",
+  "precio": "50",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Los grilletes tienen una Fortaleza de 5D para sujetar individuos.</p><p class=\"ref\">Manual, pág. 362</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "7fkpJ5iAjZDixpFn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

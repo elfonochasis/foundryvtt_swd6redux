@@ -1,0 +1,22 @@
+{
+ "_id": "1KSPFoOPFmvugQAE",
+ "_key": "!items!1KSPFoOPFmvugQAE",
+ "name": "Codificador de bolsillo",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/combination-lock.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Codificador de bolsillo PS-xqt9s de Verge Corp.",
+  "precio": "400",
+  "disponibilidad": "4, T o R.",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Comunicaciones.</p><p>Una tirada Fácil de comunicaciones es requerida para un uso normal. Sin un dispositivo similar y el código apropiado, es necesaria una tirada Muy Difícil de comunicaciones para desencriptar el mensaje.</p><p class=\"ref\">Manual, pág. 353</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nGA2FMxPHtZKBAx2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

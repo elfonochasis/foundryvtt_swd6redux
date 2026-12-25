@@ -1,0 +1,16 @@
+{
+ "_id": "JX5vth2vHkEPQsee",
+ "_key": "!macros!JX5vth2vHkEPQsee",
+ "name": "Esquivar",
+ "type": "script",
+ "scope": "global",
+ "command": "game.swd6.reaccion(\"esquivar\");",
+ "img": "systems/swd6redux/icons/rasgo/dodging.svg",
+ "author": null,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 2
+ }
+}

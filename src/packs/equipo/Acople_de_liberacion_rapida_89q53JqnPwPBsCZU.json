@@ -1,0 +1,22 @@
+{
+ "_id": "89q53JqnPwPBsCZU",
+ "_key": "!items!89q53JqnPwPBsCZU",
+ "name": "Acople de liberación rápida",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/canned-fish.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Interfaz de desacople apéndice-herramienta",
+  "precio": "50 (apéndice), 10 (por cada herramienta)",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Instalando un acople de liberación rápida tanto en el apéndice del droide como en cualquier herramienta que pueda usar, el droide o su dueño pueden reemplazar las herramientas instaladas de forma fácil y rápida. Acoplar una herramienta concreta o desacoplarla cuenta como una acción, pero no requiere tiradas.</p><p class=\"ref\">Manual, pág. 415</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

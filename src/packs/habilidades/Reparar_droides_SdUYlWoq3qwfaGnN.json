@@ -1,0 +1,23 @@
+{
+ "_id": "SdUYlWoq3qwfaGnN",
+ "_key": "!items!SdUYlWoq3qwfaGnN",
+ "name": "Reparar droides",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de droide (droide astromecánico, droide de protocolo, droide sonda).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

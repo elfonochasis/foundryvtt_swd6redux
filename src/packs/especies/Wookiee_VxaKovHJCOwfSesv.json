@@ -1,0 +1,52 @@
+{
+ "_id": "VxaKovHJCOwfSesv",
+ "_key": "!items!VxaKovHJCOwfSesv",
+ "name": "Wookiee",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "2D+1"
+   },
+   "des": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "for": {
+    "min": "2D+2",
+    "max": "6D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "2D+1"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D+1"
+   }
+  },
+  "movimiento": {
+   "base": 11,
+   "max": 15
+  },
+  "movimientoTexto": "11/15",
+  "tamano": "2-2,3 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Furia berserker:</strong> Si un wookiee se enfurece (el personaje debe creer que él mismo o aquellos con los que tiene una deuda de vida están ante un peligro inmediato y mortal), el personaje obtiene un +2D a la Fortaleza para propósitos de causar daño usando pelear (sólo para el daño; la habilidad pelear del personaje no es aumentada). El personaje también sufre una penalización de -2D en todas las tiradas de atributos y habilidades que no sean de Fortaleza. Cuando intenta calmar la furia berserker estando los enemigos todavía presentes, debe hacer una tirada Moderada de Percepción. Sufre una penalización de -1D a la Percepción, aunque tirará 1D como mínimo (por lo tanto, mientras están furiosos, normalmente necesitarán sacar un 6 en el dado salvaje para ser capaces de calmarse). Ten en cuenta que esto se aplica con enemigos. Los amigos íntimos del wookiee pueden coordinarse con él para hacer que le sea más fácil tranquilizarse. Cuando todos los enemigos han sido eliminados (dejados inconscientes, capturados, muertos o detenidos) el personaje sólo tendrá que hacer una tirada Fácil de Percepción (sin penalizaciones) para calmarse. Los personajes jugadores wookiee deben ser cuidadosos al usar Puntos de Fuerza estando en furia berserker. Como la furia está claramente basada en la ira y la agresión, el usar Puntos de Fuerza acarreará casi siempre la obtención de un Punto del Lado Oscuro. El uso del Punto de Fuerza debe estar plenamente justificado para no ganar un Punto del Lado Oscuro.</li><li><strong>Garras para trepar:</strong> Tienen garras retráctiles que sólo son usadas para trepar. Añaden +2D a su habilidad trepar cuando usan las garras. Cualquier wookiee que use intencionadamente sus garras en combate cuerpo a cuerpo es automáticamente considerado deshonorable por los otros miembros de su especie, y posiblemente perseguido sin importar las circunstancias.</li></ul><h4>Factores históricos</h4><ul><li><strong>Reputación:</strong> Son generalmente vistos como salvajes violentos con mal genio. La mayoría de la gente se apartará de su camino para no enfurecer a un wookiee.</li><li><strong>Esclavizados:</strong> Antes de la derrota del Imperio, casi todos fueron esclavizados por el Imperio y había una recompensa sustancial por la captura de los que eran “libres”.</li><li><strong>Idioma:</strong> No pueden hablar básico, pero todos lo entienden. Casi siempre tienen un amigo íntimo con el que viajan que puede hacerles de intérprete… aunque las intenciones de un wookiee rara vez son malinterpretadas.</li><li><strong>Honor:</strong> Están atados al honor. Son guerreros feroces muy orgullosos y pueden volverse furiosos, crueles e injustos, pero tienen un código de honor. No traicionan a su especie ni abandonan a un amigo. Pueden infringir la “ley”, pero nunca su código. El Código de Honor Wookiee es tan estricto como antiguo. La reparación de un crimen contra el Honor es casi imposible (normalmente sólo se logra de forma póstuma). Pero aquellos falsamente acusados pueden ser liberados de su deshonor y hay leyendas de wookiees deshonrados que se redimieron. Pero eso son leyendas…</li></ul><p class=\"ref\">Manual, pág. 320</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

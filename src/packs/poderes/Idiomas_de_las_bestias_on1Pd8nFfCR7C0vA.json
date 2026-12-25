@@ -1,0 +1,39 @@
+{
+ "_id": "on1Pd8nFfCR7C0vA",
+ "_key": "!items!on1Pd8nFfCR7C0vA",
+ "name": "Idiomas de las bestias",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil si es un animal domesticado/ amistoso (como un bantha); de Moderada a Difícil si es un animal salvaje pero no depredador (como un tauntaun no domesticado); de Muy Difícil a Heroica si el animal es feroz/ depredador (como un rancor salvaje)."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Sentir vida, telepatía proyectiva, telepatía receptiva, traducir",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Entiende y se comunica con una bestia. Con monturas, resta 2D a su terquedad mientras esté activo.</p><p class=\"ref\">Manual, pág. 164</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

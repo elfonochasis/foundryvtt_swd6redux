@@ -1,0 +1,52 @@
+{
+ "_id": "FxHZsYtDK7TqeApb",
+ "_key": "!items!FxHZsYtDK7TqeApb",
+ "name": "Bothan",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "des": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "1D+2",
+    "max": "3D+2"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "per": {
+    "min": "3D",
+    "max": "5D"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D+1"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,3-1,8 metros",
+  "capacidades": "<p class=\"ref\">Manual, pág. 294</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

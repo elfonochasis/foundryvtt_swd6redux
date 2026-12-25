@@ -1,0 +1,23 @@
+{
+ "_id": "1edtlp5gRhBKCQuj",
+ "_key": "!items!1edtlp5gRhBKCQuj",
+ "name": "Comunicaciones",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+ "system": {
+  "atributo": "mec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de unidad de comunicaciones (intercomunicador, radio subespacial).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3xVeFb90bv7I0uPK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

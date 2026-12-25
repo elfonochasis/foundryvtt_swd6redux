@@ -1,0 +1,195 @@
+{
+ "_id": "0QalRAPRuwA1ALSb",
+ "_key": "!actors!0QalRAPRuwA1ALSb",
+ "name": "AT-PT",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/walking-turret.svg",
+ "system": {
+  "modelo": "Transporte personal todoterreno",
+  "clase": "Caminante ligero",
+  "escala": "caminante",
+  "tamano": "2,1 metros de longitud, 3,1 metros de alto",
+  "habilidad": "Manejar caminantes",
+  "especializacion": "AT-PT",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Armas de proyectiles",
+    "especializacion": "",
+    "codigo": "4D"
+   },
+   {
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "codigo": "4D"
+   },
+   {
+    "habilidad": "Manejar caminantes",
+    "especializacion": "",
+    "codigo": "4D"
+   }
+  ],
+  "tripulacionTexto": "Armas de proyectiles 4D, blásteres en vehículos 4D, manejar caminantes 4D",
+  "pasajeros": "",
+  "carga": "25 kilogramos",
+  "precio": "15.000 (usado)",
+  "cobertura": "Total",
+  "techo": "",
+  "autonomia": "",
+  "maniobrabilidad": "2D",
+  "movimiento": 21,
+  "velocidad": "60 km/h",
+  "espacio": 0,
+  "resistencia": "2D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 430</p>"
+ },
+ "items": [
+  {
+   "name": "Cañón bláster gemelo",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 10,
+     "corto": 50,
+     "medio": 200,
+     "largo": 500
+    },
+    "alcanceTexto": "10-50/200/500",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "X008Untl4S0aQ9nr",
+   "_key": "!actors.items!0QalRAPRuwA1ALSb.X008Untl4S0aQ9nr",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Lanzador de granadas de impacto",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/missile-launcher.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Armas de proyectiles",
+    "especializacion": "lanzagranadas",
+    "escala": "caminante",
+    "dano": "2D",
+    "danoTexto": "2D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 10,
+     "corto": 50,
+     "medio": 100,
+     "largo": 200
+    },
+    "alcanceTexto": "10-50/100/200",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "u5VMApH4qEMigGJe",
+   "_key": "!actors.items!0QalRAPRuwA1ALSb.u5VMApH4qEMigGJe",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "AT-PT",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/walking-turret.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "IwKJIfh7CiFUmbMr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

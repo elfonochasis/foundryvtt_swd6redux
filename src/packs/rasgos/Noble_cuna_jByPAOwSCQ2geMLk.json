@@ -1,0 +1,19 @@
+{
+ "_id": "jByPAOwSCQ2geMLk",
+ "_key": "!items!jByPAOwSCQ2geMLk",
+ "name": "Noble cuna",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/laurel-crown.svg",
+ "system": {
+  "tipo": "ventaja",
+  "dados": "-1D",
+  "notas": "<p>Empieza con el doble de fondos que un personaje rico nuevo.</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "0Vb10MojIWYqzSS9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "_id": "7UKp09sGV1xrPn34",
+ "_key": "!items!7UKp09sGV1xrPn34",
+ "name": "Deficiencia física",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "3D",
+  "notas": "<p>Padece un problema corporal, como ceguera, sordera o mudez.</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

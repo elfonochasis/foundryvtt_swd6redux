@@ -1,0 +1,115 @@
+{
+ "_id": "Iya5L7LQC2HykVlo",
+ "_key": "!actors!Iya5L7LQC2HykVlo",
+ "name": "Araña knobby",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/beast-eye.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "4D"
+   },
+   "for": {
+    "valor": "6D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "2D+1"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 11,
+  "movimientoTexto": "11",
+  "tamano": "Hasta 4 metros de altura.",
+  "categoria": "Depredador arácnido/planta móvil grande",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Mordisco:</strong> Causa un daño igual a Fortaleza+1D.</li><li><strong>Ocho patas:</strong> Debido a su número de extremidades, las arañas knobby pueden realizar dos acciones por turno sin penalización por ello. A partir de ahí, cada acción adicional generará una penalización de -1D (-1D con tres acciones por turno, -2D con cuatro penalizaciones por turno…).</li></ul><p class=\"ref\">Manual, pág. 336</p>"
+ },
+ "items": [
+  {
+   "name": "Mordisco",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D",
+    "danoTexto": "FOR+1D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causa un daño igual a FOR+1D.</p>"
+   },
+   "_id": "8pJmFUAETRSFyYQ3",
+   "_key": "!actors.items!Iya5L7LQC2HykVlo.8pJmFUAETRSFyYQ3",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Araña knobby",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/beast-eye.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

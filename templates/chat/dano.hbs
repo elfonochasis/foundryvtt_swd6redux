@@ -1,0 +1,7 @@
+<article class="tarjeta dano">
+  <header><h4>Daño: {{titulo}}</h4><span>{{codigo}}</span></header>
+  <div class="resultado"><output class="led">{{total}}</output><div class="dados">{{#each carasDados}}<i>{{v}}</i>{{/each}}{{#each carasSalvaje}}<i class="salvaje {{#if seis}}seis{{/if}}">{{v}}</i>{{/each}}{{#each carasPP}}<i class="pp">{{this}}</i>{{/each}}{{#if plano}}<span>+{{plano}}</span>{{/if}}{{#if suma}}<span>{{numberFormat suma sign=true}}</span>{{/if}}</div></div>
+  <p class="mods"><span>{{#if (eq dano.tipo "fisico")}}Físico{{else}}Energético{{/if}}</span>{{#if dano.aturdir}}<span>Aturdir</span>{{/if}}{{#if dano.ionico}}<span>Iónico</span>{{/if}}{{#each mods}}<span>{{this}}</span>{{/each}}</p>
+  {{#if objetivos}}<ul class="blancos">{{#each objetivos}}<li><img src="{{img}}" alt=""><span>{{nombre}}</span><button type="button" class="principal" data-accion="resistir" data-uuid="{{uuid}}">Resistir</button></li>{{/each}}</ul>{{/if}}
+  <footer>{{#if puedePP}}<button type="button" data-ver="autor" data-accion="pp">Punto de Personaje (quedan {{restanPP}})</button>{{/if}}<button type="button" data-accion="resistirSeleccion">Resistir con los tokens elegidos</button></footer>
+</article>

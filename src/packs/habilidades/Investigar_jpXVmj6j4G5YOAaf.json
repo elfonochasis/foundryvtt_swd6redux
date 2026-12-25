@@ -1,0 +1,23 @@
+{
+ "_id": "jpXVmj6j4G5YOAaf",
+ "_key": "!items!jpXVmj6j4G5YOAaf",
+ "name": "Investigar",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+ "system": {
+  "atributo": "per",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-días",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Lugar o campo de investigación (Mos Eisley, Ciudad Imperial, propiedades inmobiliarias, antecedentes criminales).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5UlNnCyhsA2pqdKj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

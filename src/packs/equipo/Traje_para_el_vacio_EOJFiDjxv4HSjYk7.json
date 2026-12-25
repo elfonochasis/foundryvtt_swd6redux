@@ -1,0 +1,22 @@
+{
+ "_id": "EOJFiDjxv4HSjYk7",
+ "_key": "!items!EOJFiDjxv4HSjYk7",
+ "name": "Traje para el vacío",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/space-suit.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Traje militar para el vacío de Incom",
+  "precio": "1.000",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Incom desarrolló esta versión del traje militar de vuelo hace décadas: es de uso común por toda la galaxia. El traje para el vacío de Incom contiene 10 horas de aire. Un personaje jugador en el espacio debe hacer una tirada Moderada de resistencia o Fortaleza cada hora que pasa expuesto al vacío o sufrirá una herida causada por el gélido frío espacial.</p><p class=\"ref\">Manual, pág. 357</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ev3Mo4ECnDEDyNQh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

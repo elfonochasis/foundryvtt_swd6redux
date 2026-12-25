@@ -1,0 +1,52 @@
+{
+ "_id": "ZEMVkXQi7a0DLwP9",
+ "_key": "!items!ZEMVkXQi7a0DLwP9",
+ "name": "Clawditas",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 0
+  },
+  "movimientoTexto": "El suplemento no indica el Movimiento.",
+  "tamano": "1.5 a 2 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Mimetismo:</strong> Se utiliza la Habilidad especial de PER mimetismo, la dificultad para cambiar el tono de piel y tal vez recibir una bonificación a esconderse/furtivo suele ser Fácil, imitar otras especies humanoides entra entre Moderado y Difícil, imitar individuos concretos y especies de distinto tamaño o rasgos extremos suele ser Muy difícil. Puede ser necesario hacer tiradas adicionales para mantener la forma en situaciones de tensión.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 19</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

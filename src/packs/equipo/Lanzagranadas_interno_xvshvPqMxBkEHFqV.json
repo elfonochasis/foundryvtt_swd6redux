@@ -1,0 +1,22 @@
+{
+ "_id": "xvshvPqMxBkEHFqV",
+ "_key": "!items!xvshvPqMxBkEHFqV",
+ "name": "Lanzagranadas interno",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Muchos modelos disponibles",
+  "precio": "800 (estándar), 1.200 (resistente a sensores)",
+  "disponibilidad": "3, X",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Armas de proyectiless. Alcance: 5-25/100/250. Munición: 3. Daño: Varía según el tipo de granada.</p><p>Este lanzagranadas no puede equiparse en droides de menos de 1 metro; la circuitería de adquisición de blancos y el tamaño del arma hacen imposible esa instalación. La versión básica del arma puede detectarse con una tirada Moderada de sensores o una Difícil de Percepción. La versión resistente a sensores requiere una tirada Difícil de sensores o una Muy Difícil de Percepción para ser detectada.</p><p class=\"ref\">Manual, pág. 417</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

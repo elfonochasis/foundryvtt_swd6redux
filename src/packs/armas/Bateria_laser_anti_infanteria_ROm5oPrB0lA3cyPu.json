@@ -1,0 +1,57 @@
+{
+ "_id": "ROm5oPrB0lA3cyPu",
+ "_key": "!items!ROm5oPrB0lA3cyPu",
+ "name": "Batería láser anti-infantería",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/sentry-gun.svg",
+ "system": {
+  "clase": "explosivo",
+  "habilidad": "Artillería bláster",
+  "especializacion": "anti-infantería",
+  "escala": "deslizador",
+  "dano": "4D",
+  "danoTexto": "4D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 20,
+   "corto": 600,
+   "medio": 3000,
+   "largo": 16000
+  },
+  "alcanceTexto": "20-600/3/16 km",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "0-8 metros",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "2",
+  "control": "2D",
+  "angulo": "",
+  "artilleros": "3",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "DF.9 de Golan Arms",
+  "precio": "15.000 (nueva), 9.500 (usada)",
+  "disponibilidad": "3, R o X",
+  "notas": "<p class=\"ref\">Manual, pág. 373</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "R9FH7qH9B796MqGS",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

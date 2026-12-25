@@ -1,0 +1,19 @@
+{
+ "_id": "U7N9OsAL0lxBqjG2",
+ "_key": "!items!U7N9OsAL0lxBqjG2",
+ "name": "Migrañas",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "2D",
+  "notas": "<p>Cada día, 33 % (1-2 en 1D) de sufrir -1D a todos los atributos el resto del día.</p><p class=\"ref\">Manual, pág. 31</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

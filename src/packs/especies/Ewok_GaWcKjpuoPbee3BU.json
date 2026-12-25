@@ -1,0 +1,52 @@
+{
+ "_id": "GaWcKjpuoPbee3BU",
+ "_key": "!items!GaWcKjpuoPbee3BU",
+ "name": "Ewok",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "des": {
+    "min": "1D+2",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "mec": {
+    "min": "1D+2",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "2D+2"
+   }
+  },
+  "movimiento": {
+   "base": 7,
+   "max": 9
+  },
+  "movimientoTexto": "7/9",
+  "tamano": "1 metro de estatura",
+  "capacidades": "<h4>Habilidades especiales</h4><ul><li><strong>Habilidades de Destreza:</strong></li><li><strong>Armas arrojadizas:</strong> arco, piedras, honda, lanza: Tiempo empleado: un turno. El personaje puede escoger la habilidad básica y/o cualquiera de las especializaciones.</li><li><strong>Habilidades de Mecánica:</strong></li><li><strong>Ala-delta:</strong> Tiempo empleado: un turno. Es la capacidad de pilotar ala-deltas.</li><li><strong>Habilidades de Técnica:</strong></li><li><strong>Construcción primitiva:</strong> Tiempo empleado: una hora para aladeltas y puentes de cuerda; varias horas para estructuras pequeñas, catapultas y construcciones similares. Es la capacidad de construir estructuras con madera, lianas y otros materiales naturales con sólo herramientas primitivas. Esta habilidad es buena para construir casas pequeñas, puentes de lianas y catapultas para lanzar rocas (2D; daño a escala deslizador).</li></ul><h4>Capacidades especiales</h4><ul><li><strong>Bonificación en habilidades:</strong> En el momento de crear al personaje (y sólo entonces), consigue 2D por cada 1D gastado en las habilidades ocultar, buscar y sigilo.</li><li><strong>Límites de habilidad:</strong> Los personajes principiantes no pueden ponerse ningún dado en ninguna habilidad de manejo o reparación de naves o vehículos (salvo ala-delta).</li><li><strong>Olfato:</strong> Tienen un sentido del olfato altamente desarrollado, obteniendo un +1D en su habilidad buscar cuando rastrean mediante el olfato. Esta capacidad no puede ser mejorada.</li></ul><h4>Factores históricos</h4><ul><li><strong>Actitud protectora:</strong> La mayoría de los humanos adultos se sentirán extrañamente protectores con los ewoks, tratando de defenderlos como si fueran niños. A causa de esto, los humanos pueden mostrarse también muy condescendientes con ellos. En cualquier caso, los ewoks son maduros e inquisitivos… e inusualmente tolerantes con la actitud humana.</li></ul><p class=\"ref\">Manual, pág. 300</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

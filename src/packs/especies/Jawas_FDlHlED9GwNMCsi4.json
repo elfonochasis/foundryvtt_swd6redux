@@ -1,0 +1,52 @@
+{
+ "_id": "FDlHlED9GwNMCsi4",
+ "_key": "!items!FDlHlED9GwNMCsi4",
+ "name": "Jawas",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D+1"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "2D+2"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D+2"
+   }
+  },
+  "movimiento": {
+   "base": 8,
+   "max": 10
+  },
+  "movimientoTexto": "8/10 (Manual)",
+  "tamano": "0.8 a 1.2 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Lenguaje:</strong> La lengua de los jawa varía con rapidez de manera que es difícil aprenderla y llega a parecer extraño que se puedan entender entre los de distintos lugares. En realidad esto lo hacen a propósito, ellos están acostumbrados a las reglas flexibles de su lenguaje y si no quieren que un humano que teóricamente habla jawano les entienda, pueden hablar de manera que sólo se entiendan entre ellos.</li><li><strong>Habilidades innatas:</strong> Reciben el doble de los puntos que asignen durante la creación de personaje en una única Habilidad Técnica de (o que incluya) reparación, pero como máximo pueden asignar 1D para recibir 2D.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 36</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

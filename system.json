@@ -1,0 +1,366 @@
+{
+  "id": "swd6redux",
+  "title": "SWD6 Redux",
+  "description": "Sistema en español para SWD6 Redux (REUP): hojas de personaje, criaturas, vehículos y naves, dado salvaje, combate con escalas, heridas, poderes de la Fuerza y los compendios del manual y de Razas de la Galaxia.",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "elfonochasis",
+      "url": "https://github.com/elfonochasis"
+    }
+  ],
+  "url": "https://github.com/elfonochasis/foundryvtt_swd6redux",
+  "manifest": "https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/system.json",
+  "download": "https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest/download/swd6redux.zip",
+  "bugs": "https://github.com/elfonochasis/foundryvtt_swd6redux/issues",
+  "changelog": "https://github.com/elfonochasis/foundryvtt_swd6redux/releases",
+  "license": "LICENSE",
+  "readme": "README.md",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "esmodules": [
+    "module/swd6.mjs"
+  ],
+  "styles": [
+    "styles/swd6.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/es.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "personaje": {
+        "htmlFields": [
+          "notas",
+          "descripcion",
+          "historial",
+          "personalidad",
+          "objetivos",
+          "conexion",
+          "capacidades"
+        ]
+      },
+      "pnj": {
+        "htmlFields": [
+          "notas"
+        ]
+      },
+      "criatura": {
+        "htmlFields": [
+          "notas"
+        ]
+      },
+      "vehiculo": {
+        "htmlFields": [
+          "notas"
+        ]
+      },
+      "nave": {
+        "htmlFields": [
+          "notas"
+        ]
+      }
+    },
+    "Item": {
+      "habilidad": {
+        "htmlFields": [
+          "notas"
+        ]
+      },
+      "arma": {
+        "htmlFields": [
+          "notas"
+        ]
+      },
+      "armadura": {
+        "htmlFields": [
+          "notas"
+        ]
+      },
+      "equipo": {
+        "htmlFields": [
+          "notas"
+        ]
+      },
+      "poder": {
+        "htmlFields": [
+          "notas"
+        ]
+      },
+      "rasgo": {
+        "htmlFields": [
+          "notas"
+        ]
+      },
+      "especie": {
+        "htmlFields": [
+          "capacidades"
+        ]
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "plantillas",
+      "label": "Plantillas de personaje",
+      "path": "packs/plantillas",
+      "type": "Actor",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "personajes-director",
+      "label": "Personajes del director",
+      "path": "packs/personajes-director",
+      "type": "Actor",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "criaturas",
+      "label": "Criaturas",
+      "path": "packs/criaturas",
+      "type": "Actor",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "droides",
+      "label": "Droides",
+      "path": "packs/droides",
+      "type": "Actor",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "vehiculos",
+      "label": "Vehículos",
+      "path": "packs/vehiculos",
+      "type": "Actor",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "naves",
+      "label": "Naves espaciales",
+      "path": "packs/naves",
+      "type": "Actor",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "especies",
+      "label": "Especies",
+      "path": "packs/especies",
+      "type": "Item",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "habilidades",
+      "label": "Habilidades",
+      "path": "packs/habilidades",
+      "type": "Item",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "rasgos",
+      "label": "Ventajas, desventajas y técnicas",
+      "path": "packs/rasgos",
+      "type": "Item",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "poderes",
+      "label": "Poderes de la Fuerza",
+      "path": "packs/poderes",
+      "type": "Item",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "armas",
+      "label": "Armas",
+      "path": "packs/armas",
+      "type": "Item",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "armaduras",
+      "label": "Armaduras",
+      "path": "packs/armaduras",
+      "type": "Item",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "equipo",
+      "label": "Equipo",
+      "path": "packs/equipo",
+      "type": "Item",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "reglas",
+      "label": "Reglas de referencia y planetas",
+      "path": "packs/reglas",
+      "type": "JournalEntry",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "tablas",
+      "label": "Tablas del director",
+      "path": "packs/tablas",
+      "type": "RollTable",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    },
+    {
+      "name": "macros",
+      "label": "Macros",
+      "path": "packs/macros",
+      "type": "Macro",
+      "system": "swd6redux",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "SWD6 Redux",
+      "sorting": "m",
+      "color": "#7a1f12",
+      "packs": [
+        "reglas",
+        "macros"
+      ],
+      "folders": [
+        {
+          "name": "Personajes",
+          "sorting": "m",
+          "packs": [
+            "plantillas",
+            "especies",
+            "habilidades",
+            "rasgos",
+            "poderes"
+          ]
+        },
+        {
+          "name": "Equipo",
+          "sorting": "m",
+          "packs": [
+            "armas",
+            "armaduras",
+            "equipo"
+          ]
+        },
+        {
+          "name": "Vehículos y naves",
+          "sorting": "m",
+          "packs": [
+            "vehiculos",
+            "naves"
+          ]
+        },
+        {
+          "name": "Director",
+          "sorting": "m",
+          "packs": [
+            "personajes-director",
+            "criaturas",
+            "droides",
+            "tablas"
+          ]
+        }
+      ]
+    }
+  ],
+  "grid": {
+    "type": 1,
+    "distance": 2,
+    "units": "m",
+    "diagonals": 0
+  },
+  "primaryTokenAttribute": "estado",
+  "socket": false
+}

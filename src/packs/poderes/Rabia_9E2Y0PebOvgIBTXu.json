@@ -1,0 +1,39 @@
+{
+ "_id": "9E2Y0PebOvgIBTXu",
+ "_key": "!items!9E2Y0PebOvgIBTXu",
+ "name": "Rabia",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/lightning-storm.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Hibernar",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 1,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Trance del Lado Oscuro; una tirada Difícil de controlar cada 4 horas para mantenerlo. Al salir, +10 a las tiradas de la Fuerza durante el mismo tiempo; después, 1D de daño por cada 2 horas de trance. Solo para personajes consumidos por el Lado Oscuro.</p><p class=\"ref\">Manual, pág. 162</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

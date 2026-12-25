@@ -1,0 +1,39 @@
+{
+ "_id": "BqExePi5kiDReSNB",
+ "_key": "!items!BqExePi5kiDReSNB",
+ "name": "Red de vida",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Ver más adelante: modificada por proximidad."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Detectar vida, sentir la Fuerza, sentir vida",
+  "tiempo": "Dos días (o más)",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Detecta la dirección de grandes poblaciones de una especie elegida; si supera por 10 o más, también la distancia aproximada. La dificultad depende del tamaño de la población.</p><p class=\"ref\">Manual, pág. 165</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "_id": "uhskAgkStBizX31a",
+ "_key": "!items!uhskAgkStBizX31a",
+ "name": "Placas de chrystadurio",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/layered-armor.svg",
+ "system": {
+  "fisico": "1D",
+  "energia": "3D",
+  "destreza": "1D+2",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Armadura de chrystadurio de Techno Union",
+  "precio": "50.000",
+  "disponibilidad": "3, R",
+  "dano": 0,
+  "notas": "<p>+1D contra ataques físicos, +3D contra ataques energéticos, -1D+2 a la Destreza y habilidades relacionadas. La armadura para droide está integrada en el chasis, así que no puede ponerse o quitarse con facilidad.</p><p class=\"ref\">Manual, pág. 412</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "WBgmkhkGxdcucnON",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

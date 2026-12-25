@@ -1,0 +1,22 @@
+{
+ "_id": "pFTVP0QSxPkdnvFD",
+ "_key": "!items!pFTVP0QSxPkdnvFD",
+ "name": "Descargador de personalidad",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/battery-pack.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Dispositivo anulador de la personalidad del droide hecho a medida",
+  "precio": "5.000",
+  "disponibilidad": "3, X",
+  "paqmed": false,
+  "notas": "<p>Este dispositivo altamente ilegal debe conectarse al puerto de datos del droide para suprimir su personalidad original, reemplazándola con otra preprogramada. El atacante debe hacer una tirada de programar droides contra la de voluntad del droide. Si el droide pierde, la personalidad se copia a sí misma en el procesador del droide y suprime la existente en 5 minutos. De todos modos, el proceso es imperfecto y cada 10 minutos la personalidad original puede hacer una tirada enfrentada de programar droides contra el atacante para recuperar el control sobre la programación invasora.</p><p class=\"ref\">Manual, pág. 419</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

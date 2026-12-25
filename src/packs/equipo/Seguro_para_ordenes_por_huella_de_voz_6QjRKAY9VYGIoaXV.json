@@ -1,0 +1,22 @@
+{
+ "_id": "6QjRKAY9VYGIoaXV",
+ "_key": "!items!6QjRKAY9VYGIoaXV",
+ "name": "Seguro para órdenes por huella de voz",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Sistema de seguridad por reconocimiento de voz",
+  "precio": "400",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Con un seguro para órdenes por huella de voz instalado, el droide analiza la voz de su amo e ignora las órdenes de cualquier otro. Hacer que un droide obedezca la reproducción de una orden grabada de su amo requiere una tirada enfrentada de programar droides contra voluntad + 5 del droide.</p><p class=\"ref\">Manual, pág. 421</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

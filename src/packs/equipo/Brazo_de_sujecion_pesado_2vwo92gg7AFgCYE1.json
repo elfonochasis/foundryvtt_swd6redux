@@ -1,0 +1,22 @@
+{
+ "_id": "2vwo92gg7AFgCYE1",
+ "_key": "!items!2vwo92gg7AFgCYE1",
+ "name": "Brazo de sujeción pesado",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/metal-hand.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Muchos",
+  "precio": "550 créditos",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Levantar.</p><p>Los brazos de sujeción pesados son retráctiles, plegándose en un pequeño compartimento en el chasis del droide. El brazo se extiende hasta 0,5 metros y tiene servomecanismos en las articulaciones y los “dedos” (que permiten al droide manipular objetos pequeños y añade +2D a los intentos de levantar). Hay diversos tipos disponibles, algunos terminados en garras o pinzas, otros con “manos” de tres o cinco dedos.</p><p class=\"ref\">Manual, pág. 415</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

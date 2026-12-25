@@ -1,0 +1,57 @@
+{
+ "_id": "AXOGYBngLyEm2kM4",
+ "_key": "!items!AXOGYBngLyEm2kM4",
+ "name": "Metralleta",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/uzi.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Armas de fuego",
+  "especializacion": "metralleta",
+  "escala": "personaje",
+  "dano": "4D",
+  "danoTexto": "4D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 10,
+   "medio": 30,
+   "largo": 100
+  },
+  "alcanceTexto": "3-10/30/100",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 15,
+   "max": 15
+  },
+  "cadencia": "1 (dispara una ráfaga de munición)",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Metralleta típica",
+  "precio": "600 (cargador de munición: 15 créditos)",
+  "disponibilidad": "2, R",
+  "notas": "<p>-1D al daño cuando se usa contra un objetivo que lleva armadura corporal).</p><p class=\"ref\">Manual, pág. 368</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lDYZJzHMTRt3e9iw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

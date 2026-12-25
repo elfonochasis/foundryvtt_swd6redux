@@ -1,0 +1,52 @@
+{
+ "_id": "jdDmZQklOgBfz1tK",
+ "_key": "!items!jdDmZQklOgBfz1tK",
+ "name": "Chiss",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,6 – 2,1 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Visión con poca luz:</strong> Pueden ver al doble de distancia que los humanos normales en condiciones de luz escasa. El director debería permitir a los personajes chiss hacer las tiradas apropiadas basadas en Percepción con una dificultad menor que a los personajes humanos normales.</li><li><strong>Bonificaciones de habilidad:</strong> En el momento de la creación ganan 2D por cada dado que se asignan a las habilidades tácticas, mando y estudios.</li><li><strong>Tácticas:</strong> Los personajes reciben una bonificación permanente de +1D para todas las tiradas de tácticas.</li></ul><p class=\"ref\">Manual, pág. 297</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

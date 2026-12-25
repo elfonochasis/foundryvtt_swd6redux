@@ -1,0 +1,52 @@
+{
+ "_id": "XJ9D2kILiEwpTJNo",
+ "_key": "!items!XJ9D2kILiEwpTJNo",
+ "name": "Wookiees",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "con": {
+    "min": "1D",
+    "max": "2D+1"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "2D+1"
+   },
+   "for": {
+    "min": "2D+2",
+    "max": "6D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D+1"
+   }
+  },
+  "movimiento": {
+   "base": 11,
+   "max": 15
+  },
+  "movimientoTexto": "11/15 (Manual)",
+  "tamano": "2 a 2.3 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Rabia:</strong> Si un wookiee se encuentra en una situación desesperada en la que su vida o la de sus amigos está en peligro, puede hacer uso de su rabia, sumando +2D al daño cuerpo a cuerpo. En este estado sufre -2D a todas las Habilidades que no sean de FOR. Tras el combate, el wookiee debe realizar una tirada Moderada de PER, combinando la acción con la PER de sus amigos más cercanos, y en caso de fallar seguirá destrozando durante un par de turnos a quien y aquello que tenga cerca, salvo a dichos amigos.</li><li><strong>Garras:</strong> +2D a las tiradas de escalar. No suman daño adicional a la FOR, aunque el daño es normal y no de aturdimiento. Sin embargo, para los wookiees, utilizar sus garras en combate es algo imperdonable, ya que es como igualarse a una bestia.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 61</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

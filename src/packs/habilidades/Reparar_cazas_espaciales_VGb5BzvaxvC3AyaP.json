@@ -1,0 +1,23 @@
+{
+ "_id": "VGb5BzvaxvC3AyaP",
+ "_key": "!items!VGb5BzvaxvC3AyaP",
+ "name": "Reparar cazas espaciales",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de caza espacial (Ala-X, TIE/In, TIE interceptor, Z-95 Cazacabezas).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

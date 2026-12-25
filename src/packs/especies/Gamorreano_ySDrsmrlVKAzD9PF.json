@@ -1,0 +1,52 @@
+{
+ "_id": "ySDrsmrlVKAzD9PF",
+ "_key": "!items!ySDrsmrlVKAzD9PF",
+ "name": "Gamorreano",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "11D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "2D"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "3D",
+    "max": "5D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "1D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "1D+2"
+   }
+  },
+  "movimiento": {
+   "base": 7,
+   "max": 10
+  },
+  "movimientoTexto": "7/10",
+  "tamano": "1,3-1,8 metros de estatura",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Cuerdas vocales:</strong> Debido a su inusual aparato fonador, son incapaces de pronunciar el básico, aunque pueden aprenderlo para entenderlo sin problemas.</li><li><strong>Resistencia:</strong> Tienen un gran aguante: siempre que tengan que hacer una tirada de resistencia, si fallan pueden hacer un segundo intento para tener éxito.</li><li><strong>Bonificación en habilidades:</strong> En el momento de crear al personaje, éste obtiene 2D por cada 1D empleado en las habilidades armas blancas, pelear y armas arrojadizas.</li></ul><h4>Factores históricos</h4><ul><li><strong>Odio a los droides:</strong> La mayoría de los gamorreanos odian a los droides y demás seres mecánicos. Durante cada escena en la que un personaje jugador gamorreano destruya innecesariamente a un droide (siempre que el director y el resto de jugadores consideren divertida la escena), debería recibir un Punto de Personaje extra.</li><li><strong>Reputación:</strong> Son ampliamente considerados como primitivos, brutales y estúpidos. Aquellos que traten de mostrar pensamientos y modales inteligentes serán a menudo rechazados y ridiculizados por sus compañeros gamorreanos.</li><li><strong>Esclavitud:</strong> La mayoría de los que abandonaron Gamorr lo hicieron siendo vendidos como esclavos por sus clanes.</li></ul><p class=\"ref\">Manual, pág. 302</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

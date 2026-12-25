@@ -1,0 +1,22 @@
+{
+ "_id": "gS9k5gEnjLoytYs6",
+ "_key": "!items!gS9k5gEnjLoytYs6",
+ "name": "Invocador",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "",
+  "precio": "100-500 créditos",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Programar droides.</p><p>Un invocador es un pequeño y compacto dispositivo emisor de señales de corto alcance que transmite directamente al procesador motivacional de un droide (a través de un cerrojo de seguridad). Los invocadores simples sólo pueden emitir órdenes sencillas (como ordenar al droide activarse o desactivarse). Otros más sofisticados pueden transmitir órdenes de mayor complejidad. El alcance medio de un invocador es de 20 metros.</p><p class=\"ref\">Manual, pág. 424</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "UC6vCMTCaqyiEa41",
+ "_key": "!items!UC6vCMTCaqyiEa41",
+ "name": "Gamorreanos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "11D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "2D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "1D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "3D",
+    "max": "5D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "1D+2"
+   }
+  },
+  "movimiento": {
+   "base": 7,
+   "max": 10
+  },
+  "movimientoTexto": "7/10 (Manual)",
+  "tamano": "1.7 a 139 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Sistema vocal:</strong> Los gamorreanos son incapaces de pronunciar lenguajes humanoides como el Básico. Su lengua natal se forma con gruñidos de distintos tonos.</li><li><strong>Vigor:</strong> Siempre que se falle una tirada de vigor, se puede ignorar el primer resultado y volver a tirar una segunda vez.</li><li><strong>Habilidades naturales:</strong> Reciben el doble de los puntos que asignen durante la creación de personaje en las cuatro Habilidades de ataque y parada con y sin armas, pero como máximo pueden asignar 1D para recibir 2D.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 27</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "1WmCGslpDqQCUNgw",
+ "_key": "!items!1WmCGslpDqQCUNgw",
+ "name": "Zabrak",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "for": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "1D+1",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (Manual)",
+  "tamano": "1.6 a 2.1 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Voluntad:</strong> Bonificación de +1D a las tiradas de vigor y a las tiradas de Percepción que se realicen para resistir poderes de la Fuerza y similares.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 62</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

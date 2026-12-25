@@ -1,0 +1,22 @@
+{
+ "_id": "2a74OAyuw1XkQPkk",
+ "_key": "!items!2a74OAyuw1XkQPkk",
+ "name": "Computadora personal",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/tablet.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Computadora privada estándar.",
+  "precio": "Varía (ver tabla).",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Programar/reparar computadoras.</p><p>Las computadoras privadas pueden usarse para acceder a redes de información públicas o incluso para infiltrarse en la HoloRed u otras redes seguras. Puede cargarse con hasta 5 datacards simultáneamente. Las computadoras privadas garantizan una bonificación a las tiradas de programar/reparar computadoras relacionadas con cálculos o descarga de información. La bonificación depende de la potencia de la computadora. Precio según bonificación: +1: 250, +1D+1: 1.200, +2: 450, +1D+2: 2.400, +1D: 800, +2D: 4.800.</p><p class=\"ref\">Manual, pág. 354</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DfeqbRGRKqqpDPqO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

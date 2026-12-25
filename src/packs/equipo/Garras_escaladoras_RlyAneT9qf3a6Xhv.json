@@ -1,0 +1,22 @@
+{
+ "_id": "RlyAneT9qf3a6Xhv",
+ "_key": "!items!RlyAneT9qf3a6Xhv",
+ "name": "Garras escaladoras",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/grasping-claws.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Garras escaladoras de Aro Droid",
+  "precio": "200",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Trepar/saltar.</p><p>Añade +1D a todas las tiradas de Trepar.</p><p class=\"ref\">Manual, pág. 414</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

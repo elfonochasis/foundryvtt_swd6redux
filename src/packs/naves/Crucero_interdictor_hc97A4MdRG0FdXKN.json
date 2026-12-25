@@ -1,0 +1,200 @@
+{
+ "_id": "hc97A4MdRG0FdXKN",
+ "_key": "!actors!hc97A4MdRG0FdXKN",
+ "name": "Crucero interdictor",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/spaceship.svg",
+ "system": {
+  "modelo": "Inmovilizador 418 de Sienar Fleet Systems",
+  "clase": "Crucero Pesado clase Interdictor",
+  "escala": "capital",
+  "tamano": "600 metros",
+  "habilidad": "Pilotar naves capitales",
+  "especializacion": "Crucero Interdictor",
+  "tripulacion": "2.783, artilleros: 24, tripulación mínima: 1.500/+10",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "codigo": "5D"
+   },
+   {
+    "habilidad": "Astrogración",
+    "especializacion": "",
+    "codigo": "5D"
+   },
+   {
+    "habilidad": "Escudos de naves capitales",
+    "especializacion": "",
+    "codigo": "4D"
+   },
+   {
+    "habilidad": "Pilotar naves capitales",
+    "especializacion": "",
+    "codigo": "5D"
+   }
+  ],
+  "tripulacionTexto": "Artillería naves capitales 5D, astrogración 5D, escudos naves capitales 4D, pilotar naves capitales 5D",
+  "pasajeros": "80 (tropas)",
+  "carga": "5.500 toneladas métricas",
+  "precio": "No disponible para la venta",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "1,2 años",
+  "maniobrabilidad": "1D",
+  "movimiento": 0,
+  "velocidad": "",
+  "espacio": 6,
+  "resistencia": "5D",
+  "escudos": {
+   "total": "3D"
+  },
+  "hiperimpulsor": {
+   "principal": 2.0,
+   "emergencia": 8.0
+  },
+  "computadora": "Sí",
+  "sensores": {
+   "pasivo": "30/1D",
+   "exploracion": "75/2D",
+   "busqueda": "150/3D",
+   "enfocados": "5/4D"
+  },
+  "notas": "<p>Complemento de cazas espaciales: 24 cazas espaciales (cualquier tipo)</p><p class=\"ref\">Manual, pág. 465</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones láser",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 2000,
+     "corto": 6000,
+     "medio": 24000,
+     "largo": 50000
+    },
+    "alcanceAtmTexto": "2-6/24/50 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "10 frontal, 5 izquierdo, 5 derecho",
+    "artilleros": "1",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 20,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "UpJCCCcmE6wU8mPG",
+   "_key": "!actors.items!hc97A4MdRG0FdXKN.UpJCCCcmE6wU8mPG",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Proyectores de pozo gravitatorio",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "",
+    "danoTexto": "Bloquea el viaje hiperespacial",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 5,
+     "medio": 75,
+     "largo": 150
+    },
+    "alcanceTexto": "1-5/75/150",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "6D",
+    "angulo": "Torreta",
+    "artilleros": "1",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 4,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "uO6sao4MXjidKyBs",
+   "_key": "!actors.items!hc97A4MdRG0FdXKN.uO6sao4MXjidKyBs",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Crucero interdictor",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/spaceship.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "hNGCtugR4JgHglK5",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

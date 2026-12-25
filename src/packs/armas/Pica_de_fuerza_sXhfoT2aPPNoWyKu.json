@@ -1,0 +1,57 @@
+{
+ "_id": "sXhfoT2aPPNoWyKu",
+ "_key": "!items!sXhfoT2aPPNoWyKu",
+ "name": "Pica de fuerza",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/spear-hook.svg",
+ "system": {
+  "clase": "cuerpo",
+  "habilidad": "Armas blancas",
+  "especializacion": "pica de fuerza",
+  "escala": "personaje",
+  "dano": "FOR+2D",
+  "danoTexto": "FOR+2D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "Moderada",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Pica de fuerza personal.",
+  "precio": "500",
+  "disponibilidad": "2, R",
+  "notas": "<p class=\"ref\">Manual, pág. 367</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z9dmU20iNZu2e1b8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

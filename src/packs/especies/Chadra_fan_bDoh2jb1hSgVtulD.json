@@ -1,0 +1,52 @@
+{
+ "_id": "bDoh2jb1hSgVtulD",
+ "_key": "!items!bDoh2jb1hSgVtulD",
+ "name": "Chadra-fan",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "mec": {
+    "min": "2D+1",
+    "max": "4D+1"
+   },
+   "per": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "2D+1"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 5,
+   "max": 7
+  },
+  "movimientoTexto": "5/7 (Manual)",
+  "tamano": "0.9 a 1.1 metro.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Visión:</strong> Los chadra-fan pueden ver en los espectros infrarrojo y ultravioleta además del espectro normal.</li><li><strong>Olfato:</strong> Bonificación de +2D a las tiradas de buscar basadas en el olfato.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 16</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

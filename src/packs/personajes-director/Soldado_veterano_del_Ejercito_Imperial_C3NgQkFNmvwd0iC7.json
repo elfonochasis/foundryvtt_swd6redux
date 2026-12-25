@@ -1,0 +1,745 @@
+{
+ "_id": "C3NgQkFNmvwd0iC7",
+ "_key": "!actors!C3NgQkFNmvwd0iC7",
+ "name": "Soldado veterano del Ejército Imperial",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/helmet.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D+1"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "3D+1"
+   },
+   "mec": {
+    "valor": "1D+1"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "El Imperio Galáctico",
+  "notas": "<p class=\"ref\">Manual, pág. 283</p>"
+ },
+ "items": [
+  {
+   "name": "Armas blancas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "CTcPLVIJsKAaHHJQ",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.CTcPLVIJsKAaHHJQ",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Armas de proyectiles",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "OGcq4yzoih38ldJD",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.OGcq4yzoih38ldJD",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Artillería bláster",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "w4aJ8EtyHcYXt1lJ",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.w4aJ8EtyHcYXt1lJ",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Bajos fondos",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "a6FCztYe2ZFN2Xqi",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.a6FCztYe2ZFN2Xqi",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "F4tPJ6cJAfybFjwL",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.F4tPJ6cJAfybFjwL",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Blásteres: pistola bláster pesada",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D+1",
+    "avanzada": false,
+    "padre": "Blásteres",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "6Na08KQ3gqdTO4Lh",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.6Na08KQ3gqdTO4Lh",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Blásteres en vehículos",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "byw72TBcK7NZYFR3",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.byw72TBcK7NZYFR3",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Bloquear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "San8bfLWxUQYFy58",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.San8bfLWxUQYFy58",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Bloquear desarmado",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "sybICeRi0TbcTb0w",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.sybICeRi0TbcTb0w",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "043QmmwmiQ8S3ZiA",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.043QmmwmiQ8S3ZiA",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "FdKd93pHrJK3UVdv",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.FdKd93pHrJK3UVdv",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  },
+  {
+   "name": "Granadas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "IioSfF0541AUzitq",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.IioSfF0541AUzitq",
+   "effects": [],
+   "flags": {},
+   "sort": 110,
+   "folder": null
+  },
+  {
+   "name": "Intimidar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "oWmjykqWfqxm3FEy",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.oWmjykqWfqxm3FEy",
+   "effects": [],
+   "flags": {},
+   "sort": 120,
+   "folder": null
+  },
+  {
+   "name": "Legislación",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "OioO4A4TD3VWJfTC",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.OioO4A4TD3VWJfTC",
+   "effects": [],
+   "flags": {},
+   "sort": 130,
+   "folder": null
+  },
+  {
+   "name": "Legislación: ley imperial",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "2D+1",
+    "avanzada": false,
+    "padre": "Legislación",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "jfrV35GbsVM6mAiS",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.jfrV35GbsVM6mAiS",
+   "effects": [],
+   "flags": {},
+   "sort": 140,
+   "folder": null
+  },
+  {
+   "name": "Mando",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "wYNq1GCFnoApDa7K",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.wYNq1GCFnoApDa7K",
+   "effects": [],
+   "flags": {},
+   "sort": 150,
+   "folder": null
+  },
+  {
+   "name": "Manejar vehículos hóver",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "TvJIX0pw7uckdHiY",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.TvJIX0pw7uckdHiY",
+   "effects": [],
+   "flags": {},
+   "sort": 160,
+   "folder": null
+  },
+  {
+   "name": "Manejar vehículos repulsados",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "qxpwdw68op4xbsWH",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.qxpwdw68op4xbsWH",
+   "effects": [],
+   "flags": {},
+   "sort": 170,
+   "folder": null
+  },
+  {
+   "name": "Manejar vehículos terrestres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "TuLrEclf5ZEDB5G8",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.TuLrEclf5ZEDB5G8",
+   "effects": [],
+   "flags": {},
+   "sort": 180,
+   "folder": null
+  },
+  {
+   "name": "Ocultar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "CmjFxtIbBNXpQ9A6",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.CmjFxtIbBNXpQ9A6",
+   "effects": [],
+   "flags": {},
+   "sort": 190,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "lSR7freSNvLVCfPs",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.lSR7freSNvLVCfPs",
+   "effects": [],
+   "flags": {},
+   "sort": 200,
+   "folder": null
+  },
+  {
+   "name": "Primeros auxilios",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "bISK7AdChn2vWYpw",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.bISK7AdChn2vWYpw",
+   "effects": [],
+   "flags": {},
+   "sort": 210,
+   "folder": null
+  },
+  {
+   "name": "Reparar blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "FlVn1ss0DgGR6lBf",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.FlVn1ss0DgGR6lBf",
+   "effects": [],
+   "flags": {},
+   "sort": 220,
+   "folder": null
+  },
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "08Bhj4cv4061n05d",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.08Bhj4cv4061n05d",
+   "effects": [],
+   "flags": {},
+   "sort": 230,
+   "folder": null
+  },
+  {
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "rGHPIrwQKdfpZCSL",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.rGHPIrwQKdfpZCSL",
+   "effects": [],
+   "flags": {},
+   "sort": 240,
+   "folder": null
+  },
+  {
+   "name": "Rifle bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bolter-gun.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "rifle bláster",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 30,
+     "medio": 100,
+     "largo": 300
+    },
+    "alcanceTexto": "3-30/100/300",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 100,
+     "max": 100
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Rifle bláster",
+    "precio": "1.000 (cargador de energía: 25)",
+    "disponibilidad": "2, X",
+    "notas": "<p>Si se pasa un turno para apuntar utilizando la culata retráctil y el visor, el personaje recibe una bonificación de +1D en blásteres.</p><p class=\"ref\">Manual, pág. 371</p>"
+   },
+   "_id": "Vwofkfk8CjEgKdLb",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.Vwofkfk8CjEgKdLb",
+   "effects": [],
+   "flags": {},
+   "sort": 250,
+   "folder": null
+  },
+  {
+   "name": "Armadura de campaña y casco",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/full-motorcycle-helmet.svg",
+   "system": {
+    "fisico": "1D",
+    "energia": "1D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>+1D físicos, +2 energía</p>"
+   },
+   "_id": "TyEEX7201ELC3Ch9",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.TyEEX7201ELC3Ch9",
+   "effects": [],
+   "flags": {},
+   "sort": 260,
+   "folder": null
+  },
+  {
+   "name": "Granada de fragmentación",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/grenade.svg",
+   "system": {
+    "clase": "explosivo",
+    "habilidad": "Granadas",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D/4D/3D/2D",
+    "danoMax": "",
+    "tramos": "5D/4D/3D/2D",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 7,
+     "medio": 20,
+     "largo": 40
+    },
+    "alcanceTexto": "3-7/20/40",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "0-2/4/6/10",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Granada",
+    "precio": "200",
+    "disponibilidad": "1, R",
+    "notas": "<p class=\"ref\">Manual, pág. 375</p>"
+   },
+   "_id": "MH5qQ3E15kldr3ZM",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.MH5qQ3E15kldr3ZM",
+   "effects": [],
+   "flags": {},
+   "sort": 270,
+   "folder": null
+  },
+  {
+   "name": "Intercomunicador para el casco",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/walkie-talkie.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "omdjKyiZGCPsk5o7",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.omdjKyiZGCPsk5o7",
+   "effects": [],
+   "flags": {},
+   "sort": 280,
+   "folder": null
+  },
+  {
+   "name": "Material de supervivencia",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/light-backpack.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "ArBS5FE269x3OZG1",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.ArBS5FE269x3OZG1",
+   "effects": [],
+   "flags": {},
+   "sort": 290,
+   "folder": null
+  },
+  {
+   "name": "Cinturón de herramientas con suministros",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/belt.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "U55d5ZOdcsDb5f4r",
+   "_key": "!actors.items!C3NgQkFNmvwd0iC7.U55d5ZOdcsDb5f4r",
+   "effects": [],
+   "flags": {},
+   "sort": 300,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Soldado veterano del Ejército Imperial",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/helmet.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "GmDnQAm0mkIWkZPj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

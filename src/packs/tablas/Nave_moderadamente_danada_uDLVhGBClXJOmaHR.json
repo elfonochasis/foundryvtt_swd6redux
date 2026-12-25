@@ -1,0 +1,108 @@
+{
+ "_id": "uDLVhGBClXJOmaHR",
+ "_key": "!tables!uDLVhGBClXJOmaHR",
+ "name": "Nave moderadamente dañada",
+ "img": "systems/swd6redux/icons/rasgo/rolling-dices.svg",
+ "description": "Manual, pág. 143.",
+ "results": [
+  {
+   "_id": "3r1Fg0af3B6XYriB",
+   "_key": "!tables.results!uDLVhGBClXJOmaHR.3r1Fg0af3B6XYriB",
+   "type": "text",
+   "name": "",
+   "description": "-2D de maniobrabilidad (o -2 Movimientos si ya es 0D).",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "QCAd8gXUXx9NMZZP",
+   "_key": "!tables.results!uDLVhGBClXJOmaHR.QCAd8gXUXx9NMZZP",
+   "type": "text",
+   "name": "",
+   "description": "Un tipo de arma de un ángulo queda inoperativo.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "gcpievBQHogGgWqM",
+   "_key": "!tables.results!uDLVhGBClXJOmaHR.gcpievBQHogGgWqM",
+   "type": "text",
+   "name": "",
+   "description": "Un tipo de arma de un ángulo queda destruido; los artilleros reciben daño.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "XviaP2cY0PMeMzEq",
+   "_key": "!tables.results!uDLVhGBClXJOmaHR.XviaP2cY0PMeMzEq",
+   "type": "text",
+   "name": "",
+   "description": "Hiperimpulsor dañado: +10 a astrogración.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "z2RpqRinmlzX9kJd",
+   "_key": "!tables.results!uDLVhGBClXJOmaHR.z2RpqRinmlzX9kJd",
+   "type": "text",
+   "name": "",
+   "description": "-2D de escudos (o 2 controles ionizados si no quedan).",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "PuQhQdo4V9b4txyx",
+   "_key": "!tables.results!uDLVhGBClXJOmaHR.PuQhQdo4V9b4txyx",
+   "type": "text",
+   "name": "",
+   "description": "-2 Movimientos.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

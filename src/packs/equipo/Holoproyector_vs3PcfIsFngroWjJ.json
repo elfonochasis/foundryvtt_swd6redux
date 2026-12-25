@@ -1,0 +1,22 @@
+{
+ "_id": "vs3PcfIsFngroWjJ",
+ "_key": "!items!vs3PcfIsFngroWjJ",
+ "name": "Holoproyector",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/holosphere.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Unidad de Holoproyección Serie-G de SoroSuub",
+  "precio": "300-8.000 créditos",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Programar/reparar computadoras.</p><p>Holoproyectores básicos (como los del equipo estándar de la mayoría de astromecánicos de la Serie-R) pueden proyectar un holograma pregrabado a una distancia de hasta 1,5 metros, con un tamaño de imagen de entre 0,5 y 10 metros.</p><p class=\"ref\">Manual, pág. 420</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

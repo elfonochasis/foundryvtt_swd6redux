@@ -1,0 +1,22 @@
+{
+ "_id": "DQCVzj7gCcEllXY0",
+ "_key": "!items!DQCVzj7gCcEllXY0",
+ "name": "Intercomunicador personal",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/walkie-talkie.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Intercomunicador personal de mano.",
+  "precio": "25",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Comunicaciones. Alcance: 50 kilómetros por tierra y hasta una órbita baja con tiempo despejado.</p><p class=\"ref\">Manual, pág. 352</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nGA2FMxPHtZKBAx2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "E52awRmmANGeHSkj",
+ "_key": "!items!E52awRmmANGeHSkj",
+ "name": "Cambiar sentido",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada para fenómenos simples (como calor u olores simples); Difícil para fenómenos menos comunes (como frecuencias de comunicador o radiación infrarroja); Muy Difícil para fenómenos específicos complejos (como preparar los nervios del olfato para detectar la presencia de gas tibanna)."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Incrementar sentidos",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Adapta un sentido para detectar fenómenos distintos de los normales, como infrarrojos o frecuencias. Detecta la señal, no descifra su contenido.</p><p class=\"ref\">Manual, pág. 164</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

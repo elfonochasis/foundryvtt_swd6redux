@@ -1,0 +1,68 @@
+{
+ "_id": "WpfhHIU76GkOGJep",
+ "_key": "!actors!WpfhHIU76GkOGJep",
+ "name": "Esquife de carga",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/sailboat.svg",
+ "system": {
+  "modelo": "Esquife de carga Bantha-II de Ubrikkian",
+  "clase": "Esquife de carga",
+  "escala": "deslizador",
+  "tamano": "9 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "esquife de carga",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "",
+  "pasajeros": "16",
+  "carga": "120 toneladas métricas",
+  "precio": "8.000 (nuevo), 3.000 (usado)",
+  "cobertura": "1/2",
+  "techo": "50 metros",
+  "autonomia": "",
+  "maniobrabilidad": "0D",
+  "movimiento": 70,
+  "velocidad": "200 km/h",
+  "espacio": 0,
+  "resistencia": "1D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 440</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Esquife de carga",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/sailboat.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "RDM7xtPguq8T0T6W",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

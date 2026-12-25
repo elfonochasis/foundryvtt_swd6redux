@@ -1,0 +1,23 @@
+{
+ "_id": "pjnekW9A6BDznNNT",
+ "_key": "!items!pjnekW9A6BDznNNT",
+ "name": "Reparar equipo",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo del artículo (máscara de respiración, comunicador, arma de balas, vibrofilo).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

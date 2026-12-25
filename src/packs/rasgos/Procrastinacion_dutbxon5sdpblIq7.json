@@ -1,0 +1,19 @@
+{
+ "_id": "dutbxon5sdpblIq7",
+ "_key": "!items!dutbxon5sdpblIq7",
+ "name": "Procrastinación",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "1D",
+  "notas": "<p>Lo pospone todo.</p><p class=\"ref\">Manual, pág. 32</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

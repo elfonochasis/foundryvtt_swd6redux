@@ -1,0 +1,407 @@
+{
+ "_id": "YPTFEKoNIaZwmJQh",
+ "_key": "!actors!YPTFEKoNIaZwmJQh",
+ "name": "Piloto de caza TIE",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/plane-pilot.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "3D+1"
+   },
+   "for": {
+    "valor": "3D"
+   },
+   "mec": {
+    "valor": "4D"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "El Imperio Galáctico",
+  "notas": "<p class=\"ref\">Manual, pág. 284</p>"
+ },
+ "items": [
+  {
+   "name": "Artillería naval",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "FRTsym4Ej8TEMhTP",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.FRTsym4Ej8TEMhTP",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "u8BaLY3puUleF47l",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.u8BaLY3puUleF47l",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "hhkMBFDX6nK4kVkr",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.hhkMBFDX6nK4kVkr",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "4qNmCT32aPNNwP7F",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.4qNmCT32aPNNwP7F",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Mando",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "l34AnJpXmKgXwZjN",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.l34AnJpXmKgXwZjN",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Pilotar cazas espaciales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Yx6jkfNvVKQyYfgt",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.Yx6jkfNvVKQyYfgt",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Programar / reparar computadoras",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "itZugDAmnDT0PfiG",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.itZugDAmnDT0PfiG",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Reparar cazas espaciales",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "azqKmibGNYVtfd3V",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.azqKmibGNYVtfd3V",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Resistencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "LFot5SHwGI7iD0MH",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.LFot5SHwGI7iD0MH",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Sensores",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "z6WxjIme1t4rDS6s",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.z6WxjIme1t4rDS6s",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Sistemas planetarios",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "32nmvoHj1Kp9HYxm",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.32nmvoHj1Kp9HYxm",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  },
+  {
+   "name": "Casco de navegación vinculado a la computadora",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/tablet.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": "<p>intercomunicador interno, +1D en sensores</p>"
+   },
+   "_id": "OM6b2dvFeLLpSRJg",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.OM6b2dvFeLLpSRJg",
+   "effects": [],
+   "flags": {},
+   "sort": 110,
+   "folder": null
+  },
+  {
+   "name": "Traje de vuelo para alta gravedad con equipo de soporte vital",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/space-suit.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "OArxCFEFPORKUeXk",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.OArxCFEFPORKUeXk",
+   "effects": [],
+   "flags": {},
+   "sort": 120,
+   "folder": null
+  },
+  {
+   "name": "Raciones de emergencia para una semana",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/canned-fish.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "TQpDdAVfdCzdicB4",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.TQpDdAVfdCzdicB4",
+   "effects": [],
+   "flags": {},
+   "sort": 130,
+   "folder": null
+  },
+  {
+   "name": "Pistola bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/blaster.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "pistola bláster",
+    "escala": "personaje",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 10,
+     "medio": 30,
+     "largo": 120
+    },
+    "alcanceTexto": "3-10/30/120",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 100,
+     "max": 100
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Pistola bláster",
+    "precio": "500 (cargador de energía: 25)",
+    "disponibilidad": "1, T, R o X",
+    "notas": "<p class=\"ref\">Manual, pág. 371</p>"
+   },
+   "_id": "ATzXmana9ZwDXxBo",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.ATzXmana9ZwDXxBo",
+   "effects": [],
+   "flags": {},
+   "sort": 140,
+   "folder": null
+  },
+  {
+   "name": "Material de supervivencia",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/light-backpack.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "paqmed": false,
+    "notas": ""
+   },
+   "_id": "uRsdu1r6bQwMksQT",
+   "_key": "!actors.items!YPTFEKoNIaZwmJQh.uRsdu1r6bQwMksQT",
+   "effects": [],
+   "flags": {},
+   "sort": 150,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Piloto de caza TIE",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/plane-pilot.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "GmDnQAm0mkIWkZPj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

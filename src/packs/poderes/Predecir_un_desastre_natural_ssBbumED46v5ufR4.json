@@ -1,0 +1,39 @@
+{
+ "_id": "ssBbumED46v5ufR4",
+ "_key": "!items!ssBbumED46v5ufR4",
+ "name": "Predecir un desastre natural",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil si el jedi ha vivido en esa zona por más de un año; Moderada si ha vivido en esa zona entre 6 y 12 meses; Difícil si ha vivido en esa zona entre 1 y 6 meses; Muy Difícil si ha vivido en esa zona menos de un mes. Modificado por la gravedad del desastre (los desastres importantes son más fáciles de predecir) y el grado en que ese desastre podría predecirse razonablemente (el director puede decidir que el desastre es más o menos fácil de predecir en función de múltiples factores)."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Detectar vida, incrementar los sentidos, sentir el clima, sentir el peligro",
+  "tiempo": "15 minutos. Puede reducirse por tramos de 5 minutos incrementando la dificultad un nivel por cada 5 minutos (el tiempo empleado mínimo será 1 minuto)",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Presiente catástrofes meteorológicas o geológicas inminentes en la zona.</p><p class=\"ref\">Manual, pág. 165</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

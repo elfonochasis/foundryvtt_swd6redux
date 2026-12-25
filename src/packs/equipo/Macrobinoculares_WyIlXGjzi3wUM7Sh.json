@@ -1,0 +1,22 @@
+{
+ "_id": "WyIlXGjzi3wUM7Sh",
+ "_key": "!items!WyIlXGjzi3wUM7Sh",
+ "name": "Macrobinoculares",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/binoculars.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Macrobinoculares estándar.",
+  "precio": "100",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Sensores. Alcance: 100-250/500/1.000.</p><p>Todos tienen una dificultad Fácil en sensores a corto alcance, aumentando un nivel por cada tipo de alcance. Las tiradas de buscar y otras habilidades de Percepción pueden incrementarse en +3D si se usan macrobinoculares para encontrar algo a más de 100 metros de distancia.</p><p class=\"ref\">Manual, pág. 356</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lBHhA67hGbFrpFeg",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "Ds71l3EwYKjbesxN",
+ "_key": "!items!Ds71l3EwYKjbesxN",
+ "name": "Chadra-fan",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "2D+1"
+   },
+   "mec": {
+    "min": "2D+1",
+    "max": "4D+1"
+   },
+   "per": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 5,
+   "max": 7
+  },
+  "movimientoTexto": "5/7",
+  "tamano": "1 metro de estatura",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Vista:</strong> Los chadra-fan tienen la capacidad de ver el espectro infrarrojo y el ultravioleta, lo que les permite ver en condiciones de oscuridad parcial o total.</li><li><strong>Olfato:</strong> Tienen un sentido del olfato extremadamente sensible que les da una bonificación de +2D a su habilidad buscar.</li></ul><h4>Factores históricos</h4><ul><li><strong>Inventores:</strong> Cualquier dispositivo mecánico dejado al alcance de un chadra-fan tiene la posibilidad de ser desmontado y luego reconstruido. Sin embargo, no es probable que el dispositivo reconstruido tenga el mismo funcionamiento que el original. La mayoría de los droides terminan desarrollando un terror patológico a los chadra-fan.</li></ul><p class=\"ref\">Manual, pág. 296</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

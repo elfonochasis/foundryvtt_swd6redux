@@ -1,0 +1,52 @@
+{
+ "_id": "HR0wcOLaZ2tN6WEv",
+ "_key": "!items!HR0wcOLaZ2tN6WEv",
+ "name": "Iktotchi",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D+1",
+    "max": "3D+1"
+   },
+   "con": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "per": {
+    "min": "1D+2",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D+2"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (Manual)",
+  "tamano": "1.6 a 1.8 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Habilidad innata:</strong> Reciben el doble de los puntos que asignen durante la creación de personaje en una Habilidad de pilotaje a elegir, pero como máximo pueden asignar 1D para recibir 2D.</li><li><strong>Sensibles a la Fuerza:</strong> Los iktotchi no entrenados en la Fuerza tienen una cierta capacidad para presentir acontecimientos futuros, esto no les otorga ninguna puntuación de Habilidad, pero a discreción del DJ, el personaje puede tener presentimientos y visiones relevantes. Los entrenados en la Fuerza empiezan con 1D extra en sentir y deben aumentar la Habilidad al menos 1D más con los puntos iniciales.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 33</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

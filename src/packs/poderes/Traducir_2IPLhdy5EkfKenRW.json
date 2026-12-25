@@ -1,0 +1,39 @@
+{
+ "_id": "2IPLhdy5EkfKenRW",
+ "_key": "!items!2IPLhdy5EkfKenRW",
+ "name": "Traducir",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada para humanos o alienígenas. Difícil para droides. Si el objetivo está siendo críptico a propósito, añade +5 a la dificultad, +20 si se trata de algo escrito."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Telepatía proyectiva, telepatía receptiva, sentir vida",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Entiende y habla un idioma tras oírlo o leerlo.</p><p class=\"ref\">Manual, pág. 168</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

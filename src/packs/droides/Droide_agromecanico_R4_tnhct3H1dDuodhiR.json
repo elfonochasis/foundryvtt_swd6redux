@@ -1,0 +1,200 @@
+{
+ "_id": "tnhct3H1dDuodhiR",
+ "_key": "!actors!tnhct3H1dDuodhiR",
+ "name": "Droide agromecánico R4",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/tracked-robot.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "2D"
+   },
+   "mec": {
+    "valor": "3D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "3D"
+   }
+  },
+  "movimiento": 8,
+  "movimientoTexto": "8",
+  "tamano": "1 metro",
+  "categoria": "Droide agromecánico R4 de Industrial Automaton",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Tres patas con ruedas (una retráctil)</li><li>Intercomunicador interno</li><li>Fotorreceptor con visión infrarroja (puede ver en la oscuridad hasta a 30 metros)</li><li>Almacenamiento interno (espacio extra disponible para 8 kilogramos de material o ampliaciones)</li><li>4 soportes de herramienta (tiene cuatro apéndices con herramientas instaladas en ellos)</li><li>Señalizador acústico</li></ul><p>Precio: 2.500. Disponibilidad: 2, T</p><p class=\"ref\">Manual, pág. 396</p>"
+ },
+ "items": [
+  {
+   "name": "Idiomas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "pNajvsVMTqnIXwTY",
+   "_key": "!actors.items!tnhct3H1dDuodhiR.pNajvsVMTqnIXwTY",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Manejar vehículos repulsados",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "U16AsAAuTu6e4sz3",
+   "_key": "!actors.items!tnhct3H1dDuodhiR.U16AsAAuTu6e4sz3",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "5FhZaJeGX8aG1C5U",
+   "_key": "!actors.items!tnhct3H1dDuodhiR.5FhZaJeGX8aG1C5U",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Programar / reparar computadoras",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "IWZ0D5WvDqXCHBxh",
+   "_key": "!actors.items!tnhct3H1dDuodhiR.IWZ0D5WvDqXCHBxh",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Reparar droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "r7zlqzV7ywChuG3a",
+   "_key": "!actors.items!tnhct3H1dDuodhiR.r7zlqzV7ywChuG3a",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Reparar vehículos repulsados",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "tdJSKejGw2FI48mv",
+   "_key": "!actors.items!tnhct3H1dDuodhiR.tdJSKejGw2FI48mv",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Seguridad",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "iRCsm7HiPaoox7w4",
+   "_key": "!actors.items!tnhct3H1dDuodhiR.iRCsm7HiPaoox7w4",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide agromecánico R4",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/tracked-robot.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "2veouTR1JmXyQGty",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

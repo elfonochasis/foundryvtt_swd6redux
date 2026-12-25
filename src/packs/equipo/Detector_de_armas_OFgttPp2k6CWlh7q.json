@@ -1,0 +1,22 @@
+{
+ "_id": "OFgttPp2k6CWlh7q",
+ "_key": "!items!OFgttPp2k6CWlh7q",
+ "name": "Detector de armas",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cog.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Escáner interno para detección de armas",
+  "precio": "1.500",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Buscar.</p><p>Añade +2D a cualquier tirada de buscar para detectar indicios de alta frecuencia, energía y químicos propios de armas/explosivos.</p><p class=\"ref\">Manual, pág. 413</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

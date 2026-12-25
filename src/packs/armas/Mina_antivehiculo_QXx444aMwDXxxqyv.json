@@ -1,0 +1,57 @@
+{
+ "_id": "QXx444aMwDXxxqyv",
+ "_key": "!items!QXx444aMwDXxxqyv",
+ "name": "Mina antivehículo",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/land-mine.svg",
+ "system": {
+  "clase": "explosivo",
+  "habilidad": "Demoliciones",
+  "especializacion": "minas terrestres",
+  "escala": "deslizador",
+  "dano": "5D",
+  "danoTexto": "5D/4D/3D/2D (daño escala deslizador)",
+  "danoMax": "",
+  "tramos": "5D/4D/3D/2D",
+  "dificultad": "",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "0-2/4/6/10",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Mina antivehículo",
+  "precio": "750",
+  "disponibilidad": "2, X",
+  "notas": "<p class=\"ref\">Manual, pág. 375</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "GwkTD79Cx5iwc9to",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

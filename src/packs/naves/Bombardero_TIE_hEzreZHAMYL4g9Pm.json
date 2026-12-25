@@ -1,0 +1,195 @@
+{
+ "_id": "hEzreZHAMYL4g9Pm",
+ "_key": "!actors!hEzreZHAMYL4g9Pm",
+ "name": "Bombardero TIE",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/interceptor-ship.svg",
+ "system": {
+  "modelo": "Bombardero TIE de Sienar Fleet Systems",
+  "clase": "Bombardero espacial ligero especializado",
+  "escala": "caza",
+  "tamano": "7,8 metros",
+  "habilidad": "Pilotar cazas espaciales",
+  "especializacion": "TIE",
+  "tripulacion": "1",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Armas de proyectiles",
+    "especializacion": "",
+    "codigo": "4D+1"
+   },
+   {
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "codigo": "5D"
+   },
+   {
+    "habilidad": "Pilotar cazas espaciales",
+    "especializacion": "",
+    "codigo": "4D"
+   }
+  ],
+  "tripulacionTexto": "Armas de proyectiles 4D+1, artillería naval 5D, pilotar cazas espaciales 4D",
+  "pasajeros": "",
+  "carga": "15 toneladas métricas (bodega de bombas)",
+  "precio": "150.000 (nuevo), 75.000 (usado)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "2 días",
+  "maniobrabilidad": "0D",
+  "movimiento": 295,
+  "velocidad": "850 km/h",
+  "espacio": 6,
+  "resistencia": "4D+1",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "20/0D",
+   "exploracion": "35/1D",
+   "busqueda": "50/2D",
+   "enfocados": "3/2D+2"
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 460</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones láser (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1200,
+     "largo": 2500
+    },
+    "alcanceAtmTexto": "100-300/1,2/2,5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "HReQhF0c8THeuVrW",
+   "_key": "!actors.items!hEzreZHAMYL4g9Pm.HReQhF0c8THeuVrW",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Lanzador de misiles de impacto (16)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/missile-pod.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "misiles de impacto",
+    "escala": "caza",
+    "dano": "9D",
+    "danoTexto": "9D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 0,
+     "corto": 1,
+     "medio": 3,
+     "largo": 7
+    },
+    "alcanceTexto": "1/3/7",
+    "alcanceAtm": {
+     "min": 50,
+     "corto": 100,
+     "medio": 1000,
+     "largo": 5000
+    },
+    "alcanceAtmTexto": "50-100/1/5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "3D+2",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "GncRidf1vCFLqWzN",
+   "_key": "!actors.items!hEzreZHAMYL4g9Pm.GncRidf1vCFLqWzN",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Bombardero TIE",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/interceptor-ship.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "5I2PwAvx9CG47b13",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

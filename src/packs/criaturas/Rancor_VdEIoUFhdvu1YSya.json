@@ -1,0 +1,81 @@
+{
+ "_id": "VdEIoUFhdvu1YSya",
+ "_key": "!actors!VdEIoUFhdvu1YSya",
+ "name": "Rancor",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/gorilla.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "4D"
+   },
+   "for": {
+    "valor": "7D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 20,
+  "movimientoTexto": "20",
+  "tamano": "5 metros de alto.",
+  "categoria": "Depredador gigante",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<p class=\"ref\">Manual, pág. 343</p>"
+ },
+ "items": [
+  {
+   "name": "Buscar: rastrear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "Buscar",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Yr99CzrOqkEuJL2P",
+   "_key": "!actors.items!VdEIoUFhdvu1YSya.Yr99CzrOqkEuJL2P",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Rancor",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/gorilla.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

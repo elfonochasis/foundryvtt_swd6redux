@@ -1,0 +1,22 @@
+{
+ "_id": "tNQjfBqCrQWPOmcR",
+ "_key": "!items!tNQjfBqCrQWPOmcR",
+ "name": "Potenciador de sensores",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radar-sweep.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Potenciador del alcance de sensores",
+  "precio": "200",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Sensores.</p><p>Es una mejora del droide que amplía el alcance de sus sensores hasta llegar a un máximo de 2 kilómetros, si es que tiene un equipo sensor instalado.</p><p class=\"ref\">Manual, pág. 414</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

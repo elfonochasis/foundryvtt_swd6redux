@@ -1,0 +1,16 @@
+{
+ "_id": "rhFnCEi4CVjcFICY",
+ "_key": "!macros!rhFnCEi4CVjcFICY",
+ "name": "Nuevo turno: quitar acciones y defensas",
+ "type": "script",
+ "scope": "global",
+ "command": "game.swd6.limpiarTurno();",
+ "img": "systems/swd6redux/icons/rasgo/clockwise-rotation.svg",
+ "author": null,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 2
+ }
+}

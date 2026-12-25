@@ -1,0 +1,22 @@
+{
+ "_id": "ekCu2RmEO9CrcEO9",
+ "_key": "!items!ekCu2RmEO9CrcEO9",
+ "name": "Subprocesador especializado",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cpu.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Procesador secundario para multitarea",
+  "precio": "1.000",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Varias.</p><p>Un subprocesador especializado permite al droide encargarse de un cálculo o análisis específico más rápida o simultáneamente con otra tarea. Esto garantiza al droide una acción extra cada turno</p><p class=\"ref\">Manual, pág. 421</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "o0fjKWuBcgVBq3Z7",
+ "_key": "!items!o0fjKWuBcgVBq3Z7",
+ "name": "Estabilizadores giroscópicos",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/steeltoe-boots.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Estabilizadores para droide",
+  "precio": "Movimiento × 100",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Los equipos de estabilización para droides son una serie de giroscopios y sistemas hidráulicos que proporcionan mayor estabilidad al droide. Proporcionan una bonificación de +2D a su Destreza a cualquier tirada realizada para evitar ser derribados o caer al suelo.</p><p class=\"ref\">Manual, pág. 414</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

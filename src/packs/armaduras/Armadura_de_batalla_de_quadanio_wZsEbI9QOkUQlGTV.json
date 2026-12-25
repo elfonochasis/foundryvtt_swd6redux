@@ -1,0 +1,26 @@
+{
+ "_id": "wZsEbI9QOkUQlGTV",
+ "_key": "!items!wZsEbI9QOkUQlGTV",
+ "name": "Armadura de batalla de quadanio",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/trench-body-armor.svg",
+ "system": {
+  "fisico": "2D+1",
+  "energia": "1D",
+  "destreza": "1D+1",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Battlesteel c-16 de Colicoid Creation Nest",
+  "precio": "4.900",
+  "disponibilidad": "3, X",
+  "dano": 0,
+  "notas": "<p>Añade una protección de +2D+1 contra ataques físicos y +1D contra ataques energéticos. Si la armadura es añadida como una mejora a un droide ya terminado, éste sufre una penalización de -1D+1 a la Destreza. La armadura droide va instalada e integrada en el chasis del droide, por lo que no puede ponerse o quitarse con facilidad antes o después de una batalla.</p><p class=\"ref\">Manual, pág. 411</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "WBgmkhkGxdcucnON",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

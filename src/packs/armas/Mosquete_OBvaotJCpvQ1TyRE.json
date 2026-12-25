@@ -1,0 +1,57 @@
+{
+ "_id": "OBvaotJCpvQ1TyRE",
+ "_key": "!items!OBvaotJCpvQ1TyRE",
+ "name": "Mosquete",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/musket.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Pistolas arcaicas",
+  "especializacion": "mosquete",
+  "escala": "personaje",
+  "dano": "3D",
+  "danoTexto": "3D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 10,
+   "medio": 30,
+   "largo": 100
+  },
+  "alcanceTexto": "3-10/30/100",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 1,
+   "max": 1
+  },
+  "cadencia": "1/5 (tras el turno del disparo, 4 turnos para recargar)",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Mosquete típico",
+  "precio": "250 (10 balas: 2 créditos)",
+  "disponibilidad": "2, R",
+  "notas": "<p class=\"ref\">Manual, pág. 369</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lDYZJzHMTRt3e9iw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

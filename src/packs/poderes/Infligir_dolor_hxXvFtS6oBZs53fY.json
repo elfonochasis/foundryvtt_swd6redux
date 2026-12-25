@@ -1,0 +1,39 @@
+{
+ "_id": "hxXvFtS6oBZs53fY",
+ "_key": "!items!hxXvFtS6oBZs53fY",
+ "name": "Infligir dolor",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/lightning-storm.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil. Modificada por proximidad."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Tirada de controlar o Percepción del objetivo. Modificada por proximidad."
+  },
+  "requeridos": "Controlar el dolor, sentir vida",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 1,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Tira alterar como daño; el objetivo resiste con controlar, Percepción o voluntad. Funciona como aturdimiento y, si sufre algún daño, el objetivo no puede actuar durante el resto del turno ni el siguiente.</p><p class=\"ref\">Manual, pág. 172</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

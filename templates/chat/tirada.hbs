@@ -1,0 +1,27 @@
+<article class="tarjeta {{#if (eq exito true)}}acierto{{/if}} {{#if (eq exito false)}}fallo{{/if}}">
+  <header>{{#if ataque.img}}<img src="{{ataque.img}}" alt="">{{/if}}<h4>{{titulo}}</h4><span>{{codigo}}</span></header>
+  <div class="resultado"><output class="led">{{total}}</output>
+    <div class="dados" aria-label="Dados">{{#each carasDados}}<i class="{{#if quitado}}quitado{{/if}}">{{v}}</i>{{/each}}{{#each carasSalvaje}}<i class="salvaje {{#if seis}}seis{{/if}} {{#if uno}}uno{{/if}} {{#if quitado}}quitado{{/if}}" title="Dado salvaje">{{v}}</i>{{/each}}{{#each carasPP}}<i class="pp" title="Punto de Personaje">{{this}}</i>{{/each}}{{#if plano}}<span>+{{plano}}</span>{{/if}}{{#if suma}}<span>{{numberFormat suma sign=true}}</span>{{/if}}</div></div>
+  {{#if mods}}<p class="mods">{{#each mods}}<span>{{this}}</span>{{/each}}</p>{{/if}}
+  {{#if dif}}<p class="veredicto"><strong>{{#if exito}}Éxito{{else}}Fallo{{/if}}</strong> por {{margen}}<span data-dificultad>, dificultad {{#if difTexto}}{{difTexto}} {{/if}}{{dif}}</span></p>{{/if}}
+  {{#each difMods}}<p class="mods" data-dificultad>{{this}}</p>{{/each}}
+  {{#if objetivos}}<ul class="blancos">{{#each objetivos}}<li class="{{#if acierta}}si{{else}}no{{/if}}"><img src="{{img}}" alt=""><span>{{nombre}}</span><strong>{{#if acierta}}Impacta{{else}}Falla{{/if}}</strong><small data-dificultad>contra {{dif}}{{#if defensa}}, {{defensa}}{{/if}}</small></li>{{/each}}</ul>{{/if}}
+  {{#if resolucionTexto}}<p class="complicacion">{{resolucionTexto}}</p>{{/if}}
+  {{#if pendiente}}<div class="uno" data-ver="dj"><p>Un 1 en el dado salvaje. Decide qué ocurre:</p><button type="button" data-accion="uno" data-valor="normal">Sumarlo</button><button type="button" data-accion="uno" data-valor="complicacion">Complicación</button><button type="button" data-accion="uno" data-valor="restar">Quitar el 1 y el más alto</button></div>{{/if}}
+  {{#if bonoCombinado}}<p class="nota">Bonificación por acción combinada: <strong>+{{bonoCombinado}}</strong></p>{{/if}}
+  {{#if defensa}}<p class="nota">{{#if defensa.total}}Se suma a la dificultad de los ataques{{else}}Nueva dificultad de los ataques{{/if}} hasta el final del turno.</p>{{/if}}
+  {{#if fallo}}<p class="complicacion"><strong>{{fallo.titulo}}.</strong> {{fallo.texto}}{{#if fallo.colision}} Daño por colisión: {{fallo.colision}}.{{/if}}</p>{{/if}}
+  {{#if (and movimiento exito)}}<p class="nota">Avanza hasta {{movimiento.distancia}}.</p>{{/if}}
+  {{#if nota}}<p class="nota">{{nota}}</p>{{/if}}
+  {{#if autolesion}}<p class="complicacion">Falla por 10 o más: se hiere con su propia espada láser.</p>{{/if}}
+  {{#if aplicado}}<div class="aplicado">{{#each aplicado.lineas}}<p>{{this}}</p>{{/each}}</div>{{/if}}
+  <footer data-ver="autor">
+    {{#if puedePP}}<button type="button" data-accion="pp">Punto de Personaje (quedan {{restanPP}})</button>{{/if}}
+    {{#if (and objetivos.length (not cerrada))}}<button type="button" data-accion="recalcular">Aplicar la defensa actual</button>{{/if}}
+    {{#if (and puedeDano (not cerrada))}}<button type="button" class="principal" data-accion="dano">Tirar daño</button>{{/if}}
+    {{#if (and resistencia (not aplicado))}}<button type="button" class="principal" data-accion="aplicar">Aplicar el resultado</button>{{/if}}
+    {{#if fallo.colision}}<button type="button" class="principal" data-accion="colision" data-codigo="{{fallo.colision}}">Resistir la colisión</button>{{/if}}
+    {{#if autolesion}}<button type="button" class="principal" data-accion="autolesion">Resistir la herida</button>{{/if}}
+    {{#if (and poder (ne exito false))}}<button type="button" data-accion="mantener">Mantener activo</button>{{/if}}
+  </footer>
+</article>

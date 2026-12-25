@@ -1,0 +1,22 @@
+{
+ "_id": "wBT8IaiqN7qKp4BV",
+ "_key": "!items!wBT8IaiqN7qKp4BV",
+ "name": "Equipo inhibidor",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radar-cross-section.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "MicroThrust M39 Modificado de ComTech.",
+  "precio": "1.000",
+  "disponibilidad": "X",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Comunicaciones.</p><p>Para activarlo con éxito se requiere una tirada Moderada de comunicaciones. Si se logra, se genera un potente ruido blanco en todos los anchos de banda de comunicaciones, impidiendo cualquier transmisión mediante intercomunicadores en un radio de 150 metros. Esta tirada puede establecer también la dificultad para una tirada enfrentada de comunicaciones por parte de alguien que esté intentando transmitir.</p><p class=\"ref\">Manual, pág. 353</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nGA2FMxPHtZKBAx2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

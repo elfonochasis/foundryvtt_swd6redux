@@ -1,0 +1,52 @@
+{
+ "_id": "4kPP3Lwj256PAjvo",
+ "_key": "!items!4kPP3Lwj256PAjvo",
+ "name": "Cereanos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "2D+2",
+    "max": "5D"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "3D+1"
+   },
+   "per": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "3D+1"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "2D+2"
+   }
+  },
+  "movimiento": {
+   "base": 11,
+   "max": 12
+  },
+  "movimientoTexto": "11/12 (Manual)",
+  "tamano": "1.9 a 2.1 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Reflejos:</strong> +1D para determinar la iniciativa en combate.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 15</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

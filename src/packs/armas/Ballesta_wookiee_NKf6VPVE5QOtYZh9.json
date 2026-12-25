@@ -1,0 +1,57 @@
+{
+ "_id": "NKf6VPVE5QOtYZh9",
+ "_key": "!items!NKf6VPVE5QOtYZh9",
+ "name": "Ballesta wookiee",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/crossbow.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Ballesta wookiee",
+  "especializacion": "",
+  "escala": "personaje",
+  "dano": "4D",
+  "danoTexto": "4D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 10,
+   "medio": 30,
+   "largo": 50
+  },
+  "alcanceTexto": "3-10/30/50",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 6,
+   "max": 6
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Arma híbrida de energía/proyectiles",
+  "precio": "900. Sólo se lo venden a otros wookiees",
+  "disponibilidad": "3, R",
+  "notas": "<p>Si un personaje quiere disparar el arma más de una vez en el mismo turno, debe hacer una tirada Fácil de Fortaleza para poder apuntar el arma (esto es una “acción libre”). Recargar el arma con nuevas saetas requiere una tirada Moderada de Fortaleza.</p><p class=\"ref\">Manual, pág. 372</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "BJg3I7H8WBbDeJLp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

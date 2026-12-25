@@ -1,0 +1,124 @@
+{
+ "_id": "V0QwJpe26XJgIE7k",
+ "_key": "!actors!V0QwJpe26XJgIE7k",
+ "name": "Transporte YT-1300",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/cargo-ship.svg",
+ "system": {
+  "modelo": "Transporte YT-1300 de Corellian Engineering Corporation",
+  "clase": "Carguero ligero",
+  "escala": "caza",
+  "tamano": "26,7 metros",
+  "habilidad": "Transportes espaciales",
+  "especializacion": "YT-1300",
+  "tripulacion": "1 (1 puede combinar), artilleros: 1",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "Varían ampliamente",
+  "pasajeros": "6; 9 (YT-1300p); Ninguno (YT-1300f)",
+  "carga": "100 toneladas métricas; 50 t.m. (YT-1300p); 150 t.m. (YT-1300f)",
+  "precio": "100.000 (nuevo), 25.000 (usado)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "2 meses",
+  "maniobrabilidad": "1D",
+  "movimiento": 480,
+  "velocidad": "800 km/h",
+  "espacio": 4,
+  "resistencia": "4D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 2.0,
+   "emergencia": 12.0
+  },
+  "computadora": "Sí",
+  "sensores": {
+   "pasivo": "10/0D",
+   "exploracion": "25/1D",
+   "busqueda": "40/2D",
+   "enfocados": "2/3D"
+  },
+  "notas": "<p>Varían ampliamente</p><p class=\"ref\">Manual, pág. 478</p>"
+ },
+ "items": [
+  {
+   "name": "Cañón láser doble",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "3D+1",
+    "danoTexto": "3D+1",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1200,
+     "largo": 2500
+    },
+    "alcanceAtmTexto": "100-300/1,2/2,5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Torreta",
+    "artilleros": "1",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "xsNOq85D9mB1kYRm",
+   "_key": "!actors.items!V0QwJpe26XJgIE7k.xsNOq85D9mB1kYRm",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Transporte YT-1300",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/cargo-ship.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "I8zPO1WcMi9nubkz",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

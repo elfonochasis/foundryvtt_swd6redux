@@ -1,0 +1,22 @@
+{
+ "_id": "mhYMP9Fmf0rUbfWJ",
+ "_key": "!items!mhYMP9Fmf0rUbfWJ",
+ "name": "Procesador remoto (respaldo)",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/dial-padlock.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "TD 12C de Baktoid Combat Automata",
+  "precio": "100",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>En caso de que un procesador remoto falle, sea destruido o vea interrumpida su señal, un procesador de respaldo permite a los droides controlados continuar con la última tanda de instrucciones recibidas.</p><p class=\"ref\">Manual, pág. 421</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

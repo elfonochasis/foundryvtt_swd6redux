@@ -1,0 +1,39 @@
+{
+ "_id": "kzjYMg3g43O5LTer",
+ "_key": "!items!kzjYMg3g43O5LTer",
+ "name": "Sentir la Fuerza",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada para un área; Difícil para sentir detalles u objetos específicos dentro del área. Modificado por proximidad."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Percibe la cantidad y el tipo de vida de un lugar y su inclinación hacia la luz o la oscuridad.</p><p class=\"ref\">Manual, pág. 167</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

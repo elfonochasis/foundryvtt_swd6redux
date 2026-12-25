@@ -1,0 +1,22 @@
+{
+ "_id": "8IYupaBNbA6P1vkT",
+ "_key": "!items!8IYupaBNbA6P1vkT",
+ "name": "Control remoto de extremidades",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/dial-padlock.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Sistema de apéndice independiente",
+  "precio": "1.500 (básico) 6.000 (de lujo)",
+  "disponibilidad": "3",
+  "paqmed": false,
+  "notas": "<p>Las extremidades con el equipo de control remoto instalado permiten al droide separarse de ellas mientras sigue manteniendo control total sobre las funciones de las mismas. La extremidad va equipada con un repulsor que le da un techo de vuelo de 10 metros y un alcance máximo de 40 metros de distancia desde el droide. Mientras que el equipo básico sólo permite al droide controlar una extremidad separada, el equipo de lujo permite tener múltiples extremidades activas al mismo tiempo.</p><p class=\"ref\">Manual, pág. 419</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

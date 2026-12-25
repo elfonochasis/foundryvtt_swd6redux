@@ -1,0 +1,22 @@
+{
+ "_id": "rPokfG4Pt4pUXENM",
+ "_key": "!items!rPokfG4Pt4pUXENM",
+ "name": "Extintor",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/fire-extinguisher.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Supresor de fuegos 50-A de Themex",
+  "precio": "50",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>El extintor puede apagar un fuego de hasta 50 metros cuadrados de área a razón de 5 metros cuadrados por turno antes de vaciarse. Recargar el extintor requiere un turno completo. Los cartuchos químicos para recargar el extintor cuestan 25 créditos cada uno.</p><p class=\"ref\">Manual, pág. 362</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "7fkpJ5iAjZDixpFn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

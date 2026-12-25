@@ -1,0 +1,39 @@
+{
+ "_id": "ib9EMCxAmCBxrz60",
+ "_key": "!items!ib9EMCxAmCBxrz60",
+ "name": "Controlar la respiración",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "muydificil",
+   "texto": "Muy Difícil."
+  },
+  "requeridos": "Concentración, hibernación, telequinesis",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Regula el oxígeno del propio cuerpo y permite respirar en medios hostiles, como bajo el agua.</p><p class=\"ref\">Manual, pág. 172</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SgCZPVZWDyIo39ES",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

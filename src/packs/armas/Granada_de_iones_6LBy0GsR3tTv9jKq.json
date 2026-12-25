@@ -1,0 +1,57 @@
+{
+ "_id": "6LBy0GsR3tTv9jKq",
+ "_key": "!items!6LBy0GsR3tTv9jKq",
+ "name": "Granada de iones",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/flash-grenade.svg",
+ "system": {
+  "clase": "explosivo",
+  "habilidad": "Granadas",
+  "especializacion": "",
+  "escala": "personaje",
+  "dano": "7D",
+  "danoTexto": "7D/5D/3D/2D (Ionización)",
+  "danoMax": "",
+  "tramos": "7D/5D/3D/2D",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 7,
+   "medio": 20,
+   "largo": 40
+  },
+  "alcanceTexto": "3-7/20/40",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "0-2/4/6/10",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": true,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Granada de iones",
+  "precio": "300",
+  "disponibilidad": "2, R",
+  "notas": "<p class=\"ref\">Manual, pág. 375</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "GwkTD79Cx5iwc9to",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

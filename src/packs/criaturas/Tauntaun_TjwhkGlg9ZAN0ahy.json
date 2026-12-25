@@ -1,0 +1,115 @@
+{
+ "_id": "TjwhkGlg9ZAN0ahy",
+ "_key": "!actors!TjwhkGlg9ZAN0ahy",
+ "name": "Tauntaun",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/kangaroo.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "4D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 16,
+  "movimientoTexto": "16",
+  "tamano": "Los adultos miden 1,3-2 metros hasta la cruz.",
+  "categoria": "Omnívoro ártico",
+  "escala": "personaje",
+  "terquedad": "1D",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Ataque de carga:</strong> Causa un daño igual a FOR+1D+1.</li><li><strong>Criatura ártica:</strong> Los tauntauns pueden aguantar temperaturas gélidas que resultarían letales para casi cualquier otra criatura (aunque su aguante al frío no es ilimitado).</li></ul><p class=\"ref\">Manual, pág. 345</p>"
+ },
+ "items": [
+  {
+   "name": "Ataque de carga",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D+1",
+    "danoTexto": "FOR+1D+1",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causa un daño igual a FOR+1D+1.</p>"
+   },
+   "_id": "0jXkmXhVszaXVvVz",
+   "_key": "!actors.items!TjwhkGlg9ZAN0ahy.0jXkmXhVszaXVvVz",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Tauntaun",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/kangaroo.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

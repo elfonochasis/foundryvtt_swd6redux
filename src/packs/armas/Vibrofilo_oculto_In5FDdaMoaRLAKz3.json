@@ -1,0 +1,57 @@
+{
+ "_id": "In5FDdaMoaRLAKz3",
+ "_key": "!items!In5FDdaMoaRLAKz3",
+ "name": "Vibrofilo oculto",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/bowie-knife.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "",
+  "especializacion": "",
+  "escala": "personaje",
+  "dano": "FOR+3D",
+  "danoTexto": "FOR+3D (Máx.: 6D+2)",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "Moderada",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Muchos disponibles",
+  "precio": "500 créditos (versión básica), 800 créditos (resistente a sensores)",
+  "disponibilidad": "2, X",
+  "notas": "<p>Un vibrofilo oculto suele alojarse en la muñeca o un dedo en droides humanoides. La versión básica no es indetectable (una tirada Fácil de sensores descubrirá el arma), aunque hay disponible una versión más cara enmascarada contra sensores (requiere una tirada Difícil de sensores para detectar el arma).</p><p class=\"ref\">Manual, pág. 418</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oV5sGICTPGPaZ9eA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

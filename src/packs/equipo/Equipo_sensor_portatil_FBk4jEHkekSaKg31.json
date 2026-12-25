@@ -1,0 +1,22 @@
+{
+ "_id": "FBk4jEHkekSaKg31",
+ "_key": "!items!FBk4jEHkekSaKg31",
+ "name": "Equipo sensor portátil",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radar-sweep.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Equipo sensor NeuroSaav 8932/D.",
+  "precio": "300",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Sensores.</p><p>El NeuroSaav 8932/D es un aparato sensor de propósito general que puede detectar o bien la presencia de una forma de vida o una señal de comunicación. Los personajes reciben una bonificación de +1D en sensores al utilizar la unidad. El dispositivo puede escanear hasta a 300 metros de distancia y dará una aproximación de la orientación de la fuente de la comunicación o de la localización de una forma de vida.</p><p class=\"ref\">Manual, pág. 356</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lBHhA67hGbFrpFeg",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "PbEgkspHHQMPUXjC",
+ "_key": "!items!PbEgkspHHQMPUXjC",
+ "name": "Herir / Matar",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/lightning-storm.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Tirada de controlar o Percepción del objetivo."
+  },
+  "requeridos": "Detectar vida, sentir vida",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 1,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Tocando al objetivo (pelear en el mismo turno), la tirada de alterar actúa como daño y el controlar o Percepción del objetivo como resistencia.</p><p class=\"ref\">Manual, pág. 169</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xjdtuzUg1N8qbP7R",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

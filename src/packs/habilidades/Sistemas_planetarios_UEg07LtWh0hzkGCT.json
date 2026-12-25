@@ -1,0 +1,23 @@
+{
+ "_id": "UEg07LtWh0hzkGCT",
+ "_key": "!items!UEg07LtWh0hzkGCT",
+ "name": "Sistemas planetarios",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/brain.svg",
+ "system": {
+  "atributo": "con",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Sistema o planeta específico (Tatooine, Endor, Hoth, Kessel).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G58Ypd0iywqzhJFs",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

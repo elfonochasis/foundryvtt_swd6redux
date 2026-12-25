@@ -1,0 +1,39 @@
+{
+ "_id": "7fSCXvmXUYWZGQc2",
+ "_key": "!items!7fSCXvmXUYWZGQc2",
+ "name": "Astrogración instintiva (sentir)",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/third-eye.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada, modificada por la dificultad de astrogración."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Incrementar los sentidos",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Encuentra la ruta más segura. Modificador: Difícil +5, Muy Difícil +10, Heroica +15. Con éxito basta una astrogración Fácil; si falla pasa a Muy Difícil, y a Heroica si falla por más de 5.</p><p class=\"ref\">Manual, pág. 163</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "POQcQdIqhpqTVt1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

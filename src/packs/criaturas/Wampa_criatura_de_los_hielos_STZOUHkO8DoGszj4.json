@@ -1,0 +1,209 @@
+{
+ "_id": "STZOUHkO8DoGszj4",
+ "_key": "!actors!STZOUHkO8DoGszj4",
+ "name": "Wampa, criatura de los hielos",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/bear-head.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "7D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "4D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 13,
+  "movimientoTexto": "13",
+  "tamano": "3 metros de alto.",
+  "categoria": "Depredador ártico",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Garras:</strong> Daño igual a FOR+1.</li><li><strong>Dientes:</strong> Daño igual a FOR+2.</li><li><strong>Camuflaje:</strong> +3D a sigilo en climas árticos, el cuerpo difusor de calor añade +2D a las tiradas de sigilo contra sensores.</li><li><strong>Aullido:</strong> El aullido wampa es una forma rudimentaria de comunicación que permite a los wampas coordinar ataques; esos aullidos son prácticamente indistinguibles del aullido de los vientos de Hoth.</li></ul><p class=\"ref\">Manual, pág. 346</p>"
+ },
+ "items": [
+  {
+   "name": "Buscar: rastrear en clima ártico",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "Buscar",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "PPpDOu2pJx4mzOUu",
+   "_key": "!actors.items!STZOUHkO8DoGszj4.PPpDOu2pJx4mzOUu",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Sigilo: en clima ártico",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "Sigilo",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "MNkHSjfi2oW73810",
+   "_key": "!actors.items!STZOUHkO8DoGszj4.MNkHSjfi2oW73810",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Garras",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/claw-slashes.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1",
+    "danoTexto": "FOR+1",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Daño igual a FOR+1.</p>"
+   },
+   "_id": "XEIwAyEXADRomfjd",
+   "_key": "!actors.items!STZOUHkO8DoGszj4.XEIwAyEXADRomfjd",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Dientes",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+2",
+    "danoTexto": "FOR+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Daño igual a FOR+2.</p>"
+   },
+   "_id": "MA24d22on2v1cybN",
+   "_key": "!actors.items!STZOUHkO8DoGszj4.MA24d22on2v1cybN",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Wampa, criatura de los hielos",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/bear-head.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

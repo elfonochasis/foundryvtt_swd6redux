@@ -1,0 +1,23 @@
+{
+ "_id": "TeyN1gqbYEWlJDLp",
+ "_key": "!items!TeyN1gqbYEWlJDLp",
+ "name": "(A) Ingeniería de vehículos acuáticos",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": true,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "Reparar vehículos acuáticos 4D",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

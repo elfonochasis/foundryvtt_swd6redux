@@ -1,0 +1,245 @@
+{
+ "_id": "Szq1i5gwSbbaenh4",
+ "_key": "!actors!Szq1i5gwSbbaenh4",
+ "name": "Surcaolas",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/sailboat.svg",
+ "system": {
+  "modelo": "Surcaolas",
+  "clase": "Vehículo hóver de ataque",
+  "escala": "caminante",
+  "tamano": "14 metros",
+  "habilidad": "Manejar vehículos hóver",
+  "especializacion": "surcaolas",
+  "tripulacion": "3, artilleros: 2",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "codigo": "5D"
+   },
+   {
+    "habilidad": "Manejar vehículos hóver",
+    "especializacion": "",
+    "codigo": "4D"
+   }
+  ],
+  "tripulacionTexto": "Blásteres en vehículos 5D, manejar vehículo hóver 4D",
+  "pasajeros": "28 (tropas)",
+  "carga": "1 tonelada métrica",
+  "precio": "No disponible para la venta (285.000 créditos en el mercado negro)",
+  "cobertura": "Total",
+  "techo": "",
+  "autonomia": "",
+  "maniobrabilidad": "1D",
+  "movimiento": 55,
+  "velocidad": "160 km/h",
+  "espacio": 0,
+  "resistencia": "3D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p class=\"ref\">Manual, pág. 442</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones bláster medios",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 350,
+     "medio": 1000,
+     "largo": 1500
+    },
+    "alcanceTexto": "50-350/1/1,5 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D+1",
+    "angulo": "1 frontal/izquierdo*, 1 frontal/derecho* *El cañón bláster sólo puede ser girado a un ángulo de disparo por turno.",
+    "artilleros": "1 (copiloto)",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "ek6OO6E6r3Yv4eS9",
+   "_key": "!actors.items!Szq1i5gwSbbaenh4.ek6OO6E6r3Yv4eS9",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Cañones bláster ligeros",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "2D",
+    "danoTexto": "2D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 300,
+     "medio": 500,
+     "largo": 1000
+    },
+    "alcanceTexto": "50-300/500/1 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "1 frontal, 1 trasero",
+    "artilleros": "1",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "jHi1KvGz2IRMHT47",
+   "_key": "!actors.items!Szq1i5gwSbbaenh4.jHi1KvGz2IRMHT47",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Lanzatorpedos de impacto (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/missile-pod.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Armas de proyectiles",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "3D",
+    "danoTexto": "3D.",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 10,
+     "corto": 500,
+     "medio": 1000,
+     "largo": 2000
+    },
+    "alcanceTexto": "10-500/1/2 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Frontal",
+    "artilleros": "1 (copiloto)",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "jy4dPwt83Jxeahr8",
+   "_key": "!actors.items!Szq1i5gwSbbaenh4.jy4dPwt83Jxeahr8",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Surcaolas",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/sailboat.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "JrMaZiWrWKNXfuBt",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "42xVyhM0MlWcYd4h",
+ "_key": "!items!42xVyhM0MlWcYd4h",
+ "name": "Inhibidor de receptor remoto",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radar-cross-section.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Disruptor de procesador remoto",
+  "precio": "2.000",
+  "disponibilidad": "2, X",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Comunicaciones.</p><p>El inhibidor incorpora un transmisor de mochila y un controlador computarizado manual. Una vez activado, el inhibidor afecta a todos los droides en un radio de 100 metros que dependan de un procesador remoto para operar. El operador hace una tirada de comunicaciones contra la Percepción del objetivo. Un droide que falle la tirada quedará inutilizado, salvo que tenga un procesador de respaldo. El operador del inhibidor debe hacer una tirada enfrentada cada turno para mantener la disrupción mientras las subrutinas del droide tratan de evadirla.</p><p class=\"ref\">Manual, pág. 420</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

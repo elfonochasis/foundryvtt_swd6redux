@@ -1,0 +1,52 @@
+{
+ "_id": "WahTmeXqGF1x3mlL",
+ "_key": "!items!WahTmeXqGF1x3mlL",
+ "name": "Givin",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "des": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "1D+1",
+    "max": "3D"
+   },
+   "mec": {
+    "min": "2D+2",
+    "max": "4D+2"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "tec": {
+    "min": "3D",
+    "max": "5D"
+   }
+  },
+  "movimiento": {
+   "base": 8,
+   "max": 10
+  },
+  "movimientoTexto": "8/10",
+  "tamano": "1,7-2 metros de estatura",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Aptitud matemática:</strong> Reciben una bonificación de +2D al usar habilidades que impliquen matemáticas, incluyendo astrogración. Pueden resolver automáticamente la mayoría de las ecuaciones con dificultades desde Muy Fácil hasta Moderada (a criterio del director).</li><li><strong>Protección en el vacío:</strong> Cada givin tiene una protección que funciona como traje de vacío que le protege del vacío y de meteorologías adversas. Añade +2D a las tiradas de Fortaleza o resistencia para soportar esas circunstancias. Para un givin, el sobrevivir 24 horas estándar en vacío completo se logra con una tirada Fácil, con la dificultad incrementándose un nivel por cada hora siguiente.</li><li><strong>Consumo elevado:</strong> Deben comer al menos el triple de comida de la que consumiría un humano normal o perderán su protección externa. Aproximadamente, debe consumir nueve kilogramos de comida cada 24 horas para permanecer saludable.</li></ul><p class=\"ref\">Manual, pág. 305</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

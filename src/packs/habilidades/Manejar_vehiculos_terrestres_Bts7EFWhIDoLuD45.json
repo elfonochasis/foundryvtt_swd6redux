@@ -1,0 +1,23 @@
+{
+ "_id": "Bts7EFWhIDoLuD45",
+ "_key": "!items!Bts7EFWhIDoLuD45",
+ "name": "Manejar vehículos terrestres",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+ "system": {
+  "atributo": "mec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo de vehículo terrestre (Vehículo de Asalto Compacto, Juggernaut).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3xVeFb90bv7I0uPK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

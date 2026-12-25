@@ -1,0 +1,52 @@
+{
+ "_id": "FxT9IpE3c47G57fc",
+ "_key": "!items!FxT9IpE3c47G57fc",
+ "name": "Nautolanos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "4D+1"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (nadando y caminando) (Manual)",
+  "tamano": "1.6 a 2 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Anfibios:</strong> Los nautolanos pueden pasar horas bajo el agua sin respirar y reciben una bonificación de +1D a las tiradas de nadar.</li><li><strong>Visión de luz escasa:</strong> Compensan una penalización de hasta -2D por condiciones oscuras.</li><li><strong>Sentidos aumentados:</strong> Debido a su capacidad para percibir las feromonas segregadas por los seres vivos, los nautolanos reciben una bonificación de +1D a las tiradas de habilidades de interacción social. Para los que no han abandonado nunca Glee Anselm y han vivido siempre en el agua, la bonificación es de +2D y además reciben otra de +1D a las tiradas de buscar basadas en el olfato.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 42</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

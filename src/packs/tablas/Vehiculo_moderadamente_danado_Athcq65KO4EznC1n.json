@@ -1,0 +1,48 @@
+{
+ "_id": "Athcq65KO4EznC1n",
+ "_key": "!tables!Athcq65KO4EznC1n",
+ "name": "Vehículo moderadamente dañado",
+ "img": "systems/swd6redux/icons/rasgo/rolling-dices.svg",
+ "description": "Manual, pág. 120.",
+ "results": [
+  {
+   "_id": "8woA9I7ZBrTS5enn",
+   "_key": "!tables.results!Athcq65KO4EznC1n.8woA9I7ZBrTS5enn",
+   "type": "text",
+   "name": "",
+   "description": "-2D de maniobrabilidad (o -2 Movimiento si ya es 0D).",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 3,
+   "range": [
+    1,
+    3
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "lFMpjcFebKaaxcu8",
+   "_key": "!tables.results!Athcq65KO4EznC1n.lFMpjcFebKaaxcu8",
+   "type": "text",
+   "name": "",
+   "description": "-2 Movimiento.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 3,
+   "range": [
+    4,
+    6
+   ],
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

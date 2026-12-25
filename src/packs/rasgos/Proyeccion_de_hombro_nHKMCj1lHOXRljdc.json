@@ -1,0 +1,19 @@
+{
+ "_id": "nHKMCj1lHOXRljdc",
+ "_key": "!items!nHKMCj1lHOXRljdc",
+ "name": "Proyección de hombro",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Moderada</p><p>Una tirada de habilidad exitosa indica que el objetivo es lanzado al suelo (siempre que el ataque no sea esquivado o bloqueado), sufriendo 3D de daño.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

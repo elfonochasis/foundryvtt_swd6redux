@@ -1,0 +1,23 @@
+{
+ "_id": "mc6CZeam1XlR3xV0",
+ "_key": "!items!mc6CZeam1XlR3xV0",
+ "name": "Burocracia",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/brain.svg",
+ "system": {
+  "atributo": "con",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-días",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Gobierno planetario o administrativo específico, o sucursales de los mismos (Tatooine, Celanon, Agencia de Comercio, Agencia de Naves y Servicios).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G58Ypd0iywqzhJFs",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

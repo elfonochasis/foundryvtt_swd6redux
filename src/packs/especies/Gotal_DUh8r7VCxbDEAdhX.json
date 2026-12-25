@@ -1,0 +1,52 @@
+{
+ "_id": "DUh8r7VCxbDEAdhX",
+ "_key": "!items!DUh8r7VCxbDEAdhX",
+ "name": "Gotal",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "des": {
+    "min": "1D+2",
+    "max": "4D+2"
+   },
+   "for": {
+    "min": "2D+1",
+    "max": "4D+1"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "2D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 15
+  },
+  "movimientoTexto": "10/15",
+  "tamano": "1,8-2,1 metros",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Sensibilidad energética:</strong> A causa de que son inusualmente sensibles a las emisiones de radiación, reciben +3D en su habilidad buscar cuando persiguen objetivos en amplios espacios abiertos de hasta 10 kilómetros alrededor de ellos. En áreas pobladas como ciudades y pueblos, la bonificación baja a +1D y el alcance disminuye a menos de un kilómetro. En áreas con radiación intensa sufren una penalización de -1D a causa de que sus sentidos se ven saturados por la radiación estática.</li><li><strong>Detección del ánimo:</strong> Al leer las auras y los estados de ánimo de otros, los gotales reciben un modificador positivo o negativo al enfrentarse con habilidades de interacción con otros personajes. Los gotales hacen una tirada Moderada de Percepción y añade el siguiente modificador al hacer tiradas enfrentadas para el resto de ese encuentro:</li><li><strong>Fallada Por/Penalización:</strong> 6+/-3D; 2-5/-2D; 1/-1D;</li><li><strong>Superada Por/Bonificación:</strong> 0-7/1D; 8-14/2D; 15+/3D</li><li><strong>Iniciativa rápida:</strong> Aquellos que no están padeciendo radiación estática reciben un +1D al tirar la iniciativa contra oponentes de otras especies. Esto se debe a su capacidad para leer las emociones e intenciones de otros.</li></ul><h4>Factores históricos</h4><ul><li><strong>Odio a los droides:</strong> Les disgustan los droides porque las emisiones producidas por ellos saturan sus sentidos especiales. Reciben un -1D en todas las tiradas relacionadas con Percepción cuando están a menos de tres metros de un droide.</li><li><strong>Reputación:</strong> A causa de su reputación de percibir el estado de ánimo y los sentimientos, otras especies se encuentran incómodas tratando con ellos. Asignar modificadores de modo apropiado.</li></ul><p class=\"ref\">Manual, pág. 306</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

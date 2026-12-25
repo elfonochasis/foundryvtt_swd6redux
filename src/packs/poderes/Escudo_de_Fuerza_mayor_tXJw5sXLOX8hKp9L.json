@@ -1,0 +1,39 @@
+{
+ "_id": "tXJw5sXLOX8hKp9L",
+ "_key": "!items!tXJw5sXLOX8hKp9L",
+ "name": "Escudo de Fuerza mayor",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "dificil",
+   "texto": "Difícil."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "muydificil",
+   "texto": "Muy Difícil."
+  },
+  "requeridos": "Absorber/disipar energía, concentración, escudo de Fuerza menor, incrementar sentidos, telequinesis",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Añade a la Fortaleza un tercio de los dados de alterar (redondeando hacia abajo) contra daño físico y energético. Si supera por 10, puede cubrir a otro personaje en contacto.</p><p class=\"ref\">Manual, pág. 174</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SnRXgssPRgIbYyLz",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

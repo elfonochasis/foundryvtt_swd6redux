@@ -1,0 +1,22 @@
+{
+ "_id": "UrfpzZD93HbVL6Fg",
+ "_key": "!items!UrfpzZD93HbVL6Fg",
+ "name": "Vox-box amplificador alienígena",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/speaker.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Vox-Box amplificador alienígena estándar.",
+  "precio": "200",
+  "disponibilidad": "2 (Básico), 3 (otros idiomas).",
+  "paqmed": false,
+  "notas": "<p>Es una unidad simple de playback de audio con doce frases básicas preprogramadas: “Sí”, “No”, “Gracias”, “Entiendo”, “¿Cuándo?”, “¿Dónde?”, “¿Cuánto?”, “Por favor, lléveme ante alguien con autoridad”, “Necesito atención médica”, “No quiero hacerle daño”, “Lo siento” y “No hablo básico”, cada una de ellas con su propio botón. Útil para especies incapaces de hablar básico.</p><p class=\"ref\">Manual, pág. 353</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nGA2FMxPHtZKBAx2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

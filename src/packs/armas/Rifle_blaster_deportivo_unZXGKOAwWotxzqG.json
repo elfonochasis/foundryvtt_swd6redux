@@ -1,0 +1,57 @@
+{
+ "_id": "unZXGKOAwWotxzqG",
+ "_key": "!items!unZXGKOAwWotxzqG",
+ "name": "Rifle bláster deportivo",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/blaster.svg",
+ "system": {
+  "clase": "distancia",
+  "habilidad": "Blásteres",
+  "especializacion": "rifle bláster",
+  "escala": "personaje",
+  "dano": "4D+1",
+  "danoTexto": "4D+1",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 3,
+   "corto": 40,
+   "medio": 120,
+   "largo": 350
+  },
+  "alcanceTexto": "3-40/120/350",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 100,
+   "max": 100
+  },
+  "cadencia": "1",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "energia",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Rifle bláster deportivo",
+  "precio": "900 (cargador de energía: 25)",
+  "disponibilidad": "1, T",
+  "notas": "<p>Si se pasa un turno para apuntar utilizando la culata retráctil y el visor, el personaje recibe una bonificación de +1D en blásteres.</p><p class=\"ref\">Manual, pág. 371</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "m1MLrPmaIDUCvKwv",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

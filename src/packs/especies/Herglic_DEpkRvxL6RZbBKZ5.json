@@ -1,0 +1,52 @@
+{
+ "_id": "DEpkRvxL6RZbBKZ5",
+ "_key": "!items!DEpkRvxL6RZbBKZ5",
+ "name": "Herglic",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "des": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "3D",
+    "max": "5D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D+2",
+    "max": "3D+2"
+   },
+   "tec": {
+    "min": "1D+1",
+    "max": "4D+1"
+   }
+  },
+  "movimiento": {
+   "base": 6,
+   "max": 8
+  },
+  "movimientoTexto": "6/8",
+  "tamano": "1,7-2,2 metros",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Armadura corporal natural:</strong> La gruesa capa de grasa bajo la piel exterior de un herglic proporciona +1D de resistencia contra ataques físicos. No da ninguna bonificación contra ataques energéticos.</li></ul><h4>Factores históricos</h4><ul><li><strong>Adicción al juego:</strong> Los herglics, ante los juegos de azar, se ven irresistiblemente atraídos. Uno que pase junto a un juego de azar debe hacer una tirada Moderada de voluntad para resistirse al fuerte impulso de jugar. Deben tener una bonificación a su tirada si el resistirse resulta crítico o el jugar representa una amenaza para su vida.</li></ul><p class=\"ref\">Manual, pág. 308</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

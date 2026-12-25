@@ -1,0 +1,23 @@
+{
+ "_id": "cMGCj3Ht6SFAXq7f",
+ "_key": "!items!cMGCj3Ht6SFAXq7f",
+ "name": "(A) Ingeniería de instalaciones",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": true,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

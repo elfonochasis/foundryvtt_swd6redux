@@ -1,0 +1,305 @@
+{
+ "_id": "qGwj3IcFf2uJxIiX",
+ "_key": "!actors!qGwj3IcFf2uJxIiX",
+ "name": "Nave de batalla de la Federación de Comercio",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/spaceship.svg",
+ "system": {
+  "modelo": "Nave de Batalla clase Lucrehulk de Hoersch-Kessel Drive, Inc.",
+  "clase": "Nave de batalla",
+  "escala": "capital",
+  "tamano": "3.170 metros",
+  "habilidad": "Pilotar naves capitales",
+  "especializacion": "Clase Lucrehulk",
+  "tripulacion": "150 droides, 25 Neimoidianos como personal de mando",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "codigo": "4D+1"
+   },
+   {
+    "habilidad": "Escudos de naves capitales",
+    "especializacion": "",
+    "codigo": "4D+1"
+   },
+   {
+    "habilidad": "Pilotar naves capitales",
+    "especializacion": "",
+    "codigo": "4D+1"
+   }
+  ],
+  "tripulacionTexto": "Artillería naves capitales 4D+1, escudos naves capitales 4D+1, pilotar naves capitales 4D+1",
+  "pasajeros": "329.600 droides de batalla",
+  "carga": "5 millones de toneladas métricas",
+  "precio": "No disponible para la venta",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "500 días",
+  "maniobrabilidad": "1D",
+  "movimiento": 0,
+  "velocidad": "",
+  "espacio": 3,
+  "resistencia": "6D",
+  "escudos": {
+   "total": "3D"
+  },
+  "hiperimpulsor": {
+   "principal": 2.0,
+   "emergencia": 10.0
+  },
+  "computadora": "Sí",
+  "sensores": {
+   "pasivo": "30/1D",
+   "exploracion": "60/2D",
+   "busqueda": "90/3D+2",
+   "enfocados": "6/4D"
+  },
+  "notas": "<p>Complemento de naves espaciales: 50 naves de desembarco, 1.500 cazas espaciales droide</p><p>Complemento de asalto terrestre: 550 Transportes Multitropa, 1.500 transportes de tropas, 6.250 Tanques Blindados de Asalto</p><p class=\"ref\">Manual, pág. 472</p>"
+ },
+ "items": [
+  {
+   "name": "Cuatriláseres",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 5,
+     "medio": 10,
+     "largo": 20
+    },
+    "alcanceTexto": "1-5/10/20",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 500,
+     "medio": 1000,
+     "largo": 2000
+    },
+    "alcanceAtmTexto": "100-500/1/2 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "14 frontal, 14 trasero, 7 derecho, 7 izquierdo",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 42,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "3INhMsWo3AVUnePa",
+   "_key": "!actors.items!qGwj3IcFf2uJxIiX.3INhMsWo3AVUnePa",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Turboláseres",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-turret.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería de naves capitales",
+    "especializacion": "",
+    "escala": "capital",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 15,
+     "medio": 35,
+     "largo": 75
+    },
+    "alcanceTexto": "3-15/35/75",
+    "alcanceAtm": {
+     "min": 6000,
+     "corto": 30000,
+     "medio": 70000,
+     "largo": 150000
+    },
+    "alcanceAtmTexto": "6-30/70/150 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "13 frontal, 13 derecho, 13 izquierdo, 12 trasero",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 51,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "Qfs9ex2TbC4tiabt",
+   "_key": "!actors.items!qGwj3IcFf2uJxIiX.Qfs9ex2TbC4tiabt",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Cañones láser de asalto",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "7D",
+    "danoTexto": "7D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 2,
+     "corto": 10,
+     "medio": 20,
+     "largo": 40
+    },
+    "alcanceTexto": "2-10/20/40",
+    "alcanceAtm": {
+     "min": 200,
+     "corto": 1000,
+     "medio": 2000,
+     "largo": 4000
+    },
+    "alcanceAtmTexto": "0,2-1/2/4 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D+1",
+    "angulo": "92 frontal, 184 derecho, 184 izquierdo, 60 trasero",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 520,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "kPA2YZycpTv2DRtk",
+   "_key": "!actors.items!qGwj3IcFf2uJxIiX.kPA2YZycpTv2DRtk",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Baterías Cuatriláser",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sentry-gun.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 5,
+     "medio": 10,
+     "largo": 20
+    },
+    "alcanceTexto": "1-5/10/20",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 500,
+     "medio": 1000,
+     "largo": 2000
+    },
+    "alcanceAtmTexto": "100-500/1/2 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "51 frontal, 55 derecho, 55 izquierdo, 24 trasero",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 185,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "E8iKtPB9v6vkk6wU",
+   "_key": "!actors.items!qGwj3IcFf2uJxIiX.E8iKtPB9v6vkk6wU",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Nave de batalla de la Federación de Comercio",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/spaceship.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "ds5mCqtEGvriGugn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

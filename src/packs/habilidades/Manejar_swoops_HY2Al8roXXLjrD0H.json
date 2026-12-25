@@ -1,0 +1,23 @@
+{
+ "_id": "HY2Al8roXXLjrD0H",
+ "_key": "!items!HY2Al8roXXLjrD0H",
+ "name": "Manejar swoops",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+ "system": {
+  "atributo": "mec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo específico de swoop (Air-2 de TaggeCo, Skybird de Ubrikkian).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3xVeFb90bv7I0uPK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,84 @@
+<div class="hoja">
+  <header class="cabina">
+    <button type="button" class="retrato" data-action="retrato" aria-label="Cambiar la imagen"><img src="{{actor.img}}" alt=""></button>
+    <div class="identidad">
+      <input class="nombre" type="text" name="name" value="{{actor.name}}" aria-label="Nombre">
+      <div class="subtitulo"><input type="text" name="system.modelo" value="{{system.modelo}}" aria-label="Modelo" placeholder="Modelo"></div>
+      <div class="consola-salud" role="group" aria-label="Daños">{{#each danos}}<button type="button" class="luz {{#if on}}encendida{{/if}}" data-action="nivelDano" data-n="{{n}}" aria-pressed="{{on}}">{{label}}</button>{{/each}}</div>
+    </div>
+    <div class="marcadores">
+      <div class="marcador"><span>Maniobrabilidad</span><output class="led">{{maniobra}}</output></div>
+      <div class="marcador"><span>{{#if nave}}Casco{{else}}Resistencia{{/if}}</span><output class="led">{{system.resistencia}}</output></div>
+      <div class="marcador"><span>Escudos</span><output class="led">{{escudosAct}}</output></div>
+      <div class="turno"><button type="button" class="tecla menor" data-action="limpiarTurno">Nuevo turno</button><button type="button" class="tecla menor" data-action="reparar">Reparar todo</button></div>
+    </div>
+  </header>
+  <nav class="pestanas" role="tablist">{{#each pestanas}}<button type="button" role="tab" data-action="pestana" data-tab="{{id}}" class="{{#if activa}}activa{{/if}}" aria-selected="{{activa}}">{{label}}</button>{{/each}}</nav>
+  <div class="cuerpo">
+    <section data-tab="puente" class="hoja-tab {{tab.puente}}">
+      <div class="reacciones">
+        <button type="button" class="tecla" data-action="pilotar"><span>Pilotar</span></button>
+        <button type="button" class="tecla" data-action="esquivar"><span>Esquivar</span></button>
+        {{#if (ne system.escudos.total "0D")}}<button type="button" class="tecla" data-action="escudos"><span>Desplegar escudos</span></button>{{/if}}
+        {{#if nave}}<button type="button" class="tecla" data-action="astrogracion"><span>Saltar al hiperespacio</span></button>{{/if}}
+      </div>
+      {{#if system.turno.distancia.valor}}<p class="defensas"><span>Defensa: <b class="led">{{system.turno.distancia.valor}}</b> Esquivar{{#if system.turno.distancia.total}}, total{{/if}}</span></p>{{/if}}
+      <div class="puntero">
+        <div class="mira" aria-label="Escudos por ángulo">
+          {{#each arcos}}<label class="arco {{k}}"><span>{{label}}</span><input class="led" type="number" min="0" name="system.escudos.{{k}}" value="{{v}}"></label>{{/each}}
+          <img src="{{actor.img}}" alt="">
+        </div>
+        <div class="lecturas">
+          <h3>Velocidad</h3>
+          <ul class="velocidades">{{#each velocidades}}<li class="{{#if fuera}}fuera{{/if}}"><span>{{label}}</span><b>{{valor}}</b></li>{{/each}}</ul>
+          {{#if perdida}}<p class="exceso">Motores: {{perdida}}</p>{{/if}}
+          {{#if maniobraPerdida}}<p class="exceso">Maniobrabilidad perdida: {{maniobraPerdida}}</p>{{/if}}
+          {{#if system.dano.ionTurnos}}<p class="exceso">Controles ionizados: {{system.dano.ionizados}}</p>{{/if}}
+          {{#if system.dano.congelado}}<p class="exceso">Controles congelados {{system.dano.congelado}} turnos</p>{{/if}}
+          <label class="campo"><span>Averías</span><textarea name="system.dano.averias" rows="2">{{system.dano.averias}}</textarea></label>
+          {{#if nave}}<h3>Sensores</h3>
+          <ul class="sensores">{{#each sensores}}<li><button type="button" class="tecla menor" data-action="sensor" data-k="{{k}}" data-label="{{label}}" {{#unless v}}disabled{{/unless}}>{{label}}</button><input type="text" name="system.sensores.{{k}}" value="{{v}}" aria-label="{{label}}"></li>{{/each}}</ul>{{/if}}
+        </div>
+      </div>
+    </section>
+    <section data-tab="armas" class="hoja-tab {{tab.armas}}">
+      <div class="titulo-lista"><h3>Armas</h3>{{#if nave}}<button type="button" class="tecla menor {{#if atmosfera}}pulsada{{/if}}" data-action="atmosfera" aria-pressed="{{atmosfera}}">Alcances en atmósfera</button>{{/if}}{{#if editable}}<button type="button" class="tecla menor" data-action="crear" data-tipo="arma" data-clase="vehiculo" data-nombre="arma">Crear</button>{{/if}}</div>
+      <ul class="objetos">
+        {{#each armas}}
+        <li class="objeto arma" data-item="{{i.id}}" data-item-id="{{i.id}}">
+          <img src="{{i.img}}" alt="">
+          <button type="button" class="nombre-obj" data-action="desplegar" aria-expanded="false"><strong>{{#if (gt s.cantidad 1)}}{{s.cantidad}} {{/if}}{{i.name}}</strong><small>{{s.angulo}}{{#if alcance}}, {{alcance}}{{/if}}</small></button>
+          <span class="dato"><small>Control</small><b>{{s.control}}</b></span><span class="dato"><small>Daño</small><b>{{s.dano}}</b></span>
+          {{#if cargas}}<button type="button" class="dato" data-action="recargar" title="Recargar"><small>Munición</small><b>{{s.municion.valor}}/{{s.municion.max}}</b></button>{{else}}<span class="dato"></span>{{/if}}
+          <button type="button" class="tecla fuego" data-action="disparar">Disparar</button>
+          <div class="detalle"><p>{{s.habilidad}}{{#if s.artilleros}}. Artilleros: {{s.artilleros}}{{/if}}{{#if s.cadencia}}. Cadencia: {{s.cadencia}}{{/if}}</p>{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button><button type="button" class="enlace" data-action="editar">Editar</button><button type="button" class="enlace" data-action="borrar">Eliminar</button></div></div>
+        </li>
+        {{else}}<li class="vacio">Sin armas.</li>{{/each}}
+      </ul>
+    </section>
+    <section data-tab="tripulacion" class="hoja-tab {{tab.tripulacion}}">
+      <div class="titulo-lista"><h3>A bordo</h3><p>Arrastra aquí a los personajes que pilotan, disparan o reparan.</p></div>
+      <ul class="objetos">{{#each system.tripulantes}}<li class="objeto"><img src="{{img}}" alt=""><button type="button" class="nombre-obj" data-action="abrirTripulante" data-uuid="{{uuid}}"><strong>{{nombre}}</strong></button><button type="button" class="enlace" data-action="quitarTripulante" data-n="{{@index}}">Quitar</button></li>{{else}}<li class="vacio">Nadie a bordo.</li>{{/each}}</ul>
+      <div class="titulo-lista"><h3>Tripulación genérica</h3>{{#if editable}}<button type="button" class="tecla menor" data-action="nuevaHabilidad">Añadir</button>{{/if}}</div>
+      {{#each system.habilidadesTripulacion}}<div class="generica"><input type="text" name="system.habilidadesTripulacion.{{@index}}.habilidad" value="{{habilidad}}" aria-label="Habilidad"><input type="hidden" name="system.habilidadesTripulacion.{{@index}}.especializacion" value="{{especializacion}}"><input class="led" type="text" name="system.habilidadesTripulacion.{{@index}}.codigo" value="{{codigo}}" aria-label="Código"><button type="button" class="enlace" data-action="quitarHabilidad" data-n="{{@index}}">Quitar</button></div>{{else}}<p class="vacio">El manual no da códigos para esta tripulación.</p>{{/each}}
+    </section>
+    <section data-tab="ficha" class="hoja-tab {{tab.ficha}}">
+      <div class="datos">
+        <label class="campo"><span>Escala</span><select name="system.escala">{{{escalas}}}</select></label>
+        <label class="campo"><span>Habilidad de pilotaje</span><select name="system.habilidad">{{{habilidades}}}</select></label>
+        <label class="campo"><span>Especialización</span><input type="text" name="system.especializacion" value="{{system.especializacion}}"></label>
+        <label class="campo"><span>Maniobrabilidad</span><input type="text" name="system.maniobrabilidad" value="{{system.maniobrabilidad}}"></label>
+        <label class="campo"><span>{{#if nave}}Casco{{else}}Resistencia{{/if}}</span><input type="text" name="system.resistencia" value="{{system.resistencia}}"></label>
+        <label class="campo"><span>Escudos</span><input type="text" name="system.escudos.total" value="{{system.escudos.total}}"></label>
+        <label class="campo"><span>{{#if nave}}Movimiento en atmósfera{{else}}Movimiento{{/if}}</span><input type="number" name="system.movimiento" value="{{system.movimiento}}"></label>
+        <label class="campo"><span>Velocidad máxima</span><input type="text" name="system.velocidad" value="{{system.velocidad}}"></label>
+        {{#if nave}}<label class="campo"><span>Unidades espaciales</span><input type="number" name="system.espacio" value="{{system.espacio}}"></label>
+        <label class="campo"><span>Hiperimpulsor ×</span><input type="number" step="any" name="system.hiperimpulsor.principal" value="{{system.hiperimpulsor.principal}}"></label>
+        <label class="campo"><span>De emergencia ×</span><input type="number" step="any" name="system.hiperimpulsor.emergencia" value="{{system.hiperimpulsor.emergencia}}"></label>{{/if}}
+        <label class="campo"><span>Escudos perdidos (puntos)</span><input type="number" name="system.escudos.perdidos" value="{{system.escudos.perdidos}}"></label>
+        {{#each datos}}<label class="campo"><span>{{label}}</span><input type="text" name="system.{{k}}" value="{{v}}"></label>{{/each}}
+      </div>
+      <div class="texto"><h3>Notas</h3>{{#if editable}}<prose-mirror name="system.notas" toggled="true" value="{{system.notas}}">{{{notas}}}</prose-mirror>{{else}}{{{notas}}}{{/if}}</div>
+    </section>
+  </div>
+</div>

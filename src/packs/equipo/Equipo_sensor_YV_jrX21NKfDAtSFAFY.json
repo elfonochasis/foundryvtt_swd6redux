@@ -1,0 +1,22 @@
+{
+ "_id": "jrX21NKfDAtSFAFY",
+ "_key": "!items!jrX21NKfDAtSFAFY",
+ "name": "Equipo sensor YV",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radar-sweep.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Equipo sensor YV de Tendrando Arms",
+  "precio": "1.000",
+  "disponibilidad": "3",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Sensores.</p><p>Garantiza una bonificación de +5D en sensores contra los intentos de ocultar o engañar: disfraz por parte de los yuuzhan vong dentro de un radio de 20 metros, incluso si están utilizando un encubridor ooglith.</p><p class=\"ref\">Manual, pág. 413</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

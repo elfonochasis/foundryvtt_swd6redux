@@ -1,0 +1,57 @@
+{
+ "_id": "974y7pybDPoHQ6ab",
+ "_key": "!items!974y7pybDPoHQ6ab",
+ "name": "Carga explosiva",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/time-bomb.svg",
+ "system": {
+  "clase": "explosivo",
+  "habilidad": "Demoliciones",
+  "especializacion": "carga explosiva",
+  "escala": "personaje",
+  "dano": "1D",
+  "danoTexto": "1D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Carga explosiva",
+  "precio": "100",
+  "disponibilidad": "1, R",
+  "notas": "<p class=\"ref\">Manual, pág. 374</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "GwkTD79Cx5iwc9to",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

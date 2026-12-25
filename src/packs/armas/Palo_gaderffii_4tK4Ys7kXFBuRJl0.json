@@ -1,0 +1,57 @@
+{
+ "_id": "4tK4Ys7kXFBuRJl0",
+ "_key": "!items!4tK4Ys7kXFBuRJl0",
+ "name": "Palo gaderffii",
+ "type": "arma",
+ "img": "systems/swd6redux/icons/arma/spiked-bat.svg",
+ "system": {
+  "clase": "cuerpo",
+  "habilidad": "Armas blancas",
+  "especializacion": "palo gaderffii",
+  "escala": "personaje",
+  "dano": "FOR+1D",
+  "danoTexto": "FOR+1D",
+  "danoMax": "",
+  "tramos": "",
+  "dificultad": "Fácil",
+  "alcance": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceTexto": "",
+  "alcanceAtm": {
+   "min": 0,
+   "corto": 0,
+   "medio": 0,
+   "largo": 0
+  },
+  "alcanceAtmTexto": "",
+  "radio": "",
+  "municion": {
+   "valor": 0,
+   "max": 0
+  },
+  "cadencia": "",
+  "control": "0D",
+  "angulo": "",
+  "artilleros": "",
+  "tipoDano": "fisico",
+  "ionico": false,
+  "aturdidor": false,
+  "equipada": true,
+  "cantidad": 1,
+  "modelo": "Arma cuerpo a cuerpo de fabricación casera.",
+  "precio": "50 (en caso de estar disponible)",
+  "disponibilidad": "3, T",
+  "notas": "<p class=\"ref\">Manual, pág. 367</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z9dmU20iNZu2e1b8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

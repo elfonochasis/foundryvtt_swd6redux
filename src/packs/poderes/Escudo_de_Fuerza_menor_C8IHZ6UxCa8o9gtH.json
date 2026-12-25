@@ -1,0 +1,39 @@
+{
+ "_id": "C8IHZ6UxCa8o9gtH",
+ "_key": "!items!C8IHZ6UxCa8o9gtH",
+ "name": "Escudo de Fuerza menor",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada."
+  },
+  "requeridos": "Absorber/disipar energía, concentración, incrementar sentidos, telequinesis",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Armadura de +1D contra todo daño físico y energético, incluidos gases y explosiones.</p><p class=\"ref\">Manual, pág. 174</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SnRXgssPRgIbYyLz",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

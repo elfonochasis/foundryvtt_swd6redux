@@ -1,0 +1,39 @@
+{
+ "_id": "3g8CMPpzqnZfQTAJ",
+ "_key": "!items!3g8CMPpzqnZfQTAJ",
+ "name": "Disipar la fatiga",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Una tirada de resistencia al día; hay que fallar dos antes de fatigarse. Entonces, -1D a todo durante 1D horas.</p><p class=\"ref\">Manual, pág. 161</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

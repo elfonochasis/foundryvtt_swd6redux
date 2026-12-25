@@ -1,0 +1,190 @@
+{
+ "_id": "rARRjdsfj9lrwNgh",
+ "_key": "!actors!rARRjdsfj9lrwNgh",
+ "name": "Ala-x",
+ "type": "nave",
+ "img": "systems/swd6redux/icons/vehiculo/starfighter.svg",
+ "system": {
+  "modelo": "Ala-X T-65B de Incom",
+  "clase": "Caza de superioridad espacial",
+  "escala": "caza",
+  "tamano": "12,5 metros",
+  "habilidad": "Pilotar cazas espaciales",
+  "especializacion": "Ala-X",
+  "tripulacion": "1 y droide astromecánico (pueden combinarse)",
+  "habilidadesTripulacion": [
+   {
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "codigo": "4D+2"
+   },
+   {
+    "habilidad": "Escudos navales",
+    "especializacion": "",
+    "codigo": "3D"
+   }
+  ],
+  "tripulacionTexto": "Artillería naval 4D+2, escudos navales 3D, pilotar cazas espaciales 5D,",
+  "pasajeros": "",
+  "carga": "110 kilogramos",
+  "precio": "150.000 (nuevo), 65.000 (usado)",
+  "cobertura": "",
+  "techo": "",
+  "autonomia": "1 semana",
+  "maniobrabilidad": "3D",
+  "movimiento": 365,
+  "velocidad": "1.050 km/h",
+  "espacio": 8,
+  "resistencia": "4D",
+  "escudos": {
+   "total": "1D"
+  },
+  "hiperimpulsor": {
+   "principal": 1.0,
+   "emergencia": 0
+  },
+  "computadora": "No (droide astromecánico programado con 10 saltos)",
+  "sensores": {
+   "pasivo": "25/0D",
+   "exploracion": "50/1D",
+   "busqueda": "75/2D",
+   "enfocados": "3/4D"
+  },
+  "notas": "<p>Artillería naval 4D+2, escudos navales 3D, pilotar cazas espaciales 5D,</p><p class=\"ref\">Manual, pág. 453</p>"
+ },
+ "items": [
+  {
+   "name": "Cañones láser (disparo agrupado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "6D",
+    "danoTexto": "6D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 1,
+     "corto": 3,
+     "medio": 12,
+     "largo": 25
+    },
+    "alcanceTexto": "1-3/12/25",
+    "alcanceAtm": {
+     "min": 100,
+     "corto": 300,
+     "medio": 1200,
+     "largo": 2500
+    },
+    "alcanceAtmTexto": "100-300/1,2/2,5 km",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "3D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 4,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": true
+   },
+   "_id": "0IYXdnCmJtnEjyE9",
+   "_key": "!actors.items!rARRjdsfj9lrwNgh.0IYXdnCmJtnEjyE9",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Lanzadores de torpedos de protones (3 torpedos cada uno)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/missile-pod.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Artillería naval",
+    "especializacion": "",
+    "escala": "caza",
+    "dano": "9D",
+    "danoTexto": "9D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 0,
+     "corto": 1,
+     "medio": 3,
+     "largo": 7
+    },
+    "alcanceTexto": "1/3/7",
+    "alcanceAtm": {
+     "min": 30,
+     "corto": 100,
+     "medio": 300,
+     "largo": 700
+    },
+    "alcanceAtmTexto": "30-100/300/700",
+    "radio": "",
+    "municion": {
+     "valor": 3,
+     "max": 3
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 2,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "BqZbP3DSoDMkA2ln",
+   "_key": "!actors.items!rARRjdsfj9lrwNgh.BqZbP3DSoDMkA2ln",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Ala-x",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/starfighter.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "5I2PwAvx9CG47b13",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

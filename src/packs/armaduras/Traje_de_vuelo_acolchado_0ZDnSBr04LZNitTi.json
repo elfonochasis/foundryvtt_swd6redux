@@ -1,0 +1,26 @@
+{
+ "_id": "0ZDnSBr04LZNitTi",
+ "_key": "!items!0ZDnSBr04LZNitTi",
+ "name": "Traje de vuelo acolchado",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/space-suit.svg",
+ "system": {
+  "fisico": "0D+1",
+  "energia": "0D",
+  "destreza": "0D",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Traje de vuelo acolchado típico",
+  "precio": "2.000",
+  "disponibilidad": "1",
+  "dano": 0,
+  "notas": "<p>Proporciona +1 a la Fortaleza para resistir daño de ataques físicos y protección adicional contra la descompresión, las fuerzas-g y los entornos dañinos. Viene junto a un casco y guantes que se sellan alrededor del portador y le proporcionan 10 horas de soporte vital. Garantiza una bonificación de +2 a la resistencia para soportar temperaturas bajas.</p><p class=\"ref\">Manual, pág. 378</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

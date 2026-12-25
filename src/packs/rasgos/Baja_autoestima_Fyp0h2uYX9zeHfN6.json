@@ -1,0 +1,19 @@
+{
+ "_id": "Fyp0h2uYX9zeHfN6",
+ "_key": "!items!Fyp0h2uYX9zeHfN6",
+ "name": "Baja autoestima",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "2D",
+  "notas": "<p>Tiene una pobre opinión de sí mismo.</p><p class=\"ref\">Manual, pág. 30</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

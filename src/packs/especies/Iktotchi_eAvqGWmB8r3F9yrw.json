@@ -1,0 +1,52 @@
+{
+ "_id": "eAvqGWmB8r3F9yrw",
+ "_key": "!items!eAvqGWmB8r3F9yrw",
+ "name": "Iktotchi",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-stare.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "con": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "des": {
+    "min": "1D",
+    "max": "3D+1"
+   },
+   "for": {
+    "min": "1D+2",
+    "max": "4D+1"
+   },
+   "mec": {
+    "min": "1D+2",
+    "max": "4D+1"
+   },
+   "per": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "1D+1",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12",
+  "tamano": "1,6-2 metros de estatura.",
+  "capacidades": "<h4>Capacidades especiales</h4><ul><li><strong>Bonificación al pilotaje:</strong> En el momento de crear el personaje, los personajes iktotchi tienen una bonificación de +1D en pilotar naves arcaicas, pilotar naves capitales, transportes espaciales o pilotar cazas espaciales (escoge una habilidad). Además, ganan un +1D a la habilidad de reparación relacionada (reparar naves arcaicas, reparar naves capitales, reparar transportes espaciales o reparar cazas espaciales, según qué habilidad de pilotaje haya escogido).</li></ul><h4>Factores históricos</h4><ul><li><strong>Precognición:</strong> Todos los iktotchi tienen una forma limitada de precognición. La mayoría son incapaces de controlar cuándo se manifiestan esas visiones y generalmente las reciben como sueños vívidos o soñando despiertos. Aquellos que perciben la Fuerza y que posean el poder de la Fuerza clarividencia ganan un +3D tanto a la tirada de control como a la de sentir cuando usan este poder.</li></ul><p class=\"ref\">Manual, pág. 309</p>",
+  "fuente": "Manual"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mQAFupyBannSJBgx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

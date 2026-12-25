@@ -1,0 +1,56 @@
+{
+ "_id": "kdyfXTtq3rQG01JT",
+ "_key": "!actors!kdyfXTtq3rQG01JT",
+ "name": "Especialista estándar",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/spanner.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "2D"
+   },
+   "mec": {
+    "valor": "2D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "Personajes de ejemplo",
+  "notas": "<p>; tres habilidades son de 4D. Movimiento 10.</p><p>Otros datos: tres habilidades son de 4D</p><p class=\"ref\">Manual, pág. 282</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Especialista estándar",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/spanner.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "nnujMTvnyYmZn7Qm",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

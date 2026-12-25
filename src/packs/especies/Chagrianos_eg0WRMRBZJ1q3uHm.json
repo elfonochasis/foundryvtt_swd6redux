@@ -1,0 +1,52 @@
+{
+ "_id": "eg0WRMRBZJ1q3uHm",
+ "_key": "!items!eg0WRMRBZJ1q3uHm",
+ "name": "Chagrianos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "per": {
+    "min": "2D",
+    "max": "5D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 0
+  },
+  "movimientoTexto": "El suplemento no indica el Movimiento.",
+  "tamano": "1.70 a 2.2 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Piel adaptada:</strong> La radiación es abundante en el entorno nativo de los chagrianos, reciben +2D a la FOR a la hora de resistir radiación intensa.</li><li><strong>Medio propicio:</strong> Los chagrianos son anfibios y pueden permanecer bajo el agua largo tiempo. - Sentido atrofiado: Los chagrianos carecen de sentido del gusto, no pueden distinguir sabores.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 17</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

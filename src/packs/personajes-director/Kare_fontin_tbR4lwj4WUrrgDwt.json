@@ -1,0 +1,345 @@
+{
+ "_id": "tbR4lwj4WUrrgDwt",
+ "_key": "!actors!tbR4lwj4WUrrgDwt",
+ "name": "Kare fontin",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/person.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "4D"
+   },
+   "des": {
+    "valor": "1D"
+   },
+   "for": {
+    "valor": "1D"
+   },
+   "mec": {
+    "valor": "3D"
+   },
+   "per": {
+    "valor": "4D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 8,
+  "movimientoTexto": "8",
+  "tamano": "",
+  "categoria": "Antiguo senador",
+  "notas": "<p>: Kare Fontin es un antiguo senador muy anciano que sirvió durante los días de la República. Ha superado ampliamente los 100 años y, aunque su cuerpo se ha ido debilitando con el tiempo y es un poco duro de oído, su mente y su ingenio siguen tan claros como siempre. Este personaje puede usarse de varios modos. En su primera presentación ante los jugadores, los personajes se encargaron de escoltarle desde Coruscant hasta Beta Olikark. Asumiendo que Fontin se lleve bien con ellos, puede que les llame para futuras misiones diplomáticas. Así, los personajes tienen ahora un poderoso amigo en el gobierno de la República que puede hacerles favores especiales.</p><p class=\"ref\">Manual, pág. 281</p>",
+  "puntos": {
+   "personaje": 16
+  },
+  "fuerza": {
+   "puntos": 3
+  }
+ },
+ "items": [
+  {
+   "name": "Burocracia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "8D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "hskFKl5WUiOEpZkr",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.hskFKl5WUiOEpZkr",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Culturas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "4D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "eoeOvfrqlrfd9f9U",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.eoeOvfrqlrfd9f9U",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Especies alienígenas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "5D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "fy2ISBgujouKqCNw",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.fy2ISBgujouKqCNw",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Idiomas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "6D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "mP8qUKVJ9iAVHTls",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.mP8qUKVJ9iAVHTls",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "6D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "4ppVb72TJ4LPTdiU",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.4ppVb72TJ4LPTdiU",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Astrogración",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Rn1SHL7BRBDDzmO4",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.Rn1SHL7BRBDDzmO4",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "3BACM2A1UZ8JuDRz",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.3BACM2A1UZ8JuDRz",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Convencer",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "4D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "J2iE9JPYUt7kzHaK",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.J2iE9JPYUt7kzHaK",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Engañar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "8D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "SNOuxMgiEeF7Nbn2",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.SNOuxMgiEeF7Nbn2",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Mando",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "6D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "BiHwgHFJoO2XTQ11",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.BiHwgHFJoO2XTQ11",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  },
+  {
+   "name": "Negociar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "6D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 min-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "497kfhYBmvWazIQU",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.497kfhYBmvWazIQU",
+   "effects": [],
+   "flags": {},
+   "sort": 100,
+   "folder": null
+  },
+  {
+   "name": "Ocultar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "qFk12heftHYX5oMl",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.qFk12heftHYX5oMl",
+   "effects": [],
+   "flags": {},
+   "sort": 110,
+   "folder": null
+  },
+  {
+   "name": "Programar droides",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "Varios",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "DCVBUg1CtVZG8brC",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.DCVBUg1CtVZG8brC",
+   "effects": [],
+   "flags": {},
+   "sort": 120,
+   "folder": null
+  },
+  {
+   "name": "Seguridad",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "9RuPbDxIbUmo98yJ",
+   "_key": "!actors.items!tbR4lwj4WUrrgDwt.9RuPbDxIbUmo98yJ",
+   "effects": [],
+   "flags": {},
+   "sort": 130,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Kare fontin",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/person.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "nnujMTvnyYmZn7Qm",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

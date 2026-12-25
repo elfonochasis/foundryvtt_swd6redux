@@ -1,0 +1,22 @@
+{
+ "_id": "jIzyWuNZp5GN2EwB",
+ "_key": "!items!jIzyWuNZp5GN2EwB",
+ "name": "Intercomunicador interno",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/walkie-talkie.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Intercomunicador Interno “VoxLink” de Fabritech",
+  "precio": "100",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Comunicaciones.</p><p>El VoxLink tiene un alcance de emisión y recepción de 50 kilómetros con tiempo despejado. Puede monitorizar hasta 10 frecuencias simultáneamente.</p><p class=\"ref\">Manual, pág. 413</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

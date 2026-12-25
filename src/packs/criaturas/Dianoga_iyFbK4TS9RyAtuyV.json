@@ -1,0 +1,60 @@
+{
+ "_id": "iyFbK4TS9RyAtuyV",
+ "_key": "!actors!iyFbK4TS9RyAtuyV",
+ "name": "Dianoga",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/kraken-tentacle.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "6D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "3D+1"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 3,
+  "movimientoTexto": "3 (nadando)",
+  "tamano": "Hasta 3 metros de longitud.",
+  "categoria": "Depredador subacuático",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Camuflaje:</strong> Puede cambiar de color para mimetizarse con el entorno (+4D a sigilo).</li><li><strong>Tentáculos:</strong> El objetivo debe hacer una tirada enfrentada de Fortaleza para escapar y no ser arrastrado.</li></ul><p class=\"ref\">Manual, pág. 338</p>"
+ },
+ "items": [],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Dianoga",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/kraken-tentacle.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

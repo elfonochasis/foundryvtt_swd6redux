@@ -1,0 +1,22 @@
+{
+ "_id": "Cb3MAeASf9rEzNC0",
+ "_key": "!items!Cb3MAeASf9rEzNC0",
+ "name": "Procesador remoto",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/dial-padlock.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Procesador remoto de Baktoid Combat Automata",
+  "precio": "Ver tabla",
+  "disponibilidad": "2, R",
+  "paqmed": false,
+  "notas": "<p>Los procesadores remotos permiten que todas las funciones del droide sean controladas desde otro lugar. Los droides controlados por un procesador remoto no pueden pensar o actuar de forma independiente salvo que estén equipados con un procesador de recuperación. Cualquier droide normal que se modifique para ser controlado por un procesador remoto no podrá reaccionar tan rápidamente como su procesador interno y recibirá una penalización de -1D en su Percepción para determinar iniciativa y -1D a todas las habilidades de reacción debido al retardo en la comunicación y el tiempo empleado en la transmisión.</p><p class=\"ref\">Manual, pág. 421</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "_id": "GKReMHWs8LSYyTkn",
+ "_key": "!items!GKReMHWs8LSYyTkn",
+ "name": "Borrado de memoria para droide",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/cpu.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "",
+  "precio": "50-500 (dependiendo de tasas locales)",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Habilidad: Programar droides.</p><p>Un borrado de memoria exitoso devuelve la matriz de personalidad del droide a su configuración básica, eliminando cualquier desarrollo de la personalidad sucedido desde su activación o su último borrado de memoria. Además, cualquier punto que se hubiera añadido mediante “retoques” se perderá. Sólo aquellas habilidades integradas (por la fábrica, un propietario anterior o el propio droide) permanecerán intactas.</p><p class=\"ref\">Manual, pág. 424</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mcBAFGq58gMl2Nm0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

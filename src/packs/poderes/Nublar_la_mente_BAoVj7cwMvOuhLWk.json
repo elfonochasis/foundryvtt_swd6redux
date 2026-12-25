@@ -1,0 +1,39 @@
+{
+ "_id": "BAoVj7cwMvOuhLWk",
+ "_key": "!items!BAoVj7cwMvOuhLWk",
+ "name": "Nublar la mente",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil para percepciones; Fácil para recuerdos; Moderada para conclusiones. Modificada por proximidad."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Tirada de controlar o Percepción del objetivo."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil para errores de percepción leves y momentáneos, pequeños cambios en recuerdos lejanos o si al personaje le da igual de un modo u otro. Fácil para fenómenos visibles breves, recuerdos de hace menos de un año o si el personaje sólo alberga una pequeña emoción respecto a la conclusión alcanzada. Moderada para alucinaciones cortas, recuerdos de hace menos de un día o si el personaje tiene instrucciones estrictas respecto a la conclusión. Difícil para disimular ligeramente rasgos faciales, alucinaciones que atañen a dos sentidos (vista y oído, por ejemplo), para recuerdos de hace menos de un minuto o si el tema al que atañe la conclusión es muy importante para el objetivo. Muy Difícil para alucinaciones que pueden percibirse con los cinco sentidos, si el cambio en el recuerdo es grande o si la lógica es clara y llegar a la conclusión errónea fuese prácticamente imposible."
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Altera la percepción, los recuerdos o las conclusiones del objetivo. El efecto se describe antes de tirar.</p><p class=\"ref\">Manual, pág. 177</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rjsLtKLv7Kt51OaW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

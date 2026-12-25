@@ -1,0 +1,39 @@
+{
+ "_id": "kLUvdmaVth5w5jUK",
+ "_key": "!items!kLUvdmaVth5w5jUK",
+ "name": "Combate con espada láser",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "moderada",
+   "texto": "Moderada."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Suma los dados de sentir a espadas láser al atacar o defenderse, y permite sumar o restar dados de controlar al daño (se decide al activarlo). Permite parar disparos de bláster. Se corta si el jedi resulta aturdido o herido.</p><p class=\"ref\">Manual, pág. 170</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "kv99JeJv2A75WPc1",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

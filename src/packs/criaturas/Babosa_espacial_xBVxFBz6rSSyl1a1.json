@@ -1,0 +1,115 @@
+{
+ "_id": "xBVxFBz6rSSyl1a1",
+ "_key": "!actors!xBVxFBz6rSSyl1a1",
+ "name": "Babosa espacial",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/sand-snake.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "6D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 6,
+  "movimientoTexto": "6 (sólo las de escala criatura).",
+  "tamano": "Desde 1 metro de longitud, pudiendo llegar a los 900 metros.",
+  "categoria": "Depredador en el vacío",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Vacío:</strong> Las babosas espaciales son nativas del vacío espacial y pueden sobrevivir en ese entorno sin asistencia.</li><li><strong>Dientes:</strong> Causan un daño igual a FOR+1D.</li></ul><p class=\"ref\">Manual, pág. 336</p><p>Para una babosa de 6 metros de longitud y otra de 900 metros, respectivamente; la Fortaleza varía drásticamente según el tamaño de la babosa; las hay extremadamente grandes de escala caza espacial o nave capital.</p>"
+ },
+ "items": [
+  {
+   "name": "Dientes",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D",
+    "danoTexto": "FOR+1D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causan un daño igual a FOR+1D.</p>"
+   },
+   "_id": "d3vNDn6J1d5uGNR7",
+   "_key": "!actors.items!xBVxFBz6rSSyl1a1.d3vNDn6J1d5uGNR7",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Babosa espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/sand-snake.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

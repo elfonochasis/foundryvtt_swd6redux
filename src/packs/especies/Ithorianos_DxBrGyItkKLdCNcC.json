@@ -1,0 +1,52 @@
+{
+ "_id": "DxBrGyItkKLdCNcC",
+ "_key": "!items!DxBrGyItkKLdCNcC",
+ "name": "Ithorianos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "con": {
+    "min": "2D+2",
+    "max": "5D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "2D+1"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "2D"
+   },
+   "per": {
+    "min": "1D+1",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (Manual)",
+  "tamano": "1.8 a 2.3 metros.",
+  "capacidades": "<p class=\"ref\">Razas de la Galaxia, pág. 35</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

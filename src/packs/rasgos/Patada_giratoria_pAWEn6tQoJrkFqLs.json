@@ -1,0 +1,19 @@
+{
+ "_id": "pAWEn6tQoJrkFqLs",
+ "_key": "!items!pAWEn6tQoJrkFqLs",
+ "name": "Patada giratoria",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/high-kick.svg",
+ "system": {
+  "tipo": "tecnica",
+  "dados": "0D",
+  "notas": "<p>Dificultad: Moderada</p><p>El personaje puede añadir +1D al daño si su tirada de habilidad supera la dificultad. Si no la supera, pierde el equilibrio y su oponente puede efectuar otro ataque contra él sin penalización por acción múltiple.</p><p class=\"ref\">Manual, pág. 103</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ik9aGgs9L8122ueA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

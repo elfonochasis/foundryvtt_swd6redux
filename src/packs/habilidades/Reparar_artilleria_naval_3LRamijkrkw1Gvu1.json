@@ -1,0 +1,23 @@
+{
+ "_id": "3LRamijkrkw1Gvu1",
+ "_key": "!items!3LRamijkrkw1Gvu1",
+ "name": "Reparar artillería naval",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo específico o modelo de arma (misiles de impacto, cañones de iones, cañón láser, turboláseres, torpedos de protones).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

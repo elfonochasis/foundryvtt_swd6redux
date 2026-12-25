@@ -1,0 +1,323 @@
+{
+ "_id": "mInKS4bY9gHD2jm6",
+ "_key": "!actors!mInKS4bY9gHD2jm6",
+ "name": "Gundark",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/gorilla.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "4D+2"
+   },
+   "for": {
+    "valor": "6D+2"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "3D+2"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 12,
+  "movimientoTexto": "12",
+  "tamano": "1 a 2,5 metros de alto, 1,5 metros de promedio.",
+  "categoria": "Depredador semi-racional",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Mordisco:</strong> Hace un daño igual a FOR+1D.</li><li><strong>Ataque aplastante:</strong> Si un gundark consigue trabar con éxito a un oponente, en el siguiente turno lo aplastará causando un daño igual a FOR+1D+1.</li><li><strong>Sin miedo:</strong> Los gundarks ganan una bonificación de +1D para resistir intimidar y poderes de la Fuerza que causen miedo.</li><li><strong>Visión con luz escasa:</strong> Un gundark puede ver el doble de lejos que un humano normal en condiciones de luz escasa.</li><li><strong>Rastrear por olor:</strong> Los gundarks reciben una bonificación de +3D en buscar: rastrear si juega un papel el olor.</li><li><strong>Armas:</strong> Los gundarks a menudo portan armas, como garrotes, que causan un daño igual a FOR+2.</li></ul><p class=\"ref\">Manual, pág. 340</p>"
+ },
+ "items": [
+  {
+   "name": "Armas blancas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "WyqFOTHdjzSCHvBW",
+   "_key": "!actors.items!mInKS4bY9gHD2jm6.WyqFOTHdjzSCHvBW",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "sTAUMJQyE4jtr54M",
+   "_key": "!actors.items!mInKS4bY9gHD2jm6.sTAUMJQyE4jtr54M",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Trepar / saltar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "8xJ9kghEzCTAyjbt",
+   "_key": "!actors.items!mInKS4bY9gHD2jm6.8xJ9kghEzCTAyjbt",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "3D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "OHXanfNCHWcqY6Ve",
+   "_key": "!actors.items!mInKS4bY9gHD2jm6.OHXanfNCHWcqY6Ve",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Ocultar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "xpuKrLpuR2vXqAKp",
+   "_key": "!actors.items!mInKS4bY9gHD2jm6.xpuKrLpuR2vXqAKp",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Mordisco",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D",
+    "danoTexto": "FOR+1D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Hace un daño igual a FOR+1D.</p>"
+   },
+   "_id": "6igCPkPihQBceQ9H",
+   "_key": "!actors.items!mInKS4bY9gHD2jm6.6igCPkPihQBceQ9H",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Ataque aplastante",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D+1",
+    "danoTexto": "FOR+1D+1",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Si un gundark consigue trabar con éxito a un oponente, en el siguiente turno lo aplastará causando un daño igual a FOR+1D+1.</p>"
+   },
+   "_id": "I8AqWU7kTz9TBiFA",
+   "_key": "!actors.items!mInKS4bY9gHD2jm6.I8AqWU7kTz9TBiFA",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Armas",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+2",
+    "danoTexto": "FOR+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Los gundarks a menudo portan armas, como garrotes, que causan un daño igual a FOR+2.</p>"
+   },
+   "_id": "tl9rRfK6Czx8xZ0d",
+   "_key": "!actors.items!mInKS4bY9gHD2jm6.tl9rRfK6Czx8xZ0d",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Gundark",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/gorilla.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

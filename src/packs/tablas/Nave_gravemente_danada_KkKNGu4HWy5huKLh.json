@@ -1,0 +1,108 @@
+{
+ "_id": "KkKNGu4HWy5huKLh",
+ "_key": "!tables!KkKNGu4HWy5huKLh",
+ "name": "Nave gravemente dañada",
+ "img": "systems/swd6redux/icons/rasgo/rolling-dices.svg",
+ "description": "Manual, págs. 143-144.",
+ "results": [
+  {
+   "_id": "UGo3Q4TY8q8KlsXB",
+   "_key": "!tables.results!KkKNGu4HWy5huKLh.UGo3Q4TY8q8KlsXB",
+   "type": "text",
+   "name": "",
+   "description": "Inerte en el espacio.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    1,
+    1
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "0hrwn9AjoA1MIYNQ",
+   "_key": "!tables.results!KkKNGu4HWy5huKLh.0hrwn9AjoA1MIYNQ",
+   "type": "text",
+   "name": "",
+   "description": "Sobrecarga del generador: explota en 1 turno si no se desconecta.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "a7H2WgC8jLiqc8We",
+   "_key": "!tables.results!KkKNGu4HWy5huKLh.a7H2WgC8jLiqc8We",
+   "type": "text",
+   "name": "",
+   "description": "Hiperimpulsores deshabilitados.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "EWoA1xbgjRqbs67G",
+   "_key": "!tables.results!KkKNGu4HWy5huKLh.EWoA1xbgjRqbs67G",
+   "type": "text",
+   "name": "",
+   "description": "Armas deshabilitadas (1-4 reparables, 5-6 destruidas).",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "gbsshsrEMwdQ0mp6",
+   "_key": "!tables.results!KkKNGu4HWy5huKLh.gbsshsrEMwdQ0mp6",
+   "type": "text",
+   "name": "",
+   "description": "Daño estructural: 1D turnos para evacuar.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "oFgGzHNMEoT5L40o",
+   "_key": "!tables.results!KkKNGu4HWy5huKLh.oFgGzHNMEoT5L40o",
+   "type": "text",
+   "name": "",
+   "description": "Destruida.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

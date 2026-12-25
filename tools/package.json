@@ -1,0 +1,12 @@
+{
+  "name": "swd6redux-tools",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "packs": "node build-packs.mjs",
+    "comprobar": "node comprobar.mjs",
+    "prueba": "node prueba/pruebas.mjs && FOUNDRY=14 node prueba/pruebas.mjs"
+  },
+  "dependencies": { "@foundryvtt/foundryvtt-cli": "^3.0.0" },
+  "devDependencies": { "handlebars": "^4.7.8" }
+}

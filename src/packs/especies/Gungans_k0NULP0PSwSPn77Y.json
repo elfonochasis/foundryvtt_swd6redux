@@ -1,0 +1,52 @@
+{
+ "_id": "k0NULP0PSwSPn77Y",
+ "_key": "!items!k0NULP0PSwSPn77Y",
+ "name": "Gungans",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D+1",
+    "max": "4D+1"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "mec": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D+2"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D+2"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (Manual)",
+  "tamano": "1.6 a 2 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Anfibios:</strong> Los gungans pueden contener la respiración durante varios minutos y cuentan con una bonificación de +1D a las tiradas de nadar.</li><li><strong>Buen oído:</strong> +1D a las tiradas de Percepción basadas en el oído.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 31</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

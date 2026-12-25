@@ -1,0 +1,23 @@
+{
+ "_id": "rBOGs75Ut0aJkBaE",
+ "_key": "!items!rBOGs75Ut0aJkBaE",
+ "name": "(A) Ingeniería civil / industrial",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+ "system": {
+  "atributo": "tec",
+  "mejora": "0D",
+  "avanzada": true,
+  "padre": "",
+  "tiempo": "Varios",
+  "requisito": "",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eQhXX839lB8NlppK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

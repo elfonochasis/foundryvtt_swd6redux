@@ -1,0 +1,268 @@
+{
+ "_id": "cpUUkxzqgGFY22FX",
+ "_key": "!actors!cpUUkxzqgGFY22FX",
+ "name": "Soldado de asalto imperial",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/spartan-helmet.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "2D"
+   },
+   "mec": {
+    "valor": "2D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "El Imperio Galáctico",
+  "notas": "<p class=\"ref\">Manual, pág. 282</p>"
+ },
+ "items": [
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "BMZWFk1MVGgqVGQK",
+   "_key": "!actors.items!cpUUkxzqgGFY22FX.BMZWFk1MVGgqVGQK",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Bloquear desarmado",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "WrZguijZgRgHI7ne",
+   "_key": "!actors.items!cpUUkxzqgGFY22FX.WrZguijZgRgHI7ne",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "2mgNFXCly2GN7JlL",
+   "_key": "!actors.items!cpUUkxzqgGFY22FX.2mgNFXCly2GN7JlL",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "by7eP9kGWQtQYydv",
+   "_key": "!actors.items!cpUUkxzqgGFY22FX.by7eP9kGWQtQYydv",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Armadura de soldado de asalto",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/custodian-helmet.svg",
+   "system": {
+    "fisico": "2D",
+    "energia": "2D",
+    "destreza": "1D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "Armadura estándar de soldado de asalto",
+    "precio": "No está a la venta",
+    "disponibilidad": "3, X",
+    "dano": 0,
+    "notas": "<p>Protección de armadura: +2D contra ataques físicos, +1D contra ataques energéticos, penalización de -1D en Destreza y habilidades relacionadas. Intercomunicador: Intercomunicador activado verbalmente en el casco. SMFAO: Sistema Multi-Frecuencia de Adquisición de Objetivos; añade +2D a las tiradas de Percepción y buscar en situaciones de baja visibilidad, +2D a las habilidades de armas a distancia usadas contra objetivos que se mueven a más de 10 metros por turno; lentes polarizadas para prevenir quedar cegado por deslumbramiento. Termostato corporal: Controla el termostato corporal, permitiendo operar en climas moderadamente fríos o cálidos. Cinturón multiusos: Cable de alta tensión, garfios, cargadores para bláster, bengalas de iones, raciones de supervivencia, intercomunicador de repuesto, agua, 2 paqmeds.</p><p class=\"ref\">Manual, pág. 376</p>"
+   },
+   "_id": "AaGfWijw2VYzL5A0",
+   "_key": "!actors.items!cpUUkxzqgGFY22FX.AaGfWijw2VYzL5A0",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Rifle bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bolter-gun.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "rifle bláster",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 30,
+     "medio": 100,
+     "largo": 300
+    },
+    "alcanceTexto": "3-30/100/300",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 100,
+     "max": 100
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Rifle bláster",
+    "precio": "1.000 (cargador de energía: 25)",
+    "disponibilidad": "2, X",
+    "notas": "<p>Si se pasa un turno para apuntar utilizando la culata retráctil y el visor, el personaje recibe una bonificación de +1D en blásteres.</p><p class=\"ref\">Manual, pág. 371</p>"
+   },
+   "_id": "CBodEKghoacBLph0",
+   "_key": "!actors.items!cpUUkxzqgGFY22FX.CBodEKghoacBLph0",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Pistola bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/blaster.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "pistola bláster",
+    "escala": "personaje",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 10,
+     "medio": 30,
+     "largo": 120
+    },
+    "alcanceTexto": "3-10/30/120",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 100,
+     "max": 100
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Pistola bláster",
+    "precio": "500 (cargador de energía: 25)",
+    "disponibilidad": "1, T, R o X",
+    "notas": "<p class=\"ref\">Manual, pág. 371</p>"
+   },
+   "_id": "ZSJjGxQlAN5IWdsT",
+   "_key": "!actors.items!cpUUkxzqgGFY22FX.ZSJjGxQlAN5IWdsT",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Soldado de asalto imperial",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/spartan-helmet.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "GmDnQAm0mkIWkZPj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

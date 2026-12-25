@@ -1,0 +1,23 @@
+{
+ "_id": "9KG3RYKxcwJSsiwm",
+ "_key": "!items!9KG3RYKxcwJSsiwm",
+ "name": "Artillería naval",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+ "system": {
+  "atributo": "mec",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo específico de arma (misiles de impacto, cañones iónicos, cañones láser, torpedos de protones, turboláseres).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3xVeFb90bv7I0uPK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

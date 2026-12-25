@@ -1,0 +1,4 @@
+<li data-item="{{i.id}}" data-nombre="{{i.name}}" class="{{#if especial}}especial{{/if}} {{#if mejorada}}mejorada{{/if}}">
+  <button type="button" class="hab" data-action="habilidad" title="Tirar {{i.name}}"><span>{{corto}}</span><b>{{codigo}}</b></button>
+  {{#if mejora}}<button type="button" class="mas" data-action="mejorar" aria-label="Mejorar {{i.name}}">+1</button>{{else}}{{#if editable}}<button type="button" class="mini" data-action="editar" aria-label="Editar {{i.name}}"><i class="ico pencil" aria-hidden="true"></i></button>{{/if}}{{/if}}
+</li>

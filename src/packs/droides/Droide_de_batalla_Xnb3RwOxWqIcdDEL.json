@@ -1,0 +1,123 @@
+{
+ "_id": "Xnb3RwOxWqIcdDEL",
+ "_key": "!actors!Xnb3RwOxWqIcdDEL",
+ "name": "Droide de batalla",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/android-mask.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "1D"
+   },
+   "for": {
+    "valor": "2D"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 10,
+  "movimientoTexto": "10",
+  "tamano": "1,8 metros de estatura",
+  "categoria": "Droide de batalla serie B1 de Baktoid Combat Automata",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Intercomunicador integrado</li><li>Receptor remoto (5.000 km de alcance)</li><li>Armadura corporal (+1D a la Fortaleza para resistir cualquier daño)</li><li>Vocalizador (el droide puede replicar el habla de seres orgánicos)</li></ul><p>Precio: 1.800 créditos. Disponibilidad: 3, X</p><p class=\"ref\">Manual, pág. 399</p>"
+ },
+ "items": [
+  {
+   "name": "Blásteres: Rifle bláster",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "Blásteres",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "mQsUISBNJfZexx0c",
+   "_key": "!actors.items!Xnb3RwOxWqIcdDEL.mQsUISBNJfZexx0c",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "h5WfALREyIlXkW2J",
+   "_key": "!actors.items!Xnb3RwOxWqIcdDEL.h5WfALREyIlXkW2J",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Armadura corporal",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+   "system": {
+    "fisico": "1D",
+    "energia": "1D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>Armadura corporal (+1D a la Fortaleza para resistir cualquier daño)</p>"
+   },
+   "_id": "5DLhYG3WDousNmfg",
+   "_key": "!actors.items!Xnb3RwOxWqIcdDEL.5DLhYG3WDousNmfg",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide de batalla",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/android-mask.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "FJLHiGJjIxbPJXN9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

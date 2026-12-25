@@ -1,0 +1,23 @@
+{
+ "_id": "6EFl7IeryAYq4Ywl",
+ "_key": "!items!6EFl7IeryAYq4Ywl",
+ "name": "Artillería",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+ "system": {
+  "atributo": "des",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno+",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Tipo o modelo particular de artillería de proyectiles (cañones, Fire Arc M102 de Armas Golan).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "RvDsEBzmIS9S0Wec",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "_id": "TiKR5Rr3AwxweBVH",
+ "_key": "!actors!TiKR5Rr3AwxweBVH",
+ "name": "Tahúr",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/poker-hand.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "2D+2"
+   },
+   "for": {
+    "valor": "1D+2"
+   },
+   "mec": {
+    "valor": "1D+1"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "1D+1"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "Los marginados",
+  "notas": "<p class=\"ref\">Manual, pág. 286</p>"
+ },
+ "items": [
+  {
+   "name": "Engañar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "weUWtNTGG3eDn4YL",
+   "_key": "!actors.items!TiKR5Rr3AwxweBVH.weUWtNTGG3eDn4YL",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Idiomas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "7OJiAetckfJEyHCv",
+   "_key": "!actors.items!TiKR5Rr3AwxweBVH.7OJiAetckfJEyHCv",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Juegos de azar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Jp7d3ivsUcEQDVyT",
+   "_key": "!actors.items!TiKR5Rr3AwxweBVH.Jp7d3ivsUcEQDVyT",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Negociar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 min-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "51VBvnr7H965XHka",
+   "_key": "!actors.items!TiKR5Rr3AwxweBVH.51VBvnr7H965XHka",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Ocultar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "xfgCQSRi56fQgZwT",
+   "_key": "!actors.items!TiKR5Rr3AwxweBVH.xfgCQSRi56fQgZwT",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Bláster de bolsillo",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/ray-gun.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "bláster de bolsillo",
+    "escala": "personaje",
+    "dano": "3D",
+    "danoTexto": "3D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 4,
+     "medio": 8,
+     "largo": 12
+    },
+    "alcanceTexto": "3-4/8/12",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 6,
+     "max": 6
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Bláster ocultable",
+    "precio": "275 (cargador de energía: 25)",
+    "disponibilidad": "2, R o X",
+    "notas": "<p class=\"ref\">Manual, pág. 370</p>"
+   },
+   "_id": "DCNDkE0tBtZBNEN5",
+   "_key": "!actors.items!TiKR5Rr3AwxweBVH.DCNDkE0tBtZBNEN5",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Tahúr",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/poker-hand.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "b1gmTSGIFtHD8f9t",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

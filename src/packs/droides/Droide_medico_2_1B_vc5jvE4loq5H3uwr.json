@@ -1,0 +1,160 @@
+{
+ "_id": "vc5jvE4loq5H3uwr",
+ "_key": "!actors!vc5jvE4loq5H3uwr",
+ "name": "Droide médico 2-1B",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/medical-pack-alt.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "1D"
+   },
+   "for": {
+    "valor": "1D"
+   },
+   "mec": {
+    "valor": "2D"
+   },
+   "per": {
+    "valor": "3D"
+   },
+   "tec": {
+    "valor": "3D"
+   }
+  },
+  "movimiento": 4,
+  "movimientoTexto": "4",
+  "tamano": "1,5 metros de alto",
+  "categoria": "Droide Quirúrgico 2-1B de Geentech/Industrial Automaton",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Conexión a interfaz de computadora (5 metros de longitud). Cuando está conectado a un servidor principal de medicina, añade +2D a todas las habilidades médicas.</li><li>Computadora de diagnóstico médico</li><li>Computadora analítica</li><li>Accesorios quirúrgicos</li><li>Inyectores hipodérmicos (4D daño por aturdimiento)</li><li>Dispensadores de medicina</li></ul><p>Precio: 4.300. Disponibilidad: 2, R</p><p class=\"ref\">Manual, pág. 394</p>"
+ },
+ "items": [
+  {
+   "name": "Especies alienígenas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "0YfHA9QBxKbZHGNU",
+   "_key": "!actors.items!vc5jvE4loq5H3uwr.0YfHA9QBxKbZHGNU",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "(A) Medicina",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "9D",
+    "avanzada": true,
+    "padre": "",
+    "tiempo": "mins-hrs",
+    "requisito": "Primeros auxilios 5D",
+    "notas": ""
+   },
+   "_id": "FZDDtUc62uERrq0b",
+   "_key": "!actors.items!vc5jvE4loq5H3uwr.FZDDtUc62uERrq0b",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Primeros auxilios",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "vwdYBW8KZnFiOasx",
+   "_key": "!actors.items!vc5jvE4loq5H3uwr.vwdYBW8KZnFiOasx",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "(A) Manejar tanque de bacta",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/steering-wheel.svg",
+   "system": {
+    "atributo": "mec",
+    "mejora": "5D",
+    "avanzada": true,
+    "padre": "",
+    "tiempo": "",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "XFoi5097dgi7PKMs",
+   "_key": "!actors.items!vc5jvE4loq5H3uwr.XFoi5097dgi7PKMs",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "(A) Diagnosticar lesión/enfermedad",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "6D",
+    "avanzada": true,
+    "padre": "",
+    "tiempo": "",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "FDbGTQLs6DmAy7gd",
+   "_key": "!actors.items!vc5jvE4loq5H3uwr.FDbGTQLs6DmAy7gd",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide médico 2-1B",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/medical-pack-alt.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "mQyas7dpaAuUYm7B",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

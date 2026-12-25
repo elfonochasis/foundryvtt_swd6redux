@@ -1,0 +1,26 @@
+{
+ "_id": "PoOlJDnJd3JW6sDj",
+ "_key": "!items!PoOlJDnJd3JW6sDj",
+ "name": "Armadura de neutronio",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+ "system": {
+  "fisico": "3D",
+  "energia": "2D",
+  "destreza": "1D+1",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Armadura pesada con cobertura de neutronio personalizada",
+  "precio": "12.100",
+  "disponibilidad": "4, X",
+  "dano": 0,
+  "notas": "<p>Añade una protección de +3D contra ataques físicos y +2D contra ataques energéticos. Si la armadura es añadida como una mejora a un droide ya terminado, éste sufre una penalización de -1D+1 a la Destreza. La armadura droide va instalada e integrada en el chasis del droide, por lo que no puede ponerse o quitarse con facilidad antes o después de una batalla.</p><p class=\"ref\">Manual, pág. 411</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "WBgmkhkGxdcucnON",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,189 @@
+{
+ "_id": "V0ljq075sz9FvinP",
+ "_key": "!actors!V0ljq075sz9FvinP",
+ "name": "Golpeador craciano",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/kangaroo.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "3D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "3D+2"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 12,
+  "movimientoTexto": "12",
+  "tamano": "1-1,8 metros hasta la cruz",
+  "categoria": "Montura terrestre bípeda",
+  "escala": "personaje",
+  "terquedad": "1D",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Garras:</strong> Daño igual a FOR+1</li><li><strong>Cola:</strong> Daño igual a FOR+1D+2</li><li><strong>Movimiento silencioso:</strong> Los golpeadores pueden moverse muy silenciosamente, añadiendo 1D+2 a sus intentos de sigilo si se mueven a alta velocidad o más despacio.</li></ul><p class=\"ref\">Manual, pág. 339</p>"
+ },
+ "items": [
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "Du0DB58xxcStz3uJ",
+   "_key": "!actors.items!V0ljq075sz9FvinP.Du0DB58xxcStz3uJ",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Garras",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/claw-slashes.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1",
+    "danoTexto": "FOR+1",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Daño igual a FOR+1</p>"
+   },
+   "_id": "NW2vGFlU23rTPAAm",
+   "_key": "!actors.items!V0ljq075sz9FvinP.NW2vGFlU23rTPAAm",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Cola",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/curled-tentacle.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+1D+2",
+    "danoTexto": "FOR+1D+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Daño igual a FOR+1D+2</p>"
+   },
+   "_id": "zxmT8dKlk42r9I7t",
+   "_key": "!actors.items!V0ljq075sz9FvinP.zxmT8dKlk42r9I7t",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Golpeador craciano",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/kangaroo.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

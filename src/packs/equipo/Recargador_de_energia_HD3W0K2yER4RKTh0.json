@@ -1,0 +1,22 @@
+{
+ "_id": "HD3W0K2yER4RKTh0",
+ "_key": "!items!HD3W0K2yER4RKTh0",
+ "name": "Recargador de energía",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/battery-pack.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Recargador de energía típico",
+  "precio": "100",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p class=\"ref\">Manual, pág. 363</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "7fkpJ5iAjZDixpFn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

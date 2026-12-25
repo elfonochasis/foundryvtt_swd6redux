@@ -1,0 +1,197 @@
+{
+ "_id": "Nx7EfyChpaacxg2w",
+ "_key": "!actors!Nx7EfyChpaacxg2w",
+ "name": "Droide destructor droideka",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/spider-bot.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "3D"
+   },
+   "for": {
+    "valor": "3D"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 4,
+  "movimientoTexto": "4 andando, 25 en “modo rueda”",
+  "tamano": "1,83 metros de estatura",
+  "categoria": "Droide destructor serie droideka",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>Dos blásteres pesados de repetición montados (8D daño, alcance: 3-75/200/500)</li><li>Armadura corporal (+1D a la Fortaleza para resistir cualquier daño)</li><li>Escudos defensivos (+3D a la Fortaleza para resistir daño)</li><li>Procesador remoto (5.000 Km de alcance)</li></ul><p>Precio: 21.000 créditos. Disponibilidad: 3, X</p><p class=\"ref\">Manual, pág. 400</p>"
+ },
+ "items": [
+  {
+   "name": "Blásteres: bláster pesado de repetición",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "5D+2",
+    "avanzada": false,
+    "padre": "Blásteres",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "LnJ1t3G0LgacFsaU",
+   "_key": "!actors.items!Nx7EfyChpaacxg2w.LnJ1t3G0LgacFsaU",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "4D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "kFDyZeTCD6BbIHGK",
+   "_key": "!actors.items!Nx7EfyChpaacxg2w.kFDyZeTCD6BbIHGK",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "pdRkw121op4wVpg1",
+   "_key": "!actors.items!Nx7EfyChpaacxg2w.pdRkw121op4wVpg1",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Dos blásteres pesados de repetición montados",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "8D",
+    "danoTexto": "8D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 3,
+     "corto": 75,
+     "medio": 200,
+     "largo": 500
+    },
+    "alcanceTexto": "3-75/200/500",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Dos blásteres pesados de repetición montados (8D daño, alcance: 3-75/200/500)</p>"
+   },
+   "_id": "ioiEG9ERwzWj70FZ",
+   "_key": "!actors.items!Nx7EfyChpaacxg2w.ioiEG9ERwzWj70FZ",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Armadura corporal",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+   "system": {
+    "fisico": "1D",
+    "energia": "1D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>Armadura corporal (+1D a la Fortaleza para resistir cualquier daño)</p>"
+   },
+   "_id": "YEH6JB0jhGaBvvCo",
+   "_key": "!actors.items!Nx7EfyChpaacxg2w.YEH6JB0jhGaBvvCo",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide destructor droideka",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/spider-bot.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "FJLHiGJjIxbPJXN9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

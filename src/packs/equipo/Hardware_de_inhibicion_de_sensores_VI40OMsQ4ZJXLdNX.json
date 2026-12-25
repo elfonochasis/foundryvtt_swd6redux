@@ -1,0 +1,22 @@
+{
+ "_id": "VI40OMsQ4ZJXLdNX",
+ "_key": "!items!VI40OMsQ4ZJXLdNX",
+ "name": "Hardware de inhibición de sensores",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/radar-sweep.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "NightBlind 472 de Fabritech",
+  "precio": "4.000 créditos más costes de instalación",
+  "disponibilidad": "X",
+  "paqmed": false,
+  "notas": "<p>Peso: 1 tonelada métrica.</p><p>+1D a la dificultad para identificar, pero -2D a la dificultad para detectar a la nave que lo usa.</p><p class=\"ref\">Manual, pág. 483</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

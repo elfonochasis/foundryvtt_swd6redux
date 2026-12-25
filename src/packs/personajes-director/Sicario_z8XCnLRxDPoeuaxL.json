@@ -1,0 +1,285 @@
+{
+ "_id": "z8XCnLRxDPoeuaxL",
+ "_key": "!actors!z8XCnLRxDPoeuaxL",
+ "name": "Sicario",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/hooded-assassin.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D+2"
+   },
+   "des": {
+    "valor": "2D+2"
+   },
+   "for": {
+    "valor": "2D+2"
+   },
+   "mec": {
+    "valor": "1D+2"
+   },
+   "per": {
+    "valor": "1D+1"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "Los marginados",
+  "notas": "<p class=\"ref\">Manual, pág. 285</p>"
+ },
+ "items": [
+  {
+   "name": "Armas blancas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "wU01hgDmpTpDvDwv",
+   "_key": "!actors.items!z8XCnLRxDPoeuaxL.wU01hgDmpTpDvDwv",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "0IC7I8446DQiiXTB",
+   "_key": "!actors.items!z8XCnLRxDPoeuaxL.0IC7I8446DQiiXTB",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Bloquear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "eZsAkjr2vTYkukMx",
+   "_key": "!actors.items!z8XCnLRxDPoeuaxL.eZsAkjr2vTYkukMx",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Bloquear desarmado",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "u6XzVG7rzLWMmlHN",
+   "_key": "!actors.items!z8XCnLRxDPoeuaxL.u6XzVG7rzLWMmlHN",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "xPb8aCn2m44ysGtp",
+   "_key": "!actors.items!z8XCnLRxDPoeuaxL.xPb8aCn2m44ysGtp",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "tfGaS1DE0O6yEXpB",
+   "_key": "!actors.items!z8XCnLRxDPoeuaxL.tfGaS1DE0O6yEXpB",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Pistola bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/blaster.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "pistola bláster",
+    "escala": "personaje",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 10,
+     "medio": 30,
+     "largo": 120
+    },
+    "alcanceTexto": "3-10/30/120",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 100,
+     "max": 100
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Pistola bláster",
+    "precio": "500 (cargador de energía: 25)",
+    "disponibilidad": "1, T, R o X",
+    "notas": "<p class=\"ref\">Manual, pág. 371</p>"
+   },
+   "_id": "gZuKdrpoZoXB12Wp",
+   "_key": "!actors.items!z8XCnLRxDPoeuaxL.gZuKdrpoZoXB12Wp",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Vibrofilo",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bowie-knife.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Armas blancas",
+    "especializacion": "vibrofilo",
+    "escala": "personaje",
+    "dano": "FOR+2D",
+    "danoTexto": "Desde FOR+1D hasta FOR+3D (dependiendo del modelo); (máximo: 6D)",
+    "danoMax": "6D",
+    "tramos": "",
+    "dificultad": "Moderada",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Vibrofilo estándar",
+    "precio": "250",
+    "disponibilidad": "2, T",
+    "notas": "<p class=\"ref\">Manual, pág. 367</p>"
+   },
+   "_id": "IAPiGvyCGZUMU4xH",
+   "_key": "!actors.items!z8XCnLRxDPoeuaxL.IAPiGvyCGZUMU4xH",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Sicario",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/hooded-assassin.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "b1gmTSGIFtHD8f9t",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

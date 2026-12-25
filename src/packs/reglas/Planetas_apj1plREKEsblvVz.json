@@ -1,0 +1,222 @@
+{
+ "_id": "apj1plREKEsblvVz",
+ "_key": "!journal!apj1plREKEsblvVz",
+ "name": "Planetas",
+ "pages": [
+  {
+   "_id": "g1rue8C3g3mtnEKa",
+   "_key": "!journal.pages!apj1plREKEsblvVz.g1rue8C3g3mtnEKa",
+   "name": "Alderaan",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody><tr><td>Tipo</td><td>Terrestre</td></tr><tr><td>Temperatura</td><td>Templado</td></tr><tr><td>Atmósfera</td><td>Tipo I (respirable)</td></tr><tr><td>Hidrosfera</td><td>Moderada</td></tr><tr><td>Gravedad</td><td>Estándar</td></tr><tr><td>Terreno</td><td>Bosques, llanuras, praderas</td></tr><tr><td>Duración del día</td><td>24 horas estándar</td></tr><tr><td>Duración del año</td><td>364 días locales</td></tr><tr><td>Especies inteligentes</td><td>Humanos, otros</td></tr><tr><td>Puerto espacial</td><td>Clase Imperial/República</td></tr><tr><td>Población</td><td>2 mil millones</td></tr><tr><td>Función planetaria</td><td>Mundo Natal, académico</td></tr><tr><td>Gobierno</td><td>Democracia</td></tr><tr><td>Nivel tecnológico</td><td>Espacial</td></tr><tr><td>Exportaciones principales</td><td>Vino, arte, bienes de lujo</td></tr><tr><td>Importaciones principales</td><td>Bienes manufacturados, electrónica</td></tr></tbody></table><p class=\"ref\">Manual, pág. 503</p>"
+   },
+   "sort": 1000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "tgnuAdU0m6ECsPWM",
+   "_key": "!journal.pages!apj1plREKEsblvVz.tgnuAdU0m6ECsPWM",
+   "name": "Bespin",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody><tr><td>Tipo</td><td>Gigante gaseoso</td></tr><tr><td>Temperatura</td><td>Templada (en la zona de vida)</td></tr><tr><td>Atmósfera</td><td>Tipo I (respirable) [en la zona de vida]</td></tr><tr><td>Hidrosfera</td><td>Húmeda (en la zona de vida)</td></tr><tr><td>Gravedad</td><td>Estándar (en la zona de vida)</td></tr><tr><td>Terreno</td><td>Gigante gaseoso</td></tr><tr><td>Duración del día</td><td>12 horas estándar</td></tr><tr><td>Duración del año</td><td>10.220 días locales</td></tr><tr><td>Especies inteligentes</td><td>Humanos, ugnaughts</td></tr><tr><td>Puerto espacial</td><td>Estándar</td></tr><tr><td>Población</td><td>6 mil millones</td></tr><tr><td>Función planetaria</td><td>Minería de gas tibanna, casino</td></tr><tr><td>Gobierno</td><td>Gremial</td></tr><tr><td>Nivel tecnológico</td><td>Espacial</td></tr><tr><td>Exportaciones principales</td><td>Gas tibanna, turismo, coches de las nubes.</td></tr><tr><td>Importaciones principales</td><td>Alimentos, tecnología media, alta tecnología</td></tr></tbody></table><p class=\"ref\">Manual, pág. 503</p>"
+   },
+   "sort": 2000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "f6LDPLIPjyyADsPG",
+   "_key": "!journal.pages!apj1plREKEsblvVz.f6LDPLIPjyyADsPG",
+   "name": "Corellia",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody><tr><td>Tipo</td><td>Terrestre</td></tr><tr><td>Temperatura</td><td>Templada</td></tr><tr><td>Atmósfera</td><td>Tipo I (Respirable)</td></tr><tr><td>Hidrosfera</td><td>Moderada</td></tr><tr><td>Gravedad</td><td>Estándar</td></tr><tr><td>Terreno</td><td>Urbano, océanos, llanuras, colinas</td></tr><tr><td>Duración del día</td><td>25 horas estándar</td></tr><tr><td>Duración del año</td><td>329 días locales</td></tr><tr><td>Especies inteligentes</td><td>Humanos, selonianos, drall, otros</td></tr><tr><td>Puerto espacial</td><td>1 Clase imperial, 3 Clase espacial, 4 Clase estándar</td></tr><tr><td>Población</td><td>3 mil millones</td></tr><tr><td>Función planetaria</td><td>Comercial y administrativo/Gubernamental</td></tr><tr><td>Gobierno</td><td>Gobernador-General</td></tr><tr><td>Nivel tecnológico</td><td>Espacial</td></tr><tr><td>Exportaciones principales</td><td>Alimentos, productos medicinales y naves espaciales</td></tr><tr><td>Importaciones principales</td><td>Alta tecnología</td></tr></tbody></table><p class=\"ref\">Manual, pág. 504</p>"
+   },
+   "sort": 3000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "AEfFzjPzi4YDc56N",
+   "_key": "!journal.pages!apj1plREKEsblvVz.AEfFzjPzi4YDc56N",
+   "name": "Coruscant",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody><tr><td>Tipo</td><td>Terrestre</td></tr><tr><td>Temperatura</td><td>Templada</td></tr><tr><td>Atmósfera</td><td>Tipo I (respirable)</td></tr><tr><td>Hidrosfera</td><td>Moderada</td></tr><tr><td>Gravedad</td><td>Estándar</td></tr><tr><td>Terreno</td><td>Urbano</td></tr><tr><td>Duración del día</td><td>24 horas estándar</td></tr><tr><td>Duración del año</td><td>368 días locales</td></tr><tr><td>Especies inteligentes</td><td>Humanos (N), alienígenas varios</td></tr><tr><td>Puerto espacial</td><td>Clase Imperial</td></tr><tr><td>Población</td><td>650 mil millones</td></tr><tr><td>Función planetaria</td><td>Gubernamental, administrativa</td></tr><tr><td>Gobierno</td><td>Burocracia imperial</td></tr><tr><td>Nivel tecnológico</td><td>Espacial</td></tr><tr><td>Exportaciones principales</td><td>Ninguna</td></tr><tr><td>Importaciones principales</td><td>Alimentos, productos medicinales</td></tr></tbody></table><p class=\"ref\">Manual, pág. 504</p>"
+   },
+   "sort": 4000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "w9BqHUZ1UGCOb8LG",
+   "_key": "!journal.pages!apj1plREKEsblvVz.w9BqHUZ1UGCOb8LG",
+   "name": "Dagobah",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody><tr><td>Tipo</td><td>Terrestre</td></tr><tr><td>Temperatura</td><td>Caliente</td></tr><tr><td>Atmósfera</td><td>Tipo I (Respirable)</td></tr><tr><td>Hidrosfera</td><td>Húmeda</td></tr><tr><td>Gravedad</td><td>Estándar</td></tr><tr><td>Terreno</td><td>Pantano, ciénagas, junglas</td></tr><tr><td>Duración del día</td><td>23 horas estándar</td></tr><tr><td>Duración del año</td><td>341 días locales</td></tr><tr><td>Especies inteligentes</td><td>ninguna</td></tr><tr><td>Puerto espacial</td><td>ninguno</td></tr><tr><td>Población</td><td>ninguna</td></tr><tr><td>Función planetaria</td><td>Inexplorado</td></tr><tr><td>Gobierno</td><td>ninguno</td></tr><tr><td>Nivel tecnológico</td><td>ninguno</td></tr><tr><td>Exportaciones principales</td><td>ninguna</td></tr><tr><td>Importaciones principales</td><td>ninguna</td></tr></tbody></table><p class=\"ref\">Manual, pág. 505</p>"
+   },
+   "sort": 5000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "tdcFcC5deBlctlnf",
+   "_key": "!journal.pages!apj1plREKEsblvVz.tdcFcC5deBlctlnf",
+   "name": "Luna de Endor",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody><tr><td>Tipo</td><td>Terrestre</td></tr><tr><td>Temperatura</td><td>Templada</td></tr><tr><td>Atmósfera</td><td>Tipo I (Respirable)</td></tr><tr><td>Hidrosfera</td><td>Moderada</td></tr><tr><td>Gravedad</td><td>85% Estándar</td></tr><tr><td>Terreno</td><td>Bosques, sabanas, montañas</td></tr><tr><td>Duración del día</td><td>18 horas estándar</td></tr><tr><td>Duración del año</td><td>402 días locales</td></tr><tr><td>Especies inteligentes</td><td>Ewoks, yuzzum, dulok y otros</td></tr><tr><td>Puerto espacial</td><td>Servicios limitados (pista de aterrizaje, razonablemente atendida)</td></tr><tr><td>Población</td><td>10 millones</td></tr><tr><td>Función planetaria</td><td>Mundo natal, comercial</td></tr><tr><td>Gobierno</td><td>Tribal (aliado de la Nueva República, miembro no participante)</td></tr><tr><td>Nivel tecnológico</td><td>Edad de Piedra</td></tr><tr><td>Exportaciones principales</td><td>Alimentos, productos medicinales</td></tr><tr><td>Importaciones principales</td><td>Ninguna</td></tr></tbody></table><p class=\"ref\">Manual, pág. 506</p>"
+   },
+   "sort": 6000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "R65IqAq0gHWGKrpl",
+   "_key": "!journal.pages!apj1plREKEsblvVz.R65IqAq0gHWGKrpl",
+   "name": "Geonosis",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody><tr><td>Tipo</td><td>Terrestre</td></tr><tr><td>Temperatura</td><td>Caliente</td></tr><tr><td>Hidrosfera</td><td>Árida</td></tr><tr><td>Atmósfera</td><td>Tipo I (respirable)</td></tr><tr><td>Gravedad</td><td>90% de la estándar</td></tr><tr><td>Terreno</td><td>Rocas, desierto, montañas</td></tr><tr><td>Duración del día</td><td>30 horas estándar</td></tr><tr><td>Duración del año</td><td>256 días estándar</td></tr><tr><td>Especies inteligentes</td><td>Geonosianos</td></tr><tr><td>Puerto espacial</td><td>Servicios limitados</td></tr><tr><td>Población</td><td>390 Millones</td></tr><tr><td>Nivel tecnológico</td><td>Espacial</td></tr><tr><td>Función planetaria</td><td>Mundo natal/Manufactura</td></tr><tr><td>Gobierno</td><td>Consejo de Colmena</td></tr><tr><td>Importaciones principales</td><td>Materias primas (metales, minerales)</td></tr><tr><td>Exportaciones principales</td><td>Droides, armas de alta tecnología, cazas espaciales</td></tr></tbody></table><p class=\"ref\">Manual, pág. 506</p>"
+   },
+   "sort": 7000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "neEW7Mk3AI0bCESq",
+   "_key": "!journal.pages!apj1plREKEsblvVz.neEW7Mk3AI0bCESq",
+   "name": "Kamino",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody><tr><td>Tipo</td><td>Terrestre</td></tr><tr><td>Temperatura</td><td>Templada</td></tr><tr><td>Atmósfera</td><td>Tipo I (Respirable)</td></tr><tr><td>Hidrosfera</td><td>100% saturada</td></tr><tr><td>Gravedad</td><td>Estándar</td></tr><tr><td>Terreno</td><td>Acuático (hidrosfera saturada)</td></tr><tr><td>Duración del día</td><td>27 horas estándar</td></tr><tr><td>Duración del año</td><td>463 días locales</td></tr><tr><td>Especies inteligentes</td><td>Kaminoano, aiwha, humanos y sullustanos</td></tr><tr><td>Puerto espacial</td><td>Clase imperial</td></tr><tr><td>Población</td><td>Mil millones</td></tr><tr><td>Función planetaria</td><td>Mundo natal</td></tr><tr><td>Gobierno</td><td>Consejo regente</td></tr><tr><td>Nivel tecnológico</td><td>Espacial</td></tr><tr><td>Exportaciones principales</td><td>Clones, tecnología encubierta, hardware y armas militares y pescado</td></tr><tr><td>Importaciones principales</td><td>Droides y alimentos</td></tr></tbody></table><p class=\"ref\">Manual, pág. 507</p>"
+   },
+   "sort": 8000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "3efWkONDGSVuRFJL",
+   "_key": "!journal.pages!apj1plREKEsblvVz.3efWkONDGSVuRFJL",
+   "name": "Naboo",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody><tr><td>Tipo</td><td>Terrestre</td></tr><tr><td>Temperatura</td><td>Templada</td></tr><tr><td>Atmósfera</td><td>Tipo I (respirable)</td></tr><tr><td>Hidrosfera</td><td>Moderada</td></tr><tr><td>Gravedad</td><td>Estándar</td></tr><tr><td>Terreno</td><td>Bosque, llanura, pantano</td></tr><tr><td>Duración del día</td><td>26 horas estándar</td></tr><tr><td>Duración del año</td><td>312 días locales</td></tr><tr><td>Especies inteligentes</td><td>Humanos, gungans</td></tr><tr><td>Puerto espacial</td><td>espacial</td></tr><tr><td>Población</td><td>1,2 miles de millones de humanos; número desconocido de gungans</td></tr><tr><td>Función planetaria</td><td>Centro cultural, mundo natal</td></tr><tr><td>Gobierno</td><td>Democracia/Monarquía (humanos), tribal (gungans)</td></tr><tr><td>Nivel tecnológico</td><td>Espacial</td></tr><tr><td>Exportaciones principales</td><td>Arte</td></tr><tr><td>Importaciones principales</td><td>Alta tecnología</td></tr></tbody></table><p class=\"ref\">Manual, pág. 508</p>"
+   },
+   "sort": 9000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "LS0cwCcxjcG54158",
+   "_key": "!journal.pages!apj1plREKEsblvVz.LS0cwCcxjcG54158",
+   "name": "Tatooine",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody><tr><td>Tipo</td><td>Terrestre</td></tr><tr><td>Temperatura</td><td>Caliente</td></tr><tr><td>Atmósfera</td><td>Tipo I (respirable)</td></tr><tr><td>Hidrosfera</td><td>Seca</td></tr><tr><td>Gravedad</td><td>Estándar</td></tr><tr><td>Terreno</td><td>Desierto</td></tr><tr><td>Duración del día</td><td>23 horas estándar</td></tr><tr><td>Duración del año</td><td>304 días locales</td></tr><tr><td>Especies inteligentes</td><td>Humanos, jawas, incursores tusken</td></tr><tr><td>Puerto espacial</td><td>Clase estándar</td></tr><tr><td>Población</td><td>80.000 (Estimada)</td></tr><tr><td>Función planetaria</td><td>Contrabando, comercio, subsistencia</td></tr><tr><td>Gobierno</td><td>Gobernador imperial</td></tr><tr><td>Nivel tecnológico</td><td>Espacial</td></tr><tr><td>Exportaciones principales</td><td>Diversas mercancías de contrabando (municiones, dispositivos de seguridad, especia), minerales (sal, productos de la arena)</td></tr><tr><td>Importaciones principales</td><td>Tecnología media, alta tecnología, metales, alimentos, químicos</td></tr></tbody></table><p class=\"ref\">Manual, pág. 509</p>"
+   },
+   "sort": 10000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  },
+  {
+   "_id": "hQlRWqGBSpPZLoFG",
+   "_key": "!journal.pages!apj1plREKEsblvVz.hQlRWqGBSpPZLoFG",
+   "name": "Yavin 4",
+   "type": "text",
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "text": {
+    "format": 1,
+    "content": "<table><thead><tr><th>Dato</th><th>Valor</th></tr></thead><tbody><tr><td>Tipo</td><td>Satélite terrestre (luna)</td></tr><tr><td>Temperatura</td><td>Caliente</td></tr><tr><td>Atmósfera</td><td>Tipo I (respirable)</td></tr><tr><td>Hidrosfera</td><td>Húmeda</td></tr><tr><td>Gravedad</td><td>Estándar</td></tr><tr><td>Terreno</td><td>Jungla, montaña, pantano</td></tr><tr><td>Duración del día</td><td>24 horas estándar</td></tr><tr><td>Duración del año</td><td>13,2 años estándar</td></tr><tr><td>Puerto espacial</td><td>Pista de aterrizaje</td></tr><tr><td>Función planetaria</td><td>Base oculta abandonada (antiguamente Cuartel General de los rebeldes en el año 1 ABY)</td></tr><tr><td>Gobierno</td><td>Ninguno</td></tr><tr><td>Especies inteligentes</td><td>Massassi (extinta hace milenios)</td></tr><tr><td>Población</td><td>Sin población permanente</td></tr><tr><td>Nivel tecnológico</td><td>ninguno</td></tr><tr><td>Exportaciones principales</td><td>ninguna</td></tr><tr><td>Importaciones principales</td><td>ninguna</td></tr></tbody></table><p class=\"ref\">Manual, pág. 510</p>"
+   },
+   "sort": 11000,
+   "flags": {},
+   "ownership": {
+    "default": -1
+   }
+  }
+ ],
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

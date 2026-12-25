@@ -1,0 +1,26 @@
+{
+ "_id": "WBaVihdMgp3V8guB",
+ "_key": "!items!WBaVihdMgp3V8guB",
+ "name": "Carcasa de plastiacero",
+ "type": "armadura",
+ "img": "systems/swd6redux/icons/armadura/layered-armor.svg",
+ "system": {
+  "fisico": "1D",
+  "energia": "0D+1",
+  "destreza": "0D",
+  "percepcion": false,
+  "equipada": true,
+  "modelo": "Plast 3c de Baktoid Combat Automata",
+  "precio": "400",
+  "disponibilidad": "2, T",
+  "dano": 0,
+  "notas": "<p>Añade una protección de +1D contra ataques físicos y +1 contra ataques energéticos. La armadura droide va instalada e integrada en el chasis del droide, por lo que no puede ponerse o quitarse con facilidad antes o después de una batalla.</p><p class=\"ref\">Manual, pág. 412</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "WBgmkhkGxdcucnON",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

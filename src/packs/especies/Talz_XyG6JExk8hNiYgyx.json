@@ -1,0 +1,52 @@
+{
+ "_id": "XyG6JExk8hNiYgyx",
+ "_key": "!items!XyG6JExk8hNiYgyx",
+ "name": "Talz",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "11D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "per": {
+    "min": "2D+1",
+    "max": "4D+1"
+   },
+   "for": {
+    "min": "2D+2",
+    "max": "4D+2"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "3D"
+   }
+  },
+  "movimiento": {
+   "base": 8,
+   "max": 10
+  },
+  "movimientoTexto": "8/10 (Manual)",
+  "tamano": "2 a 2.5 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Visión adaptada:</strong> Las penalizaciones por falta de luz no se aplican salvo en oscuridad completa; además, los talz son menos vulnerables de lo habitual al deslumbramiento.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 51</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

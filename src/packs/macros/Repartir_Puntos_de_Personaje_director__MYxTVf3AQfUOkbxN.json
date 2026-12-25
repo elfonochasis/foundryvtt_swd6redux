@@ -1,0 +1,16 @@
+{
+ "_id": "MYxTVf3AQfUOkbxN",
+ "_key": "!macros!MYxTVf3AQfUOkbxN",
+ "name": "Repartir Puntos de Personaje (director)",
+ "type": "script",
+ "scope": "global",
+ "command": "game.swd6.repartirPuntos();",
+ "img": "systems/swd6redux/icons/rasgo/medal.svg",
+ "author": null,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 2
+ }
+}

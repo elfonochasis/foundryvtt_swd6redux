@@ -1,0 +1,52 @@
+{
+ "_id": "vf7ZGtYCw7G5q6Vi",
+ "_key": "!items!vf7ZGtYCw7G5q6Vi",
+ "name": "Miraluka",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D",
+    "max": "5D"
+   },
+   "for": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 0
+  },
+  "movimientoTexto": "El suplemento no indica el Movimiento.",
+  "tamano": "1.7 a 1.9 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Vista de la Fuerza:</strong> Aunque ciegos, los miraluka pueden “ver” a través de la Fuerza. Actúan normalmente sin recibir ningún penalizador por ceguera cuando están en presencia de criaturas vivas o vida de cualquier clase. Este rasgo les permite hacer tiradas de percepción y a leer y escribir como una persona con visión. Pueden, sin embargo, ignorar los efectos de la oscuridad como si tuvieran visión en la oscuridad. No pueden, sin embargo, detectar criaturas que son “invisibles” a la Fuerza como los yuuzhan vong y los ysalamiri. Estas criaturas tienen ocultamiento total para los miralukas, así como criaturas en arreas en las que la Fuerza esta suprimida o apagada. Además, los miraluka ignoran todas las penalizaciones a las tiradas de percepción de cobertura y ocultamiento (pero no de cobertura u ocultamiento total).</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 40</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

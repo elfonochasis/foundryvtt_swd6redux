@@ -1,0 +1,19 @@
+{
+ "_id": "wUdDVfgHDICdaGEk",
+ "_key": "!items!wUdDVfgHDICdaGEk",
+ "name": "Pesadillas",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "1D",
+  "notas": "<p>Necesita 10 horas de sueño o sufre -1D a todas las tiradas ese día.</p><p class=\"ref\">Manual, pág. 32</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

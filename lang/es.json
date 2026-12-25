@@ -1,0 +1,6 @@
+{
+  "TYPES": {
+    "Actor": { "personaje": "Personaje", "pnj": "Personaje del director", "criatura": "Criatura", "vehiculo": "Vehículo", "nave": "Nave espacial" },
+    "Item": { "habilidad": "Habilidad", "arma": "Arma", "armadura": "Armadura", "equipo": "Equipo", "poder": "Poder de la Fuerza", "especie": "Especie", "rasgo": "Ventaja, desventaja o técnica" }
+  }
+}

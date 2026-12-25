@@ -1,0 +1,22 @@
+{
+ "_id": "IbNpcJWira41yRHc",
+ "_key": "!items!IbNpcJWira41yRHc",
+ "name": "Hiperimpulsor X1",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/rocket-thruster.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Unidad de Velocidad-Luz Griffyn-XTG de SoroSuub",
+  "precio": "15.000 más costes de instalación",
+  "disponibilidad": "T",
+  "paqmed": false,
+  "notas": "<p>Peso: 18 toneladas métricas.</p><p>Para cualquier nave que no sea SoroSuub en la que se intente instalar este tipo de hiperimpulsor, sufrirá el incremento de un nivel de dificultad durante dicho intento.</p><p class=\"ref\">Manual, pág. 481</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "OAKnwlLduzPRWAyx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

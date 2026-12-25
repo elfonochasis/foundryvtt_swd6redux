@@ -1,0 +1,52 @@
+{
+ "_id": "AdrvOkgeSa2x1LwP",
+ "_key": "!items!AdrvOkgeSa2x1LwP",
+ "name": "Nosaurianos",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "2D",
+    "max": "4D+1"
+   },
+   "con": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D+1",
+    "max": "4D"
+   },
+   "per": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "for": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "tec": {
+    "min": "1D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 0,
+   "max": 0
+  },
+  "movimientoTexto": "El suplemento no indica el Movimiento.",
+  "tamano": "1.2 a 1.5 metros.",
+  "capacidades": "<h4>Rasgos especiales</h4><ul><li><strong>Visión reducida:</strong> Los nosaurianos no distinguen colores, para ellos todo son tonos de blanco y negro.</li><li><strong>Arma natural:</strong> Los cuernos de los nosaurianos causan un daño normal de FOR+1D.</li></ul><p class=\"ref\">Razas de la Galaxia, pág. 45</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

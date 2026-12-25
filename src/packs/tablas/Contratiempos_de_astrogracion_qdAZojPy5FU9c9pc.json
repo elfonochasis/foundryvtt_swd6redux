@@ -1,0 +1,123 @@
+{
+ "_id": "qdAZojPy5FU9c9pc",
+ "_key": "!tables!qdAZojPy5FU9c9pc",
+ "name": "Contratiempos de astrogración",
+ "img": "systems/swd6redux/icons/rasgo/rolling-dices.svg",
+ "description": "Cuando astrogración falla por 9 puntos o menos. Manual, pág. 128.",
+ "results": [
+  {
+   "_id": "unqfBPsVie4wBJmR",
+   "_key": "!tables.results!qdAZojPy5FU9c9pc.unqfBPsVie4wBJmR",
+   "type": "text",
+   "name": "",
+   "description": "<strong>Hiperimpulsor parado y dañado.</strong> Hace falta una reparación Moderada o usar el de emergencia.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "PpMFPUciUiBT8jES",
+   "_key": "!tables.results!qdAZojPy5FU9c9pc.PpMFPUciUiBT8jES",
+   "type": "text",
+   "name": "",
+   "description": "<strong>Fluctuaciones de radiación.</strong> El viaje cambia en 1D horas por cada punto fallado.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 2,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "rQlHpWC1ocUHttD9",
+   "_key": "!tables.results!qdAZojPy5FU9c9pc.rQlHpWC1ocUHttD9",
+   "type": "text",
+   "name": "",
+   "description": "<strong>Corte en el hiperimpulsor.</strong> La nave vuelve al espacio real y hay que calcular otra ruta.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 2,
+   "range": [
+    5,
+    6
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "WYo64wXWMxzy9TI5",
+   "_key": "!tables.results!qdAZojPy5FU9c9pc.WYo64wXWMxzy9TI5",
+   "type": "text",
+   "name": "",
+   "description": "<strong>Fuera de ruta.</strong> La nave emerge en el sistema equivocado.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 2,
+   "range": [
+    7,
+    8
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "Ip54Owe01Uvw2o7X",
+   "_key": "!tables.results!qdAZojPy5FU9c9pc.Ip54Owe01Uvw2o7X",
+   "type": "text",
+   "name": "",
+   "description": "<strong>Mynocks.</strong> El viaje se alarga 1D días.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    9,
+    9
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "ADSwL44hnrS5gd0d",
+   "_key": "!tables.results!qdAZojPy5FU9c9pc.ADSwL44hnrS5gd0d",
+   "type": "text",
+   "name": "",
+   "description": "<strong>Accidente evitado por poco.</strong> La nave llega, pero otro sistema se estropea.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "CoeCcASgWFEFDmG8",
+   "_key": "!tables.results!qdAZojPy5FU9c9pc.CoeCcASgWFEFDmG8",
+   "type": "text",
+   "name": "",
+   "description": "<strong>Colisión, daño grave.</strong> Brecha en el casco; la nave debe abandonarse.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 2,
+   "range": [
+    11,
+    12
+   ],
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "formula": "2d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

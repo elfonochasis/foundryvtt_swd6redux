@@ -1,0 +1,93 @@
+{
+ "_id": "UI5NFexIDCnwH1NL",
+ "_key": "!tables!UI5NFexIDCnwH1NL",
+ "name": "Vehículo gravemente dañado",
+ "img": "systems/swd6redux/icons/rasgo/rolling-dices.svg",
+ "description": "Manual, pág. 120.",
+ "results": [
+  {
+   "_id": "SVXsiHH1ad025PfY",
+   "_key": "!tables.results!UI5NFexIDCnwH1NL.SVXsiHH1ad025PfY",
+   "type": "text",
+   "name": "",
+   "description": "Generador de energía destruido.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 2,
+   "range": [
+    1,
+    2
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "P8tKX6QxHAgoKHaQ",
+   "_key": "!tables.results!UI5NFexIDCnwH1NL.P8tKX6QxHAgoKHaQ",
+   "type": "text",
+   "name": "",
+   "description": "Sobrecarga del generador: explota en 1D turnos.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "JgVqEX1xFexAozMf",
+   "_key": "!tables.results!UI5NFexIDCnwH1NL.JgVqEX1xFexAozMf",
+   "type": "text",
+   "name": "",
+   "description": "Armas deshabilitadas.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    4,
+    4
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "R4OpnSCP8BpLXJSF",
+   "_key": "!tables.results!UI5NFexIDCnwH1NL.R4OpnSCP8BpLXJSF",
+   "type": "text",
+   "name": "",
+   "description": "Daño estructural: 1D turnos para salir o aterrizar.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    5,
+    5
+   ],
+   "drawn": false,
+   "flags": {}
+  },
+  {
+   "_id": "QcI5Lhh7GAdGDuvk",
+   "_key": "!tables.results!UI5NFexIDCnwH1NL.QcI5Lhh7GAdGDuvk",
+   "type": "text",
+   "name": "",
+   "description": "Destruido.",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    6,
+    6
+   ],
+   "drawn": false,
+   "flags": {}
+  }
+ ],
+ "formula": "1d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "flags": {},
+ "ownership": {
+  "default": 0
+ }
+}

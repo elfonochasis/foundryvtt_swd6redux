@@ -1,0 +1,197 @@
+{
+ "_id": "BqqJ6tYFUeEMl0d8",
+ "_key": "!actors!BqqJ6tYFUeEMl0d8",
+ "name": "Droide de seguridad K4",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/android-mask.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "1D"
+   },
+   "for": {
+    "valor": "1D"
+   },
+   "mec": {
+    "valor": "1D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "1D"
+   }
+  },
+  "movimiento": 11,
+  "movimientoTexto": "11",
+  "tamano": "1,6 metros de estatura",
+  "categoria": "Droide de Seguridad K4 de Rim Securities",
+  "droide": true,
+  "notas": "<h4>Equipado con</h4><ul><li>2 brazos</li><li>2 piernas autoequilibradas</li><li>Armadura corporal (+2D a Fortaleza para resistir cualquier daño)</li><li>Rifle bláster interno (5D, 5-30/100/200)</li></ul><p>Precio: 7.500 (nuevo). Disponibilidad: 3, X</p><p class=\"ref\">Manual, pág. 398</p>"
+ },
+ "items": [
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "6D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "TskaTeft9HWsaRnx",
+   "_key": "!actors.items!BqqJ6tYFUeEMl0d8.TskaTeft9HWsaRnx",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Correr",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "3D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "qOIUlWQTq1EoLv3n",
+   "_key": "!actors.items!BqqJ6tYFUeEMl0d8.qOIUlWQTq1EoLv3n",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "7D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "HrhFCJJidd9WZeBD",
+   "_key": "!actors.items!BqqJ6tYFUeEMl0d8.HrhFCJJidd9WZeBD",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Armadura corporal",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/abdominal-armor.svg",
+   "system": {
+    "fisico": "2D",
+    "energia": "2D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "dano": 0,
+    "notas": "<p>Armadura corporal (+2D a Fortaleza para resistir cualquier daño)</p>"
+   },
+   "_id": "RdBEfWAdAYib9PXJ",
+   "_key": "!actors.items!BqqJ6tYFUeEMl0d8.RdBEfWAdAYib9PXJ",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Rifle bláster interno",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/bolter-gun.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 5,
+     "corto": 30,
+     "medio": 100,
+     "largo": 200
+    },
+    "alcanceTexto": "5-30/100/200",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Rifle bláster interno (5D, 5-30/100/200)</p>"
+   },
+   "_id": "mkLm64TXWdCFNuMk",
+   "_key": "!actors.items!BqqJ6tYFUeEMl0d8.mkLm64TXWdCFNuMk",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Droide de seguridad K4",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/android-mask.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "FJLHiGJjIxbPJXN9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

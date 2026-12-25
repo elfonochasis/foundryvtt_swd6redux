@@ -1,0 +1,39 @@
+{
+ "_id": "cG21Mn9YKciOPCUE",
+ "_key": "!items!cG21Mn9YKciOPCUE",
+ "name": "Telepatía proyectiva",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil. Incrementa la dificultad desde +5 hasta +10 si el jedi no puede pronunciar los pensamientos que transmite (está amordazado o no quiere hacer ruido). Modificada por proximidad."
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil si el objetivo es amistoso y no se resiste. Si se resiste, tira Percepción o controlar para determinar la dificultad. Modificado por relación."
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "Detectar vida, sentir vida, telepatía receptiva",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": true,
+  "proximidad": true,
+  "notas": "<p>Transmite emociones y un par de palabras. El objetivo sabe que no son pensamientos suyos.</p><p class=\"ref\">Manual, pág. 171</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "kv99JeJv2A75WPc1",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

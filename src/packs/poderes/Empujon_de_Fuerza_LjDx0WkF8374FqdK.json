@@ -1,0 +1,39 @@
+{
+ "_id": "LjDx0WkF8374FqdK",
+ "_key": "!items!LjDx0WkF8374FqdK",
+ "name": "Empujón de Fuerza",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/psychic-waves.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Tirada de controlar o Fortaleza del objetivo, +3 a la dificultad por cada 5 metros de distancia al objetivo, sólo en la línea de visión."
+  },
+  "requeridos": "Concentración, detectar vida, telequinesis",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Empuja a uno o varios objetivos (-1D por cada extra). Margen: 0-5, 2 m y 2D; 6-10, 3 m y 3D; 11-15, 5 m y 4D; 16-20, 10 m y 5D; 21+, 15 m y 6D.</p><p class=\"ref\">Manual, pág. 168</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xjdtuzUg1N8qbP7R",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

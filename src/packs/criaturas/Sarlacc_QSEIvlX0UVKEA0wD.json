@@ -1,0 +1,223 @@
+{
+ "_id": "QSEIvlX0UVKEA0wD",
+ "_key": "!actors!QSEIvlX0UVKEA0wD",
+ "name": "Sarlacc",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/worm-mouth.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "6D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "1D"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 2,
+  "movimientoTexto": "2",
+  "tamano": "2,5-3 metros de diámetro (boca), 100 metros de longitud (bajo tierra).",
+  "categoria": "Carnívoro solitario estacionario",
+  "escala": "personaje",
+  "terquedad": "",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Tentáculos:</strong> Llegan a cuatro metros de distancia de la boca del pozo; no causan daño, pero la víctima deberá ganar una tirada enfrentada de Fortaleza contra los 6D de Fortaleza del Sarlacc para poder soltarse.</li><li><strong>Mordisco:</strong> Causa 5D de daño.</li><li><strong>Digestión ácida:</strong> Cualquier criatura arrastrada al buche del Sarlacc sufre 5D de daño por el ácido digestivo hasta quedar inconsciente y ser arrastrado al tracto digestivo del Sarlacc. En este momento, la víctima normalmente está despierta, pero entonces queda incapacitada por las enzimas digestivas paralizantes (7D de daño aturdidor).</li></ul><p class=\"ref\">Manual, pág. 344</p>"
+ },
+ "items": [
+  {
+   "name": "Tentáculos",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/curled-tentacle.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "6D",
+    "danoTexto": "6D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Llegan a cuatro metros de distancia de la boca del pozo; no causan daño, pero la víctima deberá ganar una tirada enfrentada de Fortaleza contra los 6D de Fortaleza del Sarlacc para poder soltarse.</p>"
+   },
+   "_id": "3VQg0qnzZv8jDobo",
+   "_key": "!actors.items!QSEIvlX0UVKEA0wD.3VQg0qnzZv8jDobo",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Mordisco",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/sharp-smile.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Causa 5D de daño.</p>"
+   },
+   "_id": "g5pWRJb0Hd33C2LJ",
+   "_key": "!actors.items!QSEIvlX0UVKEA0wD.g5pWRJb0Hd33C2LJ",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Digestión ácida",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Cualquier criatura arrastrada al buche del Sarlacc sufre 5D de daño por el ácido digestivo hasta quedar inconsciente y ser arrastrado al tracto digestivo del Sarlacc. En este momento, la víctima normalmente está despierta, pero entonces queda incapacitada por las enzimas digestivas paralizantes (7D de daño aturdidor).</p>"
+   },
+   "_id": "h8IsxzfGySxjjf7g",
+   "_key": "!actors.items!QSEIvlX0UVKEA0wD.h8IsxzfGySxjjf7g",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Sarlacc",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/worm-mouth.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

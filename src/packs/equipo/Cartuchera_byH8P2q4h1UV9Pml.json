@@ -1,0 +1,22 @@
+{
+ "_id": "byH8P2q4h1UV9Pml",
+ "_key": "!items!byH8P2q4h1UV9Pml",
+ "name": "Cartuchera",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/belt.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Cartuchera de Textiles Ayelixe/Krongbing",
+  "precio": "300",
+  "disponibilidad": "2",
+  "paqmed": false,
+  "notas": "<p>Una cartuchera (o bandolera) tiene 12 huecos, pudiendo entrar en cada uno un arma pequeña (como una granada o un cuchillo) o una pieza de equipo que no pese más de 0,5 kg. Cualquier objeto de la bandolera puede sacarse en una acción sin necesidad de tirada.</p><p class=\"ref\">Manual, pág. 363</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "qUz1HMiTeNIfRKp7",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

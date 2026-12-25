@@ -1,0 +1,234 @@
+{
+ "_id": "4n4vG93YisS12EFn",
+ "_key": "!actors!4n4vG93YisS12EFn",
+ "name": "AAT-1",
+ "type": "vehiculo",
+ "img": "systems/swd6redux/icons/vehiculo/walking-turret.svg",
+ "system": {
+  "modelo": "Tanque Blindado de Asalto-1 [Armored Assault Tank-1] de Baktoid Armor Workshop",
+  "clase": "Tanque blindado de asalto",
+  "escala": "caminante",
+  "tamano": "9,75 metros",
+  "habilidad": "Manejar vehículos repulsados",
+  "especializacion": "AAT-1",
+  "tripulacion": "1 piloto droide, 2 artilleros droides, 1 comandante droide",
+  "habilidadesTripulacion": [],
+  "tripulacionTexto": "4D en todas las habilidades aplicables",
+  "pasajeros": "6 droides de batalla (usando los asideros del exterior del tanque)",
+  "carga": "500 kilogramos",
+  "precio": "",
+  "cobertura": "Total (Ninguna para los pasajeros en el exterior)",
+  "techo": "4 metros",
+  "autonomia": "",
+  "maniobrabilidad": "1D",
+  "movimiento": 21,
+  "velocidad": "60 km/h",
+  "espacio": 0,
+  "resistencia": "6D",
+  "escudos": {
+   "total": "0D"
+  },
+  "hiperimpulsor": {
+   "principal": 0,
+   "emergencia": 0
+  },
+  "computadora": "",
+  "sensores": {
+   "pasivo": "",
+   "exploracion": "",
+   "busqueda": "",
+   "enfocados": ""
+  },
+  "notas": "<p>4D en todas las habilidades aplicables</p><p>Si se le ataca por detrás, el AAT sólo tiene una resistencia efectiva de 2D debido a la delgadez del blindaje posterior (para permitir la ventilación del generador de energía). Si el AAT sufre daño grave o mayor por un ataque trasero, el generador de energía explotará en 2D turnos. En segundo lugar, los sistemas eléctricos de AAT están pobremente protegidos. Si el daño proviene de armas de iones (o bolas de energía gungan) y excede la tirada de resistencia del AAT por más de 9 puntos, el sistema eléctrico se cortocircuita. Como resultado, el AAT se apaga y no volverá a funcionar hasta que el sistema eléctrico sea reemplazado completamente.</p><p>Si se le ataca por detrás, el AAT sólo tiene una resistencia efectiva de 2D debido a la delgadez del blindaje posterior (para permitir la ventilación del generador de energía). Si el AAT sufre daño grave o mayor por un ataque trasero, el generador de energía explotará en 2D turnos. En segundo lugar, los sistemas eléctricos de AAT están pobremente protegidos. Si el daño proviene de armas de iones (o bolas de energía gungan) y excede la tirada de resistencia del AAT por más de 9 puntos, el sistema eléctrico se cortocircuita. Como resultado, el AAT se apaga y no volverá a funcionar hasta que el sistema eléctrico sea reemplazado completamente.</p><p class=\"ref\">Manual, pág. 435</p>"
+ },
+ "items": [
+  {
+   "name": "Cañón láser pesado",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/laser-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 50,
+     "corto": 500,
+     "medio": 1000,
+     "largo": 2000
+    },
+    "alcanceTexto": "50-500/1/2 Km",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "2D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "rvBgnF4LaUQC1FDZ",
+   "_key": "!actors.items!4n4vG93YisS12EFn.rvBgnF4LaUQC1FDZ",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Cañones láser ligeros de repetición (disparan por separado)",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/ion-cannon-blast.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Blásteres en vehículos",
+    "especializacion": "",
+    "escala": "deslizador",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 50,
+     "medio": 120,
+     "largo": 300
+    },
+    "alcanceTexto": "3-50/120/300",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "1D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 8,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "mF9Me6CAfBIP9SDR",
+   "_key": "!actors.items!4n4vG93YisS12EFn.mF9Me6CAfBIP9SDR",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Disparadores de obuses",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/crossed-pistols.svg",
+   "system": {
+    "clase": "vehiculo",
+    "habilidad": "Armas de proyectiles",
+    "especializacion": "",
+    "escala": "caminante",
+    "dano": "3D",
+    "danoTexto": "3D (2-metros de radio)",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 0,
+     "corto": 100,
+     "medio": 200,
+     "largo": 400
+    },
+    "alcanceTexto": "100/200/400",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "Frontal",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 6,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "",
+    "agrupado": false
+   },
+   "_id": "4G2OGS6DShLGSNVj",
+   "_key": "!actors.items!4n4vG93YisS12EFn.4G2OGS6DShLGSNVj",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "AAT-1",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/vehiculo/walking-turret.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "gMHhePEC91Ez27FO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "_id": "gQR1hGXIIIeAatUT",
+ "_key": "!items!gQR1hGXIIIeAatUT",
+ "name": "Bloquear desarmado",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+ "system": {
+  "atributo": "des",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno",
+  "requisito": "",
+  "notas": "<p>Especializaciones: Estilo de atacar sin armas que es bloqueado cuando se está desarmado y evitando una pelea o un ataque con armas blancas (boxeo, artes marciales).</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "RvDsEBzmIS9S0Wec",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,39 @@
+{
+ "_id": "fwt4TF82Qvg90XPk",
+ "_key": "!items!fwt4TF82Qvg90XPk",
+ "name": "Absorber/Disipar energía",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muyfacil",
+   "texto": "Muy Fácil para una quemadura solar y otras fuentes menores de energía; Fácil para sol intenso; Moderado para viento solar y otras fuentes modestas de energía (disparos de bláster y el poder relámpagos de Fuerza); Difícil para tormentas de radiación y otras fuentes de energía intensa (daño a escala deslizador). Escala vehículo: Escala caminante (+30 a la dificultad); escala caza espacial (+40 a la dificultad). Área de efecto (añadir +20 a la dificultad): De quemarropa a 1 metro (-4D al daño energético); 2 metros (-3D al daño energético); 3 metros (-2D al daño energético); 4 metros (-1D al daño energético). El poder puede mantenerse “activo” mientras la fuente de energía sea constante. Para disparos de bláster o relámpagos de Fuerza, se usa como una habilidad de reacción. Se aplican penalizaciones por acción múltiple al usarlo para bloquear disparos (como si fuera la habilidad esquivar)."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": true,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Disipa luz, calor, radiación o disparos de bláster. Contra disparos y relámpagos de Fuerza se usa como reacción: el resultado sustituye a la dificultad por alcance. Si el daño no supera la tirada, no se recibe; si la iguala o supera, se recibe entero.</p><p class=\"ref\">Manual, pág. 158</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

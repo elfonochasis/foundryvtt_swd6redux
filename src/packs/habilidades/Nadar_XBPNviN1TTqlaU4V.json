@@ -1,0 +1,23 @@
+{
+ "_id": "XBPNviN1TTqlaU4V",
+ "_key": "!items!XBPNviN1TTqlaU4V",
+ "name": "Nadar",
+ "type": "habilidad",
+ "img": "systems/swd6redux/icons/habilidad/fist.svg",
+ "system": {
+  "atributo": "for",
+  "mejora": "0D",
+  "avanzada": false,
+  "padre": "",
+  "tiempo": "1 turno-hrs",
+  "requisito": "",
+  "notas": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "6Y4lqwkgHnlheNtF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

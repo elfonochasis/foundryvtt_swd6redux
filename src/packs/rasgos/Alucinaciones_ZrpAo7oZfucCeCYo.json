@@ -1,0 +1,19 @@
+{
+ "_id": "ZrpAo7oZfucCeCYo",
+ "_key": "!items!ZrpAo7oZfucCeCYo",
+ "name": "Alucinaciones",
+ "type": "rasgo",
+ "img": "systems/swd6redux/icons/rasgo/cracked-mask.svg",
+ "system": {
+  "tipo": "desventaja",
+  "dados": "3D",
+  "notas": "<p>En momentos al azar no distingue lo real de lo imaginado. La controla el director.</p><p class=\"ref\">Manual, pág. 30</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "492lEHr4AKWM3bf2",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

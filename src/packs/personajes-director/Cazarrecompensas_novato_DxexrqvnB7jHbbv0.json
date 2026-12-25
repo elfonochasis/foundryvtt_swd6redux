@@ -1,0 +1,328 @@
+{
+ "_id": "DxexrqvnB7jHbbv0",
+ "_key": "!actors!DxexrqvnB7jHbbv0",
+ "name": "Cazarrecompensas novato",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/cowled.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "2D"
+   },
+   "des": {
+    "valor": "2D"
+   },
+   "for": {
+    "valor": "2D"
+   },
+   "mec": {
+    "valor": "2D"
+   },
+   "per": {
+    "valor": "2D"
+   },
+   "tec": {
+    "valor": "2D"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "Los marginados",
+  "notas": "<p class=\"ref\">Manual, pág. 285</p>"
+ },
+ "items": [
+  {
+   "name": "Armas blancas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "KhFM4FSz943wOycv",
+   "_key": "!actors.items!DxexrqvnB7jHbbv0.KhFM4FSz943wOycv",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "PgMiUDfnXLSC2Qo0",
+   "_key": "!actors.items!DxexrqvnB7jHbbv0.PgMiUDfnXLSC2Qo0",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "AKatHYC5quaJdv5N",
+   "_key": "!actors.items!DxexrqvnB7jHbbv0.AKatHYC5quaJdv5N",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Investigar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-días",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "hVwspxftMhs6CziL",
+   "_key": "!actors.items!DxexrqvnB7jHbbv0.hVwspxftMhs6CziL",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "XFX7LOLqoanQHmle",
+   "_key": "!actors.items!DxexrqvnB7jHbbv0.XFX7LOLqoanQHmle",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "udYsPuYSKkeQyIIP",
+   "_key": "!actors.items!DxexrqvnB7jHbbv0.udYsPuYSKkeQyIIP",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/brain.svg",
+   "system": {
+    "atributo": "con",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "BPO0zfRmmDF676S6",
+   "_key": "!actors.items!DxexrqvnB7jHbbv0.BPO0zfRmmDF676S6",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Chaleco blindado",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/armor-vest.svg",
+   "system": {
+    "fisico": "0D+2",
+    "energia": "0D+2",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "Chaleco blindado típico",
+    "precio": "300",
+    "disponibilidad": "1",
+    "dano": 0,
+    "notas": "<p>+1D contra ataques físicos, +1 contra ataques energéticos. Sólo protege el torso.</p><p class=\"ref\">Manual, pág. 378</p>"
+   },
+   "_id": "La4BhEt1A65Gxk0y",
+   "_key": "!actors.items!DxexrqvnB7jHbbv0.La4BhEt1A65Gxk0y",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Pistola bláster pesada",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/desert-eagle.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "pistola bláster pesada",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 7,
+     "medio": 25,
+     "largo": 50
+    },
+    "alcanceTexto": "3-7/25/50",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 25,
+     "max": 25
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Pistola bláster pesada",
+    "precio": "750 (cargador de energía: 25)",
+    "disponibilidad": "1, T, R o X",
+    "notas": "<p class=\"ref\">Manual, pág. 371</p>"
+   },
+   "_id": "lTf9oyWKH0Pzhbgv",
+   "_key": "!actors.items!DxexrqvnB7jHbbv0.lTf9oyWKH0Pzhbgv",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  },
+  {
+   "name": "Cuchillo",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/butterfly-knife.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Armas blancas",
+    "especializacion": "cuchillo",
+    "escala": "personaje",
+    "dano": "FOR+1D",
+    "danoTexto": "Desde FOR+1 hasta FOR+1D (depende del tipo de cuchillo; máximo: 6D)",
+    "danoMax": "6D",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Cuchillo estándar.",
+    "precio": "25",
+    "disponibilidad": "1",
+    "notas": "<p class=\"ref\">Manual, pág. 365</p>"
+   },
+   "_id": "Sd5F0gOOKnyQNSFb",
+   "_key": "!actors.items!DxexrqvnB7jHbbv0.Sd5F0gOOKnyQNSFb",
+   "effects": [],
+   "flags": {},
+   "sort": 90,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Cazarrecompensas novato",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/cowled.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "b1gmTSGIFtHD8f9t",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

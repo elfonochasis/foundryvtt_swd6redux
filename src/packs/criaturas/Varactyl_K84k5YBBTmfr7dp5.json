@@ -1,0 +1,215 @@
+{
+ "_id": "K84k5YBBTmfr7dp5",
+ "_key": "!actors!K84k5YBBTmfr7dp5",
+ "name": "Varactyl",
+ "type": "criatura",
+ "img": "systems/swd6redux/icons/criatura/gecko.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "0D"
+   },
+   "des": {
+    "valor": "4D+2"
+   },
+   "for": {
+    "valor": "7D"
+   },
+   "mec": {
+    "valor": "0D"
+   },
+   "per": {
+    "valor": "1D+2"
+   },
+   "tec": {
+    "valor": "0D"
+   }
+  },
+  "movimiento": 40,
+  "movimientoTexto": "40",
+  "tamano": "15 metros de longitud.",
+  "categoria": "Lagarto de monta",
+  "escala": "personaje",
+  "terquedad": "2D+2",
+  "notas": "<h4>Capacidades especiales</h4><ul><li><strong>Sangre fría:</strong> Durante la noche el varactyl sufre una penalización de -2D en todas las acciones.</li><li><strong>Cola espinosa:</strong> Las hembras tienen un abanico de espinas rígidas a lo largo de su cola que causan un daño igual a FOR+2.</li><li><strong>Garras:</strong> Proporcionan una bonificación de +1D a trepar.</li></ul><p class=\"ref\">Manual, pág. 346</p>"
+ },
+ "items": [
+  {
+   "name": "Correr",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "0D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "jiGevNazx7mjV4K5",
+   "_key": "!actors.items!K84k5YBBTmfr7dp5.jiGevNazx7mjV4K5",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Nadar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "0D+2",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-hrs",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "dqyVG9FTGfA2Ln3O",
+   "_key": "!actors.items!K84k5YBBTmfr7dp5.dqyVG9FTGfA2Ln3O",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Trepar / saltar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "QXi2l57uzpjE0CbZ",
+   "_key": "!actors.items!K84k5YBBTmfr7dp5.QXi2l57uzpjE0CbZ",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Buscar",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "1D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno+",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "aQ6BO2FxdIEVZlmo",
+   "_key": "!actors.items!K84k5YBBTmfr7dp5.aQ6BO2FxdIEVZlmo",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/semi-closed-eye.svg",
+   "system": {
+    "atributo": "per",
+    "mejora": "2D+1",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "fQgBEXqNSPwQXTwo",
+   "_key": "!actors.items!K84k5YBBTmfr7dp5.fQgBEXqNSPwQXTwo",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Cola espinosa",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/curled-tentacle.svg",
+   "system": {
+    "clase": "cuerpo",
+    "habilidad": "Pelear",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "FOR+2",
+    "danoTexto": "FOR+2",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "Muy Fácil",
+    "alcance": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceTexto": "",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "",
+    "precio": "",
+    "disponibilidad": "",
+    "notas": "<p>Las hembras tienen un abanico de espinas rígidas a lo largo de su cola que causan un daño igual a FOR+2.</p>"
+   },
+   "_id": "7xEhO2CRzKPLF8Co",
+   "_key": "!actors.items!K84k5YBBTmfr7dp5.7xEhO2CRzKPLF8Co",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Varactyl",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/criatura/gecko.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

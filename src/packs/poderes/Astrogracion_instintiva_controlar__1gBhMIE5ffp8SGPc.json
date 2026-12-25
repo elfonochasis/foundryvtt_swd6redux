@@ -1,0 +1,39 @@
+{
+ "_id": "1gBhMIE5ffp8SGPc",
+ "_key": "!items!1gBhMIE5ffp8SGPc",
+ "name": "Astrogración instintiva (controlar)",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/meditation.svg",
+ "system": {
+  "controlar": {
+   "usa": true,
+   "nivel": "muydificil",
+   "texto": "Muy Difícil. Modificado por la dificultad de astrogración."
+  },
+  "sentir": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "alterar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "requeridos": "",
+  "tiempo": "Un minuto",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": false,
+  "notas": "<p>Calcula de cabeza el salto. Modificador según la ruta: Fácil +5, Moderada +10, Difícil +15, Muy Difícil +20, Heroica +30. Con éxito basta una astrogración Muy Fácil; si falla pasa a Muy Difícil, y a Heroica si falla por 5 o más.</p><p class=\"ref\">Manual, pág. 159</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "YfqPFQELBY78mBra",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "_id": "i4KKu4CIdFjsLRM5",
+ "_key": "!items!i4KKu4CIdFjsLRM5",
+ "name": "Bothan",
+ "type": "especie",
+ "img": "systems/swd6redux/icons/especie/alien-skull.svg",
+ "system": {
+  "dados": "12D",
+  "extra": "6D",
+  "atributos": {
+   "des": {
+    "min": "1D",
+    "max": "4D"
+   },
+   "con": {
+    "min": "2D",
+    "max": "4D"
+   },
+   "mec": {
+    "min": "1D",
+    "max": "3D"
+   },
+   "per": {
+    "min": "3D",
+    "max": "5D"
+   },
+   "for": {
+    "min": "1D+2",
+    "max": "3D+2"
+   },
+   "tec": {
+    "min": "2D",
+    "max": "4D"
+   }
+  },
+  "movimiento": {
+   "base": 10,
+   "max": 12
+  },
+  "movimientoTexto": "10/12 (Manual)",
+  "tamano": "1.4 a 1.6 m.",
+  "capacidades": "<p class=\"ref\">Razas de la Galaxia, pág. 12</p>",
+  "fuente": "Razas de la Galaxia"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oDM4QQtK6V7lg1qP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

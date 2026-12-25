@@ -1,0 +1,22 @@
+{
+ "_id": "NyWFiFXi2foSyLoH",
+ "_key": "!items!NyWFiFXi2foSyLoH",
+ "name": "Vara luminosa",
+ "type": "equipo",
+ "img": "systems/swd6redux/icons/equipo/flashlight.svg",
+ "system": {
+  "cantidad": 1,
+  "modelo": "Vara luminosa estándar.",
+  "precio": "10",
+  "disponibilidad": "1",
+  "paqmed": false,
+  "notas": "<p>Alcance: 50 metros.</p><p class=\"ref\">Manual, pág. 356</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lBHhA67hGbFrpFeg",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

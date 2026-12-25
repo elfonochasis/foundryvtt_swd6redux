@@ -1,0 +1,306 @@
+{
+ "_id": "6WWZRQ9rZHhUF315",
+ "_key": "!actors!6WWZRQ9rZHhUF315",
+ "name": "Soldado de la Alianza Rebelde",
+ "type": "pnj",
+ "img": "systems/swd6redux/icons/actor/brodie-helmet.svg",
+ "system": {
+  "atributos": {
+   "con": {
+    "valor": "1D"
+   },
+   "des": {
+    "valor": "3D+2"
+   },
+   "for": {
+    "valor": "3D"
+   },
+   "mec": {
+    "valor": "1D+2"
+   },
+   "per": {
+    "valor": "1D+2"
+   },
+   "tec": {
+    "valor": "1D+2"
+   }
+  },
+  "movimiento": 10,
+  "categoria": "Fuerzas rebeldes",
+  "notas": "<p class=\"ref\">Manual, pág. 284</p>"
+ },
+ "items": [
+  {
+   "name": "Blásteres",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "2D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "enQ2iKhFWHfOOwmk",
+   "_key": "!actors.items!6WWZRQ9rZHhUF315.enQ2iKhFWHfOOwmk",
+   "effects": [],
+   "flags": {},
+   "sort": 0,
+   "folder": null
+  },
+  {
+   "name": "Demoliciones",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/spanner.svg",
+   "system": {
+    "atributo": "tec",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno-mins",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "3UG7H9m3hCCHzLLK",
+   "_key": "!actors.items!6WWZRQ9rZHhUF315.3UG7H9m3hCCHzLLK",
+   "effects": [],
+   "flags": {},
+   "sort": 10,
+   "folder": null
+  },
+  {
+   "name": "Granadas",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/crosshair.svg",
+   "system": {
+    "atributo": "des",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "kRczTQnQBpvf4nCz",
+   "_key": "!actors.items!6WWZRQ9rZHhUF315.kRczTQnQBpvf4nCz",
+   "effects": [],
+   "flags": {},
+   "sort": 20,
+   "folder": null
+  },
+  {
+   "name": "Pelear",
+   "type": "habilidad",
+   "img": "systems/swd6redux/icons/habilidad/fist.svg",
+   "system": {
+    "atributo": "for",
+    "mejora": "1D",
+    "avanzada": false,
+    "padre": "",
+    "tiempo": "1 turno",
+    "requisito": "",
+    "notas": ""
+   },
+   "_id": "MNkrZ7V1BdYhuiHE",
+   "_key": "!actors.items!6WWZRQ9rZHhUF315.MNkrZ7V1BdYhuiHE",
+   "effects": [],
+   "flags": {},
+   "sort": 30,
+   "folder": null
+  },
+  {
+   "name": "Pistola bláster",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/blaster.svg",
+   "system": {
+    "clase": "distancia",
+    "habilidad": "Blásteres",
+    "especializacion": "pistola bláster",
+    "escala": "personaje",
+    "dano": "4D",
+    "danoTexto": "4D",
+    "danoMax": "",
+    "tramos": "",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 10,
+     "medio": 30,
+     "largo": 120
+    },
+    "alcanceTexto": "3-10/30/120",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "",
+    "municion": {
+     "valor": 100,
+     "max": 100
+    },
+    "cadencia": "1",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "energia",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Pistola bláster",
+    "precio": "500 (cargador de energía: 25)",
+    "disponibilidad": "1, T, R o X",
+    "notas": "<p class=\"ref\">Manual, pág. 371</p>"
+   },
+   "_id": "Dk6UbkArXJJcMk60",
+   "_key": "!actors.items!6WWZRQ9rZHhUF315.Dk6UbkArXJJcMk60",
+   "effects": [],
+   "flags": {},
+   "sort": 40,
+   "folder": null
+  },
+  {
+   "name": "Granada de fragmentación",
+   "type": "arma",
+   "img": "systems/swd6redux/icons/arma/grenade.svg",
+   "system": {
+    "clase": "explosivo",
+    "habilidad": "Granadas",
+    "especializacion": "",
+    "escala": "personaje",
+    "dano": "5D",
+    "danoTexto": "5D/4D/3D/2D",
+    "danoMax": "",
+    "tramos": "5D/4D/3D/2D",
+    "dificultad": "",
+    "alcance": {
+     "min": 3,
+     "corto": 7,
+     "medio": 20,
+     "largo": 40
+    },
+    "alcanceTexto": "3-7/20/40",
+    "alcanceAtm": {
+     "min": 0,
+     "corto": 0,
+     "medio": 0,
+     "largo": 0
+    },
+    "alcanceAtmTexto": "",
+    "radio": "0-2/4/6/10",
+    "municion": {
+     "valor": 0,
+     "max": 0
+    },
+    "cadencia": "",
+    "control": "0D",
+    "angulo": "",
+    "artilleros": "",
+    "tipoDano": "fisico",
+    "ionico": false,
+    "aturdidor": false,
+    "equipada": true,
+    "cantidad": 1,
+    "modelo": "Granada",
+    "precio": "200",
+    "disponibilidad": "1, R",
+    "notas": "<p class=\"ref\">Manual, pág. 375</p>"
+   },
+   "_id": "CxxC7NrJX6i1HaTG",
+   "_key": "!actors.items!6WWZRQ9rZHhUF315.CxxC7NrJX6i1HaTG",
+   "effects": [],
+   "flags": {},
+   "sort": 50,
+   "folder": null
+  },
+  {
+   "name": "Macrobinoculares",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/binoculars.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "Macrobinoculares estándar.",
+    "precio": "100",
+    "disponibilidad": "1",
+    "paqmed": false,
+    "notas": "<p>Habilidad: Sensores. Alcance: 100-250/500/1.000.</p><p>Todos tienen una dificultad Fácil en sensores a corto alcance, aumentando un nivel por cada tipo de alcance. Las tiradas de buscar y otras habilidades de Percepción pueden incrementarse en +3D si se usan macrobinoculares para encontrar algo a más de 100 metros de distancia.</p><p class=\"ref\">Manual, pág. 356</p>"
+   },
+   "_id": "vbZx3Im9YJ1evcb9",
+   "_key": "!actors.items!6WWZRQ9rZHhUF315.vbZx3Im9YJ1evcb9",
+   "effects": [],
+   "flags": {},
+   "sort": 60,
+   "folder": null
+  },
+  {
+   "name": "Intercomunicador personal",
+   "type": "equipo",
+   "img": "systems/swd6redux/icons/equipo/walkie-talkie.svg",
+   "system": {
+    "cantidad": 1,
+    "modelo": "Intercomunicador personal de mano.",
+    "precio": "25",
+    "disponibilidad": "1",
+    "paqmed": false,
+    "notas": "<p>Habilidad: Comunicaciones. Alcance: 50 kilómetros por tierra y hasta una órbita baja con tiempo despejado.</p><p class=\"ref\">Manual, pág. 352</p>"
+   },
+   "_id": "B02vnxGVcKNHWdHP",
+   "_key": "!actors.items!6WWZRQ9rZHhUF315.B02vnxGVcKNHWdHP",
+   "effects": [],
+   "flags": {},
+   "sort": 70,
+   "folder": null
+  },
+  {
+   "name": "Chaleco blindado",
+   "type": "armadura",
+   "img": "systems/swd6redux/icons/armadura/armor-vest.svg",
+   "system": {
+    "fisico": "1D",
+    "energia": "1D",
+    "destreza": "0D",
+    "percepcion": false,
+    "equipada": true,
+    "modelo": "Chaleco blindado típico",
+    "precio": "300",
+    "disponibilidad": "1",
+    "dano": 0,
+    "notas": "<p>+1D contra ataques físicos, +1 contra ataques energéticos. Sólo protege el torso.</p><p class=\"ref\">Manual, pág. 378</p>"
+   },
+   "_id": "QTcNERCifQVXpLtu",
+   "_key": "!actors.items!6WWZRQ9rZHhUF315.QTcNERCifQVXpLtu",
+   "effects": [],
+   "flags": {},
+   "sort": 80,
+   "folder": null
+  }
+ ],
+ "effects": [],
+ "flags": {},
+ "prototypeToken": {
+  "name": "Soldado de la Alianza Rebelde",
+  "displayName": 20,
+  "actorLink": false,
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "estado"
+  },
+  "texture": {
+   "src": "systems/swd6redux/icons/actor/brodie-helmet.svg"
+  },
+  "sight": {
+   "enabled": false
+  }
+ },
+ "folder": "EAHJCCEhLURTAowN",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}

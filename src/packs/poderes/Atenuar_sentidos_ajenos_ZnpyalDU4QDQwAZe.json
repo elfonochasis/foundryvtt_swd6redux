@@ -1,0 +1,39 @@
+{
+ "_id": "ZnpyalDU4QDQwAZe",
+ "_key": "!items!ZnpyalDU4QDQwAZe",
+ "name": "Atenuar sentidos ajenos",
+ "type": "poder",
+ "img": "systems/swd6redux/icons/poder/aura.svg",
+ "system": {
+  "controlar": {
+   "usa": false,
+   "nivel": "",
+   "texto": ""
+  },
+  "sentir": {
+   "usa": true,
+   "nivel": "facil",
+   "texto": "Fácil, modificada por proximidad."
+  },
+  "alterar": {
+   "usa": true,
+   "nivel": "",
+   "texto": "Tirada de controlar o Percepción del objetivo. El atributo y las habilidades son reducidos mientras el poder se mantenga “activo”."
+  },
+  "requeridos": "",
+  "tiempo": "Un turno",
+  "mantener": false,
+  "activo": false,
+  "oscuro": 0,
+  "relacion": false,
+  "proximidad": true,
+  "notas": "<p>Reduce la Percepción del objetivo y sus habilidades según el margen: 0-5, -1; 6-10, -2; 11-15, -1D; 16-20, -2D; 21+, -3D.</p><p class=\"ref\">Manual, pág. 174</p>"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SnRXgssPRgIbYyLz",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ }
+}
