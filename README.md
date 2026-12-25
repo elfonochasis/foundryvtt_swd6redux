@@ -39,7 +39,7 @@ Cada commit en `main` publica una versión nueva y Foundry la ofrece como actual
 
 ## Ilustraciones de tus manuales
 
-El sistema no incluye las ilustraciones, porque no son nuestras para repartirlas. Las saca de **tus PDF**: en *Ajustes → Configurar ajustes → SWD6 Redux → Importar desde tus PDF*, elige SWD6 Redux y Razas de la Galaxia. Se recortan en tu ordenador, sin fondo, y quedan en la carpeta `swd6redux-laminas` de tus datos, a salvo de las actualizaciones y disponibles en todos tus mundos.
+El sistema no incluye las ilustraciones, porque no son nuestras para repartirlas. Las saca de **tus PDF**: en *Ajustes → Configurar ajustes → SWD6 Redux → Importar desde tus PDF*, elige SWD6 Redux y Razas de la Galaxia. Se recortan en tu ordenador, sin el fondo del papel, y quedan en la carpeta `swd6redux-laminas` de tus datos, a salvo de las actualizaciones y disponibles en todos tus mundos.
 
 Ilustran especies, criaturas, droides, vehículos, naves, plantillas y algunos objetos: retrato, token, ficha y tarjeta del chat. Si ya habías elegido una imagen propia, se respeta.
 

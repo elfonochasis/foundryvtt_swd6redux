@@ -154,9 +154,11 @@ await prueba("ilustraciones: cada recorte tiene ficha y el papel se vuelve trans
   const fichas = new Set(fs.readdirSync(path.join(RAIZ, "src/packs")).flatMap(p => pack(p).map(d => `${d.type}/${d.name}`)));
   const claves = LIBROS.flatMap(l => l.laminas.flatMap(r => r.slice(3)));
   assert.deepEqual(claves.filter(c => !fichas.has(c)), []); assert.equal(new Set(claves).size, claves.length);
-  // 5×5 blanco con un anillo negro: se borra lo de fuera y se respeta el blanco de dentro
-  const data = new Uint8ClampedArray(100).fill(255); for (const i of [6, 7, 8, 11, 13, 16, 17, 18]) data.set([0, 0, 0, 255], i * 4);
-  assert.deepEqual(quitarPapel({ width: 5, height: 5, data }), { x: 1, y: 1, w: 3, h: 3 }); assert.equal(data[3], 0); assert.equal(data[12 * 4 + 3], 255);
+  // 9×9 blanco con un anillo negro: se borra lo de fuera, y lo de dentro según la figura
+  const anillo = () => { const data = new Uint8ClampedArray(324).fill(255); for (let i = 0; i < 81; i++) { const x = i % 9, y = (i / 9) | 0; if (Math.max(Math.abs(x - 4), Math.abs(y - 4)) === 3) data.set([0, 0, 0, 255], i * 4); } return { width: 9, height: 9, data }; };
+  const hueca = anillo(), cerrada = anillo(), centro = 40 * 4 + 3;
+  assert.deepEqual(quitarPapel(hueca), { x: 1, y: 1, w: 7, h: 7 }); assert.equal(hueca.data[3], 0); assert.equal(hueca.data[centro], 0);
+  quitarPapel(cerrada, { huecos: 0 }); assert.equal(cerrada.data[3], 0); assert.equal(cerrada.data[centro], 255); assert.equal(cerrada.data[20 * 4 + 3], 255, "la ropa blanca no se come desde el trazo");
   const antes = crear("criaturas", "Rancor"); assert(antes.img.includes("/icons/"));
   ajustes.set("swd6redux.laminas", ["criatura-rancor"]); recordar(); const r = crear("criaturas", "Rancor");
   assert.equal(r.img, "swd6redux-laminas/criatura-rancor-cara.webp"); assert(r._source.img.includes("/icons/"), "el documento no cambia"); assert(lamina(r).lamina); await dibujar(r, clase("Actor", "criatura"));
