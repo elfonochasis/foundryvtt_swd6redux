@@ -35,6 +35,7 @@ Hooks.once("init", () => {
 
   const alCambiar = () => { L.recordar(); if (!game.ready) return; for (const d of [...game.actors, ...game.items]) d.reset(); L.vestirIndices(); ui.compendium?.render(); ui.actors?.render(); };
   game.settings.register(SYS, "laminas", { scope: "world", config: false, type: Array, default: [], onChange: alCambiar });
+  game.settings.register(SYS, "escenasOfrecidas", { scope: "world", config: false, type: Boolean, default: false });
   game.settings.register(SYS, "laminasOfrecidas", { scope: "world", config: false, type: Boolean, default: false });
   game.settings.registerMenu(SYS, "importarLaminas", {
     name: "Ilustraciones de los manuales", label: "Importar desde tus PDF", hint: "Pone las ilustraciones de tus manuales en especies, criaturas, vehículos, naves y personajes.", icon: "fa-solid fa-image", restricted: true,

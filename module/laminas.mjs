@@ -11,7 +11,7 @@ const claveDe = d => `${d.type}/${d.name}`;
 const Archivos = () => foundry.applications.apps.FilePicker.implementation;
 
 let hechas = new Set();
-export const recordar = () => { hechas = new Set(ajuste("laminas")); };
+export const recordar = () => { hechas = new Set(ajuste("laminas")); ponerEscenas(); };
 
 /** Rutas de la ilustración de un documento: «cara» cuadrada para retrato y token, «lamina» completa. */
 export function lamina(doc) {
@@ -96,7 +96,7 @@ const webp = (c, n) => new Promise(r => c.toBlob(b => r(new File([b], n, { type:
 /** De arriba (0) a abajo (1), dónde queda lo importante cuando no es la parte de arriba. */
 const ANCLA = { "especie/Clon de la República": 1, "pnj/Soldado clon": 1, "pnj/Droide sonda ojo oscuro": 1, "criatura/Katarn": 0.45 };
 /** Cuadros completos cuyo cielo claro se confundiría con el papel. */
-const ESCENAS = ["vehiculo/Flare-s", "personaje/Ewok"];
+const ESCENAS = ["vehiculo/Flare-S", "personaje/Ewok"];
 /** Figuras con ropa o blindaje blancos: buscar papel dentro de ellas las agujerearía. */
 const CERRADAS = ["criatura/Torbull ukiano", "equipo/Datapad", "equipo/Vara luminosa", "especie/Chiss", "pnj/Droide agromecánico R4", "pnj/Droide secretario CZ", "pnj/Súper droide de batalla", "vehiculo/Geodeslizador X-34"];
 const cerrada = c => c.startsWith("nave/") || (c.startsWith("personaje/") && !/Droide|Nativa/.test(c)) || CERRADAS.includes(c);
@@ -116,6 +116,28 @@ export async function recortar(o, nombre, { ancla = 0, ...papel } = {}) {
   return [await webp(l, `${nombre}.webp`), await webp(f, `${nombre}-cara.webp`)];
 }
 
+/** Franja de cada escena que sirve de cabecera, en partes de la imagen: [x, y, ancho, alto]. Evita rótulos y esquinas redondeadas. */
+export const FRANJAS = {
+  "escena/personaje": [0, 0.425, 1, 0.34], "escena/pnj": [0, 0.43, 1, 0.325], "escena/criatura": [0, 0.43, 1, 0.325], "escena/objeto": [0.03, 0.05, 0.94, 0.8],
+  "escena/vehiculo": [0.03, 0.04, 0.94, 0.92], "escena/dano": [0.03, 0.04, 0.94, 0.92], "escena/salto": [0.03, 0.05, 0.94, 0.9], "escena/nave": [0.03, 0.04, 0.94, 0.92],
+  "escena/especie": [0.03, 0.04, 0.94, 0.92], "escena/poder": [0.04, 0.04, 0.92, 0.6], "escena/luz": [0.35, 0.04, 0.6, 0.5], "escena/oscuro": [0.04, 0.04, 0.4, 0.4]
+};
+export async function franja(o, clave) {
+  const [x, y, w, h] = FRANJAS[clave], e = Math.min(1, 1200 / (o.width * w)), c = lienzo(o.width * w * e, o.height * h * e), g = c.getContext("2d");
+  g.imageSmoothingQuality = "high";
+  g.drawImage(o.bitmap, o.width * x, o.height * y, o.width * w, o.height * h, 0, 0, c.width, c.height);
+  return [await webp(c, `${id(clave)}.webp`)];
+}
+/** Deja cada escena importada en una variable CSS; sin ella, la cabecera es metal liso. */
+function ponerEscenas() {
+  document.documentElement.classList.toggle("swd6-con-escenas", [...hechas].some(i => i.startsWith("escena-")));
+  for (const clave of Object.keys(FRANJAS)) {
+    const i = id(clave), v = `--${i}`;
+    if (hechas.has(i)) document.documentElement.style.setProperty(v, `url("${new URL(foundry.utils.getRoute(`${CARPETA}/${i}.webp`), location.origin).href}")`);
+    else document.documentElement.style.removeProperty(v);
+  }
+}
+
 /** Recorre un PDF y entrega cada ilustración ya recortada. */
 export async function extraer(archivo, alHallar, alAvanzar = () => {}) {
   const lib = await import("../lib/pdfjs/pdf.min.mjs");
@@ -130,7 +152,7 @@ export async function extraer(archivo, alHallar, alAvanzar = () => {}) {
       const nombre = ops.fnArray.map((f, i) => (f === lib.OPS.paintImageXObject ? ops.argsArray[i] : null)).find(a => a && a[1] === w && a[2] === h)?.[0];
       if (nombre) {
         const o = await new Promise(r => (nombre.startsWith("g_") ? p.commonObjs : p.objs).get(nombre, r));
-        if (o?.bitmap) { for (const c of claves) await alHallar(c, await recortar(o, id(c), { ancla: ANCLA[c], escena: ESCENAS.includes(c), huecos: cerrada(c) ? 0 : c === "especie/Gand" ? 15 : 8 })); }
+        if (o?.bitmap) { for (const c of claves) await alHallar(c, FRANJAS[c] ? await franja(o, c) : await recortar(o, id(c), { ancla: ANCLA[c], escena: ESCENAS.includes(c), huecos: cerrada(c) ? 0 : c === "especie/Gand" ? 15 : 8 })); }
       }
       p.cleanup();
       alAvanzar(++n / libro.laminas.length, libro.nombre);
@@ -141,11 +163,11 @@ export async function extraer(archivo, alHallar, alAvanzar = () => {}) {
 
 /* ================ Ventana del director ================ */
 
-export async function importarLaminas() {
+export async function importarLaminas(motivo = "") {
   let archivos = [];
   const r = await formulario({
     titulo: "Ilustraciones de los manuales", boton: "Importar", ancho: 460,
-    contenido: `<p>Elige tus PDF de SWD6 Redux y de Razas de la Galaxia. Sus ilustraciones se recortan en este ordenador y se guardan en tu carpeta de datos, para todos tus mundos.</p>
+    contenido: `${motivo ? `<p><strong>${motivo}</strong></p>` : ""}<p>Elige tus PDF de SWD6 Redux y de Razas de la Galaxia. Sus ilustraciones se recortan en este ordenador y se guardan en tu carpeta de datos, para todos tus mundos.</p>
       <label class="campo"><span>Archivos PDF</span><input type="file" accept="application/pdf" multiple data-pdf></label>
       <p class="nota">Tarda alrededor de un minuto. No cierres Foundry mientras tanto.</p>`,
     alMontar: form => form.querySelector("[data-pdf]").addEventListener("change", ev => { archivos = [...ev.target.files]; })
@@ -171,9 +193,13 @@ export async function importarLaminas() {
 
 /** Al abrir un mundo nuevo se reaprovecha lo ya importado; si no hay nada, se ofrece una sola vez. */
 export async function prepararLaminas() {
-  if (game.user !== game.users.activeGM || ajuste("laminas").length) return;
+  if (game.user !== game.users.activeGM) return;
+  const tiene = ajuste("laminas");
+  // Quien importó antes de que hubiera escenas en las cabeceras: se le ofrece una vez
+  if (tiene.length && (tiene.some(i => i.startsWith("escena-")) || ajuste("escenasOfrecidas"))) return;
+  if (tiene.length) { await game.settings.set(SYS, "escenasOfrecidas", true); return importarLaminas("Las cabeceras de las hojas ahora llevan escenas de Star Wars sacadas de tu manual. Vuelve a elegir el PDF de SWD6 Redux para añadirlas."); }
   const b = await Archivos().browse("data", CARPETA).catch(() => null);
-  const ya = (b?.files ?? []).map(f => /([^/]+)-cara\.webp$/.exec(f)?.[1]).filter(Boolean);
+  const ya = (b?.files ?? []).map(f => /(escena-[^/]+(?=\.webp$)|[^/]+(?=-cara\.webp$))/.exec(f)?.[1]).filter(Boolean);
   if (ya.length) return game.settings.set(SYS, "laminas", ya);
   if (ajuste("laminasOfrecidas")) return;
   await game.settings.set(SYS, "laminasOfrecidas", true);

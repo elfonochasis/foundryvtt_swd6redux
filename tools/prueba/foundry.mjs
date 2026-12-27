@@ -96,6 +96,9 @@ export async function montar({ leer, Handlebars, generacion = 13, dialogo }) {
   const cache = new Map();
   const plantilla = async r => { if (!cache.has(r)) cache.set(r, Handlebars.compile(await leer(r.replace(`systems/${SYS}/`, "")))); return cache.get(r); };
   const instancias = [];
+  const variables = new Map();
+  G.location ??= { origin: "http://foundry" };
+  G.document ??= { variables, documentElement: { classList: { toggle() {} }, style: { setProperty: (k, v) => variables.set(k, v), removeProperty: k => variables.delete(k) } } };
   class ApplicationV2 { constructor(o = {}) { this.options = o; this.document = o.document; } get isEditable() { return true; } async _prepareContext() { return {}; } _onRender() {} render() { return this; } _processFormData(e, f, d) { return expandir(d.object); } }
   G.foundry = {
     utils: { getProperty: get, setProperty: set, hasProperty: (o, k) => get(o, k) !== undefined || k in o || Object.keys(o).some(x => x.startsWith(`${k}.`)), deepClone: clonar, escapeHTML: s => String(s).replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`) },

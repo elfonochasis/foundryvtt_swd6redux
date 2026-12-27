@@ -104,7 +104,7 @@ class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
 
 export class HojaPersona extends HojaBase {
   static DEFAULT_OPTIONS = {
-    classes: ["swd6-persona"], position: { width: 860, height: 840 },
+    classes: ["swd6-persona"], position: { width: 860, height: 900 },
     actions: {
       atributo(ev, b) { return T.tirarAtributo(this.actor, b.dataset.k, { rapido: ev.shiftKey }); },
       habilidad(ev, b) { return T.tirarHabilidad(this.actor, item(this, b), { rapido: ev.shiftKey }); },
@@ -200,7 +200,7 @@ export class HojaPersona extends HojaBase {
 
 export class HojaVehiculo extends HojaBase {
   static DEFAULT_OPTIONS = {
-    classes: ["swd6-vehiculo"], position: { width: 800, height: 780 },
+    classes: ["swd6-vehiculo"], position: { width: 800, height: 860 },
     actions: {
       async pilotar() { const q = await this.quien(this.actor.system.habilidad, "Pilotar"); return q && A.mover(q.actor, { vehiculo: this.actor, puntos: q.puntos }); },
       async esquivar() { const q = await this.quien(this.actor.system.habilidad, "Esquivar"); return q && A.esquivarVehiculo(this.actor, q.actor, q.puntos); },

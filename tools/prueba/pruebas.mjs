@@ -157,17 +157,17 @@ await prueba("iniciativa por bandos y muerte por herida mortal", async () => {
   await Hooks.call("updateActor", a, { system: { salud: { nivel: 5 } } }); assert(a.statuses.has("dead"));
 });
 await prueba("ilustraciones: cada recorte tiene ficha y el papel se vuelve transparente", async () => {
-  const { LIBROS } = await import(path.join(RAIZ, "module/laminas-datos.mjs")), { quitarPapel, recordar, lamina } = await import(path.join(RAIZ, "module/laminas.mjs"));
+  const { LIBROS } = await import(path.join(RAIZ, "module/laminas-datos.mjs")), { quitarPapel, recordar, lamina, FRANJAS } = await import(path.join(RAIZ, "module/laminas.mjs"));
   const fichas = new Set(fs.readdirSync(path.join(RAIZ, "src/packs")).flatMap(p => pack(p).map(d => `${d.type}/${d.name}`)));
   const claves = LIBROS.flatMap(l => l.laminas.flatMap(r => r.slice(3)));
-  assert.deepEqual(claves.filter(c => !fichas.has(c)), []); assert.equal(new Set(claves).size, claves.length);
+  assert.deepEqual(claves.filter(c => !fichas.has(c) && !FRANJAS[c]), []); assert.deepEqual(Object.keys(FRANJAS).filter(c => !claves.includes(c)), []); assert.equal(new Set(claves).size, claves.length);
   // 9×9 blanco con un anillo negro: se borra lo de fuera, y lo de dentro según la figura
   const anillo = () => { const data = new Uint8ClampedArray(324).fill(255); for (let i = 0; i < 81; i++) { const x = i % 9, y = (i / 9) | 0; if (Math.max(Math.abs(x - 4), Math.abs(y - 4)) === 3) data.set([0, 0, 0, 255], i * 4); } return { width: 9, height: 9, data }; };
   const hueca = anillo(), cerrada = anillo(), centro = 40 * 4 + 3;
   assert.deepEqual(quitarPapel(hueca), { x: 1, y: 1, w: 7, h: 7 }); assert.equal(hueca.data[3], 0); assert.equal(hueca.data[centro], 0);
   quitarPapel(cerrada, { huecos: 0 }); assert.equal(cerrada.data[3], 0); assert.equal(cerrada.data[centro], 255); assert.equal(cerrada.data[20 * 4 + 3], 255, "la ropa blanca no se come desde el trazo");
   const antes = crear("criaturas", "Rancor"); assert(antes.img.includes("/icons/"));
-  ajustes.set("swd6redux.laminas", ["criatura-rancor"]); recordar(); const r = crear("criaturas", "Rancor");
+  ajustes.set("swd6redux.laminas", ["criatura-rancor", "escena-nave"]); foundry.utils.getRoute ??= r => `/${r}`; recordar(); assert.equal(document.variables.get("--escena-nave"), 'url("http://foundry/swd6redux-laminas/escena-nave.webp")'); assert.equal(document.variables.size, 1); const r = crear("criaturas", "Rancor");
   assert.equal(r.img, "swd6redux-laminas/criatura-rancor-cara.webp"); assert(r._source.img.includes("/icons/"), "el documento no cambia"); assert(lamina(r).lamina); await dibujar(r, clase("Actor", "criatura"));
   await r.update({ img: "mia.webp" }); assert.equal(r.img, "mia.webp"); ajustes.set("swd6redux.laminas", []); recordar();
 });

@@ -1,6 +1,15 @@
 /** Qué ilustración corresponde a cada ficha: [página del PDF, ancho, alto, fichas…]. Aquí no hay imágenes: se leen de los PDF del propio usuario. */
 export const LIBROS = [
 { nombre: "SWD6 Redux", paginas: 542, laminas: [
+  [7, 2000, 2828, "escena/personaje"],
+  [71, 1997, 2826, "escena/pnj"],
+  [115, 1585, 933, "escena/objeto"],
+  [120, 1094, 842, "escena/vehiculo", "escena/dano"],
+  [132, 1900, 1254, "escena/salto"],
+  [187, 1997, 2826, "escena/criatura"],
+  [234, 1071, 747, "escena/poder", "escena/luz", "escena/oscuro"],
+  [259, 2688, 1668, "escena/nave"],
+  [282, 2932, 1832, "escena/especie"],
   [284, 792, 791, "pnj/Soldado de asalto imperial"],
   [285, 770, 1054, "pnj/Piloto de caza TIE"],
   [291, 300, 677, "especie/Humanos"],

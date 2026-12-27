@@ -12,20 +12,23 @@
   --sw-rojo: #b3311f; --sw-azul: #8fd0ff;
   /* Lámparas encendidas: centro claro y borde del color del plástico */
   --sw-lampara: radial-gradient(85% 120% at 50% 42%, #ffffff57, transparent 70%); --sw-canto: inset 0 0 0 1px #ffffff2b, inset 0 -2px 0 #0000003d;
-  /* Fotografías reales y texturas libres; procedencia en CREDITOS.md */
+  /* Texturas libres; procedencia en CREDITOS.md */
   --sw-consola: url("arte/consola.webp") 0 0 / 512px; --sw-marco: url("arte/marco.webp") 30 / 1 stretch;
   --sw-texto: "SWD6 Texto", "Signika", sans-serif; --sw-rotulo: "SWD6 Rotulo", "SWD6 Texto", sans-serif; --sw-digital: "SWD6 LED", "SWD6 Rotulo", sans-serif;
 }
 .swd6 {
   --casco: #d3d5d0; --placa: #c5c8c2; --junta: #8d8f88; --tinta: #16181a; --tinta-2: #43484a; --tecla: #dfe1d8; --tecla-tinta: #16181a; --campo: #e7e9e3; --acento: var(--sw-rojo);
-  --chapa: url("arte/casco.webp"); --foto: url("arte/cabina.webp") 50% 30%; --velo: linear-gradient(100deg, #0d1113f0 20%, #0d1113a8 55%, #0d1113d9 78%);
+  --chapa: url("arte/casco.webp"); --foto: var(--escena-personaje, none); --encuadre: 0 -6.5cqw; --alto: 132px; --velo: linear-gradient(100deg, #0d1113f0 20%, #0d1113a8 55%, #0d1113d9 78%);
   color-scheme: light;
 }
-.swd6.bando-pnj { --casco: #4b5358; --placa: #41494d; --junta: #22282b; --tinta: #f1f1ec; --tinta-2: #d2d6d5; --tecla: #2a3033; --tecla-tinta: #f1f1ec; --campo: #2f363a; --acento: #a92a1b; --chapa: url("arte/casco-imperial.webp"); --foto: url("arte/pasillo.webp") 50% 60%; color-scheme: dark; }
-.swd6.swd6-vehiculo { --casco: #060403; --placa: #120b05; --junta: #a8520f; --tinta: #ffd7a6; --tinta-2: #f2a65a; --tecla: #1d1208; --tecla-tinta: #ffc98a; --campo: #170e06; --acento: #a8380f; --sw-lampara: radial-gradient(85% 120% at 50% 42%, #ff9d3c38, transparent 70%); --chapa: none; --foto: url("arte/dunas.webp") 50% 50%; --velo: linear-gradient(100deg, #000e 20%, #0008 62%, #0009); color-scheme: dark; }
-.swd6:has(> .window-content .hoja.nave) { --foto: url("arte/planeta.webp") 100% 40%; --velo: linear-gradient(100deg, #000e 28%, #000a 62%, #000b); }
-.swd6:has(> .window-content .hoja.poder) { --foto: url("arte/nebulosa.webp") 50% 50%; }
-.swd6:has(> .window-content .hoja.especie) { --foto: url("arte/estrellas.webp") 50% 50%; }
+.swd6.bando-pnj { --casco: #4b5358; --placa: #41494d; --junta: #22282b; --tinta: #f1f1ec; --tinta-2: #d2d6d5; --tecla: #2a3033; --tecla-tinta: #f1f1ec; --campo: #2f363a; --acento: #a92a1b; --chapa: url("arte/casco-imperial.webp"); --foto: var(--escena-pnj, none); --encuadre: 0 -14cqw; color-scheme: dark; }
+.swd6.swd6-vehiculo { --casco: #060403; --placa: #120b05; --junta: #a8520f; --tinta: #ffd7a6; --tinta-2: #f2a65a; --tecla: #1d1208; --tecla-tinta: #ffc98a; --campo: #170e06; --acento: #a8380f; --sw-lampara: radial-gradient(85% 120% at 50% 42%, #ff9d3c38, transparent 70%); --chapa: none; --foto: var(--escena-vehiculo, none); --encuadre: 0 -14cqw; --velo: linear-gradient(100deg, #000e 20%, #0008 62%, #0009); color-scheme: dark; }
+/* Las escenas salen del manual del usuario (module/laminas.mjs); sin importarlas, la cabecera es metal liso */
+.swd6:has(> .window-content .hoja.criatura) { --foto: var(--escena-criatura, none); --encuadre: 0 -16cqw; }
+.swd6:has(> .window-content .hoja.nave) { --foto: var(--escena-nave, none); --encuadre: 0 -12cqw; }
+.swd6-objeto { --foto: var(--escena-objeto, none); --encuadre: 50% 70%; --velo: linear-gradient(90deg, #0d1113f2 28%, #0d111326 80%); }
+.swd6-objeto:has(.hoja.poder) { --foto: var(--escena-poder, none); --encuadre: 50% 45%; }
+.swd6-objeto:has(.hoja.especie) { --foto: var(--escena-especie, none); --encuadre: 50% 35%; }
 
 /* ---------------- Ventanas ---------------- */
 .application { border-color: #000; }
@@ -113,7 +116,10 @@
 .swd6 .ico.person { mask-image: url("../icons/ui/person.svg"); }
 
 /* ---------------- Cabecera de instrumentos ---------------- */
-.swd6 .cabina { display: grid; grid-template-columns: 104px minmax(0, 1fr) auto; gap: 14px 18px; padding: 16px 18px 0; background: var(--velo), var(--foto) / cover no-repeat #0d1113; color: #e9e8df; }
+.swd6 .cabina { display: grid; grid-template-columns: 104px minmax(0, 1fr) auto; gap: 14px 18px; padding: 16px 18px 0; background: var(--velo), var(--foto) var(--encuadre) / cover no-repeat, var(--sw-consola); color: #e9e8df; }
+/* Con escena, la parte alta queda despejada y se funde con la consola */
+.swd6-con-escenas .swd6:is(.swd6-persona, .swd6-vehiculo) .cabina { padding-top: var(--alto); background: linear-gradient(#0000 calc(var(--alto) - 54px), #0d1113c4 calc(var(--alto) + 6px), #0d1113f7 calc(var(--alto) + 83px)), var(--foto) var(--encuadre) / 100% auto no-repeat, var(--sw-consola); }
+.swd6-con-escenas .swd6-persona:has(.hoja.personaje) { --alto: 184px; }
 /* Franja del fuselaje: marcas rojas de caza rebelde, luces de pasillo imperial o escala del visor */
 .swd6 .cabina::after { content: ""; grid-column: 1 / -1; height: 14px; margin: 2px -18px 0; border-top: 2px solid #000; background: linear-gradient(90deg, var(--acento) 0 58%, transparent 0 59%, var(--acento) 0 66%, transparent 0 67%, var(--acento) 0 71%, transparent 0 72%, var(--acento) 0 74%, transparent 0) var(--casco); }
 .swd6.bando-pnj .cabina::after { background: linear-gradient(90deg, transparent 0 6px, #eef2ef 6px 26px, transparent 26px 34px, #eef2ef 34px 40px, transparent 40px) 12px 50% / 52px 4px repeat-x #060708; }
@@ -278,9 +284,10 @@
 .swd6-dialogo .form-footer { display: flex; gap: 8px; margin: 0; }
 .swd6-dialogo .form-footer button { flex: 1; min-height: 40px; font-size: 1.3rem; justify-content: center; }
 .swd6-dialogo .visor { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: center; background: var(--sw-consola) padding-box; color: #e9e8df; border: 13px solid #394146; border-image: var(--sw-marco); box-shadow: 0 2px 3px #0006; padding: 6px 12px 6px 6px; }
-/* Ventanilla: la foto que ambienta el salto o el uso de la Fuerza */
-.swd6-dialogo .ventanilla { height: 104px; border: 13px solid #394146; border-image: var(--sw-marco); box-shadow: 0 2px 3px #0006; background: url("arte/hiperespacio.webp") 50% 40% / cover padding-box #000; }
-.swd6-dialogo .ventanilla.fuerza { background-image: url("arte/nebulosa.webp"); }
+/* Ventanilla: la escena que ambienta el salto o el uso de la Fuerza */
+.swd6-dialogo .ventanilla { display: none; height: 128px; border: 13px solid #394146; border-image: var(--sw-marco); box-shadow: 0 2px 3px #0006; background: var(--escena-salto, none) 50% 45% / cover padding-box #000; }
+.swd6-con-escenas .swd6-dialogo .ventanilla { display: block; }
+.swd6-dialogo .ventanilla.fuerza { background-image: var(--escena-poder, none); }
 .swd6-dialogo .visor .led { font-size: 1.9rem; padding: 10px 12px; min-width: 5.2em; text-align: right; }
 .swd6-dialogo .tecla { justify-self: start; }
 .swd6-dialogo .efecto { max-height: 200px; overflow-y: auto; }
@@ -298,10 +305,10 @@
 .swd6-mensaje .message-header .message-sender { color: #f3f1e6; font: 700 1.1rem/1.1 var(--sw-rotulo); }
 .tarjeta { font: 400 .875rem/1.4 var(--sw-texto); color: #e9e8df; background: var(--sw-consola) padding-box; border: 9px solid #394146; border-image: var(--sw-marco); overflow: hidden; padding-bottom: 10px; }
 .tarjeta > header { display: flex; align-items: center; gap: 8px; background: #000; padding: 7px 10px; border-bottom: 3px solid #5c6b73; }
-.tarjeta:is(.dano, .luz, .oscuro) > header { min-height: 62px; align-items: end; background: linear-gradient(80deg, #000e 25%, #0006 75%), var(--foto) / cover #000; }
-.tarjeta.dano { --foto: url("arte/fuego.webp") 50% 42%; }
-.tarjeta.luz { --foto: url("arte/nebulosa.webp") 50% 45%; }
-.tarjeta.oscuro { --foto: url("arte/lado-oscuro.webp") 50% 52%; }
+.swd6-con-escenas .tarjeta:is(.dano, .luz, .oscuro) > header { min-height: 72px; align-items: end; background: linear-gradient(#0000 25%, #000c), linear-gradient(90deg, #0009 20%, #0000 70%), var(--foto) var(--encuadre) / cover #000; }
+.tarjeta.dano { --foto: var(--escena-dano, none); --encuadre: 50% 40%; }
+.tarjeta.luz { --foto: var(--escena-luz, none); --encuadre: 50% 45%; }
+.tarjeta.oscuro { --foto: var(--escena-oscuro, none); --encuadre: 50% 60%; }
 .tarjeta > header img { width: 28px; height: 28px; border: 0; flex: none; object-fit: cover; }
 .tarjeta h4 { font: 700 1.3rem/1.05 var(--sw-rotulo); color: var(--sw-amarillo); margin: 0; flex: 1; min-width: 0; overflow-wrap: anywhere; border: 0; text-shadow: none; }
 .tarjeta > header > span { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
