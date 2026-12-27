@@ -300,7 +300,7 @@ export async function astrogracion(nave, actor, fijos) {
   const calc = f => R.salto({ base: Number(f.numero) || 0, horas: Number(f.horas) || 0, multiplicador: Number(f.mult), extra: Number(f.extra) || 0, sinComputadora: f.sinc, apresurada: f.prisa, dano: Math.min(2, s.dano.nivel), obstaculos: Number(f.obst) || 0 });
   const r = await formulario({
     titulo: `Astrogración: ${nave.name}`, boton: "Calcular el salto", ancho: 520,
-    contenido: `<div class="dos">${campo("Origen", `<select name="a">${opciones(lista, "Tatooine")}</select>`)}${campo("Destino", `<select name="b">${opciones(lista, "Alderaan")}</select>`)}
+    contenido: `<div class="ventanilla" aria-hidden="true"></div><div class="dos">${campo("Origen", `<select name="a">${opciones(lista, "Tatooine")}</select>`)}${campo("Destino", `<select name="b">${opciones(lista, "Alderaan")}</select>`)}
       ${campo("Duración ×1 (horas)", numero("horas", 7, 'min="0" step="any"'))}${campo("Hiperimpulsor", `<select name="mult">${opciones(mult)}</select>`)}
       ${campo("Dificultad", `<select name="nivel">${niveles("moderada")}</select>`)}${campo("Número", numero("numero", R.numeroDe("moderada", ajuste("dificultad"))))}
       ${campo("Horas añadidas (- ahorradas)", numero("extra", 0))}${campo("Obstáculos (+ dificultad)", numero("obst", 0))}</div>

@@ -1,3 +1,4 @@
+<div class="ventanilla fuerza" aria-hidden="true"></div>
 <div class="efecto">{{{notas}}}</div>
 {{#each habilidades}}<fieldset><legend>{{label}} <b class="led">{{codigo}}</b></legend><p class="nota">{{texto}}</p><div class="dos"><label class="campo"><span>Dificultad</span><select name="nivel_{{k}}">{{{niveles}}}</select></label><label class="campo"><span>Número</span><input type="number" name="numero_{{k}}" value="{{numero}}" min="0"></label></div></fieldset>{{/each}}
 <div class="dos">{{#if relacion}}<label class="campo"><span>Relación con el objetivo</span><select name="relacion">{{{relacion}}}</select></label>{{/if}}{{#if proximidad}}<label class="campo"><span>Proximidad</span><select name="proximidad">{{{proximidad}}}</select></label>{{/if}}</div>

@@ -1,4 +1,4 @@
-<div class="hoja">
+<div class="hoja {{item.type}}">
   <header class="cabina">
     <button type="button" class="retrato" data-action="retrato" aria-label="Cambiar la imagen"><img src="{{item.img}}" alt=""></button>
     <div class="identidad"><input class="nombre" type="text" name="name" value="{{item.name}}" aria-label="Nombre"><div class="subtitulo"><span>{{nombreTipo}}</span><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button>{{#if propio}}<button type="button" class="enlace" data-action="eliminar">Eliminar</button>{{/if}}</div></div>

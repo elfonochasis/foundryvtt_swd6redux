@@ -12,18 +12,24 @@
   --sw-rojo: #b3311f; --sw-azul: #8fd0ff;
   /* Lámparas encendidas: centro claro y borde del color del plástico */
   --sw-lampara: radial-gradient(85% 120% at 50% 42%, #ffffff57, transparent 70%); --sw-canto: inset 0 0 0 1px #ffffff2b, inset 0 -2px 0 #0000003d;
+  /* Fotografías reales y texturas libres; procedencia en CREDITOS.md */
+  --sw-consola: url("arte/consola.webp") 0 0 / 512px; --sw-marco: url("arte/marco.webp") 30 / 1 stretch;
   --sw-texto: "SWD6 Texto", "Signika", sans-serif; --sw-rotulo: "SWD6 Rotulo", "SWD6 Texto", sans-serif; --sw-digital: "SWD6 LED", "SWD6 Rotulo", sans-serif;
 }
 .swd6 {
   --casco: #d3d5d0; --placa: #c5c8c2; --junta: #8d8f88; --tinta: #16181a; --tinta-2: #43484a; --tecla: #dfe1d8; --tecla-tinta: #16181a; --campo: #e7e9e3; --acento: var(--sw-rojo);
+  --chapa: url("arte/casco.webp"); --foto: url("arte/cabina.webp") 50% 30%; --velo: linear-gradient(100deg, #0d1113f0 20%, #0d1113a8 55%, #0d1113d9 78%);
   color-scheme: light;
 }
-.swd6.bando-pnj { --casco: #4b5358; --placa: #41494d; --junta: #22282b; --tinta: #f1f1ec; --tinta-2: #d2d6d5; --tecla: #2a3033; --tecla-tinta: #f1f1ec; --campo: #2f363a; --acento: #a92a1b; color-scheme: dark; }
-.swd6.swd6-vehiculo { --casco: #060403; --placa: #120b05; --junta: #a8520f; --tinta: #ffd7a6; --tinta-2: #f2a65a; --tecla: #1d1208; --tecla-tinta: #ffc98a; --campo: #170e06; --acento: #a8380f; --sw-lampara: radial-gradient(85% 120% at 50% 42%, #ff9d3c38, transparent 70%); color-scheme: dark; }
+.swd6.bando-pnj { --casco: #4b5358; --placa: #41494d; --junta: #22282b; --tinta: #f1f1ec; --tinta-2: #d2d6d5; --tecla: #2a3033; --tecla-tinta: #f1f1ec; --campo: #2f363a; --acento: #a92a1b; --chapa: url("arte/casco-imperial.webp"); --foto: url("arte/pasillo.webp") 50% 60%; color-scheme: dark; }
+.swd6.swd6-vehiculo { --casco: #060403; --placa: #120b05; --junta: #a8520f; --tinta: #ffd7a6; --tinta-2: #f2a65a; --tecla: #1d1208; --tecla-tinta: #ffc98a; --campo: #170e06; --acento: #a8380f; --sw-lampara: radial-gradient(85% 120% at 50% 42%, #ff9d3c38, transparent 70%); --chapa: none; --foto: url("arte/dunas.webp") 50% 50%; --velo: linear-gradient(100deg, #000e 20%, #0008 62%, #0009); color-scheme: dark; }
+.swd6:has(> .window-content .hoja.nave) { --foto: url("arte/planeta.webp") 100% 40%; --velo: linear-gradient(100deg, #000e 28%, #000a 62%, #000b); }
+.swd6:has(> .window-content .hoja.poder) { --foto: url("arte/nebulosa.webp") 50% 50%; }
+.swd6:has(> .window-content .hoja.especie) { --foto: url("arte/estrellas.webp") 50% 50%; }
 
 /* ---------------- Ventanas ---------------- */
 .application { border-color: #000; }
-.application > .window-header { background: var(--sw-negro); color: var(--sw-amarillo); border-bottom: 2px solid #2f363a; }
+.application > .window-header { background: linear-gradient(#0009, #000c), var(--sw-consola); color: var(--sw-amarillo); border-bottom: 2px solid #2f363a; }
 .application > .window-header .window-title { font: 700 1.25rem/1 var(--sw-rotulo); color: var(--sw-amarillo); text-shadow: none; }
 .application > .window-header .header-control { color: #d9d7c4; }
 .theme-dark .application:not(.swd6) > .window-content, .application.theme-dark:not(.swd6) > .window-content { background: #1c2124; }
@@ -32,11 +38,11 @@
 #sidebar .chat-scroll { font-family: var(--sw-texto); }
 
 .swd6.application { color: var(--tinta); font: 400 .875rem/1.45 var(--sw-texto); border-radius: 4px; }
-.swd6.application > .window-content { background: var(--casco); color: var(--tinta); padding: 0; min-height: 0; }
+.swd6.application > .window-content { background: linear-gradient(color-mix(in srgb, var(--casco) 72%, transparent) 0 0), var(--chapa) 0 0 / 512px var(--casco); color: var(--tinta); padding: 0; min-height: 0; }
 .swd6-hoja > .window-content { overflow: hidden; }
 .swd6-dialogo > .window-content { overflow-y: auto; }
 /* La hoja entera es la zona de desplazamiento: siempre se llega al final */
-.swd6 .hoja { height: 100%; min-height: 0; overflow: hidden scroll; overscroll-behavior: contain; container: hoja / inline-size; }
+.swd6 .hoja { height: 100%; min-height: 0; overflow: hidden scroll; overscroll-behavior: contain; container: hoja / inline-size; background: linear-gradient(color-mix(in srgb, var(--casco) 45%, transparent) 0 0), var(--chapa) 0 0 / 512px local var(--casco); }
 .swd6 .hoja, .swd6-dialogo > .window-content { scrollbar-color: var(--acento) var(--placa); scrollbar-width: thin; }
 .swd6 ::selection { background: var(--sw-rojo); color: #fff; }
 
@@ -107,12 +113,12 @@
 .swd6 .ico.person { mask-image: url("../icons/ui/person.svg"); }
 
 /* ---------------- Cabecera de instrumentos ---------------- */
-.swd6 .cabina { display: grid; grid-template-columns: 104px minmax(0, 1fr) auto; gap: 14px 18px; padding: 16px 18px 0; background: var(--sw-instrumento); color: #e9e8df; }
+.swd6 .cabina { display: grid; grid-template-columns: 104px minmax(0, 1fr) auto; gap: 14px 18px; padding: 16px 18px 0; background: var(--velo), var(--foto) / cover no-repeat #0d1113; color: #e9e8df; }
 /* Franja del fuselaje: marcas rojas de caza rebelde, luces de pasillo imperial o escala del visor */
 .swd6 .cabina::after { content: ""; grid-column: 1 / -1; height: 14px; margin: 2px -18px 0; border-top: 2px solid #000; background: linear-gradient(90deg, var(--acento) 0 58%, transparent 0 59%, var(--acento) 0 66%, transparent 0 67%, var(--acento) 0 71%, transparent 0 72%, var(--acento) 0 74%, transparent 0) var(--casco); }
 .swd6.bando-pnj .cabina::after { background: linear-gradient(90deg, transparent 0 6px, #eef2ef 6px 26px, transparent 26px 34px, #eef2ef 34px 40px, transparent 40px) 12px 50% / 52px 4px repeat-x #060708; }
 .swd6.swd6-vehiculo .cabina::after { background: linear-gradient(90deg, #ff9d3c 0 2px, transparent 0) 18px 100% / 50px 10px repeat-x, linear-gradient(90deg, var(--junta) 0 1px, transparent 0) 18px 100% / 10px 5px repeat-x #000; border-top-color: transparent; }
-.swd6 .retrato { width: 104px; height: 104px; border: 3px solid #394146; border-radius: 4px; overflow: hidden; background: #000; align-self: start; }
+.swd6 .retrato { width: 104px; height: 104px; border: 8px solid #394146; border-image: var(--sw-marco); overflow: hidden; background: #000; align-self: start; }
 .swd6 .retrato img { width: 100%; height: 100%; object-fit: cover; object-position: top; border: 0; display: block; }
 .swd6 .identidad { display: grid; gap: 8px; align-content: start; min-width: 0; }
 .swd6 .cabina input.nombre { font: 700 2.2rem/1 var(--sw-rotulo); color: var(--sw-amarillo); background: none; border: 0; border-bottom: 1px solid transparent; padding: 2px 0; min-height: 0; border-radius: 0; text-overflow: ellipsis; }
@@ -169,7 +175,7 @@
 
 /* ---------------- Listas de objetos ---------------- */
 /* Bancada: teclas grandes encajadas en un bastidor negro */
-.swd6 .botonera { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 4px; padding: 5px; background: #0b0d0e; border-radius: 6px; box-shadow: 0 1px 0 #ffffff40; }
+.swd6 .botonera { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 4px; padding: 3px; background: #0b0d0e; border: 13px solid #394146; border-image: var(--sw-marco); box-shadow: 0 2px 3px #0006; }
 .swd6 .botonera .tecla { display: grid; grid-template-columns: auto 1fr; gap: 6px 7px; align-content: space-between; min-height: 66px; padding: 7px 8px; border: 0; }
 .swd6 .botonera .ico { width: 20px; height: 20px; align-self: start; }
 .swd6 .botonera .tecla > span { align-self: center; }
@@ -247,11 +253,11 @@
 .swd6 .mejoras input { width: 70px; flex: none; min-height: 26px; text-align: center; }
 
 /* ---------------- Computadora de puntería ---------------- */
-.swd6-vehiculo .cabina { background: #000; }
 .swd6-vehiculo .pestanas .activa { background: radial-gradient(70% 130% at 50% 40%, #ffd49a, #ff9d3c); color: #1c0d00; }
 .swd6-vehiculo .cabina input.nombre { color: #ff9d3c; }
 .swd6 .puntero { display: grid; grid-template-columns: minmax(300px, 1.15fr) minmax(230px, 1fr); gap: 22px; align-items: start; }
 .swd6 .mira { position: relative; aspect-ratio: 1; border: 2px solid var(--junta); display: grid; grid-template: 1fr 1.3fr 1fr / 1fr 1.3fr 1fr; place-items: center; background: url("reticula.svg") center / 100% 100% no-repeat #060403; }
+.swd6 .nave .mira { background: url("reticula.svg") center / 100% 100% no-repeat, linear-gradient(#060403a6 0 0), url("arte/estrellas.webp") center / cover #060403; }
 .swd6 .mira > img { mix-blend-mode: lighten; grid-area: 2 / 2; width: 72%; aspect-ratio: 1; object-fit: contain; border: 0; }
 .swd6 .arco { display: grid; justify-items: center; gap: 4px; font: 700 1.05rem/1 var(--sw-rotulo); color: var(--tinta); background: #060403; padding: 5px 8px; }
 .swd6 .arco .led { width: 2.6em; font-size: 1.25rem; text-align: center; }
@@ -271,7 +277,10 @@
 .swd6-dialogo .dialog-content p { margin: 0; }
 .swd6-dialogo .form-footer { display: flex; gap: 8px; margin: 0; }
 .swd6-dialogo .form-footer button { flex: 1; min-height: 40px; font-size: 1.3rem; justify-content: center; }
-.swd6-dialogo .visor { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: center; background: var(--sw-instrumento); color: #e9e8df; border: 1px solid #000; border-radius: 3px; padding: 10px 14px 10px 10px; }
+.swd6-dialogo .visor { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: center; background: var(--sw-consola) padding-box; color: #e9e8df; border: 13px solid #394146; border-image: var(--sw-marco); box-shadow: 0 2px 3px #0006; padding: 6px 12px 6px 6px; }
+/* Ventanilla: la foto que ambienta el salto o el uso de la Fuerza */
+.swd6-dialogo .ventanilla { height: 104px; border: 13px solid #394146; border-image: var(--sw-marco); box-shadow: 0 2px 3px #0006; background: url("arte/hiperespacio.webp") 50% 40% / cover padding-box #000; }
+.swd6-dialogo .ventanilla.fuerza { background-image: url("arte/nebulosa.webp"); }
 .swd6-dialogo .visor .led { font-size: 1.9rem; padding: 10px 12px; min-width: 5.2em; text-align: right; }
 .swd6-dialogo .tecla { justify-self: start; }
 .swd6-dialogo .efecto { max-height: 200px; overflow-y: auto; }
@@ -287,8 +296,12 @@
 .chat-message.swd6-mensaje { background: #0b0d0e; color: #e9e8df; border: 1px solid #394146; border-radius: 3px; padding: 7px; }
 .swd6-mensaje .message-header { color: #b9bfbf; }
 .swd6-mensaje .message-header .message-sender { color: #f3f1e6; font: 700 1.1rem/1.1 var(--sw-rotulo); }
-.tarjeta { font: 400 .875rem/1.4 var(--sw-texto); color: #e9e8df; background: var(--sw-instrumento); border: 1px solid #394146; border-radius: 3px; overflow: hidden; padding-bottom: 10px; }
+.tarjeta { font: 400 .875rem/1.4 var(--sw-texto); color: #e9e8df; background: var(--sw-consola) padding-box; border: 9px solid #394146; border-image: var(--sw-marco); overflow: hidden; padding-bottom: 10px; }
 .tarjeta > header { display: flex; align-items: center; gap: 8px; background: #000; padding: 7px 10px; border-bottom: 3px solid #5c6b73; }
+.tarjeta:is(.dano, .luz, .oscuro) > header { min-height: 62px; align-items: end; background: linear-gradient(80deg, #000e 25%, #0006 75%), var(--foto) / cover #000; }
+.tarjeta.dano { --foto: url("arte/fuego.webp") 50% 42%; }
+.tarjeta.luz { --foto: url("arte/nebulosa.webp") 50% 45%; }
+.tarjeta.oscuro { --foto: url("arte/lado-oscuro.webp") 50% 52%; }
 .tarjeta > header img { width: 28px; height: 28px; border: 0; flex: none; object-fit: cover; }
 .tarjeta h4 { font: 700 1.3rem/1.05 var(--sw-rotulo); color: var(--sw-amarillo); margin: 0; flex: 1; min-width: 0; overflow-wrap: anywhere; border: 0; text-shadow: none; }
 .tarjeta > header > span { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
