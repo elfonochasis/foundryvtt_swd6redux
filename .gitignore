@@ -1,6 +1,7 @@
 node_modules/
 tools/node_modules/
-tools/capturas/
+tools/capturas/*
+!tools/capturas/*.mjs
 /packs/
 *.zip
 .DS_Store
