@@ -1,7 +1,7 @@
 {
   "id": "swd6redux",
   "title": "SWD6 Redux",
-  "description": "Sistema en español para SWD6 Redux (REUP): hojas de personaje, criaturas, vehículos y naves, dado salvaje, combate con escalas, heridas, poderes de la Fuerza y los compendios del manual y de Razas de la Galaxia.",
+  "description": "Aventuras en una galaxia muy, muy lejana con el D6 de SWD6 Redux (REUP): dado salvaje, escalas, heridas, poderes de la Fuerza, vehículos y naves, y los compendios del manual y de Razas de la Galaxia.",
   "version": "1.0.0",
   "authors": [
     {
@@ -362,5 +362,30 @@
     "diagonals": 0
   },
   "primaryTokenAttribute": "estado",
-  "socket": false
+  "socket": false,
+  "media": [
+    {
+      "type": "setup",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/personaje.webp"
+    },
+    {
+      "type": "cover",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/personaje.webp"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/personaje.webp",
+      "caption": "Hoja de personaje"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/nave.webp",
+      "caption": "Nave espacial"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_swd6redux/main/docs/chat.webp",
+      "caption": "Tarjetas del chat"
+    }
+  ]
 }
