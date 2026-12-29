@@ -1,7 +1,8 @@
 <div class="hoja {{item.type}}">
+  <div class="dosel" aria-hidden="true"></div>
   <header class="cabina">
-    <button type="button" class="retrato" data-action="retrato" aria-label="Cambiar la imagen"><img src="{{item.img}}" alt=""></button>
-    <div class="identidad"><input class="nombre" type="text" name="name" value="{{item.name}}" aria-label="Nombre"><div class="subtitulo"><span>{{nombreTipo}}</span><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button>{{#if propio}}<button type="button" class="enlace" data-action="eliminar">Eliminar</button>{{/if}}</div></div>
+    <button type="button" class="visor" data-action="retrato" aria-label="Cambiar la imagen"><img src="{{item.img}}" alt=""></button>
+    <div class="identidad"><input class="nombre" style="--letras: {{item.name.length}}" type="text" name="name" value="{{item.name}}" aria-label="Nombre"><div class="subtitulo"><span>{{nombreTipo}}</span><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button>{{#if propio}}<button type="button" class="enlace" data-action="eliminar">Eliminar</button>{{/if}}</div></div>
   </header>
   <div class="cuerpo{{#if lamina}} con-lamina{{/if}}">
     {{#if lamina}}<figure class="lamina"><img src="{{lamina}}" alt="{{item.name}}" loading="lazy"></figure>{{/if}}

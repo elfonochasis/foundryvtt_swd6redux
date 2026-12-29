@@ -1,6 +1,6 @@
-/* Puesto de mando: casco gris con placas, bancadas negras de teclas translúcidas con su lámpara detrás y cifras LED.
+/* La hoja es la cabina de una nave: parabrisas con la escena, visor con el retrato, paneles negros a los lados y consola de tiro.
    Tecla blanca: tirar. Roja: disparar o peligro. Ámbar: moverse o algo encendido. Azul: Fuerza y escudos. Verde: curar.
-   PNJ y criaturas: gris imperial. Vehículos: computadora de puntería. */
+   Personajes: cabina rebelde. PNJ y criaturas: puente imperial. Vehículos: ordenador de puntería. Ver DESIGN.md. */
 @font-face { font-family: "SWD6 Texto"; src: url("../fonts/libre-franklin-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
 @font-face { font-family: "SWD6 Texto"; src: url("../fonts/libre-franklin-latin-wght-italic.woff2") format("woff2"); font-weight: 100 900; font-style: italic; font-display: swap; }
 @font-face { font-family: "SWD6 Rotulo"; src: url("../fonts/sofia-sans-extra-condensed-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
@@ -17,21 +17,26 @@
   --sw-texto: "SWD6 Texto", "Signika", sans-serif; --sw-rotulo: "SWD6 Rotulo", "SWD6 Texto", sans-serif; --sw-digital: "SWD6 LED", "SWD6 Rotulo", sans-serif;
 }
 .swd6 {
-  --casco: #d3d5d0; --placa: #c5c8c2; --junta: #8d8f88; --tinta: #16181a; --tinta-2: #43484a; --tecla: #dfe1d8; --tecla-tinta: #16181a; --campo: #e7e9e3; --acento: var(--sw-rojo);
-  --chapa: url("arte/casco.webp"); --foto: var(--escena-personaje, none); --encuadre: 0 -6.5cqw; --alto: 132px; --velo: linear-gradient(100deg, #0d1113f0 20%, #0d1113a8 55%, #0d1113d9 78%);
-  color-scheme: light;
+  --casco: #4b5358; --placa: #0c0f10; --junta: #333d42; --aro: #59646a; --tinta: #f0efe6; --tinta-2: #c3c9c6; --titulo: var(--sw-amarillo); --realce: #ffb52e;
+  --tecla: #dfe1d8; --tecla-tinta: #16181a; --campo: #1a2124; --acento: var(--sw-rojo); --centro: 240px;
+  --chapa: url("arte/casco-imperial.webp"); --dosel: url("arte/dosel-rebelde.webp"); --cielo: url("arte/estrellas.webp"); --foto: var(--escena-nave, var(--cielo)); --encuadre: 50% 42%;
+  --panel: 0 0 0 2px #000, 0 0 0 3px var(--aro);
+  color-scheme: dark;
 }
-.swd6.bando-pnj { --casco: #4b5358; --placa: #41494d; --junta: #22282b; --tinta: #f1f1ec; --tinta-2: #d2d6d5; --tecla: #2a3033; --tecla-tinta: #f1f1ec; --campo: #2f363a; --acento: #a92a1b; --chapa: url("arte/casco-imperial.webp"); --foto: var(--escena-pnj, none); --encuadre: 0 -14cqw; color-scheme: dark; }
-.swd6.swd6-vehiculo { --casco: #060403; --placa: #120b05; --junta: #a8520f; --tinta: #ffd7a6; --tinta-2: #f2a65a; --tecla: #1d1208; --tecla-tinta: #ffc98a; --campo: #170e06; --acento: #a8380f; --sw-lampara: radial-gradient(85% 120% at 50% 42%, #ff9d3c38, transparent 70%); --chapa: none; --foto: var(--escena-vehiculo, none); --encuadre: 0 -14cqw; --velo: linear-gradient(100deg, #000e 20%, #0008 62%, #0009); color-scheme: dark; }
-/* Las escenas salen del manual del usuario (module/laminas.mjs); sin importarlas, la cabecera es metal liso */
-.swd6:has(> .window-content .hoja.criatura) { --foto: var(--escena-criatura, none); --encuadre: 0 -16cqw; }
-.swd6:has(> .window-content .hoja.nave) { --foto: var(--escena-nave, none); --encuadre: 0 -12cqw; }
-.swd6-objeto { --foto: var(--escena-objeto, none); --encuadre: 50% 70%; --velo: linear-gradient(90deg, #0d1113f2 28%, #0d111326 80%); }
-.swd6-objeto:has(.hoja.poder) { --foto: var(--escena-poder, none); --encuadre: 50% 45%; }
-.swd6-objeto:has(.hoja.especie) { --foto: var(--escena-especie, none); --encuadre: 50% 35%; }
+.swd6.bando-pnj { --casco: #1b2023; --aro: #6f7a7e; --titulo: #f4f6f3; --acento: #a92a1b; --dosel: url("arte/dosel-imperial.webp"); --foto: var(--escena-salto, var(--cielo)); --encuadre: 50% 48%; }
+.swd6.swd6-vehiculo { --casco: #0e0c0a; --placa: #090603; --junta: #6b3a12; --aro: #8a4a14; --tinta: #ffd7a6; --tinta-2: #f2a65a; --titulo: #ff9d3c; --realce: #ffd49a; --campo: #170e06; --acento: #a8380f; --centro: 300px; --dosel: url("arte/dosel-visor.webp"); --foto: var(--escena-vehiculo, var(--cielo)); --encuadre: 50% 30%; }
+/* Las escenas salen del manual del usuario (module/laminas.mjs). Sin importarlas, tras el cristal hay estrellas. */
+.swd6:has(> .window-content .hoja.criatura) { --foto: var(--escena-criatura, var(--cielo)); --encuadre: 50% 70%; }
+.swd6:has(> .window-content .hoja.nave) { --foto: var(--escena-nave, var(--cielo)); --encuadre: 50% 42%; }
+.swd6:has(> .window-content .hoja.personaje[data-vista=ficha]) { --foto: var(--escena-personaje, var(--cielo)); --encuadre: 50% 48%; }
+.swd6:has(> .window-content .hoja[data-vista=fuerza]) { --foto: var(--escena-poder, var(--cielo)); --encuadre: 50% 30%; }
+.swd6:has(> .window-content .hoja:is(.pnj, .criatura)[data-vista=ficha]) { --foto: var(--escena-pnj, var(--cielo)); --encuadre: 50% 60%; }
+.swd6-objeto { --foto: var(--escena-objeto, var(--cielo)); --encuadre: 50% 70%; }
+.swd6-objeto:has(.hoja.poder) { --foto: var(--escena-poder, var(--cielo)); --encuadre: 50% 35%; }
+.swd6-objeto:has(.hoja.especie) { --foto: var(--escena-especie, var(--cielo)); --encuadre: 50% 35%; }
 
 /* ---------------- Ventanas ---------------- */
-.application { border-color: #000; }
+.application, .swd6.application { border-color: #000; }
 .application > .window-header { background: linear-gradient(#0009, #000c), var(--sw-consola); color: var(--sw-amarillo); border-bottom: 2px solid #2f363a; }
 .application > .window-header .window-title { font: 700 1.25rem/1 var(--sw-rotulo); color: var(--sw-amarillo); text-shadow: none; }
 .application > .window-header .header-control { color: #d9d7c4; }
@@ -41,11 +46,12 @@
 #sidebar .chat-scroll { font-family: var(--sw-texto); }
 
 .swd6.application { color: var(--tinta); font: 400 .875rem/1.45 var(--sw-texto); border-radius: 4px; }
-.swd6.application > .window-content { background: linear-gradient(color-mix(in srgb, var(--casco) 72%, transparent) 0 0), var(--chapa) 0 0 / 512px var(--casco); color: var(--tinta); padding: 0; min-height: 0; }
+.swd6.application > .window-content { background: linear-gradient(color-mix(in srgb, var(--casco) 60%, transparent) 0 0), var(--chapa) 0 0 / 512px var(--casco); color: var(--tinta); padding: 0; min-height: 0; }
 .swd6-hoja > .window-content { overflow: hidden; }
 .swd6-dialogo > .window-content { overflow-y: auto; }
 /* La hoja entera es la zona de desplazamiento: siempre se llega al final */
-.swd6 .hoja { height: 100%; min-height: 0; overflow: hidden scroll; overscroll-behavior: contain; container: hoja / inline-size; background: linear-gradient(color-mix(in srgb, var(--casco) 45%, transparent) 0 0), var(--chapa) 0 0 / 512px local var(--casco); }
+.swd6 .hoja { height: 100%; min-height: 0; overflow: hidden scroll; overscroll-behavior: contain; scroll-padding-bottom: 60px; container: hoja / inline-size; display: flex; flex-direction: column; background: linear-gradient(color-mix(in srgb, var(--casco) 45%, transparent) 0 0), var(--chapa) 0 0 / 512px local var(--casco); }
+.swd6 .hoja > * { flex: none; }
 .swd6 .hoja, .swd6-dialogo > .window-content { scrollbar-color: var(--acento) var(--placa); scrollbar-width: thin; }
 .swd6 ::selection { background: var(--sw-rojo); color: #fff; }
 
@@ -64,6 +70,8 @@
 .swd6 :is(button, input, select, textarea, a, prose-mirror):focus-visible { outline: 3px solid var(--sw-ambar); outline-offset: 1px; box-shadow: 0 0 0 1px #000; }
 .swd6 :is(.tecla, .form-footer button) { --cara: var(--tecla); background: var(--sw-lampara), var(--cara); color: var(--tecla-tinta); border: 2px solid #0b0d0e; border-radius: 4px; box-shadow: var(--sw-canto); min-height: 34px; padding: 4px 12px; font: 700 1.1rem/1 var(--sw-rotulo); transition: background-color .15s; }
 .swd6 .tecla.menor { min-height: 28px; font-size: 1rem; padding: 3px 9px; }
+.swd6-vehiculo .tecla { --tecla: #3a2410; --tecla-tinta: #ffd7a6; --sw-lampara: radial-gradient(85% 120% at 50% 42%, #ff9d3c40, transparent 70%); }
+.swd6:not(.swd6-vehiculo) .tecla.menor:not(.pulsada) { --tecla: #394348; --tecla-tinta: #f0efe6; --sw-lampara: none; }
 .swd6 :is(.tecla.fuego, .tecla.peligro, .form-footer button.default, .form-footer button[autofocus]) { --cara: #ab2a19; color: #fff; --sw-lampara: radial-gradient(85% 120% at 50% 42%, #ff7a5247, transparent 70%); }
 .swd6 .tecla:is(.ambar, .pulsada) { --cara: #f0a21c; color: #1f1500; }
 .swd6 .tecla.azul { --cara: #66b2e2; color: #04202f; }
@@ -71,9 +79,8 @@
 .swd6 :is(.tecla, .form-footer button, .luz, .marcador button, .cantidad button, .pestanas button):not(:disabled):active { box-shadow: inset 0 2px 4px #0009; }
 @media (hover: hover) {
   .swd6 :is(.tecla, .form-footer button, .luz, .marcador button, .cantidad button, .pestanas button):not(:disabled, .activa):hover { filter: brightness(1.13); }
-  .swd6 .anadir:hover { background: var(--tecla); color: var(--tecla-tinta); }
   .swd6 .mini:hover { opacity: 1; }
-  .swd6 .atributo h3 > button:not(:disabled, .mas):hover { color: var(--sw-amarillo); }
+  .swd6 .atributo h3 > button:not(:disabled, .mas):hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
   .swd6 :is(.hab, .nombre-obj):hover { text-decoration: underline; text-underline-offset: 3px; }
 }
 .swd6 .enlace { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; min-height: 24px; }
@@ -98,16 +105,9 @@
 .swd6 .ico:is(.suma, .resta) { width: 11px; height: 11px; background: linear-gradient(currentColor 0 0) center / 100% 3px no-repeat; }
 .swd6 .ico.suma { background: linear-gradient(currentColor 0 0) center / 100% 3px no-repeat, linear-gradient(currentColor 0 0) center / 3px 100% no-repeat; }
 .swd6 .ico.pencil { mask-image: url("../icons/ui/pencil.svg"); }
-.swd6 .ico:is(.esquivar, .dodging) { mask-image: url("../icons/ui/dodging.svg"); }
-.swd6 .ico.bloquear { mask-image: url("../icons/ui/shield.svg"); }
-.swd6 .ico.bloquearDesarmado { mask-image: url("../icons/ui/fist.svg"); }
-.swd6 .ico.espadas { mask-image: url("../icons/ui/light-sabers.svg"); }
-.swd6 .ico.run { mask-image: url("../icons/ui/run.svg"); }
 .swd6 .ico.medical-pack { mask-image: url("../icons/ui/medical-pack.svg"); }
 .swd6 .ico.steering-wheel { mask-image: url("../icons/ui/steering-wheel.svg"); }
-.swd6 .ico.energy-shield { mask-image: url("../icons/ui/energy-shield.svg"); }
 .swd6 .ico.star-swirl { mask-image: url("../icons/ui/star-swirl.svg"); }
-.swd6 .ico.rolling-dices { mask-image: url("../icons/ui/rolling-dices.svg"); }
 .swd6 .ico.crosshair { mask-image: url("../icons/ui/crosshair.svg"); }
 .swd6 .ico.knapsack { mask-image: url("../icons/ui/knapsack.svg"); }
 .swd6 .ico.open-book { mask-image: url("../icons/ui/open-book.svg"); }
@@ -115,85 +115,97 @@
 .swd6 .ico.target-laser { mask-image: url("../icons/ui/target-laser.svg"); }
 .swd6 .ico.person { mask-image: url("../icons/ui/person.svg"); }
 
-/* ---------------- Cabecera de instrumentos ---------------- */
-.swd6 .cabina { display: grid; grid-template-columns: 104px minmax(0, 1fr) auto; gap: 14px 18px; padding: 16px 18px 0; background: var(--velo), var(--foto) var(--encuadre) / cover no-repeat, var(--sw-consola); color: #e9e8df; }
-/* Con escena, la parte alta queda despejada y se funde con la consola */
-.swd6-con-escenas .swd6:is(.swd6-persona, .swd6-vehiculo) .cabina { padding-top: var(--alto); background: linear-gradient(#0000 calc(var(--alto) - 54px), #0d1113c4 calc(var(--alto) + 6px), #0d1113f7 calc(var(--alto) + 83px)), var(--foto) var(--encuadre) / 100% auto no-repeat, var(--sw-consola); }
-.swd6-con-escenas .swd6-persona:has(.hoja.personaje) { --alto: 184px; }
-/* Franja del fuselaje: marcas rojas de caza rebelde, luces de pasillo imperial o escala del visor */
-.swd6 .cabina::after { content: ""; grid-column: 1 / -1; height: 14px; margin: 2px -18px 0; border-top: 2px solid #000; background: linear-gradient(90deg, var(--acento) 0 58%, transparent 0 59%, var(--acento) 0 66%, transparent 0 67%, var(--acento) 0 71%, transparent 0 72%, var(--acento) 0 74%, transparent 0) var(--casco); }
-.swd6.bando-pnj .cabina::after { background: linear-gradient(90deg, transparent 0 6px, #eef2ef 6px 26px, transparent 26px 34px, #eef2ef 34px 40px, transparent 40px) 12px 50% / 52px 4px repeat-x #060708; }
-.swd6.swd6-vehiculo .cabina::after { background: linear-gradient(90deg, #ff9d3c 0 2px, transparent 0) 18px 100% / 50px 10px repeat-x, linear-gradient(90deg, var(--junta) 0 1px, transparent 0) 18px 100% / 10px 5px repeat-x #000; border-top-color: transparent; }
-.swd6 .retrato { width: 104px; height: 104px; border: 8px solid #394146; border-image: var(--sw-marco); overflow: hidden; background: #000; align-self: start; }
-.swd6 .retrato img { width: 100%; height: 100%; object-fit: cover; object-position: top; border: 0; display: block; }
-.swd6 .identidad { display: grid; gap: 8px; align-content: start; min-width: 0; }
-.swd6 .cabina input.nombre { font: 700 2.2rem/1 var(--sw-rotulo); color: var(--sw-amarillo); background: none; border: 0; border-bottom: 1px solid transparent; padding: 2px 0; min-height: 0; border-radius: 0; text-overflow: ellipsis; }
-.swd6 .cabina input.nombre:is(:hover, :focus) { border-bottom-color: #6b7479; }
-.swd6 .subtitulo { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }
-.swd6 .subtitulo input { flex: 1 1 150px; width: auto; max-width: 320px; color: #e9e8df; background: #22292c; border-color: #3d464b; }
-.swd6 .subtitulo ::placeholder { color: #a9b0b2; }
-.swd6 .consola-salud { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 3px; padding: 3px; background: #000; border: 1px solid #394146; border-radius: 5px; }
+/* ---------------- Cabina ---------------- */
+.swd6 .dosel { width: 100%; aspect-ratio: 1100 / 198; margin-bottom: -2.4cqw; mask: linear-gradient(#000 84%, #0000); background: var(--dosel) 0 100% / 100% auto no-repeat, var(--foto) var(--encuadre) / cover no-repeat #000; }
+.swd6 .tablero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) var(--centro) minmax(0, 1fr); gap: 0 14px; padding: 0 16px 14px; flex: 1 0 auto; align-content: start;
+  grid-template-rows: auto auto auto auto auto 1fr auto;
+  grid-template-areas: "izq visor der" "izq identidad der" "izq aviso der" "izq salud der" "izq marcas der" "izq . der" "tiro tiro tiro"; }
+.swd6-vehiculo .tablero { grid-template-rows: auto auto 1fr auto; grid-template-areas: "izq visor der" "izq identidad marcas" "izq salud marcas" "tiro tiro tiro"; }
+.swd6 .hoja:not([data-vista=mando]) .tablero { grid-template-rows: auto auto 1fr; grid-template-areas: "salud visor marcas" "aviso identidad ." "cuerpo cuerpo cuerpo"; }
+.swd6 .visor { grid-area: visor; position: relative; justify-self: center; width: 100%; max-width: var(--centro); aspect-ratio: 1; margin-top: -8.4cqw; border: 11px solid #16191b; border-radius: 50%; background: radial-gradient(#3d2a16, #0a0705 72%); box-shadow: 0 0 0 2px var(--aro), 0 6px 14px #000a; overflow: hidden; display: block; }
+.swd6 .visor img { width: 100%; height: 100%; object-fit: cover; object-position: top; border: 0; display: block; }
+.swd6 .visor::after { content: ""; position: absolute; inset: 0; background: url("mira.svg") center / 100% 100% no-repeat; pointer-events: none; }
+.bando-pnj .visor { background: radial-gradient(#59646a, #0a0c0d 72%); }
+.bando-pnj .visor::after { filter: saturate(0) brightness(1.5); }
+.swd6 .identidad { grid-area: identidad; display: grid; gap: 7px; align-content: start; justify-items: center; min-width: 0; padding-top: 10px; text-align: center; }
+.swd6 input.nombre { font: 700 2.2rem/1 var(--sw-rotulo); font-size: clamp(1.2rem, calc(41rem / var(--letras, 1)), 2.2rem); color: var(--titulo); background: none; border: 0; border-bottom: 1px solid transparent; padding: 2px 0; min-height: 0; border-radius: 0; text-align: center; text-overflow: ellipsis; }
+.swd6 input.nombre:is(:hover, :focus) { border-bottom-color: #6b7479; }
+.swd6 .subtitulo { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 14px; width: 100%; }
+.swd6 .subtitulo input { flex: 1 1 110px; width: auto; min-width: 0; text-align: center; }
+.swd6 .aviso-penal { grid-area: aviso; margin: 8px 0 0; text-align: center; font-weight: 600; color: #ffd6cc; text-wrap: balance; }
+.swd6 .consola-salud { grid-area: salud; align-self: start; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px; margin-top: 10px; padding: 4px; background: #000; border-radius: 5px; box-shadow: var(--panel); }
 .swd6 .luz:nth-child(7) { grid-column: span 2; }
-.swd6 .luz { min-height: 30px; padding: 3px 4px; text-align: center; text-wrap: balance; --cara: #45150d; background: var(--cara); color: #efc3b8; border-radius: 3px; box-shadow: inset 0 0 0 1px #ffffff1f, inset 0 -2px 0 #0000004d; font: 700 1rem/1 var(--sw-rotulo); transition: background-color .15s; }
+.swd6 .luz { min-height: 28px; padding: 2px 4px; text-align: center; text-wrap: balance; --cara: #45150d; background: var(--cara); color: #efc3b8; border-radius: 3px; box-shadow: inset 0 0 0 1px #ffffff1f, inset 0 -2px 0 #0000004d; font: 700 1rem/1 var(--sw-rotulo); transition: background-color .15s; }
 .swd6 .luz.ambar { --cara: #40300a; color: #ecd59f; }
 .swd6 .luz.encendida { --cara: #ff5a3c; background: var(--sw-lampara), var(--cara); color: #1c0400; }
 .swd6 .luz.ambar.encendida { --cara: var(--sw-ambar); color: #1f1500; }
-.swd6 .marcadores { display: grid; gap: 6px; align-content: start; }
-.swd6 .marcador { display: flex; align-items: center; justify-content: space-between; gap: 14px; font: 700 1.05rem/1 var(--sw-rotulo); }
+.swd6 .marcadores { grid-area: marcas; display: grid; gap: 4px; align-content: start; margin-top: 11px; }
+.swd6 .marcador { display: flex; align-items: center; justify-content: space-between; gap: 6px; font: 700 1.05rem/1 var(--sw-rotulo); }
 .swd6 .marcador > div { display: flex; align-items: center; gap: 3px; }
 .swd6 .marcador button { width: 28px; height: 28px; background: #394348; border: 2px solid #0b0d0e; border-radius: 4px; box-shadow: var(--sw-canto); }
-.swd6 .marcador .led { width: 3.6em; text-align: right; min-height: 28px; }
-.swd6 .turno { display: flex; gap: 6px; }
+.swd6 .marcador .led { width: 3.2em; text-align: right; min-height: 28px; }
+.swd6 .turno { display: flex; flex-wrap: wrap; gap: 6px; }
 .swd6 .turno .tecla { flex: 1; min-height: 30px; font-size: 1rem; white-space: nowrap; }
 .swd6 .turno .tecla:not(.pulsada) { --tecla: #394348; --cara: #394348; --sw-lampara: none; color: #f0efe6; }
 .swd6 .turno .tecla.azul.pulsada { --cara: #66b2e2; color: #04202f; }
-.swd6 .aviso-penal { grid-column: 1 / -1; margin: 0; max-width: none; font-weight: 600; color: #ffd6cc; }
 
-.swd6 .pestanas { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 3px; padding: 5px 18px; background: #0b0d0e; border-bottom: 1px solid #000; }
-.swd6 .pestanas button { flex: 1 0 auto; min-height: 36px; padding: 5px 11px; border-radius: 3px; background: #30383c; color: #dfe1d8; box-shadow: var(--sw-canto); font: 700 1.15rem/1 var(--sw-rotulo); transition: background-color .15s; }
+.swd6 .pestanas { position: sticky; bottom: 0; z-index: 5; display: flex; flex-wrap: wrap; gap: 5px; padding: 8px 16px; background: linear-gradient(#0000, #000 40%), var(--sw-consola); border-top: 2px solid #000; box-shadow: 0 -1px 0 var(--aro); }
+.swd6 .pestanas button { flex: 1 0 auto; min-height: 38px; padding: 5px 11px; border: 2px solid #000; border-radius: 4px; background: #30383c; color: #dfe1d8; box-shadow: var(--sw-canto); font: 700 1.15rem/1 var(--sw-rotulo); transition: background-color .15s; }
 .swd6 .pestanas .ico { width: 17px; height: 17px; }
 .swd6 .pestanas .activa { background: radial-gradient(70% 130% at 50% 40%, #fffef2, #f3e9c0); color: #16181a; }
-.swd6 .cuerpo { padding: 16px 18px 28px; }
+.swd6 .cuerpo { grid-area: cuerpo; padding: 18px 0 10px; min-width: 0; }
+.swd6 .hoja[data-vista=mando] .cuerpo { display: none; }
 .swd6 .hoja-tab { display: none; }
 .swd6 .hoja-tab.activa { display: grid; gap: 14px; }
 
 /* ---------------- Atributos y habilidades ---------------- */
-.swd6 .barra { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; }
-.swd6 .barra input { flex: 1 1 200px; max-width: 320px; width: auto; }
-.swd6 .atributos { columns: 250px 3; column-gap: 14px; }
-.swd6 .atributo { break-inside: avoid; background: var(--placa); border: 1px solid var(--junta); border-radius: 4px; box-shadow: inset 0 1px 0 #ffffff40; margin: 0 0 14px; overflow: hidden; }
-.swd6 .atributo h3 { display: flex; align-items: center; gap: 6px; padding: 6px 6px 6px 10px; background: var(--sw-instrumento); color: #f0efe6; }
-.swd6 .atributo h3 > button:first-child { flex: 1; justify-content: flex-start; font: 700 1.4rem/1 var(--sw-rotulo); min-height: 28px; }
-.swd6 .atributo ul { list-style: none; margin: 0; padding: 4px 0; }
-.swd6 .atributo li { display: flex; align-items: center; margin: 0; padding-inline: 10px 4px; min-height: 28px; position: relative; }
-.swd6 .atributo li + li { border-top: 1px solid color-mix(in srgb, var(--junta) 45%, transparent); }
-.swd6 .atributo li.especial { padding-inline-start: 26px; }
+.swd6 :is(.columna-0, .columna-1) { align-content: start; gap: 9px !important; padding-top: 2px; min-width: 0; }
+.swd6 .columna-0 { grid-area: izq; } .swd6 .columna-1 { grid-area: der; }
+.swd6 .columna-1 > .tecla.menor { min-height: 30px; }
+.swd6 .atributo { background: var(--placa); border-radius: 5px; box-shadow: var(--panel); margin: 2px 3px; padding: 0 10px 6px; }
+.swd6 .atributo h3 { display: flex; align-items: center; gap: 6px; padding: 5px 0 4px; border-bottom: 1px solid var(--junta); color: var(--titulo); }
+.swd6 .atributo h3 > :is(button, span):first-child { flex: 1; justify-content: flex-start; font: 700 1.35rem/1 var(--sw-rotulo); min-height: 28px; display: flex; align-items: center; }
+.swd6 .atributo ul { list-style: none; margin: 0; padding: 3px 0 0; }
+.swd6 .atributo li { display: flex; align-items: center; margin: 0; min-height: 21px; color: var(--tinta-2); }
+.swd6 .atributo li.especial { padding-inline-start: 14px; }
+.swd6 .atributo li.mejorada { color: var(--tinta); }
+.swd6 .atributo li.mejorada b { color: var(--realce); }
 .swd6 [hidden] { display: none; }
-.swd6 .hab { flex: 1; justify-content: space-between; min-width: 0; padding: 4px 0; line-height: 1.25; }
+.swd6 .hab { flex: 1; justify-content: space-between; min-width: 0; min-height: 21px; padding: 0; line-height: 1.25; }
 .swd6 .hab span { overflow-wrap: anywhere; }
 .swd6 .hab b { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
-.swd6 .mejorada .hab b { font-weight: 850; }
-.swd6 .mini { width: 24px; height: 26px; opacity: .55; flex: none; }
+.swd6 .mini { width: 24px; height: 21px; opacity: .45; flex: none; margin-inline-end: -6px; }
+.swd6 .mini .ico { width: 13px; height: 13px; }
+.swd6 h3 .mini { margin: 0; height: 28px; }
 .swd6 .mini:focus-visible { opacity: 1; }
 .swd6 .mas { flex: none; margin-inline-start: 6px; min-width: 32px; height: 24px; background: #ab2a19; box-shadow: var(--sw-canto); color: #fff; font-weight: 700; font-size: .8125rem; }
 .swd6 .atributo h3 .mas { font: 700 .8125rem/1 var(--sw-texto); }
-.swd6 .anadir { width: 100%; min-height: 30px; font-weight: 600; font-size: .8125rem; border-top: 1px solid var(--junta); border-radius: 0; }
-
 /* ---------------- Listas de objetos ---------------- */
-/* Bancada: teclas grandes encajadas en un bastidor negro */
-.swd6 .botonera { display: grid; grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); gap: 4px; padding: 3px; background: #0b0d0e; border: 13px solid #394146; border-image: var(--sw-marco); box-shadow: 0 2px 3px #0006; }
-.swd6 .botonera .tecla { display: grid; grid-template-columns: auto 1fr; gap: 6px 7px; align-content: space-between; min-height: 66px; padding: 7px 8px; border: 0; }
-.swd6 .botonera .ico { width: 20px; height: 20px; align-self: start; }
-.swd6 .botonera .tecla > span { align-self: center; }
-.swd6 .botonera .led { grid-column: 1 / -1; font-size: 1rem; text-align: end; }
-.swd6 .botonera .tecla:not(:has(.led)) { align-content: center; }
+/* Consola de tiro: reacciones a la izquierda, armas a la derecha, en un bastidor atornillado */
+.swd6 .consola-tiro.activa { grid-area: tiro; margin-top: 14px; display: grid; grid-template-columns: minmax(250px, 5fr) minmax(0, 8fr); gap: 5px 10px; padding: 3px; background: #0b0d0e; border: 13px solid #394146; border-image: var(--sw-marco); box-shadow: 0 2px 3px #0006; align-items: start; }
+.swd6 .teclado { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+.swd6 .teclado .tecla { justify-content: space-between; gap: 4px; min-height: 40px; padding: 3px 6px 3px 9px; border: 0; border-radius: 3px; line-height: .95; }
+.swd6 .teclado .led { flex: none; }
+.swd6 .teclado .led { font-size: .9rem; padding: 3px 6px; }
+.swd6 .teclado .ico { width: 20px; height: 20px; }
+.swd6-vehiculo .teclado { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.swd6 .canones { list-style: none; margin: 0; padding: 0; }
+.swd6 .canon { display: flex; align-items: center; gap: 4px 12px; margin: 0; padding: 4px 0 4px 4px; min-height: 54px; }
+.swd6 .canon + .canon { border-top: 1px solid var(--junta); }
+.swd6 .canon > img { width: 38px; height: 38px; border: 0; object-fit: cover; }
+.swd6 .canon .nombre-obj { flex: 1 1 120px; }
+.swd6 .canon .nombre-obj strong { font: 700 1.3rem/1.05 var(--sw-rotulo); }
+.swd6 .canon .dato { min-width: 0; justify-items: end; }
+.swd6 .canon .dato .led { font-size: 1.05rem; min-width: 4.4em; text-align: right; }
+.swd6 .canon .fuego { min-height: 46px; padding-inline: 20px; font-size: 1.3rem; border: 0; border-radius: 3px; }
+.swd6 .consola-tiro .defensas { grid-column: 1 / -1; padding: 4px; }
 .swd6 .defensas { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0; max-width: none; }
 .swd6 .titulo-lista { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-top: 8px; }
-.swd6 .titulo-lista h3 { font-size: 1.5rem; margin-inline-end: auto; }
+.swd6 .titulo-lista h3 { font-size: 1.5rem; color: var(--titulo); margin-inline-end: auto; }
 .swd6 .titulo-lista p { margin: 0; }
 .swd6 .creditos { display: flex; align-items: center; gap: 8px; font-weight: 600; }
 .swd6 .creditos .led { width: 7.5em; }
-.swd6 .objetos { list-style: none; margin: 0; padding: 0; border: 1px solid var(--junta); border-radius: 3px; background: var(--placa); }
+.swd6 .objetos { list-style: none; margin: 2px 3px; padding: 0; border-radius: 5px; background: var(--placa); box-shadow: var(--panel); }
 .swd6 .objeto { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; margin: 0; padding: 7px 10px 7px 7px; }
 .swd6 .objeto + .objeto { border-top: 1px solid var(--junta); }
 .swd6 .objeto > img { width: 38px; height: 38px; border: 1px solid #000; border-radius: 2px; background: var(--sw-instrumento); flex: none; object-fit: cover; }
@@ -215,7 +227,7 @@
 
 /* ---------------- Ilustraciones de los manuales ---------------- */
 /* Las figuras van recortadas: se apoyan en el propio panel, sin marco. Los recuadros pequeños llevan un gris medio que separa tanto lo claro como lo oscuro. */
-.swd6 .retrato, .swd6 .objeto > img, .tarjeta .blancos img { background: linear-gradient(#8a959a, #566166); }
+.swd6 :is(.objeto, .canon) > img, .tarjeta .blancos img { background: linear-gradient(#8a959a, #566166); }
 .swd6 figure.lamina { margin: 0; display: grid; place-items: end center; }
 .swd6 figure.lamina img { display: block; max-width: 100%; max-height: 460px; object-fit: contain; border: 0; }
 .swd6-vehiculo figure.lamina { place-items: center; aspect-ratio: 1; padding: 10px; border: 2px solid var(--junta); background: url("reticula.svg") center / 100% 100% no-repeat; }
@@ -224,15 +236,15 @@
 @container hoja (min-width: 540px) {
   .swd6 .con-lamina.activa, .swd6-objeto .con-lamina { grid-template-columns: minmax(0, 1fr) minmax(200px, 34%); align-items: start; }
   .swd6 .con-lamina > * { grid-column: 1; min-width: 0; }
-  .swd6 .con-lamina > figure.lamina { grid-column: 2; grid-row: 1 / span 30; position: sticky; top: 52px; }
+  .swd6 .con-lamina > figure.lamina { grid-column: 2; grid-row: 1 / span 30; position: sticky; top: 12px; }
 }
 
 /* ---------------- Fuerza, ficha y creación ---------------- */
 .swd6 .fuerza-cabecera { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; }
 .swd6 .fuerza-cabecera .peligro { margin-inline-start: auto; }
-.swd6 .fuerza-cabecera .marcador button { color: #f0efe6; }
 .swd6 .fuerza-habilidades { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 10px; }
-.swd6 .fuerza-habilidades .atributo { margin: 0; }
+.swd6 .fuerza-habilidades .atributo { padding-bottom: 0; }
+.swd6 .fuerza-habilidades h3 { border: 0; }
 .swd6 .datos, .swd6 .dos, .swd6 .angulos { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px 14px; align-items: end; }
 .swd6 .dos { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .swd6 .angulos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -244,12 +256,12 @@
 .swd6 prose-mirror.active { min-height: 240px; }
 .swd6 .editor-content { color: var(--tinta); }
 .swd6 .reparto-dados { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-.swd6 .reparto-dados > div { background: var(--sw-instrumento); color: #f0efe6; padding: 9px 14px; border: 1px solid #000; border-radius: 3px; min-width: 170px; }
+.swd6 .reparto-dados > div { background: var(--sw-instrumento); color: #f0efe6; padding: 9px 14px; border-radius: 5px; box-shadow: var(--panel); min-width: 170px; }
 .swd6 .reparto-dados p { margin: 5px 0 4px; }
 .swd6 .reparto-dados .bien small { color: var(--sw-azul); font-weight: 650; }
 .swd6 .reparto-dados .mal small { color: #ff8b73; font-weight: 650; }
 .swd6 .avisos { margin: 0; padding-inline-start: 20px; }
-.swd6 .tabla { width: 100%; border-collapse: collapse; margin: 0; background: none; border: 1px solid var(--junta); }
+.swd6 .tabla { width: 100%; border-collapse: collapse; margin: 0; background: var(--placa); border: 1px solid var(--junta); }
 .swd6 .tabla :is(th, td) { padding: 5px 10px; text-align: start; border-bottom: 1px solid color-mix(in srgb, var(--junta) 45%, transparent); font-variant-numeric: tabular-nums; background: none; color: inherit; text-shadow: none; }
 .swd6 .tabla th { background: var(--sw-instrumento); color: #f0efe6; font: 700 1.05rem/1.2 var(--sw-rotulo); }
 .swd6 .mejoras { columns: 230px; column-gap: 18px; }
@@ -258,24 +270,34 @@
 .swd6 .mejoras label { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 2px 0; }
 .swd6 .mejoras input { width: 70px; flex: none; min-height: 26px; text-align: center; }
 
-/* ---------------- Computadora de puntería ---------------- */
+/* ---------------- Ordenador de puntería ---------------- */
+.swd6-vehiculo .dosel { aspect-ratio: 1100 / 236; margin-bottom: -3cqw; }
 .swd6-vehiculo .pestanas .activa { background: radial-gradient(70% 130% at 50% 40%, #ffd49a, #ff9d3c); color: #1c0d00; }
-.swd6-vehiculo .cabina input.nombre { color: #ff9d3c; }
-.swd6 .puntero { display: grid; grid-template-columns: minmax(300px, 1.15fr) minmax(230px, 1fr); gap: 22px; align-items: start; }
-.swd6 .mira { position: relative; aspect-ratio: 1; border: 2px solid var(--junta); display: grid; grid-template: 1fr 1.3fr 1fr / 1fr 1.3fr 1fr; place-items: center; background: url("reticula.svg") center / 100% 100% no-repeat #060403; }
-.swd6 .nave .mira { background: url("reticula.svg") center / 100% 100% no-repeat, linear-gradient(#060403a6 0 0), url("arte/estrellas.webp") center / cover #060403; }
-.swd6 .mira > img { mix-blend-mode: lighten; grid-area: 2 / 2; width: 72%; aspect-ratio: 1; object-fit: contain; border: 0; }
-.swd6 .arco { display: grid; justify-items: center; gap: 4px; font: 700 1.05rem/1 var(--sw-rotulo); color: var(--tinta); background: #060403; padding: 5px 8px; }
-.swd6 .arco .led { width: 2.6em; font-size: 1.25rem; text-align: center; }
-.swd6 .frontal { grid-area: 1 / 2; } .swd6 .izquierdo { grid-area: 2 / 1; } .swd6 .derecho { grid-area: 2 / 3; } .swd6 .trasero { grid-area: 3 / 2; }
-.swd6 .lecturas { display: grid; gap: 10px; }
-.swd6 .lecturas p { margin: 0; }
+/* La nave en el centro del visor y sus escudos en los cuatro ángulos */
+.swd6-vehiculo .visor { background: url("reticula.svg") center / 104% 104% no-repeat #060403; }
+.swd6-vehiculo .nave .visor { background: url("reticula.svg") center / 104% 104% no-repeat, linear-gradient(#060403a6 0 0), var(--cielo) center / cover #060403; }
+.swd6-vehiculo .visor > button { position: absolute; inset: 25%; border-radius: 50%; }
+.swd6-vehiculo .visor img { object-fit: contain; object-position: center; }
+.swd6 .arco { position: absolute; z-index: 1; display: grid; justify-items: center; gap: 1px; font: 700 .95rem/1 var(--sw-rotulo); color: var(--tinta); text-shadow: 0 0 3px #000, 0 0 3px #000; }
+.swd6 .arco input.led { width: 2.4em; min-height: 26px; padding: 3px; text-align: center; }
+.swd6 .frontal { top: 5%; left: 50%; translate: -50%; } .swd6 .trasero { bottom: 5%; left: 50%; translate: -50%; flex-direction: column-reverse; }
+.swd6 .izquierdo { left: 4%; top: 50%; translate: 0 -50%; } .swd6 .derecho { right: 4%; top: 50%; translate: 0 -50%; }
+.swd6-vehiculo .atributo > :is(p, .campo) { margin: 8px 0 4px; }
 .swd6 :is(.velocidades, .sensores) { list-style: none; margin: 0; padding: 0; }
-.swd6 .velocidades li { display: flex; justify-content: space-between; margin: 0; padding: 5px 0; border-bottom: 1px solid color-mix(in srgb, var(--junta) 55%, transparent); font-variant-numeric: tabular-nums; }
-.swd6 .velocidades .fuera { color: var(--tinta-2); text-decoration: line-through; }
-.swd6 .sensores li { display: grid; grid-template-columns: 110px 1fr; gap: 8px; margin: 0 0 5px; }
+.swd6 .velocidades b { text-align: end; }
+.swd6 .atributo .velocidades li { justify-content: space-between; gap: 14px; min-height: 27px; color: var(--tinta); font-variant-numeric: tabular-nums; }
+.swd6 .velocidades li.fuera { color: var(--tinta-2); text-decoration: line-through; }
+.swd6 .sensores li { display: grid; grid-template-columns: 110px 1fr; gap: 8px; margin: 4px 0; }
 .swd6 .generica { display: flex; gap: 10px; align-items: center; }
 .swd6 .generica .led { flex: none; }
+
+/* ---------------- Objetos ---------------- */
+.swd6-objeto .cabina { position: relative; display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 16px; align-items: end; padding: 0 18px 4px; margin-top: calc(-60px - 1cqw); }
+.swd6-objeto .visor { grid-area: auto; width: 104px; margin: 0; border-width: 7px; }
+.swd6-objeto .identidad { grid-area: auto; justify-items: start; text-align: start; padding: 0; gap: 4px; }
+.swd6-objeto input.nombre { font-size: clamp(1.4rem, calc(68rem / var(--letras, 1)), 2.2rem); text-align: start; text-shadow: 0 1px 4px #000; }
+.swd6-objeto .subtitulo { justify-content: flex-start; }
+.swd6-objeto .cuerpo { padding: 14px 18px 24px; }
 
 /* ---------------- Diálogos ---------------- */
 .swd6-dialogo form { display: grid; gap: 14px; padding: 14px 16px 16px; }
@@ -283,18 +305,20 @@
 .swd6-dialogo .dialog-content p { margin: 0; }
 .swd6-dialogo .form-footer { display: flex; gap: 8px; margin: 0; }
 .swd6-dialogo .form-footer button { flex: 1; min-height: 40px; font-size: 1.3rem; justify-content: center; }
-.swd6-dialogo .visor { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: center; background: var(--sw-consola) padding-box; color: #e9e8df; border: 13px solid #394146; border-image: var(--sw-marco); box-shadow: 0 2px 3px #0006; padding: 6px 12px 6px 6px; }
+.swd6-dialogo .lector { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px; align-items: center; background: var(--sw-consola) padding-box; color: #e9e8df; border: 13px solid #394146; border-image: var(--sw-marco); box-shadow: 0 2px 3px #0006; padding: 6px 12px 6px 6px; }
+/* Al atacar, el visor fija el blanco */
+.swd6-dialogo .lector:has(.visor) { grid-template-columns: 116px auto minmax(0, 1fr); }
+.swd6-dialogo .lector .visor { grid-area: auto; width: 116px; margin: 0; border-width: 6px; }
 /* Ventanilla: la escena que ambienta el salto o el uso de la Fuerza */
-.swd6-dialogo .ventanilla { display: none; height: 128px; border: 13px solid #394146; border-image: var(--sw-marco); box-shadow: 0 2px 3px #0006; background: var(--escena-salto, none) 50% 45% / cover padding-box #000; }
-.swd6-con-escenas .swd6-dialogo .ventanilla { display: block; }
-.swd6-dialogo .ventanilla.fuerza { background-image: var(--escena-poder, none); }
-.swd6-dialogo .visor .led { font-size: 1.9rem; padding: 10px 12px; min-width: 5.2em; text-align: right; }
+.swd6-dialogo .ventanilla { aspect-ratio: 1100 / 236; margin: -14px -16px 0; background: url("arte/dosel-rebelde.webp") 0 0 / 100% 100% no-repeat, var(--escena-salto, var(--cielo)) 50% 45% / cover #000; }
+.swd6-dialogo .ventanilla.fuerza { background-image: url("arte/dosel-rebelde.webp"), var(--escena-poder, var(--cielo)); }
+.swd6-dialogo .lector .led { font-size: 1.9rem; padding: 10px 12px; min-width: 5.2em; text-align: right; }
 .swd6-dialogo .tecla { justify-self: start; }
 .swd6-dialogo .efecto { max-height: 200px; overflow-y: auto; }
 
 .swd6-dialogo :is(.lectura, .paso) { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; font-weight: 600; }
 .swd6-dialogo .paso .led { font-size: 1.5rem; }
-.swd6 .reparto { width: 100%; margin: 0; border-collapse: collapse; background: none; border: 1px solid var(--junta); }
+.swd6 .reparto { width: 100%; margin: 0; border-collapse: collapse; background: var(--placa); border: 1px solid var(--junta); }
 .swd6 .reparto :is(th, td) { padding: 6px 10px; text-align: start; color: var(--tinta); background: none; text-shadow: none; border-bottom: 1px solid color-mix(in srgb, var(--junta) 45%, transparent); }
 .swd6 .reparto th { background: var(--sw-instrumento); color: #f0efe6; font: 700 1.05rem/1.2 var(--sw-rotulo); }
 .swd6 .reparto input { width: 80px; }
@@ -303,23 +327,22 @@
 .chat-message.swd6-mensaje { background: #0b0d0e; color: #e9e8df; border: 1px solid #394146; border-radius: 3px; padding: 7px; }
 .swd6-mensaje .message-header { color: #b9bfbf; }
 .swd6-mensaje .message-header .message-sender { color: #f3f1e6; font: 700 1.1rem/1.1 var(--sw-rotulo); }
-.tarjeta { font: 400 .875rem/1.4 var(--sw-texto); color: #e9e8df; background: var(--sw-consola) padding-box; border: 9px solid #394146; border-image: var(--sw-marco); overflow: hidden; padding-bottom: 10px; }
-.tarjeta > header { display: flex; align-items: center; gap: 8px; background: #000; padding: 7px 10px; border-bottom: 3px solid #5c6b73; }
-.swd6-con-escenas .tarjeta:is(.dano, .luz, .oscuro) > header { min-height: 72px; align-items: end; background: linear-gradient(#0000 25%, #000c), linear-gradient(90deg, #0009 20%, #0000 70%), var(--foto) var(--encuadre) / cover #000; }
-.tarjeta.dano { --foto: var(--escena-dano, none); --encuadre: 50% 40%; }
-.tarjeta.luz { --foto: var(--escena-luz, none); --encuadre: 50% 45%; }
-.tarjeta.oscuro { --foto: var(--escena-oscuro, none); --encuadre: 50% 60%; }
+.tarjeta { --cielo: url("arte/estrellas.webp"); --junta: #333d42; font: 400 .875rem/1.4 var(--sw-texto); color: #e9e8df; background: #0c0f10; border-radius: 5px; margin: 3px; box-shadow: 0 0 0 2px #000, 0 0 0 3px #59646a; overflow: hidden; padding-bottom: 10px; }
+.tarjeta > header { display: flex; align-items: center; gap: 8px; padding: 9px 10px 7px; border-bottom: 1px solid var(--junta); }
+/* Con escena, el título se apoya en el borde inferior del parabrisas */
+.swd6-con-escenas .tarjeta:is(.ataque, .dano, .luz, .oscuro) > header { min-height: 104px; align-items: end; border: 0; background: linear-gradient(#0000 38%, #0c0f10 94%), var(--foto) var(--encuadre) / cover #000; }
+.tarjeta.ataque { --foto: var(--escena-especie, none); --encuadre: 50% 30%; }
+.tarjeta.dano { --foto: var(--escena-dano, none); --encuadre: 50% 34%; }
+.tarjeta.luz { --foto: var(--escena-luz, none); --encuadre: 50% 35%; }
+.tarjeta.oscuro { --foto: var(--escena-oscuro, none); --encuadre: 50% 45%; }
 .tarjeta > header img { width: 28px; height: 28px; border: 0; flex: none; object-fit: cover; }
-.tarjeta h4 { font: 700 1.3rem/1.05 var(--sw-rotulo); color: var(--sw-amarillo); margin: 0; flex: 1; min-width: 0; overflow-wrap: anywhere; border: 0; text-shadow: none; }
+.tarjeta h4 { font: 700 1.45rem/1 var(--sw-rotulo); color: var(--sw-amarillo); margin: 0; flex: 1; min-width: 0; overflow-wrap: anywhere; border: 0; text-shadow: none; }
 .tarjeta > header > span { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.tarjeta.acierto > header { border-bottom-color: #3f8fc4; }
-.tarjeta:is(.fallo, .dano, .oscuro) > header { border-bottom-color: var(--sw-rojo); }
-.tarjeta.luz > header { border-bottom-color: #3f8fc4; }
 .tarjeta .led { font-family: var(--sw-digital); font-weight: 700; color: var(--sw-led); }
 .tarjeta > :not(header, footer) { margin: 0; padding: 0 10px; }
 .tarjeta > :not(header) { margin-top: 8px; }
 .tarjeta > .resultado { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 12px; align-items: center; margin-top: 10px; }
-.tarjeta .resultado .led { font-size: 2.1rem; line-height: 1; background: var(--sw-visor), var(--sw-led-fondo); border: 1px solid #000; border-radius: 2px; box-shadow: inset 0 2px 4px #000; padding: 9px 10px; min-width: 2.35em; text-align: right; }
+.tarjeta .resultado .led { font-size: 2.7rem; line-height: 1; background: var(--sw-visor), var(--sw-led-fondo); border: 1px solid #000; border-radius: 2px; box-shadow: inset 0 2px 4px #000; padding: 9px 10px; min-width: 2.35em; text-align: right; }
 .tarjeta .dados { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; font-weight: 600; }
 .tarjeta .dados i { font-style: normal; font-weight: 700; width: 25px; height: 25px; display: grid; place-items: center; background: #dcded8; color: #16181a; border-radius: 3px; box-shadow: var(--sw-canto); font-variant-numeric: tabular-nums; }
 .tarjeta .dados .salvaje { background: var(--sw-rojo); color: #fff; }
@@ -351,7 +374,7 @@
 .tarjeta .cuerpo-texto :is(p, ul) { margin: 0 0 .5em; }
 .tarjeta footer { display: flex; flex-wrap: wrap; gap: 6px; padding: 0 10px; }
 .tarjeta footer:not(:has(button)) { display: none; }
-.tarjeta button { font: 700 1.05rem/1 var(--sw-rotulo); color: #f0efe6; background: #394348; border: 2px solid #000; border-radius: 4px; min-height: 34px; height: auto; width: auto; padding: 5px 10px; margin: 0; cursor: pointer; box-shadow: var(--sw-canto); }
+.tarjeta button { font: 700 1.1rem/1 var(--sw-rotulo); color: #f0efe6; background: #394348; border: 2px solid #000; border-radius: 4px; min-height: 34px; height: auto; width: auto; padding: 5px 10px; margin: 0; cursor: pointer; box-shadow: var(--sw-canto); }
 .tarjeta footer button { flex: 1 1 auto; }
 .tarjeta button.principal { background: radial-gradient(85% 120% at 50% 42%, #ff7a5247, transparent 70%), #ab2a19; color: #fff; }
 @media (hover: hover) { .tarjeta button:not([aria-busy]):hover { filter: brightness(1.13); } }
@@ -371,12 +394,20 @@
 @media (hover: hover) { :is(#sidebar-tabs button.ui-control, #scene-controls button.ui-control, .dialog:not(.swd6) .form-footer button, .elfonochasis-soporte .window-content button):not(:disabled):hover { filter: brightness(1.13); } }
 
 /* ---------------- Tamaños ---------------- */
-@container hoja (max-width: 700px) {
-  .swd6 .cabina { grid-template-columns: 76px minmax(0, 1fr); }
-  .swd6 .retrato { width: 76px; height: 76px; }
-  .swd6 .marcadores { grid-column: 1 / -1; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 6px 24px; }
-  .swd6 .puntero { grid-template-columns: minmax(0, 1fr); }
+@container hoja (max-width: 859px) {
+  .swd6 .tablero { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .swd6 .tablero, .swd6 .hoja:not([data-vista=mando]) .tablero { grid-template-rows: none; grid-template-areas: "visor visor" "identidad identidad" "aviso aviso" "salud marcas" "izq der" "tiro tiro" "cuerpo cuerpo"; }
+  .swd6 .hoja:not([data-vista=mando]) .tablero { grid-template-areas: "visor visor" "identidad identidad" "aviso aviso" "salud marcas" "cuerpo cuerpo"; }
+  .swd6 .identidad { width: 100%; max-width: 420px; justify-self: center; }
+  .swd6 .visor { max-width: calc(var(--centro) - 40px); }
+  .swd6-vehiculo .visor { max-width: var(--centro); }
+  .swd6 :is(.columna-0, .columna-1) { padding-top: 14px; }
+  .swd6 .consola-tiro.activa { grid-template-columns: minmax(0, 1fr); }
   .swd6 .detalle { padding-inline-start: 4px; }
+}
+@container hoja (max-width: 559px) {
+  .swd6 .canon { flex-wrap: wrap; }
+  .swd6 .tablero, .swd6 .hoja:not([data-vista=mando]) .tablero { grid-template-columns: minmax(0, 1fr); grid-template-areas: "visor" "identidad" "aviso" "salud" "marcas" "izq" "der" "tiro" "cuerpo"; }
 }
 @container hoja (max-width: 600px) { .swd6 .pestanas .ico { display: none; } }
 @media (prefers-reduced-motion: reduce) { .swd6 * { transition: none !important; } }

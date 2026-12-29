@@ -1,4 +1,4 @@
-<div class="visor"><span class="led" data-total>{{total}}</span><p>Parte de {{base}}{{#each mods}}<br>{{etiqueta}} {{codigo}}{{/each}}{{#if pf}}<br>Punto de Fuerza: se dobla{{/if}}</p></div>
+<div class="lector">{{#if ataque}}<div class="visor" aria-hidden="true"><img src="{{#if ataque.objetivos.length}}{{ataque.objetivos.0.img}}{{else}}{{ataque.img}}{{/if}}" alt=""></div>{{/if}}<span class="led" data-total>{{total}}</span><p>Parte de {{base}}{{#each mods}}<br>{{etiqueta}} {{codigo}}{{/each}}{{#if pf}}<br>Punto de Fuerza: se dobla{{/if}}</p></div>
 {{#if texto}}<p>{{texto}}</p>{{/if}}
 {{#if ataque}}
 {{#if ataque.resumen}}<p class="blanco">Objetivo: <strong>{{ataque.resumen}}</strong>{{#if ataque.distancia}}, a {{ataque.distancia}}{{/if}}</p>{{else}}<p class="blanco">Sin objetivo fijado. Se compara con la dificultad que elijas.</p>{{/if}}

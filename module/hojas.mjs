@@ -37,6 +37,7 @@ class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
   abiertos = new Set();
 
   #pintarPestanas() {
+    this.element.querySelector(".hoja").dataset.vista = this.tab;
     for (const n of this.element.querySelectorAll("[data-tab]")) {
       const on = n.dataset.tab === this.tab;
       n.classList.toggle("activa", on);
@@ -48,9 +49,9 @@ class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
     const ctx = await super._prepareContext(o), a = this.actor;
     const objetos = {};
     for (const i of [...a.items].sort((x, y) => x.sort - y.sort || porNombre(x, y))) (objetos[i.type] ??= []).push(i);
-    this.tab ??= this.pestanas[0].id;
+    if (!this.pestanas.some(p => p.id === this.tab)) this.tab = this.pestanas[0].id;
     return Object.assign(ctx, {
-      actor: a, system: a.system, lamina: lamina(a)?.lamina, editable: this.isEditable, dj: game.user.isGM, objetos, tipo: a.type,
+      actor: a, system: a.system, lamina: lamina(a)?.lamina, editable: this.isEditable, dj: game.user.isGM, objetos, vista: this.tab, tipo: a.type,
       pestanas: this.pestanas.map(p => ({ ...p, activa: p.id === this.tab })), tab: Object.fromEntries(this.pestanas.map(p => [p.id, p.id === this.tab ? "activa" : ""]))
     });
   }
@@ -104,7 +105,7 @@ class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
 
 export class HojaPersona extends HojaBase {
   static DEFAULT_OPTIONS = {
-    classes: ["swd6-persona"], position: { width: 860, height: 900 },
+    classes: ["swd6-persona"], position: { width: 1080, height: 940 },
     actions: {
       atributo(ev, b) { return T.tirarAtributo(this.actor, b.dataset.k, { rapido: ev.shiftKey }); },
       habilidad(ev, b) { return T.tirarHabilidad(this.actor, item(this, b), { rapido: ev.shiftKey }); },
@@ -140,8 +141,7 @@ export class HojaPersona extends HojaBase {
   modoMejora = false;
 
   get pestanas() {
-    const t = this.actor.type, l = [{ id: "habilidades", icono: "rolling-dices", label: "Habilidades" }, { id: "combate", icono: "crosshair", label: "Combate" }];
-    if (t !== "criatura") l.push({ id: "equipo", icono: "knapsack", label: "Equipo" });
+    const t = this.actor.type, l = [{ id: "mando", icono: "crosshair", label: t === "personaje" ? "Puesto de mando" : "Mando" }, { id: "equipo", icono: "knapsack", label: t === "criatura" ? "Armas y armadura" : "Equipo" }];
     if (t === "personaje" || this.actor.system.fuerza.percibe || this.actor.items.some(i => i.type === "poder")) l.push({ id: "fuerza", icono: "star-swirl", label: "Fuerza" });
     l.push({ id: "ficha", icono: "open-book", label: t === "personaje" ? "Historial" : "Notas" });
     if (t === "personaje") l.push({ id: "creacion", icono: "checklist", label: "Creación" });
@@ -159,6 +159,9 @@ export class HojaPersona extends HojaBase {
       const sueltas = suyas.filter(e => e.system.padre && !base.some(i => i.name === e.system.padre)).map(e => ({ ...fila(e), corto: e.name }));
       return { k, label: R.ATRIBUTOS[k], valor: s.atributos[k].valor, filas: [...filas, ...sueltas] };
     });
+    // Dos paneles, uno a cada lado del visor
+    const mitad = Math.ceil(c.atributos.length / 2);
+    c.columnas = [c.atributos.slice(0, mitad), c.atributos.slice(mitad)];
     c.mejora = this.modoMejora && pj && this.isEditable;
     c.pj = pj; c.criatura = a.type === "criatura";
     c.heridas = R.HERIDAS.slice(1).map((label, i) => ({ n: i + 1, label, on: s.salud.nivel === i + 1 }));
@@ -200,7 +203,7 @@ export class HojaPersona extends HojaBase {
 
 export class HojaVehiculo extends HojaBase {
   static DEFAULT_OPTIONS = {
-    classes: ["swd6-vehiculo"], position: { width: 800, height: 860 },
+    classes: ["swd6-vehiculo"], position: { width: 1000, height: 900 },
     actions: {
       async pilotar() { const q = await this.quien(this.actor.system.habilidad, "Pilotar"); return q && A.mover(q.actor, { vehiculo: this.actor, puntos: q.puntos }); },
       async esquivar() { const q = await this.quien(this.actor.system.habilidad, "Esquivar"); return q && A.esquivarVehiculo(this.actor, q.actor, q.puntos); },
@@ -225,7 +228,7 @@ export class HojaVehiculo extends HojaBase {
   static PARTS = { hoja: { template: `${RUTA}/templates/actor/vehiculo.hbs`, scrollable: [""] } };
 
   atmosfera = false;
-  get pestanas() { return [{ id: "puente", icono: "steering-wheel", label: this.actor.type === "nave" ? "Puente" : "Mandos" }, { id: "armas", icono: "target-laser", label: "Armas" }, { id: "tripulacion", icono: "person", label: "Tripulación" }, { id: "ficha", icono: "open-book", label: "Datos" }]; }
+  get pestanas() { return [{ id: "mando", icono: "steering-wheel", label: this.actor.type === "nave" ? "Puente" : "Mandos" }, { id: "armas", icono: "target-laser", label: "Armas" }, { id: "tripulacion", icono: "person", label: "Tripulación" }, { id: "ficha", icono: "open-book", label: "Datos" }]; }
 
   /** Quién realiza la acción: un tripulante o la tripulación genérica del manual. */
   async quien(habilidad, titulo, esp = "") {
@@ -258,6 +261,7 @@ export class HojaVehiculo extends HojaBase {
     c.escalas = opciones(R.ESCALAS, s.escala);
     c.habilidades = opciones(Object.fromEntries([["", "—"], ...CONFIG.SWD6.habilidades.filter(h => h.atributo === "mec").map(h => [h.nombre, h.nombre])]), s.habilidad);
     c.datos = [["clase", "Tipo"], ["tamano", "Tamaño"], ["tripulacion", "Tripulación"], ["pasajeros", "Pasajeros"], ["carga", "Capacidad de carga"], ...(c.nave ? [["autonomia", "Autonomía"], ["computadora", "Computadora de navegación"]] : [["cobertura", "Cobertura"], ["techo", "Techo de vuelo"]]), ["precio", "Precio"]].map(([k, label]) => ({ k, label, v: s[k] }));
+    c.resumen = [["Escala", R.ESCALAS[s.escala].label], ...c.datos.filter(d => ["tamano", "tripulacion", "pasajeros", "cobertura"].includes(d.k)).map(d => [d.label, d.v])].filter(d => d[1]).map(([label, v]) => ({ label, v }));
     c.notas = await enriquecer(s.notas, this.actor);
     return c;
   }

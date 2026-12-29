@@ -161,7 +161,6 @@ De [game-icons.net](https://game-icons.net), licencia [CC BY 3.0](https://creati
 - rocket-thruster: delapouite
 - rolling-dices: delapouite
 - rope-coil: delapouite
-- run: lorc
 - saber-and-pistol: delapouite
 - sailboat: delapouite
 - samus-helmet: delapouite
@@ -174,7 +173,6 @@ De [game-icons.net](https://game-icons.net), licencia [CC BY 3.0](https://creati
 - sentry-gun: lorc
 - shaking-hands: delapouite
 - sharp-smile: lorc
-- shield: sbed
 - skull-crossed-bones: lorc
 - sleepy: lorc
 - sling: delapouite
