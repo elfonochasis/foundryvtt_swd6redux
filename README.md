@@ -93,3 +93,6 @@ npm run packs       # compila src/packs en packs
 ```
 
 Licencia MIT para el código. Fuentes, iconos y procedencia de los datos en [CREDITOS.md](CREDITOS.md).
+
+Las capturas de `docs` se generan sin Foundry, con las plantillas reales y los datos de los compendios: `npm install --no-save handlebars jsdom playwright` y `node tools/capturas/capturar.mjs` (Chrome o Chromium; ruta en `CHROME` si no se encuentra). Qué se captura está en `tools/capturas/capturas.config.mjs`.
+
