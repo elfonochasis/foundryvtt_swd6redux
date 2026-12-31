@@ -132,8 +132,8 @@ export class HojaPersona extends HojaBase {
       mejorar(ev, b) { const d = b.dataset; return A.mejorar(this.actor, { item: item(this, b), atributo: d.atributo, fuerza: d.fuerza, movimiento: d.movimiento }); },
       modo() { this.modoMejora = !this.modoMejora; return this.render(); },
       creditos() { return A.creditosIniciales(this.actor); },
-      especie() { const i = this.actor.items.find(x => x.type === "especie"); return i ? i.sheet.render({ force: true }) : game.packs.get(`${SYS}.especies`)?.render(true); },
-      compendio(ev, b) { return game.packs.get(`${SYS}.${b.dataset.pack}`)?.render(true); }
+      especie() { const i = this.actor.items.find(x => x.type === "especie"); return i ? i.sheet.render({ force: true }) : game.packs.get(`${SYS}.especies`)?.render({ force: true }); },
+      compendio(ev, b) { return game.packs.get(`${SYS}.${b.dataset.pack}`)?.render({ force: true }); }
     }
   };
   static PARTS = { hoja: { template: `${RUTA}/templates/actor/persona.hbs`, scrollable: [""] } };
