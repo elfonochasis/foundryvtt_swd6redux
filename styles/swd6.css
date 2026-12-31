@@ -412,3 +412,8 @@
 }
 @container hoja (max-width: 600px) { .swd6 .pestanas .ico { display: none; } }
 @media (prefers-reduced-motion: reduce) { .swd6 * { transition: none !important; } }
+
+/* Texto largo de un <prose-mirror toggled> cerrado: que crezca con la hoja en vez de quedarse en un recuadro con su propio scroll. */
+prose-mirror.inactive { height: auto; overflow: visible; }
+prose-mirror.inactive > .editor-content { position: relative; height: auto; overflow: visible; inset: auto; }
+prose-mirror.active { min-height: 260px; }
