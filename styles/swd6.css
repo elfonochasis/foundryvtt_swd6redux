@@ -65,7 +65,8 @@
 .swd6 .exceso::before { content: ""; display: inline-block; width: .6em; height: .6em; margin-inline-end: .45em; background: var(--sw-led); border: 1px solid #000; }
 
 /* ---------------- Controles ---------------- */
-.swd6 button { font: inherit; color: inherit; height: auto; min-height: 0; width: auto; margin: 0; padding: 0; border: 0; border-radius: 2px; background: none; box-shadow: none; text-shadow: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: .5em; text-align: start; }
+/* Los botones de la barra de la ventana conservan la fuente de iconos de Foundry. */
+.swd6 button:not(:where(.window-header *)) { font: inherit; color: inherit; height: auto; min-height: 0; width: auto; margin: 0; padding: 0; border: 0; border-radius: 2px; background: none; box-shadow: none; text-shadow: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: .5em; text-align: start; }
 .swd6 button:disabled { opacity: .5; cursor: not-allowed; }
 .swd6 :is(button, input, select, textarea, a, prose-mirror):focus-visible { outline: 3px solid var(--sw-ambar); outline-offset: 1px; box-shadow: 0 0 0 1px #000; }
 .swd6 :is(.tecla, .form-footer button) { --cara: var(--tecla); background: var(--sw-lampara), var(--cara); color: var(--tecla-tinta); border: 2px solid #0b0d0e; border-radius: 4px; box-shadow: var(--sw-canto); min-height: 34px; padding: 4px 12px; font: 700 1.1rem/1 var(--sw-rotulo); transition: background-color .15s; }
