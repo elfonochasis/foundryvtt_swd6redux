@@ -2,6 +2,8 @@
 
 # SWD6 Redux para Foundry VTT
 
+> **No oficial.** Sistema hecho por un aficionado, sin relación con la editorial. *SWD6 Redux* y sus textos pertenecen a sus autores y editoriales; para jugar necesitas los manuales originales. El sistema lo recuerda al iniciar un mundo.
+
 [![Última versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_swd6redux?label=versi%C3%B3n)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases/latest)
 ![Foundry v13–v14](https://img.shields.io/badge/Foundry-v13%20%E2%80%93%20v14-orange)
 [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_swd6redux/total?label=descargas)](https://github.com/elfonochasis/foundryvtt_swd6redux/releases)
