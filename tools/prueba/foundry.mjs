@@ -85,7 +85,7 @@ export async function montar({ leer, Handlebars, generacion = 13, dialogo }) {
   const idioma = JSON.parse(await leer("lang/es.json"));
   G.game = {
     release: { generation: generacion }, settings: { registerMenu() {}, register: (s, k, o) => ajustes.set(`${s}.${k}`, o.default), get: (s, k) => { if (!ajustes.has(`${s}.${k}`)) throw new Error(`Ajuste sin registrar: ${s}.${k}`); return ajustes.get(`${s}.${k}`); }, set: (s, k, v) => ajustes.set(`${s}.${k}`, v) },
-    i18n: { localize: k => get(idioma, k) ?? k }, user: { isGM: true, targets: new Set(), character: null, id: "yo" }, users: { activeGM: { isSelf: true } }, actors: new Coleccion(), packs: new Map(), messages: { contents: mensajes }, macros: new Coleccion(), combats: new Map()
+    i18n: { lang: "es", translations: idioma, has: k => typeof get(idioma, k) === "string", localize: k => get(idioma, k) ?? k, format: (k, d = {}) => (get(idioma, k) ?? k).replace(/\{(\w+)\}/g, (m, n) => (n in d ? d[n] : m)) }, user: { isGM: true, targets: new Set(), character: null, id: "yo" }, users: { activeGM: { isSelf: true } }, actors: new Coleccion(), packs: new Map(), messages: { contents: mensajes }, macros: new Coleccion(), combats: new Map()
   };
   G.canvas = { ready: false, tokens: { controlled: [] } };
   G.fromUuid = async u => registro.get(u) ?? null;
@@ -93,6 +93,7 @@ export async function montar({ leer, Handlebars, generacion = 13, dialogo }) {
 
   const H = { eq: (a, b) => a === b, ne: (a, b) => a !== b, gt: (a, b) => a > b, not: a => !a, and: (...a) => a.slice(0, -1).every(Boolean), or: (...a) => a.slice(0, -1).some(Boolean), checked: v => (v ? "checked" : ""), numberFormat: (v, o) => `${o.hash.sign && v >= 0 ? "+" : ""}${v}` };
   for (const [k, f] of Object.entries(H)) Handlebars.registerHelper(k, f);
+  Handlebars.registerHelper("localize", (k, o) => (o?.hash && Object.keys(o.hash).length ? G.game.i18n.format(k, o.hash) : G.game.i18n.localize(k)));
   const cache = new Map();
   const plantilla = async r => { if (!cache.has(r)) cache.set(r, Handlebars.compile(await leer(r.replace(`systems/${SYS}/`, "")))); return cache.get(r); };
   const instancias = [];
