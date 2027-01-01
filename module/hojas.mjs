@@ -5,6 +5,7 @@ import * as A from "./acciones.mjs";
 import { lamina } from "./laminas.mjs";
 import { t as tr } from "./i18n.mjs";
 
+import { delFormulario, listaViva } from "./guardado.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2, ItemSheetV2 } = foundry.applications.sheets;
 const porNombre = (a, b) => a.name.localeCompare(b.name, "es");
@@ -12,6 +13,8 @@ const item = (hoja, n) => hoja.actor.items.get(n.closest("[data-item]")?.dataset
 
 /** Base de las hojas de actor: pestañas, objetos, contadores y arrastre. */
 class HojaBase extends HandlebarsApplicationMixin(ActorSheetV2) {
+  /** Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar. */
+  _processFormData(ev, form, fd) { return delFormulario(this, super._processFormData(ev, form, fd)); }
   static DEFAULT_OPTIONS = {
     classes: ["swd6", "swd6-hoja"], form: { submitOnChange: true }, window: { resizable: true },
     actions: {
@@ -222,8 +225,8 @@ export class HojaVehiculo extends HojaBase {
       async reparar() { if (await confirmar(tr("swd6redux.UI.RepararTodo"), tr("swd6redux.UI.SeEliminanLosDanosAveriasEscudos"))) await this.actor.update({ "system.dano": { nivel: 0, maniobra: 0, movimiento: 0, ionizados: 0, ionTurnos: 0, congelado: 0, averias: "" }, "system.escudos.perdidos": 0 }); },
       quitarTripulante(ev, b) { return this.actor.update({ "system.tripulantes": this.actor.system.tripulantes.filter((_, i) => i !== Number(b.dataset.n)) }); },
       async abrirTripulante(ev, b) { (await fromUuid(b.dataset.uuid))?.sheet.render({ force: true }); },
-      quitarHabilidad(ev, b) { return this.actor.update({ "system.habilidadesTripulacion": this.actor.system.habilidadesTripulacion.filter((_, i) => i !== Number(b.dataset.n)) }); },
-      nuevaHabilidad() { return this.actor.update({ "system.habilidadesTripulacion": [...this.actor.system.habilidadesTripulacion, { habilidad: this.actor.system.habilidad || "Sensores", especializacion: "", codigo: "3D" }] }); }
+      quitarHabilidad(ev, b) { return this.actor.update({ "system.habilidadesTripulacion": listaViva(this, "system.habilidadesTripulacion").filter((_, i) => i !== Number(b.dataset.n)) }); },
+      nuevaHabilidad() { return this.actor.update({ "system.habilidadesTripulacion": [...listaViva(this, "system.habilidadesTripulacion"), { habilidad: this.actor.system.habilidad || "Sensores", especializacion: "", codigo: "3D" }] }); }
     }
   };
   static PARTS = { hoja: { template: `${RUTA}/templates/actor/vehiculo.hbs`, scrollable: [""] } };
@@ -285,6 +288,8 @@ export class HojaVehiculo extends HojaBase {
 /* ================ Objetos ================ */
 
 export class HojaObjeto extends HandlebarsApplicationMixin(ItemSheetV2) {
+  /** Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar. */
+  _processFormData(ev, form, fd) { return delFormulario(this, super._processFormData(ev, form, fd)); }
   static DEFAULT_OPTIONS = {
     classes: ["swd6", "swd6-hoja", "swd6-objeto"], form: { submitOnChange: true }, window: { resizable: true }, position: { width: 580, height: 640 },
     actions: {
