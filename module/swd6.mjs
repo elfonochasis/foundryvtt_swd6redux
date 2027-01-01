@@ -8,6 +8,7 @@ import { ActorSW, ItemSW, CombateSW, ESTADOS, nuevoTurno, sincronizarEstados } f
 import * as L from "./laminas.mjs";
 import { HojaPersona, HojaVehiculo, HojaObjeto } from "./hojas.mjs";
 import { registrarSoporte } from "./soporte.mjs";
+import { t as tr } from "./i18n.mjs";
 
 registrarSoporte({ id: "swd6redux", tipo: "system", titulo: "SWD6 Redux", repo: "https://github.com/elfonochasis/foundryvtt_swd6redux" });
 
@@ -23,27 +24,27 @@ Hooks.once("init", () => {
   configurarEstados(ESTADOS);
 
   const { DocumentSheetConfig } = foundry.applications.apps;
-  DocumentSheetConfig.registerSheet(Actor, SYS, HojaPersona, { types: ["personaje", "pnj", "criatura"], makeDefault: true, label: "Hoja de personaje" });
-  DocumentSheetConfig.registerSheet(Actor, SYS, HojaVehiculo, { types: ["vehiculo", "nave"], makeDefault: true, label: "Hoja de vehículo o nave" });
-  DocumentSheetConfig.registerSheet(Item, SYS, HojaObjeto, { makeDefault: true, label: "Hoja de objeto" });
+  DocumentSheetConfig.registerSheet(Actor, SYS, HojaPersona, { types: ["personaje", "pnj", "criatura"], makeDefault: true, label: tr("swd6redux.UI.HojaDePersonaje") });
+  DocumentSheetConfig.registerSheet(Actor, SYS, HojaVehiculo, { types: ["vehiculo", "nave"], makeDefault: true, label: tr("swd6redux.UI.HojaDeVehiculoONave") });
+  DocumentSheetConfig.registerSheet(Item, SYS, HojaObjeto, { makeDefault: true, label: tr("swd6redux.UI.HojaDeObjeto") });
 
   const reg = (k, name, hint, x) => game.settings.register(SYS, k, { name, hint, scope: "world", config: true, ...x });
-  reg("dificultad", "Número por nivel de dificultad", "El director elige un número dentro de cada nivel. Este ajuste decide cuál se propone.", { type: String, default: "medio", choices: { bajo: "El más bajo", medio: "El central", alto: "El más alto" } });
-  reg("dificultadAleatoria", "Dificultades aleatorias (opcional, pág. 79)", "En vez de un número fijo, se tiran dados según el nivel.", { type: Boolean, default: false });
-  reg("mostrarDificultad", "Mostrar la dificultad a los jugadores", "Si se desactiva, las tarjetas solo la enseñan al director.", { type: Boolean, default: true });
-  reg("iniciativaCadaTurno", "Tirar iniciativa cada turno", "El manual abre cada turno con una tirada por bando (pág. 81).", { type: Boolean, default: true });
+  reg("dificultad", tr("swd6redux.UI.NumeroPorNivelDeDificultad"), tr("swd6redux.UI.ElDirectorEligeUnNumeroDentro"), { type: String, default: "medio", choices: { bajo: tr("swd6redux.UI.ElMasBajo"), medio: tr("swd6redux.UI.ElCentral"), alto: tr("swd6redux.UI.ElMasAlto") } });
+  reg("dificultadAleatoria", tr("swd6redux.UI.DificultadesAleatoriasOpcionalPag79"), tr("swd6redux.UI.EnVezDeUnNumeroFijo"), { type: Boolean, default: false });
+  reg("mostrarDificultad", tr("swd6redux.UI.MostrarLaDificultadALosJugadores"), tr("swd6redux.UI.SiSeDesactivaLasTarjetasSolo"), { type: Boolean, default: true });
+  reg("iniciativaCadaTurno", tr("swd6redux.UI.TirarIniciativaCadaTurno"), tr("swd6redux.UI.ElManualAbreCadaTurnoCon"), { type: Boolean, default: true });
 
   const alCambiar = () => { L.recordar(); if (!game.ready) return; for (const d of [...game.actors, ...game.items]) d.reset(); L.vestirIndices(); ui.compendium?.render(); ui.actors?.render(); };
   game.settings.register(SYS, "laminas", { scope: "world", config: false, type: Array, default: [], onChange: alCambiar });
   game.settings.register(SYS, "escenasOfrecidas", { scope: "world", config: false, type: Boolean, default: false });
   game.settings.register(SYS, "laminasOfrecidas", { scope: "world", config: false, type: Boolean, default: false });
   game.settings.registerMenu(SYS, "importarLaminas", {
-    name: "Ilustraciones de los manuales", label: "Importar desde tus PDF", hint: "Pone las ilustraciones de tus manuales en especies, criaturas, vehículos, naves y personajes.", icon: "fa-solid fa-image", restricted: true,
+    name: tr("swd6redux.UI.IlustracionesDeLosManuales"), label: tr("swd6redux.UI.ImportarDesdeTusPdf"), hint: tr("swd6redux.UI.PoneLasIlustracionesDeTusManuales"), icon: "fa-solid fa-image", restricted: true,
     type: class extends foundry.applications.api.ApplicationV2 { async render() { L.importarLaminas(); return this; } }
   });
 
   foundry.applications.handlebars.loadTemplates(["fila", "detalle", "contador", "pestanas"].map(n => `${RUTA}/templates/actor/${n}.hbs`));
-  game.swd6 = { ...A, tirar: T.tirar, reaccion: id => { const a = canvas?.tokens?.controlled[0]?.actor ?? game.user.character; return a ? T.reaccionar(a, id) : ui.notifications.warn("Selecciona el token de tu personaje."); }, importarLaminas: L.importarLaminas, usar: usarMacro };
+  game.swd6 = { ...A, tirar: T.tirar, reaccion: id => { const a = canvas?.tokens?.controlled[0]?.actor ?? game.user.character; return a ? T.reaccionar(a, id) : ui.notifications.warn(tr("swd6redux.UI.SeleccionaElTokenDeTuPersonaje")); }, importarLaminas: L.importarLaminas, usar: usarMacro };
 });
 
 Hooks.once("setup", L.recordar);
@@ -57,10 +58,10 @@ Hooks.on("updateActorDelta", (delta, cambios) => sincronizarEstados(delta.synthe
 
 async function usarMacro(d) {
   const a = await fromUuid(d.actor);
-  if (!a?.isOwner) return ui.notifications.warn("No controlas a ese personaje.");
+  if (!a?.isOwner) return ui.notifications.warn(tr("swd6redux.UI.NoControlasAEsePersonaje"));
   if (d.k) return T.tirarAtributo(a, d.k);
   const i = await fromUuid(d.uuid);
-  if (!i) return ui.notifications.warn("Ese objeto ya no existe.");
+  if (!i) return ui.notifications.warn(tr("swd6redux.UI.EseObjetoYaNoExiste"));
   if (i.type === "arma" && !a.esVehiculo) return T.atacar(i);
   if (i.type === "habilidad") return T.tirarHabilidad(a, i);
   if (i.type === "poder") return A.usarPoder(a, i);
@@ -68,7 +69,7 @@ async function usarMacro(d) {
 }
 async function crearMacro(d, ranura) {
   const i = d.uuid ? await fromUuid(d.uuid) : null, a = i?.actor ?? await fromUuid(d.actor);
-  if (!a) return ui.notifications.warn("Arrastra el objeto desde la hoja de un personaje.");
+  if (!a) return ui.notifications.warn(tr("swd6redux.UI.ArrastraElObjetoDesdeLaHoja"));
   const datos = i ? { uuid: i.uuid, actor: a.uuid } : { k: d.k, actor: a.uuid };
   const command = `game.swd6.usar(${JSON.stringify(datos)});`, name = i?.name ?? d.label;
   const m = game.macros.find(x => x.command === command) ?? await Macro.implementation.create({ name, type: "script", img: i?.img ?? `${RUTA}/icons/rasgo/rolling-dices.svg`, command });

@@ -1,6 +1,1581 @@
 {
   "TYPES": {
-    "Actor": { "personaje": "Personaje", "pnj": "Personaje del director", "criatura": "Criatura", "vehiculo": "Vehículo", "nave": "Nave espacial" },
-    "Item": { "habilidad": "Habilidad", "arma": "Arma", "armadura": "Armadura", "equipo": "Equipo", "poder": "Poder de la Fuerza", "especie": "Especie", "rasgo": "Ventaja, desventaja o técnica" }
+    "Actor": {
+      "personaje": "Personaje",
+      "pnj": "Personaje del director",
+      "criatura": "Criatura",
+      "vehiculo": "Vehículo",
+      "nave": "Nave espacial"
+    },
+    "Item": {
+      "habilidad": "Habilidad",
+      "arma": "Arma",
+      "armadura": "Armadura",
+      "equipo": "Equipo",
+      "poder": "Poder de la Fuerza",
+      "especie": "Especie",
+      "rasgo": "Ventaja, desventaja o técnica"
+    }
+  },
+  "swd6redux": {
+    "UI": {
+      "MostrarEnElChat": "Mostrar en el chat",
+      "Editar": "Editar",
+      "Eliminar": "Eliminar",
+      "TirarName": "Tirar {name}",
+      "MejorarName": "Mejorar {name}",
+      "EditarName": "Editar {name}",
+      "CambiarElRetrato": "Cambiar el retrato",
+      "Nombre": "Nombre",
+      "Tipo": "Tipo",
+      "TipoDePersonaje": "Tipo de personaje",
+      "VerLaEspecie": "Ver la especie",
+      "ElegirEspecie": "Elegir especie",
+      "Categoria": "Categoría",
+      "EstadoDeSalud": "Estado de salud",
+      "Aturdido": "Aturdido",
+      "Inconsciente": "Inconsciente",
+      "DoblaTusCodigosDeDadosEste": "Dobla tus códigos de dados este turno",
+      "CodigosDoblados": "Códigos doblados",
+      "GastarPuntoDeFuerza": "Gastar Punto de Fuerza",
+      "QuitaAccionesDefensasYPuntoDe": "Quita acciones, defensas y Punto de Fuerza activo",
+      "NuevoTurno": "Nuevo turno",
+      "BuscarHabilidad": "Buscar habilidad",
+      "NingunaHabilidadCoincideConLaBusqueda": "Ninguna habilidad coincide con la búsqueda.",
+      "TerminarDeMejorar": "Terminar de mejorar",
+      "MejorarConPuntosDePersonaje": "Mejorar con Puntos de Personaje",
+      "TirarLabel": "Tirar {label}",
+      "MejorarLabel": "Mejorar {label}",
+      "AnadirUnaHabilidadDeLabel": "Añadir una habilidad de {label}",
+      "AnadirHabilidad": "Añadir habilidad",
+      "CodigoDeLabel": "Código de {label}",
+      "Combate": "Combate",
+      "PelearSinArmas": "Pelear sin armas",
+      "Moverse": "Moverse",
+      "MetrosPorTurno": "Metros por turno",
+      "Curar": "Curar",
+      "MostrarNameEnElChat": "Mostrar {name} en el chat",
+      "AlcanceAlcancetexto": "Alcance {alcanceTexto}",
+      "RadioRadio": ", radio {radio}",
+      "RecargarUnaAccion": "Recargar (una acción)",
+      "Municion": "Munición",
+      "Ataque": "Ataque",
+      "Dano": "Daño",
+      "Atacar": "Atacar",
+      "SinArmasArrastralasDesdeElCompendio": "Sin armas. Arrástralas desde el compendio.",
+      "Total": ", total",
+      "Armas": "Armas",
+      "AbrirCompendio": "Abrir compendio",
+      "Crear": "Crear",
+      "Armadura": "Armadura",
+      "Resiste": "Resiste",
+      "FisicoY": "físico y",
+      "Energetico": "energético",
+      "Fisico": "Físico",
+      "Energia": "Energía",
+      "Destreza": "Destreza",
+      "Puesta": "Puesta",
+      "Ponerse": "Ponerse",
+      "SinArmadura": "Sin armadura.",
+      "Equipo": "Equipo",
+      "Creditos": "Créditos",
+      "UnObjetoDeTamanoMedioPor": "Un objeto de tamaño medio por cada punto de Fortaleza (pág. 112)",
+      "LlevaLlevaDeMaxObjetos": "Lleva {lleva} de {max} objetos",
+      "QuitarUno": "Quitar uno",
+      "AnadirUno": "Añadir uno",
+      "Usar": "Usar",
+      "Mostrar": "Mostrar",
+      "SinEquipoArrastraloDesdeElCompendio": "Sin equipo. Arrástralo desde el compendio.",
+      "PercibeLaFuerza": "Percibe la Fuerza",
+      "ConsumidoPorElLadoOscuro": "Consumido por el Lado Oscuro",
+      "InvocarAlLadoOscuro": "Invocar al Lado Oscuro",
+      "Poderes": "Poderes",
+      "Activo": "Activo",
+      "Inactivo": "Inactivo",
+      "SinPoderesArrastralosDesdeElCompendio": "Sin poderes. Arrástralos desde el compendio.",
+      "Genero": "Género",
+      "Edad": "Edad",
+      "Altura": "Altura",
+      "Peso": "Peso",
+      "UnaCita": "Una cita",
+      "Movimiento": "Movimiento",
+      "Tamano": "Tamaño",
+      "Escala": "Escala",
+      "Terquedad": "Terquedad",
+      "TiradasDeResistenciaFalladasFatiga": "Tiradas de resistencia falladas (fatiga)",
+      "VentajasDesventajasYTecnicas": "Ventajas, desventajas y técnicas",
+      "Atributos": "Atributos",
+      "DeTotal": "de {total}",
+      "Repartidos": "Repartidos",
+      "Sobran": "Sobran",
+      "Quedan": "Quedan",
+      "Habilidades": "Habilidades",
+      "TirarCreditosIniciales": "Tirar créditos iniciales",
+      "VentajasYDesventajas": "Ventajas y desventajas",
+      "Atributo": "Atributo",
+      "Valor": "Valor",
+      "Minimo": "Mínimo",
+      "Maximo": "Máximo",
+      "DadosSumadosACadaHabilidad": "Dados sumados a cada habilidad",
+      "ReparteLosDadosInicialesComoMaximo": "Reparte los dados iniciales: como máximo 2D por habilidad. Con 1D puedes comprar tres especializaciones con +1D cada una.",
+      "SinHabilidades": "Sin habilidades",
+      "CambiarLaImagen": "Cambiar la imagen",
+      "EscudosLabel": "Escudos: {label}",
+      "Modelo": "Modelo",
+      "Danos": "Daños",
+      "Maniobrabilidad": "Maniobrabilidad",
+      "Casco": "Casco",
+      "Resistencia": "Resistencia",
+      "Escudos": "Escudos",
+      "RepararTodo": "Reparar todo",
+      "Velocidad": "Velocidad",
+      "MotoresPerdida": "Motores: {perdida}",
+      "ManiobrabilidadPerdidaManiobraperdida": "Maniobrabilidad perdida: {maniobraPerdida}",
+      "ControlesIonizadosIonizados": "Controles ionizados: {ionizados}",
+      "ControlesCongeladosCongeladoTurnos": "Controles congelados {congelado} turnos",
+      "Averias": "Averías",
+      "Sensores": "Sensores",
+      "Caracteristicas": "Características",
+      "Pilotar": "Pilotar",
+      "Esquivar": "Esquivar",
+      "DesplegarEscudos": "Desplegar escudos",
+      "SaltarAlHiperespacio": "Saltar al hiperespacio",
+      "Recargar": "Recargar",
+      "Control": "Control",
+      "Disparar": "Disparar",
+      "SinArmas": "Sin armas.",
+      "Defensa": "Defensa:",
+      "AlcancesEnAtmosfera": "Alcances en atmósfera",
+      "ArtillerosArtilleros": ". Artilleros: {artilleros}",
+      "CadenciaCadencia": ". Cadencia: {cadencia}",
+      "ABordo": "A bordo",
+      "ArrastraAquiALosPersonajesQue": "Arrastra aquí a los personajes que pilotan, disparan o reparan.",
+      "Quitar": "Quitar",
+      "NadieABordo": "Nadie a bordo.",
+      "TripulacionGenerica": "Tripulación genérica",
+      "Anadir": "Añadir",
+      "Habilidad": "Habilidad",
+      "Codigo": "Código",
+      "ElManualNoDaCodigosPara": "El manual no da códigos para esta tripulación.",
+      "HabilidadDePilotaje": "Habilidad de pilotaje",
+      "Especializacion": "Especialización",
+      "MovimientoEnAtmosfera": "Movimiento en atmósfera",
+      "VelocidadMaxima": "Velocidad máxima",
+      "UnidadesEspaciales": "Unidades espaciales",
+      "Hiperimpulsor": "Hiperimpulsor ×",
+      "DeEmergencia": "De emergencia ×",
+      "EscudosPerdidosPuntos": "Escudos perdidos (puntos)",
+      "Notas": "Notas",
+      "DanoTitulo": "Daño: {titulo}",
+      "Energetico2": "Energético",
+      "Aturdir": "Aturdir",
+      "Ionico": "Iónico",
+      "Resistir": "Resistir",
+      "PuntoDePersonajeQuedanRestanpp": "Punto de Personaje (quedan {restanPP})",
+      "ResistirConLosTokensElegidos": "Resistir con los tokens elegidos",
+      "Tirar": "Tirar",
+      "NombreActuanLosUltimos": "{nombre} actúan los últimos",
+      "Dados": "Dados",
+      "DadoSalvaje": "Dado salvaje",
+      "PuntoDePersonaje": "Punto de Personaje",
+      "Exito": "Éxito",
+      "Fallo": "Fallo",
+      "PorMargen": "por {margen}",
+      "Dificultad": ", dificultad",
+      "Impacta": "Impacta",
+      "Falla": "Falla",
+      "ContraDif": "contra {dif}",
+      "Un1EnElDadoSalvaje": "Un 1 en el dado salvaje: decide el director.",
+      "Sumarlo": "Sumarlo",
+      "Complicacion": "Complicación",
+      "QuitarEl1YElMas": "Quitar el 1 y el más alto",
+      "BonificacionPorAccionCombinada": "Bonificación por acción combinada:",
+      "SeSumaALaDificultadDe": "Se suma a la dificultad de los ataques",
+      "NuevaDificultadDeLosAtaques": "Nueva dificultad de los ataques",
+      "HastaElFinalDelTurno": "hasta el final del turno.",
+      "DanoPorColisionColision": "Daño por colisión: {colision}.",
+      "AvanzaHastaDistancia": "Avanza hasta {distancia}.",
+      "FallaPor10OMasSe": "Falla por 10 o más: se hiere con su propia espada láser.",
+      "AplicarLaDefensaActual": "Aplicar la defensa actual",
+      "TirarDano": "Tirar daño",
+      "AplicarElResultado": "Aplicar el resultado",
+      "ResistirLaColision": "Resistir la colisión",
+      "ResistirLaHerida": "Resistir la herida",
+      "MantenerActivo": "Mantener activo",
+      "IncluyeTuFortaleza": "Incluye tu Fortaleza",
+      "DistanciaAlCentroDeLaExplosion": "Distancia al centro de la explosión",
+      "DadosExtra": "Dados extra",
+      "ModificadorAlResultado": "Modificador al resultado",
+      "Dificultad2": "Dificultad",
+      "Numero": "Número",
+      "RelacionConElObjetivo": "Relación con el objetivo",
+      "Proximidad": "Proximidad",
+      "TodasLasHabilidadesEnEsteTurno": "Todas las habilidades en este turno (-{penal}D a cada una)",
+      "AceptarOscurosDDelLadoOscuro": "Aceptar +{oscuros}D del Lado Oscuro. Si la rechazas, la dificultad sube un nivel",
+      "UsarEstePoderDaOscuroPunto": "Usar este poder da {oscuro} Punto",
+      "DelLadoOscuro": "del Lado Oscuro.",
+      "ParteDeBase": "Parte de {base}",
+      "PuntoDeFuerzaSeDobla": "Punto de Fuerza: se dobla",
+      "Objetivo": "Objetivo:",
+      "SinObjetivoFijadoSeComparaCon": "Sin objetivo fijado. Se compara con la dificultad que elijas.",
+      "Alcance": "Alcance",
+      "ApuntarA": "Apuntar a",
+      "CoberturaDelObjetivo": "Cobertura del objetivo",
+      "Visibilidad": "Visibilidad",
+      "Situacion": "Situación",
+      "OtrosDadosALaDificultad": "Otros dados a la dificultad",
+      "FijadoEnAturdir": "Fijado en aturdir",
+      "AnguloDelImpacto": "Ángulo del impacto",
+      "SinEscudo": "Sin escudo",
+      "PersonajesQueCombinanAcciones": "Personajes que combinan acciones",
+      "EnfrentarALaUltimaTiradaNombre": "Enfrentar a la última tirada: {nombre}, {total}",
+      "ReaccionTotalUnicaAccionDelTurno": "Reacción total: única acción del turno, se suma a la dificultad",
+      "AccionesEsteTurno1dCadaExtra": "Acciones este turno (-1D cada extra)",
+      "Preparacion": "Preparación",
+      "SinPreparar": "Sin preparar",
+      "DobleDeTiempo1d": "Doble de tiempo (+1D)",
+      "Cuadruple2d": "Cuádruple (+2D)",
+      "Octuple3d": "Óctuple (+3D)",
+      "DadosSobreElAtributo": "Dados sobre el atributo",
+      "EspecializacionDe": "Especialización de",
+      "TiempoEmpleado": "Tiempo empleado",
+      "Requisito": "Requisito",
+      "HabilidadAvanzada": "Habilidad avanzada",
+      "Clase": "Clase",
+      "N5dOFor1d": "5D o FOR+1D",
+      "DanoMaximo": "Daño máximo",
+      "TipoDeDano": "Tipo de daño",
+      "EnElEspacioOEnTierra": "en el espacio o en tierra",
+      "Corto": "Corto",
+      "Medio": "Medio",
+      "Largo": "Largo",
+      "AlcanceDelManual": "Alcance del manual",
+      "CadenciaDeDisparo": "Cadencia de disparo",
+      "Capacidad": "Capacidad",
+      "ControlDeDisparo": "Control de disparo",
+      "RadioDeExplosion": "Radio de explosión",
+      "DanoPorTramo": "Daño por tramo",
+      "AnguloDeDisparo": "Ángulo de disparo",
+      "Artilleros": "Artilleros",
+      "AlcanceEnAtmosfera": "Alcance en atmósfera",
+      "SoloAturde": "Solo aturde",
+      "DanoIonico": "Daño iónico",
+      "ContraDanoFisico": "Contra daño físico",
+      "ContraEnergia": "Contra energía",
+      "PenalizacionADestreza": "Penalización a Destreza",
+      "Estado": "Estado",
+      "TambienPenalizaPercepcion": "También penaliza Percepción",
+      "Cantidad": "Cantidad",
+      "EsUnPaqmed": "Es un paqmed",
+      "DadosInicialesDeHabilidad": "Dados iniciales de habilidad",
+      "Nivel": "Nivel",
+      "PoderesRequeridos": "Poderes requeridos",
+      "PuntosDelLadoOscuroQueDa": "Puntos del Lado Oscuro que da",
+      "PuedeMantenerseActivo": "Puede mantenerse activo",
+      "ModificadoPorRelacion": "Modificado por relación",
+      "ModificadoPorProximidad": "Modificado por proximidad",
+      "DadosDeAtributo": "Dados de atributo",
+      "DadosQueAnadeElJugador": "Dados que añade el jugador",
+      "MovimientoMaximo": "Movimiento máximo",
+      "MinimoDeLabel": "Mínimo de {label}",
+      "MaximoDeLabel": "Máximo de {label}",
+      "Precio": "Precio",
+      "Disponibilidad": "Disponibilidad",
+      "NameNoTieneP": "{name} no tiene {p}.",
+      "UsarElPoder": "Usar el poder",
+      "MismoTurno": "Mismo turno",
+      "Invocar": "Invocar",
+      "LaAccionBuscaCausarDanoO": "La acción busca causar daño o dolor",
+      "RecibesUnPuntoDelLadoOscuro": "Recibes un Punto del Lado Oscuro, tenga éxito o no. Con éxito, ganas un Punto de Fuerza que se gasta ahora mismo.",
+      "DificultadBaseSiNoBuscaCausar": "Dificultad {base}. Si no busca causar daño, sube dos niveles.",
+      "ElLadoOscuroExigeSuPrecio": "El Lado Oscuro exige su precio",
+      "PierdePPuntosDePersonajeO": "Pierde {p} Puntos de Personaje, o 1D de un atributo o habilidad de la Fuerza a su elección.",
+      "NameNoNecesitaCuracion": "{name} no necesita curación.",
+      "NameEstaMuerto": "{name} está muerto.",
+      "CurarAName": "Curar a {name}",
+      "Continuar": "Continuar",
+      "PaqmedsUsadosHoyPaqmeds": ". Paqmeds usados hoy: {paqmeds}",
+      "UnMinuto": "un minuto",
+      "DescansoP": "Descanso ({p})",
+      "PrimerosAuxiliosReanimarOEstabilizar": "Primeros auxilios: reanimar o estabilizar",
+      "TanqueDeBacta": "Tanque de bacta",
+      "Cirugia": "Cirugía",
+      "QuienLoAtiende": "Quién lo atiende",
+      "ReposoNormal": "Reposo normal",
+      "IntentaTrabajar1d": "Intenta trabajar (-1D)",
+      "DescansaElDobleDeTiempo1d": "Descansa el doble de tiempo (+1D)",
+      "ConElPoderAcelerarLaCuracion": "Con el poder Acelerar la curación (+2)",
+      "SiDescansa": "Si descansa",
+      "ReiniciarLosPaqmedsDelDia": "Reiniciar los paqmeds del día",
+      "CuracionNatural": "Curación natural",
+      "FortalezaP": "Fortaleza {p}",
+      "SigueP": "Sigue {p}.",
+      "MejoraP": "Mejora: {p}.",
+      "EmpeoraP": "Empeora: {p}.",
+      "PrimerosAuxilios": "Primeros auxilios",
+      "SeCuraASiMismo": "Se cura a sí mismo",
+      "ElCuerpoDelPacienteNoAdmite": "El cuerpo del paciente no admite más paqmeds hoy.",
+      "NadieLlevaUnPaqmed": "Nadie lleva un paqmed.",
+      "PaqmedParaName": "Paqmed para {name}",
+      "ElTratamientoLlevaSuCuerpoAl": "El tratamiento lleva su cuerpo al límite. No admite más paqmeds durante un día.",
+      "NoMejora": "No mejora.",
+      "EstabilizarAName": "Estabilizar a {name}",
+      "ReanimarAName": "Reanimar a {name}",
+      "NecesitaUnPaqmedOUnTanque": "Necesita un paqmed o un tanque de bacta antes de una hora.",
+      "DespiertaAturdidoNoPuedeUsarHabilidades": "Despierta aturdido: no puede usar habilidades y solo se mueve a la mitad de su velocidad cautelosa.",
+      "RecuperaLaConsciencia": "Recupera la consciencia.",
+      "LaCirugiaExigeLaHabilidadA": "La cirugía exige la habilidad (A) Medicina.",
+      "TanqueDeBactaSinAMedicina": "Tanque de bacta sin (A) Medicina",
+      "EstaraTotalmenteRecuperadoEnTU": "Estará totalmente recuperado en {t} {u}.",
+      "TotalmenteRecuperado": "Totalmente recuperado.",
+      "ElTratamientoFalla": "El tratamiento falla",
+      "EmpeoraDosNivelesP": "Empeora dos niveles: {p}.",
+      "LosControlesEstanCongeladosMantieneVeloc": "Los controles están congelados: mantiene velocidad y dirección.",
+      "LosMotoresEstanInutilizados": "Los motores están inutilizados.",
+      "PilotarName": "Pilotar {name}",
+      "Mover": "Mover",
+      "FormaDeMoverse": "Forma de moverse",
+      "CorrerOCaminar": "Correr o caminar",
+      "Nadar": "Nadar",
+      "Trepar": "Trepar",
+      "ManiobraDificultad": "Maniobra (+ dificultad)",
+      "EmbestirAOtroVehiculo10Y": "Embestir a otro vehículo (+10 y una acción más)",
+      "CuentaComoUnaAccion": "Cuenta como una acción.",
+      "EsUnaAccionLibre": "Es una acción libre.",
+      "LabelHastaFactorUnidadSinTirar": "{label}: hasta {factor} {unidad} sin tirar. {p}",
+      "NameNoPuedePilotarConP": "{name} no puede pilotar con {p}.",
+      "Embestida": "Embestida",
+      "ElMovimientoMaximoDeNameEs": "El Movimiento máximo de {name} es {max}.",
+      "MejorarNombre": "Mejorar {nombre}",
+      "Mejorar": "Mejorar",
+      "ValorSinMaestro": " ({valor} sin maestro)",
+      "AprenderUnaHabilidadDeLaFuerza": "Aprender una habilidad de la Fuerza exige un maestro.",
+      "EntrenaConUnMaestro": "Entrena con un maestro",
+      "LaUsoEnLaUltimaAventura": "La usó en la última aventura: no necesita entrenar",
+      "AlTerminarTiraElNuevoCodigo": "Al terminar tira el nuevo código contra el máximo de la especie ({p}). Si saca más, no mejora y recupera la mitad de los puntos.",
+      "PasaA": "pasa a",
+      "Cuesta": "Cuesta",
+      "PuntosDePersonajePTienesPersonaje": "Puntos de Personaje{p}. Tienes {personaje}.",
+      "FaltanPersonajePuntosDePersonaje": "Faltan {personaje} Puntos de Personaje.",
+      "PPasaADespuesPorC": "{p} pasa a {despues} por {c} Puntos de Personaje.",
+      "EntrenamientoMaestroCadaPuntoDePersonaje": "Entrenamiento: {maestro}. Cada Punto de Personaje extra lo acorta un día.",
+      "NuevoCodigoP": "Nuevo código {p}",
+      "MaximoDeLaEspecieP": "Máximo de la especie {p}",
+      "NombreNoMejoraRecuperaPPuntos": "{nombre} no mejora. Recupera {p} Puntos de Personaje.",
+      "ProgresoNombre": "Progreso: {nombre}",
+      "AnadirHabilidadDeAtributo": "Añadir habilidad de {atributo}",
+      "OtraEscribeElNombre": "Otra (escribe el nombre)",
+      "OtroNombre": "Otro nombre",
+      "DeLaHabilidad": "De la habilidad",
+      "Ninguna": "Ninguna",
+      "EnQue": "En qué",
+      "PistolaBlaster": "pistola bláster",
+      "AprenderlaConPuntosDePersonajeBase": "Aprenderla con Puntos de Personaje ({base}; 2 si es avanzada)",
+      "EscribeElNombreDeLaHabilidad": "Escribe el nombre de la habilidad.",
+      "AprendeNombre": "Aprende {nombre}",
+      "RequisitoRequisito": " Requisito: {requisito}.",
+      "PorCostePuntosDePersonajeP": "Por {coste} Puntos de Personaje.{p}",
+      "ArrastraUnaEspecieALaHoja": "Arrastra una especie a la hoja para comprobar sus límites. Se usan los 18D humanos.",
+      "NEstaPorDebajoDelMinimo": "{n} está por debajo del mínimo ({min}).",
+      "NSuperaElMaximoMax": "{n} supera el máximo ({max}).",
+      "NameAlCrearElPersonajeSolo": "{name}: al crear el personaje solo se pueden sumar 2D.",
+      "CreditosIniciales": "Créditos iniciales",
+      "ClaseDelPersonaje": "Clase del personaje",
+      "Pobre2d100": "Pobre (2D × 100)",
+      "Media2d250": "Media (2D × 250)",
+      "Rica2d400": "Rica (2D × 400)",
+      "PCreditos": "{p} créditos.",
+      "EscudosDeNavesCapitales": "Escudos de naves capitales",
+      "EscudosNavales": "Escudos navales",
+      "NameNoTieneDadosDeEscudos": "{name} no tiene dados de escudos disponibles.",
+      "Frontal": "Frontal",
+      "Trasero": "Trasero",
+      "Izquierdo": "Izquierdo",
+      "Derecho": "Derecho",
+      "Desplegar": "Desplegar",
+      "ReparteDispDEntreLosAngulos": "Reparte {disp}D entre los ángulos. Cuantos más cubras, más difícil es.",
+      "HasRepartidoNDYSolo": "Has repartido {n}D y solo hay {disp}D.",
+      "ElPilotoNoTieneLaHabilidad": "El piloto no tiene la habilidad de este vehículo.",
+      "EsquivarConName": "Esquivar con {name}",
+      "OtroSistema": "Otro sistema",
+      "PrincipalPrincipal": "Principal ×{principal}",
+      "EmergenciaEmergencia": "Emergencia ×{emergencia}",
+      "NameNoTieneHiperimpulsor": "{name} no tiene hiperimpulsor.",
+      "AstrogracionName": "Astrogración: {name}",
+      "CalcularElSalto": "Calcular el salto",
+      "Duracion1Horas": "Duración ×1 (horas)",
+      "HorasAnadidasAhorradas": "Horas añadidas (- ahorradas)",
+      "ObstaculosDificultad": "Obstáculos (+ dificultad)",
+      "SinComputadoraDeNavegacionNiDroide": "Sin computadora de navegación ni droide astromecánico (+30)",
+      "EntradaApresuradaEnUnTurnoDificultad": "Entrada apresurada, en un turno (dificultad ×2)",
+      "Duracion": "Duración",
+      "Astrogracion": "Astrogración",
+      "AstrogracionPAP2": "Astrogración: {p} a {p2}",
+      "DuracionHoras": "Duración: {horas}.",
+      "SaltoAlHiperespacio": "Salto al hiperespacio",
+      "LlegadaEnHoras": "Llegada en {horas}.",
+      "ElSaltoNoSeInicia": "El salto no se inicia",
+      "FallaPor10OMasLa": "Falla por 10 o más: la nave no entra en el hiperespacio. Hay que volver a calcular.",
+      "HiperimpulsorParadoYDanadoReparacionMode": "Hiperimpulsor parado y dañado: reparación Moderada o usar el de emergencia.",
+      "FluctuacionesDeRadiacionElViajeCambia": "Fluctuaciones de radiación: el viaje cambia en {p} horas, a más o a menos.",
+      "CorteEnElHiperimpulsorLaNave": "Corte en el hiperimpulsor: la nave vuelve al espacio real y hay que calcular otra ruta.",
+      "FueraDeRutaLaNaveEmerge": "Fuera de ruta: la nave emerge en el sistema equivocado.",
+      "MynocksEnLosCablesElViaje": "Mynocks en los cables: el viaje se alarga {p} días.",
+      "AccidenteEvitadoPorPocoLaNave": "Accidente evitado por poco: la nave llega, pero otro sistema se estropea.",
+      "ColisionConDanoGraveBrechaEn": "Colisión con daño grave: brecha en el casco y la nave debe abandonarse.",
+      "ContratiempoDeAstrogracion": "Contratiempo de astrogración",
+      "TiradaDe2d": "Tirada de 2D",
+      "SoloElDirectorPuedePedirTiradas": "Solo el director puede pedir tiradas.",
+      "PedirUnaTirada": "Pedir una tirada",
+      "Pedir": "Pedir",
+      "Que": "Qué",
+      "SinIndicar": "Sin indicar",
+      "TiradaDeQue": "Tirada de {que}",
+      "DificultadLabel": "Dificultad {label}",
+      "SeleccionaElTokenDeTuPersonaje": "Selecciona el token de tu personaje.",
+      "TiradaDeName": "Tirada de {name}",
+      "SoloElDirectorPuedeRepartirPuntos": "Solo el director puede repartir puntos.",
+      "NoHayPersonajesConJugadorAsignado": "No hay personajes con jugador asignado.",
+      "FinDeLaAventura": "Fin de la aventura",
+      "Repartir": "Repartir",
+      "DevuelveLosPuntosDeFuerzaGastados": "Devuelve los Puntos de Fuerza gastados con heroísmo y suma uno más si fue en el momento dramáticamente apropiado.",
+      "Personaje": "Personaje",
+      "PuntosDePersonaje": "Puntos de Personaje",
+      "PuntosDeFuerza": "Puntos de Fuerza",
+      "SinPuntosQueRepartir": "Sin puntos que repartir.",
+      "AccionesYDefensasReiniciadas": "Acciones y defensas reiniciadas.",
+      "ResisteSinConsecuencias": "Resiste sin consecuencias.",
+      "Aturdido1dElRestoDelTurno": "Aturdido: -1D el resto del turno y el siguiente.",
+      "CaeAlSueloYNoPuede": "Cae al suelo y no puede actuar el resto del turno. -1D hasta curarse.",
+      "CaeAlSueloYNoPuede2": "Cae al suelo y no puede actuar este turno. -2D hasta curarse.",
+      "InconscienteTotalMinutos": "Inconsciente {total} minutos.",
+      "InconscienteAlFinalDeCadaTurno": "Inconsciente. Al final de cada turno tira 2D: si sale menos que los turnos que lleva así, muere.",
+      "CesanLosPoderesActivos": "Cesan los poderes activos.",
+      "LigeramenteDanada1": "ligeramente dañada (-1)",
+      "ModeradamenteDanada1d": "moderadamente dañada (-1D)",
+      "GravementeDanadaInutilizable": "gravemente dañada, inutilizable",
+      "ArmaduraD": "Armadura {d}.",
+      "SinDanos": "Sin daños.",
+      "ControlesMuertos": "Controles muertos.",
+      "EscudosDisipados1d": "Escudos disipados: -1D.",
+      "SistemaTTexto": "Sistema ({t}): {texto}.",
+      "LosPasajerosAfectadosSufrenNivelA": "Los pasajeros afectados sufren {nivel} a escala personaje.",
+      "MovimientoP": "Movimiento: {p}.",
+      "Es": "es",
+      "IonControlPIonizadoP2Ion2": "{ion} control{p} ionizado{p2}: -{ion2}D a maniobrabilidad, control de disparo y escudos.",
+      "ControlesCongeladosDuranteDosTurnos": "Controles congelados durante dos turnos.",
+      "ElPuntoDeFuerzaDeEste": "El Punto de Fuerza de este turno ya está activo.",
+      "NoSePuedeGastarUnPunto": "No se puede gastar un Punto de Fuerza en el mismo turno que Puntos de Personaje.",
+      "NameNoTienePuntosDeFuerza": "{name} no tiene Puntos de Fuerza.",
+      "PuntoDeFuerza": "Punto de Fuerza",
+      "SusCodigosDeDadosSeDoblan": "Sus códigos de dados se doblan hasta el final del turno.",
+      "PTieneTotalPuntoP2Del": "{p}Tiene {total} Punto{p2} del Lado Oscuro.",
+      "SeHaPasadoAlLadoOscuro": "Se ha pasado al Lado Oscuro.",
+      "TiradaDeTentacionTotalP": "Tirada de tentación: {total}. {p}",
+      "LadoOscuro": "Lado Oscuro",
+      "DadosIniciales": "Dados iniciales",
+      "LaIniciativaSeTiraPorBandos": "La iniciativa se tira por bandos: la lanza el director.",
+      "IniciativaTurnoRound": "Iniciativa, turno {round}",
+      "MortalmenteHerido": "Mortalmente herido",
+      "SigueConVida": "Sigue con vida.",
+      "TurnoNSacaTotalP": "Turno {n}: saca {total}. {p}",
+      "EliminarName": "Eliminar {name}",
+      "SeQuitaraNameDeName2": "Se quitará {name} de {name2}.",
+      "NuevoObjetoTipo": "Nuevo objeto: {tipo}",
+      "EscribeUnCodigoDeDadosPor": "Escribe un código de dados, por ejemplo 1D+2.",
+      "Pelear": "Pelear",
+      "MuyFacil": "Muy Fácil",
+      "AtaqueSinArmasDificultadMuyFacil": "Ataque sin armas. Dificultad Muy Fácil, daño igual a la Fortaleza.",
+      "PuestoDeMando": "Puesto de mando",
+      "Mando": "Mando",
+      "ArmasYArmadura": "Armas y armadura",
+      "Fuerza": "Fuerza",
+      "Historial": "Historial",
+      "Creacion": "Creación",
+      "CuerpoACuerpo": "Cuerpo a cuerpo",
+      "LigeramenteDanada": "Ligeramente dañada",
+      "ModeradamenteDanada": "Moderadamente dañada",
+      "Inutilizable": "Inutilizable",
+      "Destruida": "Destruida",
+      "Ventaja": "Ventaja",
+      "Desventaja": "Desventaja",
+      "Tecnica": "Técnica",
+      "ConexionConOtrosPersonajes": "Conexión con otros personajes",
+      "DescripcionFisica": "Descripción física",
+      "CapacidadesEspeciales": "Capacidades especiales",
+      "SensoresP": "Sensores: {p}",
+      "AlcanceAlcanceUnidadesEspaciales": "Alcance: {alcance} unidades espaciales.",
+      "SeEliminanLosDanosAveriasEscudos": "Se eliminan los daños, averías, escudos perdidos e ionización.",
+      "Puente": "Puente",
+      "Mandos": "Mandos",
+      "Tripulacion": "Tripulación",
+      "Datos": "Datos",
+      "TripulacionGenericaCodigo": "Tripulación genérica: {codigo}",
+      "NadieABordoPuedeUsarP": "Nadie a bordo puede usar {p}. Arrastra un personaje a la pestaña Tripulación.",
+      "QuienActua": "Quién actúa",
+      "Exploracion": "Exploración",
+      "Busqueda": "Búsqueda",
+      "CapacidadDeCarga": "Capacidad de carga",
+      "Autonomia": "Autonomía",
+      "ComputadoraDeNavegacion": "Computadora de navegación",
+      "TechoDeVuelo": "Techo de vuelo",
+      "Capacidades": "Capacidades",
+      "Efecto": "Efecto",
+      "NotasDeJuego": "Notas de juego",
+      "Explosivo": "Explosivo",
+      "DeVehiculoONave": "De vehículo o nave",
+      "SegunAlcance": "Según alcance",
+      "TecnicaDeArtesMarciales": "Técnica de artes marciales",
+      "Intacta": "Intacta",
+      "GravementeDanada": "Gravemente dañada",
+      "SegunElTexto": "Según el texto",
+      "IlustracionesDeLosManuales": "Ilustraciones de los manuales",
+      "Importar": "Importar",
+      "EligeTusPdfDeSwd6Redux": "Elige tus PDF de SWD6 Redux y de Razas de la Galaxia. Sus ilustraciones se recortan en este ordenador y se guardan en tu carpeta de datos, para todos tus mundos.",
+      "ArchivosPdf": "Archivos PDF",
+      "TardaAlrededorDeUnMinutoNo": "Tarda alrededor de un minuto. No cierres Foundry mientras tanto.",
+      "NoHasElegidoNingunPdf": "No has elegido ningún PDF.",
+      "PreparandoLasIlustraciones": "Preparando las ilustraciones",
+      "NoSePudoGuardarNameComprueba": "No se pudo guardar {name}. Comprueba que tu usuario puede subir archivos.",
+      "IlustracionesDeL": "Ilustraciones de {l}",
+      "NameNoCoincideConNingunoDe": "{name} no coincide con ninguno de los dos manuales.",
+      "YLengthActoresActualizados": " y {length} actores actualizados",
+      "HechasahoraFichasConIlustracionP": "{hechasAhora} fichas con ilustración{p}.",
+      "LasCabecerasDeLasHojasAhora": "Las cabeceras de las hojas ahora llevan escenas de Star Wars sacadas de tu manual. Vuelve a elegir el PDF de SWD6 Redux para añadirlas.",
+      "EscribeUnCodigoDeDadosPor2": "Escribe un código de dados, por ejemplo 3D+1",
+      "ControlarElDolor": "Controlar el dolor",
+      "PoderesActivos": "Poderes activos",
+      "Blasteres": "Blásteres",
+      "FueraDeAlcance": "Fuera de alcance",
+      "Quemarropa": "Quemarropa",
+      "NMovimientoYaNoQuedabaManiobrabilidad": "-{n} Movimiento (ya no quedaba maniobrabilidad)",
+      "NDDeManiobrabilidad": "-{n}D de maniobrabilidad",
+      "NControlPIonizadoP2No": "{n} control{p} ionizado{p2} (no quedaban escudos)",
+      "NDDeEscudos": "-{n}D de escudos",
+      "UnArmaAlAzarQuedaDestruida": "Un arma al azar queda destruida y su artillero recibe daño",
+      "UnArmaAlAzarQuedaDestruida2": "Un arma al azar queda destruida y sus artilleros reciben daño",
+      "UnArmaAlAzarQuedaInoperativa": "Un arma al azar queda inoperativa",
+      "HiperimpulsorDanadoElDobleDeTiempo": "Hiperimpulsor dañado: el doble de tiempo de cálculo",
+      "UnTipoDeArmaDeUn": "Un tipo de arma de un ángulo queda inoperativo",
+      "UnTipoDeArmaDeUn2": "Un tipo de arma de un ángulo queda destruido; los artilleros reciben daño",
+      "HiperimpulsorDanado10AAstrogracion": "Hiperimpulsor dañado: +10 a astrogración",
+      "InerteEnElEspacio": "Inerte en el espacio",
+      "SobrecargaDelGeneradorExplotaEn1": "Sobrecarga del generador: explota en 1 turno si no se desconecta",
+      "HiperimpulsoresDeshabilitados": "Hiperimpulsores deshabilitados",
+      "ArmasDeshabilitadas1d14Reparables": "Armas deshabilitadas (1D: 1-4 reparables, 5-6 destruidas)",
+      "DanoEstructural1dTurnosParaEvacuar": "Daño estructural: 1D turnos para evacuar",
+      "GeneradorDeEnergiaDestruido": "Generador de energía destruido",
+      "SobrecargaDelGeneradorExplotaEn1d": "Sobrecarga del generador: explota en 1D turnos",
+      "ArmasDeshabilitadas": "Armas deshabilitadas",
+      "DanoEstructural1dTurnosParaEyectarse": "Daño estructural: 1D turnos para eyectarse o aterrizar",
+      "Destruido": "Destruido",
+      "PequenoDerrape": "Pequeño derrape",
+      "CompletaElMovimientoPeroElPiloto": "Completa el movimiento, pero el piloto sufre -1D el resto del turno.",
+      "SoloHaceLaMitadDelMovimiento": "Solo hace la mitad del movimiento. -3D el resto del turno y -1D el siguiente.",
+      "TrompoDescontrolado": "Trompo descontrolado",
+      "Completa14DelMovimientoNo": "Completa 1/4 del movimiento. No puede moverse este turno ni el siguiente.",
+      "ColisionMenor": "Colisión menor",
+      "SeRozaConUnObstaculoNo": "Se roza con un obstáculo. No puede moverse este turno ni el siguiente.",
+      "Colision": "Colisión",
+      "ChocaYRecibeElDanoNormal": "Choca y recibe el daño normal por colisión.",
+      "ColisionImportante": "Colisión importante",
+      "ChoqueDeLlenoContraUnObstaculo": "Choque de lleno contra un obstáculo.",
+      "PequenoResbalon": "Pequeño resbalón",
+      "CompletaElMovimientoPeroSufre1d": "Completa el movimiento, pero sufre -1D el resto del turno.",
+      "Resbalon": "Resbalón",
+      "Caida": "Caída",
+      "CaeAMitadDelMovimientoSin": "Cae a mitad del movimiento. Sin más acciones este turno y -2D el siguiente.",
+      "DesplomeMenor": "Desplome menor",
+      "CaeA14DelMovimiento": "Cae a 1/4 del movimiento. Sin acciones este turno ni el siguiente.",
+      "CaeYRecibeElDanoNormal": "Cae y recibe el daño normal por colisión.",
+      "DesplomeGrave": "Desplome grave",
+      "CaeEnMalaPosturaYSufre": "Cae en mala postura y sufre una lesión seria.",
+      "NDiaP": "{n} día{p}",
+      "HojaDePersonaje": "Hoja de personaje",
+      "HojaDeVehiculoONave": "Hoja de vehículo o nave",
+      "HojaDeObjeto": "Hoja de objeto",
+      "NumeroPorNivelDeDificultad": "Número por nivel de dificultad",
+      "ElDirectorEligeUnNumeroDentro": "El director elige un número dentro de cada nivel. Este ajuste decide cuál se propone.",
+      "ElMasBajo": "El más bajo",
+      "ElCentral": "El central",
+      "ElMasAlto": "El más alto",
+      "DificultadesAleatoriasOpcionalPag79": "Dificultades aleatorias (opcional, pág. 79)",
+      "EnVezDeUnNumeroFijo": "En vez de un número fijo, se tiran dados según el nivel.",
+      "MostrarLaDificultadALosJugadores": "Mostrar la dificultad a los jugadores",
+      "SiSeDesactivaLasTarjetasSolo": "Si se desactiva, las tarjetas solo la enseñan al director.",
+      "TirarIniciativaCadaTurno": "Tirar iniciativa cada turno",
+      "ElManualAbreCadaTurnoCon": "El manual abre cada turno con una tirada por bando (pág. 81).",
+      "ImportarDesdeTusPdf": "Importar desde tus PDF",
+      "PoneLasIlustracionesDeTusManuales": "Pone las ilustraciones de tus manuales en especies, criaturas, vehículos, naves y personajes.",
+      "NoControlasAEsePersonaje": "No controlas a ese personaje.",
+      "EseObjetoYaNoExiste": "Ese objeto ya no existe.",
+      "ArrastraElObjetoDesdeLaHoja": "Arrastra el objeto desde la hoja de un personaje.",
+      "El1SeSumaSinMas": "El 1 se suma sin más.",
+      "Complicacion2": "Complicación.",
+      "SeAnulanEl1YEl": "Se anulan el 1 y el dado más alto.",
+      "Inconsciente2": "inconsciente",
+      "NameEstaPYNoPuede": "{name} está {p} y no puede actuar.",
+      "SinDificultad": "Sin dificultad",
+      "SinMedir": "Sin medir",
+      "LosDadosExtraSeEscribenComo": "Los dados extra se escriben como un código, por ejemplo 1D+2.",
+      "TituloConLasPenalizacionesNoQueda": "{titulo}: con las penalizaciones no queda ni 1D para tirar.",
+      "PuntoDeFuerza2": "Punto de Fuerza ×2",
+      "ModificadorPPlano": "Modificador {p}{plano}",
+      "NoSePuedenGastarPuntosDe": "No se pueden gastar Puntos de Personaje en el mismo turno que un Punto de Fuerza.",
+      "PNoTienePuntosDePersonaje": "{p} no tiene Puntos de Personaje.",
+      "Gastar1Punto": "Gastar 1 punto",
+      "DejarloAsi": "Dejarlo así",
+      "Saca": "Saca",
+      "YLeFaltaPFaltaPara": "y le falta{p} {falta} para el éxito. Tiene {pp} Punto{p2} de Personaje y puede gastar {pp2} en esta tirada.",
+      "Reaccionar": "Reaccionar",
+      "NameNoTieneMunicionRecargaAntes": "{name} no tiene munición. Recarga antes de disparar.",
+      "NoQuedanUnidadesDeName": "No quedan unidades de {name}.",
+      "EligeQuienDisparaElArmaEn": "Elige quién dispara el arma en la pestaña Tripulación.",
+      "ElActor": "El actor",
+      "PNoTieneLaHabilidadNombrehab": "{p} no tiene la habilidad {nombreHab}.",
+      "NameEstaFueraDelAlcanceDe": "{name} está fuera del alcance de {name2} ({dist} de {largo}).",
+      "ExtrapuntosALaDificultadPExtra": "{extraPuntos} a la dificultad: {p}{extra}",
+      "ElArmaYaNoExiste": "El arma ya no existe.",
+      "DanoName": "Daño: {name}",
+      "ElDanoQuedaPorDebajoDe": "El daño queda por debajo de 1D.",
+      "EscalaDanoescala": "Escala +{danoEscala}",
+      "DadosExtraP": "Dados extra {p}",
+      "ControlesIonizadosIon": "Controles ionizados -{ion}",
+      "ResistirNombre": "Resistir {nombre}",
+      "DanoRecibidoTotal": "Daño recibido: {total}",
+      "EscudoAnguloEscudoD": "Escudo {angulo} +{escudo}D",
+      "SoloPuedeResistirQuienControlaA": "Solo puede resistir quien controla a ese personaje.",
+      "SeleccionaLosTokensQueRecibenEl": "Selecciona los tokens que reciben el daño.",
+      "LaColision": "la colisión"
+    },
+    "Datos": {
+      "RELACION": {
+        "0": "Familia cercana",
+        "2": "Amigos íntimos",
+        "5": "Amigos",
+        "7": "Conocidos",
+        "10": "Algo conocidos",
+        "12": "Se vieron una vez",
+        "15": "Conocido solo de reputación",
+        "20": "Completos extraños",
+        "30": "Extraños de distinta especie"
+      },
+      "PROXIMIDAD": {
+        "0": "Tocándose",
+        "2": "A la vista",
+        "5": "No a la vista, 1 a 100 m",
+        "15": "Mismo planeta, más de 1.000 km",
+        "20": "Mismo sistema, distinto planeta",
+        "30": "Distinto sistema"
+      },
+      "HABILIDADES": {
+        "0": {
+          "nombre": "Bajos fondos",
+          "tiempo": "1 turno-días"
+        },
+        "1": {
+          "nombre": "Burocracia",
+          "tiempo": "1 turno-días"
+        },
+        "2": {
+          "nombre": "Culturas",
+          "tiempo": "1 turno-días"
+        },
+        "3": {
+          "nombre": "Empresas",
+          "tiempo": "1 turno-días"
+        },
+        "4": {
+          "nombre": "Especies alienígenas"
+        },
+        "5": {
+          "nombre": "Estudios",
+          "tiempo": "1 turno-días"
+        },
+        "6": {
+          "nombre": "Idiomas"
+        },
+        "7": {
+          "nombre": "Intimidar"
+        },
+        "8": {
+          "nombre": "Legislación"
+        },
+        "9": {
+          "nombre": "Sistemas planetarios"
+        },
+        "10": {
+          "nombre": "Supervivencia"
+        },
+        "11": {
+          "nombre": "Tácticas"
+        },
+        "12": {
+          "nombre": "Tasar"
+        },
+        "13": {
+          "nombre": "Voluntad"
+        },
+        "14": {
+          "nombre": "Acrobacias"
+        },
+        "15": {
+          "nombre": "Arcos"
+        },
+        "16": {
+          "nombre": "Armas arrojadizas"
+        },
+        "17": {
+          "nombre": "Armas blancas"
+        },
+        "18": {
+          "nombre": "Armas de fuego"
+        },
+        "19": {
+          "nombre": "Armas de proyectiles"
+        },
+        "20": {
+          "nombre": "Artillería"
+        },
+        "21": {
+          "nombre": "Artillería bláster"
+        },
+        "22": {
+          "nombre": "Ballesta wookiee"
+        },
+        "23": {
+          "nombre": "Blásteres"
+        },
+        "24": {
+          "nombre": "Blásteres en vehículos"
+        },
+        "25": {
+          "nombre": "Bloquear"
+        },
+        "26": {
+          "nombre": "Bloquear desarmado"
+        },
+        "27": {
+          "nombre": "Correr"
+        },
+        "28": {
+          "nombre": "Espadas láser"
+        },
+        "29": {
+          "nombre": "Esquivar"
+        },
+        "30": {
+          "nombre": "Granadas"
+        },
+        "31": {
+          "nombre": "Lanzallamas"
+        },
+        "32": {
+          "nombre": "Pistolas arcaicas"
+        },
+        "33": {
+          "nombre": "Vaciar bolsillos"
+        },
+        "34": {
+          "nombre": "Levantar"
+        },
+        "35": {
+          "nombre": "Nadar"
+        },
+        "36": {
+          "nombre": "Pelear"
+        },
+        "37": {
+          "nombre": "Resistencia"
+        },
+        "38": {
+          "nombre": "Trepar / saltar"
+        },
+        "39": {
+          "nombre": "Artillería naval"
+        },
+        "40": {
+          "nombre": "Artillería de naves capitales"
+        },
+        "41": {
+          "nombre": "Astrogración",
+          "tiempo": "Varios"
+        },
+        "42": {
+          "nombre": "Cabalgar"
+        },
+        "43": {
+          "nombre": "Comunicaciones"
+        },
+        "44": {
+          "nombre": "Escudos navales"
+        },
+        "45": {
+          "nombre": "Escudos de naves capitales"
+        },
+        "46": {
+          "nombre": "Manejar caminantes"
+        },
+        "47": {
+          "nombre": "Manejar mochilas cohete"
+        },
+        "48": {
+          "nombre": "Manejar mochilas impulsoras"
+        },
+        "49": {
+          "nombre": "Manejar swoops"
+        },
+        "50": {
+          "nombre": "Manejar trajes potenciadores"
+        },
+        "51": {
+          "nombre": "Manejar vainas de carreras",
+          "requisito": "Manejar vehículos repulsados 5D"
+        },
+        "52": {
+          "nombre": "Manejar vehículos acuáticos"
+        },
+        "53": {
+          "nombre": "Manejar vehículos hóver"
+        },
+        "54": {
+          "nombre": "Manejar vehículos repulsados"
+        },
+        "55": {
+          "nombre": "Manejar vehículos sumergibles"
+        },
+        "56": {
+          "nombre": "Manejar vehículos terrestres"
+        },
+        "57": {
+          "nombre": "Pilotar cazas espaciales"
+        },
+        "58": {
+          "nombre": "Pilotar naves arcaicas"
+        },
+        "59": {
+          "nombre": "Pilotar naves capitales"
+        },
+        "60": {
+          "nombre": "Sensores"
+        },
+        "61": {
+          "nombre": "Transportes espaciales"
+        },
+        "62": {
+          "nombre": "Buscar"
+        },
+        "63": {
+          "nombre": "Convencer"
+        },
+        "64": {
+          "nombre": "Engañar"
+        },
+        "65": {
+          "nombre": "Falsificar",
+          "tiempo": "1 turno-días"
+        },
+        "66": {
+          "nombre": "Investigar",
+          "tiempo": "1 turno-días"
+        },
+        "67": {
+          "nombre": "Juegos de azar"
+        },
+        "68": {
+          "nombre": "Mando"
+        },
+        "69": {
+          "nombre": "Negociar"
+        },
+        "70": {
+          "nombre": "Ocultar"
+        },
+        "71": {
+          "nombre": "Sigilo"
+        },
+        "72": {
+          "nombre": "Demoliciones"
+        },
+        "73": {
+          "nombre": "Primeros auxilios"
+        },
+        "74": {
+          "nombre": "Programar droides",
+          "tiempo": "Varios"
+        },
+        "75": {
+          "nombre": "Programar / reparar computadoras",
+          "tiempo": "1 turno-días"
+        },
+        "76": {
+          "nombre": "Reparar armaduras",
+          "tiempo": "Varios"
+        },
+        "77": {
+          "nombre": "Reparar artillería naval",
+          "tiempo": "Varios"
+        },
+        "78": {
+          "nombre": "Reparar artillería de naves capitales",
+          "tiempo": "Varios"
+        },
+        "79": {
+          "nombre": "Reparar blásteres",
+          "tiempo": "Varios"
+        },
+        "80": {
+          "nombre": "Reparar caminantes",
+          "tiempo": "Varios"
+        },
+        "81": {
+          "nombre": "Reparar cazas espaciales",
+          "tiempo": "Varios"
+        },
+        "82": {
+          "nombre": "Reparar droides",
+          "tiempo": "Varios"
+        },
+        "83": {
+          "nombre": "Reparar equipo",
+          "tiempo": "Varios"
+        },
+        "84": {
+          "nombre": "Reparar naves capitales",
+          "tiempo": "Varios"
+        },
+        "85": {
+          "nombre": "Reparar vehículos acuáticos",
+          "tiempo": "Varios"
+        },
+        "86": {
+          "nombre": "Reparar vehículos hóver",
+          "tiempo": "Varios"
+        },
+        "87": {
+          "nombre": "Reparar vehículos repulsados",
+          "tiempo": "Varios"
+        },
+        "88": {
+          "nombre": "Reparar vehículos sumergibles",
+          "tiempo": "Varios"
+        },
+        "89": {
+          "nombre": "Reparar vehículos terrestres",
+          "tiempo": "Varios"
+        },
+        "90": {
+          "nombre": "Reparar transportes espaciales",
+          "tiempo": "Varios"
+        },
+        "91": {
+          "nombre": "Reparar / Ingeniería espadas láser",
+          "tiempo": "Varios"
+        },
+        "92": {
+          "nombre": "Seguridad"
+        },
+        "93": {
+          "requisito": "Primeros auxilios 5D"
+        },
+        "94": {
+          "nombre": "(A) Ingeniería civil / industrial"
+        },
+        "95": {
+          "nombre": "(A) Ingeniería de armas"
+        },
+        "96": {
+          "nombre": "(A) Ingeniería de armaduras",
+          "requisito": "Reparar armaduras 4D"
+        },
+        "97": {
+          "nombre": "(A) Ingeniería de caminantes",
+          "requisito": "Reparar caminantes 4D"
+        },
+        "98": {
+          "nombre": "(A) Ingeniería de cazas espaciales",
+          "requisito": "Reparar cazas espaciales 5D"
+        },
+        "99": {
+          "nombre": "(A) Ingeniería de computadoras",
+          "requisito": "Programar / reparar computadoras 5D"
+        },
+        "100": {
+          "nombre": "(A) Ingeniería de droides",
+          "requisito": "Reparar droides 5D o programar droides 5D"
+        },
+        "101": {
+          "nombre": "(A) Ingeniería de equipos",
+          "requisito": "Reparar equipo 5D"
+        },
+        "102": {
+          "nombre": "(A) Ingeniería de instalaciones"
+        },
+        "103": {
+          "nombre": "(A) Ingeniería de naves capitales",
+          "requisito": "Reparar naves capitales 5D"
+        },
+        "104": {
+          "nombre": "(A) Ingeniería de transportes espaciales",
+          "requisito": "Reparar transportes espaciales 5D"
+        },
+        "105": {
+          "nombre": "(A) Ingeniería de vehículos acuáticos",
+          "requisito": "Reparar vehículos acuáticos 4D"
+        },
+        "106": {
+          "nombre": "(A) Ingeniería de vehículos hóver",
+          "requisito": "Reparar vehículos hóver 4D"
+        },
+        "107": {
+          "nombre": "(A) Ingeniería de vehículos repulsados",
+          "requisito": "Reparar vehículos repulsados 4D"
+        },
+        "108": {
+          "nombre": "(A) Ingeniería de vehículos sumergibles",
+          "requisito": "Reparar vehículos sumergibles 4D"
+        },
+        "109": {
+          "nombre": "(A) Ingeniería de vehículos terrestres",
+          "requisito": "Reparar vehículos terrestres 4D"
+        }
+      },
+      "BANDOS": {
+        "0": "Neutrales",
+        "1": "Aliados",
+        "-2": "Secretos",
+        "-1": "Hostiles"
+      },
+      "ESTADOS": {
+        "0": {
+          "name": "Aturdido"
+        },
+        "1": {
+          "name": "Herido"
+        },
+        "2": {
+          "name": "Doblemente herido"
+        },
+        "3": {
+          "name": "Incapacitado"
+        },
+        "4": {
+          "name": "Mortalmente herido"
+        },
+        "5": {
+          "name": "Muerto"
+        },
+        "6": {
+          "name": "Inconsciente"
+        },
+        "7": {
+          "name": "Controles ionizados"
+        }
+      },
+      "LIBROS": {
+        "0": {
+          "laminas": {
+            "9": {
+              "3": "pnj/Soldado de asalto imperial"
+            },
+            "10": {
+              "3": "pnj/Piloto de caza TIE"
+            },
+            "12": {
+              "3": "especie/Clon de la República",
+              "4": "pnj/Soldado clon"
+            },
+            "29": {
+              "4": "pnj/Guardia gamorreano"
+            },
+            "31": {
+              "3": "especie/Aristócrata geonosiano",
+              "4": "especie/Obrero geonosiano"
+            },
+            "42": {
+              "3": "especie/Kel dor"
+            },
+            "56": {
+              "3": "especie/Yuuzhan vong"
+            },
+            "60": {
+              "3": "criatura/Araña knobby"
+            },
+            "61": {
+              "3": "criatura/Babosa espacial"
+            },
+            "66": {
+              "3": "criatura/Dragón krayt"
+            },
+            "68": {
+              "3": "criatura/Golpeador craciano"
+            },
+            "75": {
+              "3": "criatura/Pájaro banshee Corelliano"
+            },
+            "77": {
+              "3": "criatura/Rata womp"
+            },
+            "81": {
+              "3": "criatura/Serpiente dragón"
+            },
+            "83": {
+              "3": "criatura/Torbull ukiano"
+            },
+            "86": {
+              "3": "criatura/Wampa, criatura de los hielos"
+            },
+            "88": {
+              "3": "equipo/Intercomunicador personal"
+            },
+            "90": {
+              "3": "equipo/Vara luminosa"
+            },
+            "92": {
+              "3": "equipo/Prótesis de sustitución"
+            },
+            "93": {
+              "3": "equipo/Mochila cohete"
+            },
+            "94": {
+              "3": "arma/Espada láser"
+            },
+            "95": {
+              "3": "arma/Ballesta wookiee"
+            },
+            "96": {
+              "3": "arma/Detonador térmico"
+            },
+            "97": {
+              "3": "pnj/Droide médico 2-1B"
+            },
+            "98": {
+              "3": "pnj/Droide médico FX-6"
+            },
+            "99": {
+              "3": "pnj/Droide interrogador IT-0"
+            },
+            "100": {
+              "3": "pnj/Droide astromecánico R2"
+            },
+            "101": {
+              "3": "pnj/Droide agromecánico R4"
+            },
+            "103": {
+              "3": "pnj/Droide de protocolo 3PO"
+            },
+            "104": {
+              "3": "pnj/Droide secretario CZ"
+            },
+            "105": {
+              "3": "pnj/Droide supervisor EV"
+            },
+            "106": {
+              "3": "pnj/Droide de seguridad K4"
+            },
+            "107": {
+              "3": "pnj/Droide de batalla"
+            },
+            "108": {
+              "3": "pnj/Súper droide de batalla"
+            },
+            "109": {
+              "3": "pnj/Droide destructor droideka"
+            },
+            "110": {
+              "3": "pnj/Droide cangrejo"
+            },
+            "111": {
+              "3": "pnj/Droide araña enano"
+            },
+            "112": {
+              "3": "pnj/Droide sonda ojo oscuro"
+            },
+            "114": {
+              "3": "pnj/Droide sonda serie Viper"
+            },
+            "115": {
+              "3": "pnj/Droide fundidor 8D"
+            },
+            "116": {
+              "3": "pnj/Droide de trabajo ASP-7"
+            },
+            "117": {
+              "3": "pnj/Droide utilitario MSE-6"
+            },
+            "122": {
+              "3": "vehiculo/Z004 de Ubrikkian 9000"
+            },
+            "124": {
+              "3": "vehiculo/Moto deslizadora militar 74-Z de Aratech"
+            },
+            "126": {
+              "3": "vehiculo/Halcón nocturno de Ikas-Adno"
+            },
+            "129": {
+              "3": "vehiculo/Swoop de carreras air-2"
+            },
+            "132": {
+              "3": "vehiculo/Transporte multi-tropa"
+            },
+            "133": {
+              "3": "vehiculo/Aerodeslizador T-47i de Incom"
+            },
+            "134": {
+              "3": "vehiculo/Cañonera LAAT/i"
+            },
+            "135": {
+              "3": "vehiculo/Deslizador de nieve de la Alianza Rebelde"
+            },
+            "136": {
+              "3": "vehiculo/Tormenta iv de motores Bespin"
+            },
+            "137": {
+              "3": "vehiculo/Vaina de carreras de Radon-ulzer"
+            },
+            "139": {
+              "3": "vehiculo/Esquife de carga"
+            },
+            "147": {
+              "3": "nave/Caza espacial droide clase buitre"
+            },
+            "151": {
+              "3": "nave/Caza espacial real N-1"
+            },
+            "156": {
+              "3": "nave/Nave de asalto Acclamator"
+            },
+            "158": {
+              "3": "nave/Crucero de la República"
+            },
+            "159": {
+              "3": "nave/Crucero interdictor"
+            },
+            "160": {
+              "3": "nave/Crucero estelar Mon Calamari MC80"
+            },
+            "161": {
+              "3": "nave/Destructor estelar imperial"
+            },
+            "162": {
+              "3": "nave/Destructor estelar Venator"
+            },
+            "163": {
+              "3": "nave/Fragata del Clan Bancario"
+            },
+            "165": {
+              "3": "nave/Nave de batalla de la Federación de Comercio"
+            },
+            "167": {
+              "3": "nave/Crucero ligero Guardián"
+            },
+            "168": {
+              "3": "nave/Esquife estelar tipo-J"
+            },
+            "170": {
+              "3": "nave/Nave patrullera / de ataque Firespray"
+            },
+            "171": {
+              "3": "nave/Transporte medio Gallofree GR-75"
+            },
+            "175": {
+              "3": "personaje/Capitana jubilada"
+            },
+            "178": {
+              "3": "personaje/Droide de protocolo"
+            },
+            "179": {
+              "3": "personaje/Estudiante alienígena de la Fuerza"
+            },
+            "181": {
+              "3": "personaje/Exploradora lacónica"
+            },
+            "183": {
+              "3": "personaje/Historiador de butaca"
+            },
+            "184": {
+              "3": "personaje/Ingeniero cohibido"
+            },
+            "185": {
+              "3": "personaje/Jedi fracasado"
+            },
+            "186": {
+              "3": "personaje/Jedi joven"
+            },
+            "187": {
+              "3": "personaje/Jedi menor"
+            },
+            "188": {
+              "3": "personaje/Jedi quijotesco"
+            },
+            "191": {
+              "3": "personaje/Nativa dura"
+            },
+            "192": {
+              "3": "personaje/Niña"
+            },
+            "193": {
+              "3": "personaje/Noble arrogante"
+            },
+            "194": {
+              "3": "personaje/Piloto temerario"
+            },
+            "196": {
+              "3": "personaje/Senador anciano"
+            },
+            "197": {
+              "3": "personaje/Senadora joven"
+            },
+            "198": {
+              "3": "personaje/Sirviente leal"
+            },
+            "199": {
+              "3": "personaje/Tahúr"
+            }
+          }
+        },
+        "1": {
+          "nombre": "Razas de la Galaxia",
+          "laminas": {
+            "12": {
+              "3": "especie/Geonosiano vasallo",
+              "4": "especie/Geonosiano aristócrata"
+            }
+          }
+        }
+      },
+      "CERRADAS": {
+        "0": "criatura/Torbull ukiano",
+        "2": "equipo/Vara luminosa",
+        "4": "pnj/Droide agromecánico R4",
+        "5": "pnj/Droide secretario CZ",
+        "6": "pnj/Súper droide de batalla"
+      },
+      "ATRIBUTOS": {
+        "con": "Conocimiento",
+        "des": "Destreza",
+        "for": "Fortaleza",
+        "mec": "Mecánica",
+        "per": "Percepción",
+        "tec": "Técnica"
+      },
+      "FUERZA": {
+        "controlar": "Controlar",
+        "sentir": "Sentir",
+        "alterar": "Alterar"
+      },
+      "DIFICULTADES": {
+        "muyfacil": {
+          "label": "Muy Fácil"
+        },
+        "facil": {
+          "label": "Fácil"
+        },
+        "moderada": {
+          "label": "Moderada"
+        },
+        "dificil": {
+          "label": "Difícil"
+        },
+        "muydificil": {
+          "label": "Muy Difícil"
+        },
+        "heroica": {
+          "label": "Heroica"
+        }
+      },
+      "ESCALAS": {
+        "personaje": {
+          "label": "Personaje"
+        },
+        "deslizador": {
+          "label": "Deslizador"
+        },
+        "caminante": {
+          "label": "Caminante"
+        },
+        "caza": {
+          "label": "Caza espacial"
+        },
+        "capital": {
+          "label": "Nave capital"
+        },
+        "estrella": {
+          "label": "Estrella de la Muerte"
+        }
+      },
+      "ALCANCES": {
+        "quemarropa": {
+          "label": "Quemarropa"
+        },
+        "corto": {
+          "label": "Corto"
+        },
+        "medio": {
+          "label": "Medio"
+        },
+        "largo": {
+          "label": "Largo"
+        }
+      },
+      "COBERTURA": {
+        "_": {
+          "0": "Sin cobertura"
+        },
+        "cuarto": {
+          "0": "1/4 de cobertura"
+        },
+        "medio": {
+          "0": "1/2 de cobertura"
+        },
+        "tres": {
+          "0": "3/4 de cobertura"
+        }
+      },
+      "VISIBILIDAD": {
+        "_": {
+          "0": "Buena visibilidad"
+        },
+        "humo1": {
+          "0": "Humo ligero"
+        },
+        "humo2": {
+          "0": "Humo espeso"
+        },
+        "humo3": {
+          "0": "Humo muy espeso"
+        },
+        "escasa": {
+          "0": "Luz escasa"
+        },
+        "luna": {
+          "0": "Luz de luna llena"
+        },
+        "oscuridad": {
+          "0": "Completa oscuridad"
+        }
+      },
+      "SITUACION": {
+        "_": {
+          "0": "Situación normal"
+        },
+        "gbaja": {
+          "0": "Gravedad baja"
+        },
+        "gcero": {
+          "0": "Sin gravedad"
+        },
+        "galta": {
+          "0": "Gravedad alta"
+        },
+        "ciego": {
+          "0": "Atacante ciego o cegado"
+        },
+        "espalda": {
+          "0": "Objetivo ciego, cegado o por la espalda"
+        },
+        "agachado": {
+          "0": "Objetivo agachado"
+        },
+        "agachadomov": {
+          "0": "Objetivo agachado y en movimiento"
+        },
+        "tumbadocerca": {
+          "0": "Objetivo tumbado, quemarropa o corto"
+        },
+        "tumbadolejos": {
+          "0": "Objetivo tumbado, medio o largo"
+        }
+      },
+      "LOCALIZACION": {
+        "_": {
+          "0": "Sin apuntar a una zona"
+        },
+        "corazon": {
+          "0": "Corazón"
+        },
+        "pecho": {
+          "0": "Pecho o abdomen"
+        },
+        "p50": {
+          "0": "Blanco de 10 a 50 cm"
+        },
+        "p10": {
+          "0": "Blanco de 1 a 10 cm"
+        },
+        "p1": {
+          "0": "Blanco de menos de 1 cm"
+        }
+      },
+      "HERIDAS": {
+        "0": "Sin heridas",
+        "1": "Herido",
+        "2": "Doblemente herido",
+        "3": "Incapacitado",
+        "4": "Mortalmente herido",
+        "5": "Muerto"
+      },
+      "DESCANSO": {
+        "1": "3 días",
+        "2": "3 días",
+        "4": "35 días"
+      },
+      "TIEMPO_BACTA": {
+        "4": "1d6 días"
+      },
+      "TIEMPO_CIRUGIA": {
+        "1": "1d6 días",
+        "2": "1d6 días",
+        "3": "3d6 días",
+        "4": "6d6 días"
+      },
+      "DANO_VEHICULO": {
+        "0": "Sin daños",
+        "1": "Ligeramente dañado",
+        "2": "Moderadamente dañado",
+        "3": "Gravemente dañado",
+        "4": "Destruido"
+      },
+      "PERDIDA_MOVIMIENTO": {
+        "1": "sin velocidad al máximo"
+      },
+      "VELOCIDADES": {
+        "cautelosa": {
+          "label": "Cautelosa"
+        },
+        "crucero": {
+          "label": "Crucero"
+        },
+        "alta": {
+          "label": "Alta velocidad"
+        },
+        "maxima": {
+          "label": "Al máximo"
+        }
+      },
+      "REACCION5": {
+        "0": "Acrobacias",
+        "1": "Esquivar",
+        "2": "Espadas láser"
+      },
+      "NOM_LIMITE": {
+        "reaccion": "reacción",
+        "especializacion": "especialización"
+      },
+      "REACCIONES": {
+        "esquivar": {
+          "label": "Esquivar"
+        },
+        "bloquear": {
+          "label": "Bloquear"
+        },
+        "bloquearDesarmado": {
+          "label": "Bloquear desarmado"
+        },
+        "espadas": {
+          "label": "Espadas láser"
+        }
+      }
+    }
   }
 }

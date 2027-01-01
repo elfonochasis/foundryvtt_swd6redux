@@ -4,6 +4,7 @@
  */
 import { LIBROS } from "./laminas-datos.mjs";
 import { SYS, RUTA, ajuste, formulario } from "./util.mjs";
+import { t, registraDatos } from "./i18n.mjs";
 
 const CARPETA = "swd6redux-laminas";
 const id = clave => clave.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
@@ -166,29 +167,29 @@ export async function extraer(archivo, alHallar, alAvanzar = () => {}) {
 export async function importarLaminas(motivo = "") {
   let archivos = [];
   const r = await formulario({
-    titulo: "Ilustraciones de los manuales", boton: "Importar", ancho: 460,
-    contenido: `${motivo ? `<p><strong>${motivo}</strong></p>` : ""}<p>Elige tus PDF de SWD6 Redux y de Razas de la Galaxia. Sus ilustraciones se recortan en este ordenador y se guardan en tu carpeta de datos, para todos tus mundos.</p>
-      <label class="campo"><span>Archivos PDF</span><input type="file" accept="application/pdf" multiple data-pdf></label>
-      <p class="nota">Tarda alrededor de un minuto. No cierres Foundry mientras tanto.</p>`,
+    titulo: t("swd6redux.UI.IlustracionesDeLosManuales"), boton: t("swd6redux.UI.Importar"), ancho: 460,
+    contenido: `${motivo ? `<p><strong>${motivo}</strong></p>` : ""}<p>${t("swd6redux.UI.EligeTusPdfDeSwd6Redux")}</p>
+      <label class="campo"><span>${t("swd6redux.UI.ArchivosPdf")}</span><input type="file" accept="application/pdf" multiple data-pdf></label>
+      <p class="nota">${t("swd6redux.UI.TardaAlrededorDeUnMinutoNo")}</p>`,
     alMontar: form => form.querySelector("[data-pdf]").addEventListener("change", ev => { archivos = [...ev.target.files]; })
   });
   if (!r) return;
-  if (!archivos.length) return ui.notifications.warn("No has elegido ningún PDF.");
+  if (!archivos.length) return ui.notifications.warn(t("swd6redux.UI.NoHasElegidoNingunPdf"));
   await Archivos().createDirectory("data", CARPETA).catch(() => { /* ya existe */ });
   let hechasAhora = 0;
-  const nuevas = new Set(ajuste("laminas")), aviso = ui.notifications.info("Preparando las ilustraciones", { progress: true });
-  const subir = async f => { if (!(await Archivos().upload("data", CARPETA, f, {}, { notify: false }))?.path) throw new Error(`No se pudo guardar ${f.name}. Comprueba que tu usuario puede subir archivos.`); };
+  const nuevas = new Set(ajuste("laminas")), aviso = ui.notifications.info(t("swd6redux.UI.PreparandoLasIlustraciones"), { progress: true });
+  const subir = async f => { if (!(await Archivos().upload("data", CARPETA, f, {}, { notify: false }))?.path) throw new Error(t("swd6redux.UI.NoSePudoGuardarNameComprueba", { name: f.name })); };
   try {
     for (const a of archivos) {
-      const libro = await extraer(a, async (clave, fs) => { for (const f of fs) await subir(f); nuevas.add(id(clave)); hechasAhora++; }, (pct, l) => aviso.update({ pct, message: `Ilustraciones de ${l}` }));
-      if (!libro) ui.notifications.warn(`${a.name} no coincide con ninguno de los dos manuales.`);
+      const libro = await extraer(a, async (clave, fs) => { for (const f of fs) await subir(f); nuevas.add(id(clave)); hechasAhora++; }, (pct, l) => aviso.update({ pct, message: t("swd6redux.UI.IlustracionesDeL", { l }) }));
+      if (!libro) ui.notifications.warn(t("swd6redux.UI.NameNoCoincideConNingunoDe", { name: a.name }));
     }
   } catch (e) { console.error(e); ui.notifications.error(e.message); }
   aviso.remove?.();
   await game.settings.set(SYS, "laminas", [...nuevas]);
   const cambios = game.actors.map(a => ({ a, c: cambiosDe(a) })).filter(x => x.c);
   for (const { a, c } of cambios) await a.update(c);
-  ui.notifications.info(`${hechasAhora} fichas con ilustración${cambios.length ? ` y ${cambios.length} actores actualizados` : ""}.`);
+  ui.notifications.info(t("swd6redux.UI.HechasahoraFichasConIlustracionP", { hechasAhora, p: cambios.length ? t("swd6redux.UI.YLengthActoresActualizados", { length: cambios.length }) : "" }));
 }
 
 /** Al abrir un mundo nuevo se reaprovecha lo ya importado; si no hay nada, se ofrece una sola vez. */
@@ -197,7 +198,7 @@ export async function prepararLaminas() {
   const tiene = ajuste("laminas");
   // Quien importó antes de que hubiera escenas en las cabeceras: se le ofrece una vez
   if (tiene.length && (tiene.some(i => i.startsWith("escena-")) || ajuste("escenasOfrecidas"))) return;
-  if (tiene.length) { await game.settings.set(SYS, "escenasOfrecidas", true); return importarLaminas("Las cabeceras de las hojas ahora llevan escenas de Star Wars sacadas de tu manual. Vuelve a elegir el PDF de SWD6 Redux para añadirlas."); }
+  if (tiene.length) { await game.settings.set(SYS, "escenasOfrecidas", true); return importarLaminas(t("swd6redux.UI.LasCabecerasDeLasHojasAhora")); }
   const b = await Archivos().browse("data", CARPETA).catch(() => null);
   const ya = (b?.files ?? []).map(f => /(escena-[^/]+(?=\.webp$)|[^/]+(?=-cara\.webp$))/.exec(f)?.[1]).filter(Boolean);
   if (ya.length) return game.settings.set(SYS, "laminas", ya);
@@ -205,3 +206,5 @@ export async function prepararLaminas() {
   await game.settings.set(SYS, "laminasOfrecidas", true);
   return importarLaminas();
 }
+
+registraDatos({ CERRADAS });

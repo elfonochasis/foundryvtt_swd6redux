@@ -1,4 +1,5 @@
 import { ATRIBUTOS, ESCALAS, HERIDAS, codigo, penalizacionHerida, puntos, esCodigo } from "./reglas.mjs";
+import { t } from "./i18n.mjs";
 
 const f = foundry.data.fields;
 const num = (initial = 0, o = {}) => new f.NumberField({ required: true, nullable: false, integer: true, initial, ...o });
@@ -6,7 +7,7 @@ const txt = (initial = "") => new f.StringField({ required: true, blank: true, i
 const html = () => new f.HTMLField({ required: true, blank: true, initial: "" });
 const si = (initial = false) => new f.BooleanField({ initial });
 /** Código de dados escrito como en el manual: "4D+2". */
-const cod = (initial = "0D") => new f.StringField({ required: true, blank: true, initial, validate: v => esCodigo(v), validationError: "Escribe un código de dados, por ejemplo 3D+1" });
+const cod = (initial = "0D") => new f.StringField({ required: true, blank: true, initial, validate: v => esCodigo(v), validationError: t("swd6redux.UI.EscribeUnCodigoDeDadosPor2") });
 const obj = campos => new f.SchemaField(campos);
 const escalaCampo = initial => new f.StringField({ required: true, initial, choices: Object.keys(ESCALAS) });
 const defensa = () => obj({ valor: num(0), total: si(), tipo: txt() });
@@ -41,7 +42,7 @@ class ModeloPersonaBase extends foundry.abstract.TypeDataModel {
   prepareDerivedData() {
     const s = this.salud;
     const activo = n => this.parent?.items?.some(i => i.type === "poder" && i.system.activo && i.name === n);
-    const sinDolor = activo("Controlar el dolor");
+    const sinDolor = activo(t("swd6redux.UI.ControlarElDolor"));
     s.etiqueta = HERIDAS[s.nivel];
     this.mods = [];
     const mas = (etiqueta, p) => { if (p) this.mods.push({ etiqueta, puntos: p }); };
@@ -65,7 +66,7 @@ class ModeloPersonaBase extends foundry.abstract.TypeDataModel {
         if (i.system.percepcion) this.armadura.percepcion += a.destreza;
       }
     }
-    if (this.sostenidos) mas("Poderes activos", -3 * this.sostenidos);
+    if (this.sostenidos) mas(t("swd6redux.UI.PoderesActivos"), -3 * this.sostenidos);
   }
 
   atributo(k) { return puntos(this.atributos[k]?.valor); }
@@ -146,7 +147,7 @@ export class ModeloArma extends foundry.abstract.TypeDataModel {
   static defineSchema() {
     return {
       clase: new f.StringField({ required: true, initial: "distancia", choices: ["distancia", "cuerpo", "explosivo", "vehiculo"] }),
-      habilidad: txt("Blásteres"), especializacion: txt(), escala: escalaCampo("personaje"),
+      habilidad: txt(t("swd6redux.UI.Blasteres")), especializacion: txt(), escala: escalaCampo("personaje"),
       dano: txt("4D"), danoTexto: txt(), danoMax: cod(""), tramos: txt(), dificultad: txt(),
       alcance: rango(), alcanceTexto: txt(), alcanceAtm: rango(), alcanceAtmTexto: txt(), radio: txt(),
       municion: obj({ valor: num(0, { min: 0 }), max: num(0, { min: 0 }) }), cadencia: txt(), control: cod(), angulo: txt(), artilleros: txt(), agrupado: si(),
