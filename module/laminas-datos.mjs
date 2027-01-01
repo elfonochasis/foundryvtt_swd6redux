@@ -1,3 +1,4 @@
+import { registraDatos } from "./i18n.mjs";
 /** Qué ilustración corresponde a cada ficha: [página del PDF, ancho, alto, fichas…]. Aquí no hay imágenes: se leen de los PDF del propio usuario. */
 export const LIBROS = [
 { nombre: "SWD6 Redux", paginas: 542, laminas: [
@@ -240,3 +241,5 @@ export const LIBROS = [
   [63, 324, 599, "especie/Zeltron"]
 ] }
 ];
+
+registraDatos({ LIBROS });

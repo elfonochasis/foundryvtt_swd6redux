@@ -2,95 +2,95 @@
   <div class="dosel" aria-hidden="true"></div>
   <div class="tablero">
     <div class="visor">
-      <button type="button" data-action="retrato" aria-label="Cambiar la imagen"><img src="{{actor.img}}" alt=""></button>
-      {{#each arcos}}<label class="arco {{k}}" title="Escudos: {{label}}"><span>{{label}}</span><input class="led" type="number" min="0" name="system.escudos.{{k}}" value="{{v}}"></label>{{/each}}
+      <button type="button" data-action="retrato" aria-label="{{localize "swd6redux.UI.CambiarLaImagen"}}"><img src="{{actor.img}}" alt=""></button>
+      {{#each arcos}}<label class="arco {{k}}" title="{{localize "swd6redux.UI.EscudosLabel" label=label}}"><span>{{label}}</span><input class="led" type="number" min="0" name="system.escudos.{{k}}" value="{{v}}"></label>{{/each}}
     </div>
     <div class="identidad">
-      <input class="nombre" style="--letras: {{actor.name.length}}" type="text" name="name" value="{{actor.name}}" aria-label="Nombre">
-      <div class="subtitulo"><input type="text" name="system.modelo" value="{{system.modelo}}" aria-label="Modelo" placeholder="Modelo"></div>
+      <input class="nombre" style="--letras: {{actor.name.length}}" type="text" name="name" value="{{actor.name}}" aria-label="{{localize "swd6redux.UI.Nombre"}}">
+      <div class="subtitulo"><input type="text" name="system.modelo" value="{{system.modelo}}" aria-label="{{localize "swd6redux.UI.Modelo"}}" placeholder="{{localize "swd6redux.UI.Modelo"}}"></div>
     </div>
-      <div class="consola-salud" role="group" aria-label="Daños">{{#each danos}}<button type="button" class="luz {{#if on}}encendida{{/if}}" data-action="nivelDano" data-n="{{n}}" aria-pressed="{{on}}">{{label}}</button>{{/each}}</div>
+      <div class="consola-salud" role="group" aria-label="{{localize "swd6redux.UI.Danos"}}">{{#each danos}}<button type="button" class="luz {{#if on}}encendida{{/if}}" data-action="nivelDano" data-n="{{n}}" aria-pressed="{{on}}">{{label}}</button>{{/each}}</div>
     <div class="marcadores">
-      <div class="marcador"><span>Maniobrabilidad</span><output class="led">{{maniobra}}</output></div>
-      <div class="marcador"><span>{{#if nave}}Casco{{else}}Resistencia{{/if}}</span><output class="led">{{system.resistencia}}</output></div>
-      <div class="marcador"><span>Escudos</span><output class="led">{{escudosAct}}</output></div>
-      <div class="turno"><button type="button" class="tecla menor" data-action="limpiarTurno">Nuevo turno</button><button type="button" class="tecla menor" data-action="reparar">Reparar todo</button></div>
+      <div class="marcador"><span>{{localize "swd6redux.UI.Maniobrabilidad"}}</span><output class="led">{{maniobra}}</output></div>
+      <div class="marcador"><span>{{#if nave}}{{localize "swd6redux.UI.Casco"}}{{else}}{{localize "swd6redux.UI.Resistencia"}}{{/if}}</span><output class="led">{{system.resistencia}}</output></div>
+      <div class="marcador"><span>{{localize "swd6redux.UI.Escudos"}}</span><output class="led">{{escudosAct}}</output></div>
+      <div class="turno"><button type="button" class="tecla menor" data-action="limpiarTurno">{{localize "swd6redux.UI.NuevoTurno"}}</button><button type="button" class="tecla menor" data-action="reparar">{{localize "swd6redux.UI.RepararTodo"}}</button></div>
     </div>
     <div class="columna-0 hoja-tab {{tab.mando}}" data-tab="mando">
-      <article class="atributo"><h3><span>Velocidad</span></h3>
+      <article class="atributo"><h3><span>{{localize "swd6redux.UI.Velocidad"}}</span></h3>
           <ul class="velocidades">{{#each velocidades}}<li class="{{#if fuera}}fuera{{/if}}"><span>{{label}}</span><b>{{valor}}</b></li>{{/each}}</ul>
-          {{#if perdida}}<p class="exceso">Motores: {{perdida}}</p>{{/if}}
-          {{#if maniobraPerdida}}<p class="exceso">Maniobrabilidad perdida: {{maniobraPerdida}}</p>{{/if}}
-          {{#if system.dano.ionTurnos}}<p class="exceso">Controles ionizados: {{system.dano.ionizados}}</p>{{/if}}
-          {{#if system.dano.congelado}}<p class="exceso">Controles congelados {{system.dano.congelado}} turnos</p>{{/if}}
-          <label class="campo"><span>Averías</span><textarea name="system.dano.averias" rows="2">{{system.dano.averias}}</textarea></label>
+          {{#if perdida}}<p class="exceso">{{localize "swd6redux.UI.MotoresPerdida" perdida=perdida}}</p>{{/if}}
+          {{#if maniobraPerdida}}<p class="exceso">{{localize "swd6redux.UI.ManiobrabilidadPerdidaManiobraperdida" maniobraPerdida=maniobraPerdida}}</p>{{/if}}
+          {{#if system.dano.ionTurnos}}<p class="exceso">{{localize "swd6redux.UI.ControlesIonizadosIonizados" ionizados=system.dano.ionizados}}</p>{{/if}}
+          {{#if system.dano.congelado}}<p class="exceso">{{localize "swd6redux.UI.ControlesCongeladosCongeladoTurnos" congelado=system.dano.congelado}}</p>{{/if}}
+          <label class="campo"><span>{{localize "swd6redux.UI.Averias"}}</span><textarea name="system.dano.averias" rows="2">{{system.dano.averias}}</textarea></label>
       </article>
     </div>
     <div class="columna-1 hoja-tab {{tab.mando}}" data-tab="mando">
-      {{#if nave}}<article class="atributo"><h3><span>Sensores</span></h3>
+      {{#if nave}}<article class="atributo"><h3><span>{{localize "swd6redux.UI.Sensores"}}</span></h3>
           <ul class="sensores">{{#each sensores}}<li><button type="button" class="tecla menor" data-action="sensor" data-k="{{k}}" data-label="{{label}}" {{#unless v}}disabled{{/unless}}>{{label}}</button><input type="text" name="system.sensores.{{k}}" value="{{v}}" aria-label="{{label}}"></li>{{/each}}</ul>
-      </article>{{else}}<article class="atributo"><h3><span>Características</span></h3><ul class="velocidades">{{#each resumen}}<li><span>{{label}}</span><b>{{v}}</b></li>{{/each}}</ul></article>{{/if}}
+      </article>{{else}}<article class="atributo"><h3><span>{{localize "swd6redux.UI.Caracteristicas"}}</span></h3><ul class="velocidades">{{#each resumen}}<li><span>{{label}}</span><b>{{v}}</b></li>{{/each}}</ul></article>{{/if}}
     </div>
-    <section data-tab="mando" class="consola-tiro hoja-tab {{tab.mando}}" aria-label="Combate">
+    <section data-tab="mando" class="consola-tiro hoja-tab {{tab.mando}}" aria-label="{{localize "swd6redux.UI.Combate"}}">
       <div class="teclado">
-        <button type="button" class="tecla" data-action="pilotar"><span>Pilotar</span></button>
-        <button type="button" class="tecla" data-action="esquivar"><span>Esquivar</span></button>
-        {{#if (ne system.escudos.total "0D")}}<button type="button" class="tecla azul" data-action="escudos"><span>Desplegar escudos</span></button>{{/if}}
-        {{#if nave}}<button type="button" class="tecla ambar" data-action="astrogracion"><span>Saltar al hiperespacio</span></button>{{/if}}
+        <button type="button" class="tecla" data-action="pilotar"><span>{{localize "swd6redux.UI.Pilotar"}}</span></button>
+        <button type="button" class="tecla" data-action="esquivar"><span>{{localize "swd6redux.UI.Esquivar"}}</span></button>
+        {{#if (ne system.escudos.total "0D")}}<button type="button" class="tecla azul" data-action="escudos"><span>{{localize "swd6redux.UI.DesplegarEscudos"}}</span></button>{{/if}}
+        {{#if nave}}<button type="button" class="tecla ambar" data-action="astrogracion"><span>{{localize "swd6redux.UI.SaltarAlHiperespacio"}}</span></button>{{/if}}
       </div>
       <ul class="canones">
         {{#each armas}}
         <li class="canon" data-item="{{i.id}}" data-item-id="{{i.id}}">
           <img src="{{i.img}}" alt="">
-          <button type="button" class="nombre-obj" data-action="mostrar" title="Mostrar {{i.name}} en el chat"><strong>{{#if (gt s.cantidad 1)}}{{s.cantidad}} {{/if}}{{i.name}}</strong><small>{{s.angulo}}{{#if alcance}}, {{alcance}}{{/if}}</small></button>
-          {{#if cargas}}<button type="button" class="dato" data-action="recargar" title="Recargar"><small>Munición</small><b>{{s.municion.valor}}/{{s.municion.max}}</b></button>{{/if}}
-          <span class="dato"><small>Control</small><b class="led">{{s.control}}</b></span><span class="dato"><small>Daño</small><b class="led">{{s.dano}}</b></span>
-          <button type="button" class="tecla fuego" data-action="disparar">Disparar</button>
+          <button type="button" class="nombre-obj" data-action="mostrar" title="{{localize "swd6redux.UI.MostrarNameEnElChat" name=i.name}}"><strong>{{#if (gt s.cantidad 1)}}{{s.cantidad}} {{/if}}{{i.name}}</strong><small>{{s.angulo}}{{#if alcance}}, {{alcance}}{{/if}}</small></button>
+          {{#if cargas}}<button type="button" class="dato" data-action="recargar" title="{{localize "swd6redux.UI.Recargar"}}"><small>{{localize "swd6redux.UI.Municion"}}</small><b>{{s.municion.valor}}/{{s.municion.max}}</b></button>{{/if}}
+          <span class="dato"><small>{{localize "swd6redux.UI.Control"}}</small><b class="led">{{s.control}}</b></span><span class="dato"><small>{{localize "swd6redux.UI.Dano"}}</small><b class="led">{{s.dano}}</b></span>
+          <button type="button" class="tecla fuego" data-action="disparar">{{localize "swd6redux.UI.Disparar"}}</button>
         </li>
-        {{else}}<li class="canon vacio">Sin armas.</li>{{/each}}
+        {{else}}<li class="canon vacio">{{localize "swd6redux.UI.SinArmas"}}</li>{{/each}}
       </ul>
-      {{#if system.turno.distancia.valor}}<p class="defensas"><span>Defensa: <b class="led">{{system.turno.distancia.valor}}</b> Esquivar{{#if system.turno.distancia.total}}, total{{/if}}</span></p>{{/if}}
+      {{#if system.turno.distancia.valor}}<p class="defensas"><span>{{localize "swd6redux.UI.Defensa"}} <b class="led">{{system.turno.distancia.valor}}</b> {{localize "swd6redux.UI.Esquivar"}}{{#if system.turno.distancia.total}}{{localize "swd6redux.UI.Total"}}{{/if}}</span></p>{{/if}}
     </section>
     <div class="cuerpo">
     <section data-tab="armas" class="hoja-tab {{tab.armas}}">
-      <div class="titulo-lista"><h3>Armas</h3>{{#if nave}}<button type="button" class="tecla menor {{#if atmosfera}}pulsada{{/if}}" data-action="atmosfera" aria-pressed="{{atmosfera}}">Alcances en atmósfera</button>{{/if}}{{#if editable}}<button type="button" class="tecla menor" data-action="crear" data-tipo="arma" data-clase="vehiculo" data-nombre="arma">Crear</button>{{/if}}</div>
+      <div class="titulo-lista"><h3>{{localize "swd6redux.UI.Armas"}}</h3>{{#if nave}}<button type="button" class="tecla menor {{#if atmosfera}}pulsada{{/if}}" data-action="atmosfera" aria-pressed="{{atmosfera}}">{{localize "swd6redux.UI.AlcancesEnAtmosfera"}}</button>{{/if}}{{#if editable}}<button type="button" class="tecla menor" data-action="crear" data-tipo="arma" data-clase="vehiculo" data-nombre="arma">{{localize "swd6redux.UI.Crear"}}</button>{{/if}}</div>
       <ul class="objetos">
         {{#each armas}}
         <li class="objeto arma" data-item="{{i.id}}" data-item-id="{{i.id}}">
           <img src="{{i.img}}" alt="">
           <button type="button" class="nombre-obj" data-action="desplegar" aria-expanded="false"><strong>{{#if (gt s.cantidad 1)}}{{s.cantidad}} {{/if}}{{i.name}}</strong><small>{{s.angulo}}{{#if alcance}}, {{alcance}}{{/if}}</small></button>
-          <span class="dato"><small>Control</small><b>{{s.control}}</b></span><span class="dato"><small>Daño</small><b>{{s.dano}}</b></span>
-          {{#if cargas}}<button type="button" class="dato" data-action="recargar" title="Recargar"><small>Munición</small><b>{{s.municion.valor}}/{{s.municion.max}}</b></button>{{else}}<span class="dato"></span>{{/if}}
-          <button type="button" class="tecla fuego" data-action="disparar">Disparar</button>
-          <div class="detalle"><p>{{s.habilidad}}{{#if s.artilleros}}. Artilleros: {{s.artilleros}}{{/if}}{{#if s.cadencia}}. Cadencia: {{s.cadencia}}{{/if}}</p>{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="mostrar">Mostrar en el chat</button><button type="button" class="enlace" data-action="editar">Editar</button><button type="button" class="enlace" data-action="borrar">Eliminar</button></div></div>
+          <span class="dato"><small>{{localize "swd6redux.UI.Control"}}</small><b>{{s.control}}</b></span><span class="dato"><small>{{localize "swd6redux.UI.Dano"}}</small><b>{{s.dano}}</b></span>
+          {{#if cargas}}<button type="button" class="dato" data-action="recargar" title="{{localize "swd6redux.UI.Recargar"}}"><small>{{localize "swd6redux.UI.Municion"}}</small><b>{{s.municion.valor}}/{{s.municion.max}}</b></button>{{else}}<span class="dato"></span>{{/if}}
+          <button type="button" class="tecla fuego" data-action="disparar">{{localize "swd6redux.UI.Disparar"}}</button>
+          <div class="detalle"><p>{{s.habilidad}}{{#if s.artilleros}}{{localize "swd6redux.UI.ArtillerosArtilleros" artilleros=s.artilleros}}{{/if}}{{#if s.cadencia}}{{localize "swd6redux.UI.CadenciaCadencia" cadencia=s.cadencia}}{{/if}}</p>{{{notas}}}<div class="acciones"><button type="button" class="enlace" data-action="mostrar">{{localize "swd6redux.UI.MostrarEnElChat"}}</button><button type="button" class="enlace" data-action="editar">{{localize "swd6redux.UI.Editar"}}</button><button type="button" class="enlace" data-action="borrar">{{localize "swd6redux.UI.Eliminar"}}</button></div></div>
         </li>
-        {{else}}<li class="vacio">Sin armas.</li>{{/each}}
+        {{else}}<li class="vacio">{{localize "swd6redux.UI.SinArmas"}}</li>{{/each}}
       </ul>
     </section>
     <section data-tab="tripulacion" class="hoja-tab {{tab.tripulacion}}">
-      <div class="titulo-lista"><h3>A bordo</h3><p>Arrastra aquí a los personajes que pilotan, disparan o reparan.</p></div>
-      <ul class="objetos">{{#each system.tripulantes}}<li class="objeto"><img src="{{img}}" alt=""><button type="button" class="nombre-obj" data-action="abrirTripulante" data-uuid="{{uuid}}"><strong>{{nombre}}</strong></button><button type="button" class="enlace" data-action="quitarTripulante" data-n="{{@index}}">Quitar</button></li>{{else}}<li class="vacio">Nadie a bordo.</li>{{/each}}</ul>
-      <div class="titulo-lista"><h3>Tripulación genérica</h3>{{#if editable}}<button type="button" class="tecla menor" data-action="nuevaHabilidad">Añadir</button>{{/if}}</div>
-      {{#each system.habilidadesTripulacion}}<div class="generica"><input type="text" name="system.habilidadesTripulacion.{{@index}}.habilidad" value="{{habilidad}}" aria-label="Habilidad"><input type="hidden" name="system.habilidadesTripulacion.{{@index}}.especializacion" value="{{especializacion}}"><input class="led" type="text" name="system.habilidadesTripulacion.{{@index}}.codigo" value="{{codigo}}" aria-label="Código"><button type="button" class="enlace" data-action="quitarHabilidad" data-n="{{@index}}">Quitar</button></div>{{else}}<p class="vacio">El manual no da códigos para esta tripulación.</p>{{/each}}
+      <div class="titulo-lista"><h3>{{localize "swd6redux.UI.ABordo"}}</h3><p>{{localize "swd6redux.UI.ArrastraAquiALosPersonajesQue"}}</p></div>
+      <ul class="objetos">{{#each system.tripulantes}}<li class="objeto"><img src="{{img}}" alt=""><button type="button" class="nombre-obj" data-action="abrirTripulante" data-uuid="{{uuid}}"><strong>{{nombre}}</strong></button><button type="button" class="enlace" data-action="quitarTripulante" data-n="{{@index}}">{{localize "swd6redux.UI.Quitar"}}</button></li>{{else}}<li class="vacio">{{localize "swd6redux.UI.NadieABordo"}}</li>{{/each}}</ul>
+      <div class="titulo-lista"><h3>{{localize "swd6redux.UI.TripulacionGenerica"}}</h3>{{#if editable}}<button type="button" class="tecla menor" data-action="nuevaHabilidad">{{localize "swd6redux.UI.Anadir"}}</button>{{/if}}</div>
+      {{#each system.habilidadesTripulacion}}<div class="generica"><input type="text" name="system.habilidadesTripulacion.{{@index}}.habilidad" value="{{habilidad}}" aria-label="{{localize "swd6redux.UI.Habilidad"}}"><input type="hidden" name="system.habilidadesTripulacion.{{@index}}.especializacion" value="{{especializacion}}"><input class="led" type="text" name="system.habilidadesTripulacion.{{@index}}.codigo" value="{{codigo}}" aria-label="{{localize "swd6redux.UI.Codigo"}}"><button type="button" class="enlace" data-action="quitarHabilidad" data-n="{{@index}}">{{localize "swd6redux.UI.Quitar"}}</button></div>{{else}}<p class="vacio">{{localize "swd6redux.UI.ElManualNoDaCodigosPara"}}</p>{{/each}}
     </section>
     <section data-tab="ficha" class="hoja-tab {{tab.ficha}}{{#if lamina}} con-lamina{{/if}}">
       {{#if lamina}}<figure class="lamina"><img src="{{lamina}}" alt="{{actor.name}}" loading="lazy"></figure>{{/if}}
       <div class="datos">
-        <label class="campo"><span>Escala</span><select name="system.escala">{{{escalas}}}</select></label>
-        <label class="campo"><span>Habilidad de pilotaje</span><select name="system.habilidad">{{{habilidades}}}</select></label>
-        <label class="campo"><span>Especialización</span><input type="text" name="system.especializacion" value="{{system.especializacion}}"></label>
-        <label class="campo"><span>Maniobrabilidad</span><input type="text" name="system.maniobrabilidad" value="{{system.maniobrabilidad}}"></label>
-        <label class="campo"><span>{{#if nave}}Casco{{else}}Resistencia{{/if}}</span><input type="text" name="system.resistencia" value="{{system.resistencia}}"></label>
-        <label class="campo"><span>Escudos</span><input type="text" name="system.escudos.total" value="{{system.escudos.total}}"></label>
-        <label class="campo"><span>{{#if nave}}Movimiento en atmósfera{{else}}Movimiento{{/if}}</span><input type="number" name="system.movimiento" value="{{system.movimiento}}"></label>
-        <label class="campo"><span>Velocidad máxima</span><input type="text" name="system.velocidad" value="{{system.velocidad}}"></label>
-        {{#if nave}}<label class="campo"><span>Unidades espaciales</span><input type="number" name="system.espacio" value="{{system.espacio}}"></label>
-        <label class="campo"><span>Hiperimpulsor ×</span><input type="number" step="any" name="system.hiperimpulsor.principal" value="{{system.hiperimpulsor.principal}}"></label>
-        <label class="campo"><span>De emergencia ×</span><input type="number" step="any" name="system.hiperimpulsor.emergencia" value="{{system.hiperimpulsor.emergencia}}"></label>{{/if}}
-        <label class="campo"><span>Escudos perdidos (puntos)</span><input type="number" name="system.escudos.perdidos" value="{{system.escudos.perdidos}}"></label>
+        <label class="campo"><span>{{localize "swd6redux.UI.Escala"}}</span><select name="system.escala">{{{escalas}}}</select></label>
+        <label class="campo"><span>{{localize "swd6redux.UI.HabilidadDePilotaje"}}</span><select name="system.habilidad">{{{habilidades}}}</select></label>
+        <label class="campo"><span>{{localize "swd6redux.UI.Especializacion"}}</span><input type="text" name="system.especializacion" value="{{system.especializacion}}"></label>
+        <label class="campo"><span>{{localize "swd6redux.UI.Maniobrabilidad"}}</span><input type="text" name="system.maniobrabilidad" value="{{system.maniobrabilidad}}"></label>
+        <label class="campo"><span>{{#if nave}}{{localize "swd6redux.UI.Casco"}}{{else}}{{localize "swd6redux.UI.Resistencia"}}{{/if}}</span><input type="text" name="system.resistencia" value="{{system.resistencia}}"></label>
+        <label class="campo"><span>{{localize "swd6redux.UI.Escudos"}}</span><input type="text" name="system.escudos.total" value="{{system.escudos.total}}"></label>
+        <label class="campo"><span>{{#if nave}}{{localize "swd6redux.UI.MovimientoEnAtmosfera"}}{{else}}{{localize "swd6redux.UI.Movimiento"}}{{/if}}</span><input type="number" name="system.movimiento" value="{{system.movimiento}}"></label>
+        <label class="campo"><span>{{localize "swd6redux.UI.VelocidadMaxima"}}</span><input type="text" name="system.velocidad" value="{{system.velocidad}}"></label>
+        {{#if nave}}<label class="campo"><span>{{localize "swd6redux.UI.UnidadesEspaciales"}}</span><input type="number" name="system.espacio" value="{{system.espacio}}"></label>
+        <label class="campo"><span>{{localize "swd6redux.UI.Hiperimpulsor"}}</span><input type="number" step="any" name="system.hiperimpulsor.principal" value="{{system.hiperimpulsor.principal}}"></label>
+        <label class="campo"><span>{{localize "swd6redux.UI.DeEmergencia"}}</span><input type="number" step="any" name="system.hiperimpulsor.emergencia" value="{{system.hiperimpulsor.emergencia}}"></label>{{/if}}
+        <label class="campo"><span>{{localize "swd6redux.UI.EscudosPerdidosPuntos"}}</span><input type="number" name="system.escudos.perdidos" value="{{system.escudos.perdidos}}"></label>
         {{#each datos}}<label class="campo"><span>{{label}}</span><input type="text" name="system.{{k}}" value="{{v}}"></label>{{/each}}
       </div>
-      <div class="texto"><h3>Notas</h3>{{#if editable}}<prose-mirror name="system.notas" toggled="true" value="{{system.notas}}">{{{notas}}}</prose-mirror>{{else}}{{{notas}}}{{/if}}</div>
+      <div class="texto"><h3>{{localize "swd6redux.UI.Notas"}}</h3>{{#if editable}}<prose-mirror name="system.notas" toggled="true" value="{{system.notas}}">{{{notas}}}</prose-mirror>{{else}}{{{notas}}}{{/if}}</div>
     </section>
     </div>
   </div>

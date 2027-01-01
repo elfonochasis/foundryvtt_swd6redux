@@ -1,29 +1,29 @@
-<div class="lector">{{#if ataque}}<div class="visor" aria-hidden="true"><img src="{{#if ataque.objetivos.length}}{{ataque.objetivos.0.img}}{{else}}{{ataque.img}}{{/if}}" alt=""></div>{{/if}}<span class="led" data-total>{{total}}</span><p>Parte de {{base}}{{#each mods}}<br>{{etiqueta}} {{codigo}}{{/each}}{{#if pf}}<br>Punto de Fuerza: se dobla{{/if}}</p></div>
+<div class="lector">{{#if ataque}}<div class="visor" aria-hidden="true"><img src="{{#if ataque.objetivos.length}}{{ataque.objetivos.0.img}}{{else}}{{ataque.img}}{{/if}}" alt=""></div>{{/if}}<span class="led" data-total>{{total}}</span><p>{{localize "swd6redux.UI.ParteDeBase" base=base}}{{#each mods}}<br>{{etiqueta}} {{codigo}}{{/each}}{{#if pf}}<br>{{localize "swd6redux.UI.PuntoDeFuerzaSeDobla"}}{{/if}}</p></div>
 {{#if texto}}<p>{{texto}}</p>{{/if}}
 {{#if ataque}}
-{{#if ataque.resumen}}<p class="blanco">Objetivo: <strong>{{ataque.resumen}}</strong>{{#if ataque.distancia}}, a {{ataque.distancia}}{{/if}}</p>{{else}}<p class="blanco">Sin objetivo fijado. Se compara con la dificultad que elijas.</p>{{/if}}
+{{#if ataque.resumen}}<p class="blanco">{{localize "swd6redux.UI.Objetivo"}} <strong>{{ataque.resumen}}</strong>{{#if ataque.distancia}}, a {{ataque.distancia}}{{/if}}</p>{{else}}<p class="blanco">{{localize "swd6redux.UI.SinObjetivoFijadoSeComparaCon"}}</p>{{/if}}
 <div class="dos">
-  {{#unless ataque.cuerpo}}<label class="campo"><span>Alcance</span><select name="alcance">{{{sel.alcance}}}</select></label>{{/unless}}
-  <label class="campo"><span>Apuntar a</span><select name="localizacion">{{{sel.localizacion}}}</select></label>
-  <label class="campo"><span>Cobertura del objetivo</span><select name="cobertura">{{{sel.cobertura}}}</select></label>
-  <label class="campo"><span>Visibilidad</span><select name="visibilidad">{{{sel.visibilidad}}}</select></label>
-  <label class="campo"><span>Situación</span><select name="situacion">{{{sel.situacion}}}</select></label>
-  <label class="campo"><span>Otros dados a la dificultad</span><input type="text" name="modDif" placeholder="+1D"></label>
+  {{#unless ataque.cuerpo}}<label class="campo"><span>{{localize "swd6redux.UI.Alcance"}}</span><select name="alcance">{{{sel.alcance}}}</select></label>{{/unless}}
+  <label class="campo"><span>{{localize "swd6redux.UI.ApuntarA"}}</span><select name="localizacion">{{{sel.localizacion}}}</select></label>
+  <label class="campo"><span>{{localize "swd6redux.UI.CoberturaDelObjetivo"}}</span><select name="cobertura">{{{sel.cobertura}}}</select></label>
+  <label class="campo"><span>{{localize "swd6redux.UI.Visibilidad"}}</span><select name="visibilidad">{{{sel.visibilidad}}}</select></label>
+  <label class="campo"><span>{{localize "swd6redux.UI.Situacion"}}</span><select name="situacion">{{{sel.situacion}}}</select></label>
+  <label class="campo"><span>{{localize "swd6redux.UI.OtrosDadosALaDificultad"}}</span><input type="text" name="modDif" placeholder="+1D"></label>
 </div>
-{{#if ataque.aturdible}}<label class="casilla"><input type="checkbox" name="aturdir" {{checked ataque.aturdidor}}><span>Fijado en aturdir</span></label>{{/if}}
+{{#if ataque.aturdible}}<label class="casilla"><input type="checkbox" name="aturdir" {{checked ataque.aturdidor}}><span>{{localize "swd6redux.UI.FijadoEnAturdir"}}</span></label>{{/if}}
 {{/if}}
-{{#if extra.angulos}}<label class="campo"><span>Ángulo del impacto</span><select name="angulo"><option value="">Sin escudo</option>{{#each extra.angulos}}<option value="{{k}}">{{k}} ({{v}}D)</option>{{/each}}</select></label>{{/if}}
-{{#if extra.combinada}}<label class="campo"><span>Personajes que combinan acciones</span><input type="number" name="combinada" value="0" min="0"></label>{{/if}}
+{{#if extra.angulos}}<label class="campo"><span>{{localize "swd6redux.UI.AnguloDelImpacto"}}</span><select name="angulo"><option value="">{{localize "swd6redux.UI.SinEscudo"}}</option>{{#each extra.angulos}}<option value="{{k}}">{{k}} ({{v}}D)</option>{{/each}}</select></label>{{/if}}
+{{#if extra.combinada}}<label class="campo"><span>{{localize "swd6redux.UI.PersonajesQueCombinanAcciones"}}</span><input type="number" name="combinada" value="0" min="0"></label>{{/if}}
 {{#unless reaccion}}
 <div class="dos">
-  <label class="campo"><span>Dificultad</span><select name="nivel">{{{niveles}}}</select></label>
-  <label class="campo"><span>Número</span><input type="number" name="numero" value="{{numero}}" min="0"></label>
+  <label class="campo"><span>{{localize "swd6redux.UI.Dificultad2"}}</span><select name="nivel">{{{niveles}}}</select></label>
+  <label class="campo"><span>{{localize "swd6redux.UI.Numero"}}</span><input type="number" name="numero" value="{{numero}}" min="0"></label>
 </div>
-{{#if ultima}}{{#unless ataque}}<button type="button" class="enlace" data-ultima="{{ultima.total}}">Enfrentar a la última tirada: {{ultima.nombre}}, {{ultima.total}}</button>{{/unless}}{{/if}}
-{{else}}<label class="casilla"><input type="checkbox" name="total"><span>Reacción total: única acción del turno, se suma a la dificultad</span></label>{{/unless}}
+{{#if ultima}}{{#unless ataque}}<button type="button" class="enlace" data-ultima="{{ultima.total}}">{{localize "swd6redux.UI.EnfrentarALaUltimaTiradaNombre" nombre=ultima.nombre total=ultima.total}}</button>{{/unless}}{{/if}}
+{{else}}<label class="casilla"><input type="checkbox" name="total"><span>{{localize "swd6redux.UI.ReaccionTotalUnicaAccionDelTurno"}}</span></label>{{/unless}}
 <div class="dos">
-  {{#unless sinAcciones}}<label class="campo"><span>Acciones este turno (-1D cada extra)</span><input type="number" name="acciones" value="{{acciones}}" min="1"></label>{{/unless}}
-  <label class="campo"><span>Preparación</span><select name="preparacion"><option value="0">Sin preparar</option><option value="1">Doble de tiempo (+1D)</option><option value="2">Cuádruple (+2D)</option><option value="3">Óctuple (+3D)</option></select></label>
-  <label class="campo"><span>Dados extra</span><input type="text" name="dados" placeholder="+1D"></label>
-  <label class="campo"><span>Modificador al resultado</span><input type="number" name="plano" value="0"></label>
+  {{#unless sinAcciones}}<label class="campo"><span>{{localize "swd6redux.UI.AccionesEsteTurno1dCadaExtra"}}</span><input type="number" name="acciones" value="{{acciones}}" min="1"></label>{{/unless}}
+  <label class="campo"><span>{{localize "swd6redux.UI.Preparacion"}}</span><select name="preparacion"><option value="0">{{localize "swd6redux.UI.SinPreparar"}}</option><option value="1">{{localize "swd6redux.UI.DobleDeTiempo1d"}}</option><option value="2">{{localize "swd6redux.UI.Cuadruple2d"}}</option><option value="3">{{localize "swd6redux.UI.Octuple3d"}}</option></select></label>
+  <label class="campo"><span>{{localize "swd6redux.UI.DadosExtra"}}</span><input type="text" name="dados" placeholder="+1D"></label>
+  <label class="campo"><span>{{localize "swd6redux.UI.ModificadorAlResultado"}}</span><input type="number" name="plano" value="0"></label>
 </div>

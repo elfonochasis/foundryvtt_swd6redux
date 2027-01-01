@@ -4,6 +4,6 @@
   {{#if datos}}<dl>{{#each datos}}<div><dt>{{k}}</dt><dd>{{v}}</dd></div>{{/each}}</dl>{{/if}}
   {{#if html}}<div class="cuerpo-texto">{{{html}}}</div>{{/if}}
   {{#each lineas}}<p class="linea"><span>{{texto}}</span>{{#if valor}}<b class="led">{{valor}}</b>{{/if}}</p>{{/each}}
-  {{#if peticion}}<footer><button type="button" class="principal" data-accion="pedida">Tirar</button></footer>{{/if}}
-  {{#if iniciativa}}<footer data-ver="dj"><button type="button" data-accion="bandoUltimo">{{iniciativa.nombre}} actúan los últimos</button></footer>{{/if}}
+  {{#if peticion}}<footer><button type="button" class="principal" data-accion="pedida">{{localize "swd6redux.UI.Tirar"}}</button></footer>{{/if}}
+  {{#if iniciativa}}<footer data-ver="dj"><button type="button" data-accion="bandoUltimo">{{localize "swd6redux.UI.NombreActuanLosUltimos" nombre=iniciativa.nombre}}</button></footer>{{/if}}
 </article>

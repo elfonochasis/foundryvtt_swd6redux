@@ -1,6 +1,7 @@
 import * as R from "./reglas.mjs";
 import { SYS, plantilla, formulario, ajuste, opciones } from "./util.mjs";
 import { aplicarModo } from "./compat.mjs";
+import { t as tr, registraDatos } from "./i18n.mjs";
 
 const NOM_LIMITE = { reaccion: "reacción", especializacion: "especialización" };
 
@@ -46,7 +47,7 @@ function contexto(d) {
     carasSalvaje: d.salvaje.map((v, i) => ({ v, seis: v === 6, uno: i === 0 && v === 1, quitado: i === 0 && quitado >= 0 })),
     carasPP: d.pp.flat(),
     pendiente: uno && !d.resolucion && d.tipo !== "dano",
-    resolucionTexto: uno ? { normal: "El 1 se suma sin más.", complicacion: "Complicación.", restar: "Se anulan el 1 y el dado más alto." }[d.resolucion] : "",
+    resolucionTexto: uno ? { normal: tr("swd6redux.UI.El1SeSumaSinMas"), complicacion: tr("swd6redux.UI.Complicacion2"), restar: tr("swd6redux.UI.SeAnulanEl1YEl") }[d.resolucion] : "",
     puedePP: d.limite > 0 && d.pp.length < d.limite && !d.cerrada, restanPP: d.limite - d.pp.length,
     puedeDano: d.ataque?.tieneDano && (exito !== false) && (!objetivos.length || objetivos.some(o => o.acierta !== false)),
     bonoCombinado: d.combinada ? R.codigo(R.accionCombinada(d.combinada, exito === false ? d.dif - total : 0)) : "",
@@ -96,7 +97,7 @@ async function sincronizarDefensa(d) {
 export async function tirar(actor, o) {
   const s = actor?.system ?? {};
   if (s.incapaz && !o.siempre) {
-    ui.notifications.warn(`${actor.name} está ${s.salud.inconsciente ? "inconsciente" : s.salud.etiqueta.toLowerCase()} y no puede actuar.`);
+    ui.notifications.warn(tr("swd6redux.UI.NameEstaPYNoPuede", { name: actor.name, p: s.salud.inconsciente ? tr("swd6redux.UI.Inconsciente2") : s.salud.etiqueta.toLowerCase() }));
     return null;
   }
   const mods = [...(o.sinEstado ? [] : s.mods ?? []), ...(o.mods ?? [])];
@@ -117,13 +118,13 @@ export async function tirar(actor, o) {
     const ultima = game.messages.contents.findLast(m => m.flags?.[SYS]?.tipo === "tirada" && m.visible);
     const contenido = await plantilla("dialogos/tirada", {
       ...ini, base: R.codigo(o.puntos), mods: [...mods, ...equipo].map(m => ({ ...m, codigo: R.conSigno(m.puntos) })), pf,
-      niveles: opciones({ "": "Sin dificultad", ...R.DIFICULTADES }, ini.nivel), ultima: ultima ? { nombre: ultima.speaker.alias, total: totalDe(ultima.flags[SYS]) } : null,
+      niveles: opciones({ "": tr("swd6redux.UI.SinDificultad"), ...R.DIFICULTADES }, ini.nivel), ultima: ultima ? { nombre: ultima.speaker.alias, total: totalDe(ultima.flags[SYS]) } : null,
       reaccion: o.reaccion, sinAcciones: o.sinAcciones, ataque: o.ataque, extra: o.extra, texto: o.texto,
-      sel: o.ataque ? { alcance: opciones({ "": "Sin medir", ...R.ALCANCES }, ini.alcance), cobertura: opciones(R.COBERTURA), visibilidad: opciones(R.VISIBILIDAD), situacion: opciones(R.SITUACION), localizacion: opciones(R.LOCALIZACION) } : null,
+      sel: o.ataque ? { alcance: opciones({ "": tr("swd6redux.UI.SinMedir"), ...R.ALCANCES }, ini.alcance), cobertura: opciones(R.COBERTURA), visibilidad: opciones(R.VISIBILIDAD), situacion: opciones(R.SITUACION), localizacion: opciones(R.LOCALIZACION) } : null,
       total: R.codigo(Math.max(0, calcular(ini)))
     });
     r = await formulario({
-      titulo: o.titulo, contenido, boton: o.boton ?? "Tirar", ancho: o.ataque ? 560 : 460,
+      titulo: o.titulo, contenido, boton: o.boton ?? tr("swd6redux.UI.Tirar"), ancho: o.ataque ? 560 : 460,
       alMontar: form => {
         const led = form.querySelector("[data-total]");
         const lee = n => form.elements[n]?.value;
@@ -137,19 +138,19 @@ export async function tirar(actor, o) {
       }
     });
     if (!r) return null;
-    if (!R.esCodigo(r.dados)) { ui.notifications.error("Los dados extra se escriben como un código, por ejemplo 1D+2."); return null; }
+    if (!R.esCodigo(r.dados)) { ui.notifications.error(tr("swd6redux.UI.LosDadosExtraSeEscribenComo")); return null; }
   }
 
   const p = calcular(r);
-  if (p < 3) { ui.notifications.warn(`${o.titulo}: con las penalizaciones no queda ni 1D para tirar.`); return null; }
+  if (p < 3) { ui.notifications.warn(tr("swd6redux.UI.TituloConLasPenalizacionesNoQueda", { titulo: o.titulo })); return null; }
 
   const modsTexto = [
     ...mods, ...(r.acciones > 1 ? [{ etiqueta: `${r.acciones} acciones`, puntos: -3 * (r.acciones - 1) }] : []),
-    ...(Number(r.preparacion) ? [{ etiqueta: "Preparación", puntos: 3 * r.preparacion }] : []),
-    ...(R.puntos(r.dados) ? [{ etiqueta: "Dados extra", puntos: R.puntos(r.dados) }] : []), ...equipo
+    ...(Number(r.preparacion) ? [{ etiqueta: tr("swd6redux.UI.Preparacion"), puntos: 3 * r.preparacion }] : []),
+    ...(R.puntos(r.dados) ? [{ etiqueta: tr("swd6redux.UI.DadosExtra"), puntos: R.puntos(r.dados) }] : []), ...equipo
   ].map(m => `${m.etiqueta} ${R.conSigno(m.puntos)}`);
-  if (pf) modsTexto.push("Punto de Fuerza ×2");
-  if (r.plano) modsTexto.push(`Modificador ${r.plano > 0 ? "+" : ""}${r.plano}`);
+  if (pf) modsTexto.push(tr("swd6redux.UI.PuntoDeFuerza2"));
+  if (r.plano) modsTexto.push(tr("swd6redux.UI.ModificadorPPlano", { p: r.plano > 0 ? "+" : "", plano: r.plano }));
 
   // Dificultad: aleatoria (regla opcional, pág. 79) o el número elegido
   let dif = Number(r.numero) || null;
@@ -174,8 +175,8 @@ export async function tirar(actor, o) {
 /** Tira un Punto de Personaje y lo suma a la tarjeta. */
 async function gastarPP(msg) {
   const d = msg.flags[SYS], a = await fromUuid(d.actor), pp = a?.system?.puntos?.personaje ?? 0;
-  if (a?.system.turno?.fuerza) return ui.notifications.warn("No se pueden gastar Puntos de Personaje en el mismo turno que un Punto de Fuerza.");
-  if (!pp) return ui.notifications.warn(`${a?.name ?? "Nadie"} no tiene Puntos de Personaje.`);
+  if (a?.system.turno?.fuerza) return ui.notifications.warn(tr("swd6redux.UI.NoSePuedenGastarPuntosDe"));
+  if (!pp) return ui.notifications.warn(tr("swd6redux.UI.PNoTienePuntosDePersonaje", { p: a?.name ?? "Nadie" }));
   const roll = await new Roll("1d6x6[Punto de Personaje]").evaluate();
   await game.dice3d?.showForRoll(roll, game.user, true);
   await a.update({ "system.puntos.personaje": pp - 1, "system.turno.pp": true });
@@ -190,7 +191,7 @@ async function rematar(msg) {
   for (;;) {
     const d = msg.flags[SYS], a = await fromUuid(d.actor), quedan = d.limite - d.pp.length, pp = a?.system?.puntos?.personaje ?? 0, falta = (d.dif ?? 0) - totalDe(d);
     if (falta <= 0 || quedan < 1 || !pp || a.system.turno?.fuerza) break;
-    const r = await formulario({ titulo: d.titulo, boton: "Gastar 1 punto", ancho: 420, extra: [{ id: "dejar", label: "Dejarlo así" }], contenido: `<p>Saca <b class="led">${totalDe(d)}</b> y le falta${falta > 1 ? "n" : ""} ${falta} para el éxito. Tiene ${pp} Punto${pp > 1 ? "s" : ""} de Personaje y puede gastar ${Math.min(quedan, pp)} en esta tirada.</p>` });
+    const r = await formulario({ titulo: d.titulo, boton: tr("swd6redux.UI.Gastar1Punto"), ancho: 420, extra: [{ id: "dejar", label: tr("swd6redux.UI.DejarloAsi") }], contenido: `<p>${tr("swd6redux.UI.Saca")} <b class="led">${totalDe(d)}</b> ${tr("swd6redux.UI.YLeFaltaPFaltaPara", { p: falta > 1 ? "n" : "", falta, pp, p2: pp > 1 ? "s" : "", pp2: Math.min(quedan, pp) })}</p>` });
     if (!r || r.accion === "dejar" || !(await gastarPP(msg))) break;
   }
   await actualizar(msg, { cerrada: true });
@@ -219,7 +220,7 @@ function conAvanzada(actor, h) {
 export function modArmadura(actor, atributo) {
   const a = actor.system.armadura;
   const p = atributo === "des" ? a?.destreza : atributo === "per" ? a?.percepcion : 0;
-  return p ? [{ etiqueta: "Armadura", puntos: -p }] : [];
+  return p ? [{ etiqueta: tr("swd6redux.UI.Armadura"), puntos: -p }] : [];
 }
 
 export function tirarAtributo(actor, k, o = {}) {
@@ -237,7 +238,7 @@ export function tirarHabilidad(actor, item, o = {}) {
 }
 export function tirarFuerza(actor, k, o = {}) {
   const f = actor.system.fuerza;
-  const mods = f.oscuros && !f.consumido && o.oscuro !== false ? [{ etiqueta: "Lado Oscuro", puntos: 3 * f.oscuros }] : [];
+  const mods = f.oscuros && !f.consumido && o.oscuro !== false ? [{ etiqueta: tr("swd6redux.UI.LadoOscuro"), puntos: 3 * f.oscuros }] : [];
   return tirar(actor, { titulo: R.FUERZA[k], puntos: R.puntos(f[k]), ...o, mods: [...mods, ...(o.mods ?? [])] });
 }
 
@@ -249,7 +250,7 @@ export function reaccionar(actor, id, o = {}) {
   const x = REACCIONES[id], h = buscarHabilidad(actor, x.label);
   return tirar(actor, {
     titulo: h.nombre, puntos: h.puntos, mods: modArmadura(actor, "des"), limite: R.REACCION5.includes(x.label) ? "reaccion" : h.limite,
-    reaccion: true, defensa: { campo: x.campo, tipo: x.label }, boton: "Reaccionar", ...o
+    reaccion: true, defensa: { campo: x.campo, tipo: x.label }, boton: tr("swd6redux.UI.Reaccionar"), ...o
   });
 }
 
@@ -266,11 +267,11 @@ function distanciaA(origen, destino) {
 export async function atacar(arma, { quien, puntosFijos, atm = false, rapido } = {}) {
   const dueno = arma.actor, s = arma.system, vehiculo = ["vehiculo", "nave"].includes(dueno.type);
   const actor = vehiculo ? quien : dueno;
-  if (s.municion.max && s.municion.valor < 1) return ui.notifications.warn(`${arma.name} no tiene munición. Recarga antes de disparar.`);
-  if (s.clase === "explosivo" && !s.municion.max && s.cantidad < 1) return ui.notifications.warn(`No quedan unidades de ${arma.name}.`);
-  const nombreHab = s.habilidad || (s.cuerpo ? "Pelear" : "Blásteres");
+  if (s.municion.max && s.municion.valor < 1) return ui.notifications.warn(tr("swd6redux.UI.NameNoTieneMunicionRecargaAntes", { name: arma.name }));
+  if (s.clase === "explosivo" && !s.municion.max && s.cantidad < 1) return ui.notifications.warn(tr("swd6redux.UI.NoQuedanUnidadesDeName", { name: arma.name }));
+  const nombreHab = s.habilidad || (s.cuerpo ? "Pelear" : tr("swd6redux.UI.Blasteres"));
   const h = puntosFijos != null ? { nombre: nombreHab, puntos: puntosFijos, limite: "ninguno" } : actor ? buscarHabilidad(actor, nombreHab, s.especializacion) : null;
-  if (!h) return ui.notifications.warn(vehiculo ? "Elige quién dispara el arma en la pestaña Tripulación." : `${actor?.name ?? "El actor"} no tiene la habilidad ${nombreHab}.`);
+  if (!h) return ui.notifications.warn(vehiculo ? tr("swd6redux.UI.EligeQuienDisparaElArmaEn") : tr("swd6redux.UI.PNoTieneLaHabilidadNombrehab", { p: actor?.name ?? tr("swd6redux.UI.ElActor"), nombreHab }));
 
   const token = dueno.getActiveTokens?.()[0];
   const blancos = [...(game.user.targets ?? [])].filter(t => t.actor);
@@ -278,12 +279,12 @@ export async function atacar(arma, { quien, puntosFijos, atm = false, rapido } =
   const rango = atm ? s.alcanceAtm : s.alcance;
   const dist = distanciaA(token, primero);
   const alc = s.cuerpo ? null : dist == null ? null : R.alcance(rango, dist);
-  if (alc?.id === "fuera") ui.notifications.warn(`${primero.name} está fuera del alcance de ${arma.name} (${Math.round(dist)} de ${rango.largo}).`);
+  if (alc?.id === "fuera") ui.notifications.warn(tr("swd6redux.UI.NameEstaFueraDelAlcanceDe", { name: primero.name, name2: arma.name, dist: Math.round(dist), largo: rango.largo }));
   const e = primero ? R.escala(s.escala, primero.actor.system.escala ?? "personaje") : { ataque: 0, resistir: 0, esquivar: 0, dano: 0 };
   const defCampo = s.cuerpo ? "cuerpo" : "distancia";
   const armado = nombreHab !== "Pelear";
   const equipo = [
-    { etiqueta: "Control de disparo", puntos: Math.max(0, R.puntos(s.control) - (vehiculo ? dueno.system.ionizacion : 0)) }, { etiqueta: "Escala", puntos: e.ataque }
+    { etiqueta: tr("swd6redux.UI.ControlDeDisparo"), puntos: Math.max(0, R.puntos(s.control) - (vehiculo ? dueno.system.ionizacion : 0)) }, { etiqueta: tr("swd6redux.UI.Escala"), puntos: e.ataque }
   ];
   const nivel = s.cuerpo ? R.nivelPorNombre(s.dificultad) || "muyfacil" : alc?.nivel || "moderada";
   const objetivos = blancos.map(t => ({ uuid: t.actor.uuid, token: t.document.uuid, nombre: t.name, img: t.document.texture?.src ?? t.actor.img, defensa: t.actor.system.turno?.[defCampo] ?? null, escala: t.actor.system.escala ?? "personaje", velocidad: t.actor.system.espacio ?? 0 }));
@@ -291,7 +292,7 @@ export async function atacar(arma, { quien, puntosFijos, atm = false, rapido } =
   const res = await tirar(actor ?? dueno, {
     titulo: arma.name, puntos: h.puntos, mods: actor && puntosFijos == null ? modArmadura(actor, h.atributo) : [], limite: h.limite, equipo, nivel, rapido,
     sinEstado: puntosFijos != null, sinFuerza: puntosFijos != null, siempre: puntosFijos != null, sinAcciones: puntosFijos != null,
-    boton: s.cuerpo ? "Atacar" : "Disparar",
+    boton: s.cuerpo ? tr("swd6redux.UI.Atacar") : tr("swd6redux.UI.Disparar"),
     ataque: {
       arma: arma.uuid, nombre: arma.name, img: arma.img, cuerpo: s.cuerpo, habilidad: h.nombre, tieneDano: s.tieneDano, espadaLaser: nombreHab === "Espadas láser",
       escala: s.escala, danoEscala: e.dano, objetivos, atacante: (actor ?? dueno).uuid, dueno: dueno.uuid,
@@ -326,7 +327,7 @@ async function prepararAtaque(d, a, r) {
   const extra = await suma(extraPuntos);
   const base = d.dif ?? 0;
   const difs = [];
-  if (extraPuntos) difs.push(`${R.conSigno(extraPuntos)} a la dificultad: ${extra > 0 ? "+" : ""}${extra}`);
+  if (extraPuntos) difs.push(tr("swd6redux.UI.ExtrapuntosALaDificultadPExtra", { extraPuntos: R.conSigno(extraPuntos), p: extra > 0 ? "+" : "", extra }));
   const objetivos = [];
   for (const o of a.objetivos) {
     const dif = await contra(a, o, o.defensa, base);
@@ -367,25 +368,25 @@ export function puntosDano(texto, atacante, { fuerza = false, max = "" } = {}) {
 async function tirarDano(msg) {
   const d = msg.flags[SYS], a = d.ataque;
   const arma = await fromUuid(a.arma), atacante = await fromUuid(a.atacante), dueno = await fromUuid(a.dueno);
-  if (!arma) return ui.notifications.warn("El arma ya no existe.");
+  if (!arma) return ui.notifications.warn(tr("swd6redux.UI.ElArmaYaNoExiste"));
   const s = arma.system, tramos = s.tramos ? s.tramos.split("/") : [];
   const radios = (s.radio.match(/[\d.]+/g) ?? []).slice(-tramos.length);
   const base = puntosDano(s.dano, atacante, { fuerza: a.fuerza, max: s.danoMax });
   const r = await formulario({
-    titulo: `Daño: ${arma.name}`, boton: "Tirar daño", ancho: 400,
+    titulo: tr("swd6redux.UI.DanoName", { name: arma.name }), boton: tr("swd6redux.UI.TirarDano"), ancho: 400,
     contenido: await plantilla("dialogos/dano", { base: R.codigo(base + a.danoEscala), texto: s.danoTexto || s.dano, fuerza: /^FOR/i.test(s.dano), tramos: tramos.map((x, i) => ({ x, d: radios[i] ? `hasta ${radios[i]} m` : `tramo ${i + 1}` })) })
   });
   if (!r) return;
   const loc = R.LOCALIZACION[a.localizacion] ?? R.LOCALIZACION[""];
   const ion = dueno?.system?.ionizacion ?? 0;
   const p = (tramos.length ? R.puntos(r.tramo) : base) + a.danoEscala + R.puntos(r.dados) - ion;
-  if (p < 3) return ui.notifications.warn("El daño queda por debajo de 1D.");
+  if (p < 3) return ui.notifications.warn(tr("swd6redux.UI.ElDanoQuedaPorDebajoDe"));
   const t = await lanzar(p);
   const mods = [];
-  if (a.danoEscala) mods.push(`Escala +${R.codigo(a.danoEscala)}`);
+  if (a.danoEscala) mods.push(tr("swd6redux.UI.EscalaDanoescala", { danoEscala: R.codigo(a.danoEscala) }));
   if (loc[2]) mods.push(`${loc[0]} ${loc[2] > 0 ? "+" : ""}${loc[2]}`);
-  if (R.puntos(r.dados)) mods.push(`Dados extra ${R.conSigno(R.puntos(r.dados))}`);
-  if (ion) mods.push(`Controles ionizados -${R.codigo(ion)}`);
+  if (R.puntos(r.dados)) mods.push(tr("swd6redux.UI.DadosExtraP", { p: R.conSigno(R.puntos(r.dados)) }));
+  if (ion) mods.push(tr("swd6redux.UI.ControlesIonizadosIon", { ion: R.codigo(ion) }));
   await publicar(atacante ?? dueno, {
     tipo: "dano", titulo: arma.name, codigo: R.codigo(p), dados: t.dados, salvaje: t.salvaje, plano: t.plano, suma: loc[2] + (Number(r.plano) || 0), mods, resolucion: "normal",
     limite: a.fuerza || !atacante?.system?.puntos ? 0 : R.LIMITE_PP.dano,
@@ -396,24 +397,24 @@ async function tirarDano(msg) {
 }
 
 /** Resiste un daño: tira Fortaleza y armadura, o resistencia y escudos, y aplica el resultado. */
-export async function resistir(actor, dano, nombre = "Daño") {
+export async function resistir(actor, dano, nombre = tr("swd6redux.UI.Dano")) {
   const s = actor.system, vehiculo = ["vehiculo", "nave"].includes(actor.type);
   const e = R.escala(dano.escala ?? "personaje", s.escala ?? "personaje");
-  const equipo = [{ etiqueta: "Escala", puntos: e.resistir }];
+  const equipo = [{ etiqueta: tr("swd6redux.UI.Escala"), puntos: e.resistir }];
   let base, extra = null;
   if (vehiculo) {
     base = R.puntos(s.resistencia);
     if (!dano.ionico && s.escudosActuales) extra = { angulos: ["frontal", "trasero", "izquierdo", "derecho"].map(k => ({ k, v: Math.min(s.escudos[k], Math.floor(s.escudosActuales / 3)) })).filter(x => x.v) };
   } else {
     base = s.atributo("for");
-    equipo.push({ etiqueta: "Armadura", puntos: s.armadura[dano.tipo ?? "fisico"] });
+    equipo.push({ etiqueta: tr("swd6redux.UI.Armadura"), puntos: s.armadura[dano.tipo ?? "fisico"] });
   }
   return tirar(actor, {
-    titulo: vehiculo ? `${actor.type === "nave" ? "Casco" : "Resistencia"} contra ${nombre}` : `Resistir ${nombre}`, puntos: base, equipo, sinAcciones: true, siempre: true, limite: vehiculo ? "ninguno" : "resistencia",
-    numero: dano.total, boton: "Resistir", extra, texto: `Daño recibido: ${dano.total}`,
+    titulo: vehiculo ? `${actor.type === "nave" ? "Casco" : "Resistencia"} contra ${nombre}` : tr("swd6redux.UI.ResistirNombre", { nombre }), puntos: base, equipo, sinAcciones: true, siempre: true, limite: vehiculo ? "ninguno" : "resistencia",
+    numero: dano.total, boton: tr("swd6redux.UI.Resistir"), extra, texto: tr("swd6redux.UI.DanoRecibidoTotal", { total: dano.total }),
     alTirar: async (d, r) => {
       const escudo = extra?.angulos.find(x => x.k === r.angulo)?.v;
-      if (escudo) { d.suma += await suma(escudo * 3); d.mods.push(`Escudo ${r.angulo} +${escudo}D`); }
+      if (escudo) { d.suma += await suma(escudo * 3); d.mods.push(tr("swd6redux.UI.EscudoAnguloEscudoD", { angulo: r.angulo, escudo })); }
       d.dif = null; d.resistencia = { ...dano, actor: actor.uuid, vehiculo }; d.oculta = false;
     }
   });
@@ -437,13 +438,13 @@ const ACCIONES = {
   aplicar: msg => aplicarResistencia(msg),
   async resistir(msg, d, b) {
     const a = await fromUuid(b.dataset.uuid);
-    if (!a?.isOwner) return ui.notifications.warn("Solo puede resistir quien controla a ese personaje.");
+    if (!a?.isOwner) return ui.notifications.warn(tr("swd6redux.UI.SoloPuedeResistirQuienControlaA"));
     await resistir(a, { ...d.dano, total: totalDe(d) }, d.titulo);
   },
   async resistirSeleccion(msg, d) {
     const sel = canvas?.tokens?.controlled.map(t => t.actor).filter(Boolean) ?? [];
     if (!sel.length && game.user.character) sel.push(game.user.character);
-    if (!sel.length) return ui.notifications.warn("Selecciona los tokens que reciben el daño.");
+    if (!sel.length) return ui.notifications.warn(tr("swd6redux.UI.SeleccionaLosTokensQueRecibenEl"));
     for (const a of sel) await resistir(a, { ...d.dano, total: totalDe(d) }, d.titulo);
   },
   async autolesion(msg, d) {
@@ -454,7 +455,7 @@ const ACCIONES = {
   async colision(msg, d, b) {
     const a = await fromUuid(d.vehiculo ?? d.actor);
     if (!a?.isOwner) return;
-    await resistir(a, { total: await suma(R.puntos(b.dataset.codigo)), tipo: "fisico", escala: a.system.escala }, "la colisión");
+    await resistir(a, { total: await suma(R.puntos(b.dataset.codigo)), tipo: "fisico", escala: a.system.escala }, tr("swd6redux.UI.LaColision"));
   },
   async mantener(msg, d) {
     const p = await fromUuid(d.poder);
@@ -486,3 +487,5 @@ export function alMostrar(msg, html) {
     try { await ACCIONES[b.dataset.accion]?.(msg, msg.flags[SYS], b); } finally { b.removeAttribute("aria-busy"); }
   }));
 }
+
+registraDatos({ NOM_LIMITE, REACCIONES });

@@ -77,6 +77,10 @@ Ilustran especies, criaturas, droides, vehículos, naves, plantillas y algunos o
 
 Las teclas siguen un código de colores en hojas, ventanas y chat: blanca o gris para tirar, roja para disparar o algo peligroso, ámbar para moverse, saltar o lo que está encendido, azul para la Fuerza y los escudos, y verde para curar.
 
+## Traducir
+
+Todo el texto del sistema está en `lang/es.json`. Para traducirlo, copia ese archivo como `lang/xx.json` (con el código del idioma), traduce los textos sin tocar las claves ni lo que va entre llaves, como `{nombre}`, y añádelo a `languages` en `system.json`. Los pasos y detalles están en la [wiki](https://github.com/elfonochasis/foundryvtt_swd6redux/wiki/Traducir). Las traducciones son bienvenidas como *pull request*.
+
 ## Soporte y otros sistemas
 
 Dentro de Foundry, en **Configurar ajustes → SWD6 Redux → Soporte y otros sistemas** o con los botones de la sección **Soporte y comunidad** de la pestaña de ajustes, tienes:

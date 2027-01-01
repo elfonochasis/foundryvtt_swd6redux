@@ -1,3 +1,4 @@
+import { t as tr, registraDatos } from "./i18n.mjs";
 /**
  * Reglas del manual como funciones puras: no tocan Foundry y se prueban solas (tools/prueba.mjs).
  * Los códigos de dados se manejan en puntos: 1D = 3 puntos.
@@ -62,11 +63,11 @@ export function escala(atacante, objetivo) {
 /** Nivel de dificultad por alcance (pág. 93). */
 export function alcance(rango, distancia) {
   if (!rango?.largo) return null;
-  if (distancia > rango.largo) return { id: "fuera", label: "Fuera de alcance", nivel: "" };
-  if (distancia < rango.min) return { id: "quemarropa", label: "Quemarropa", nivel: "muyfacil" };
-  if (distancia <= rango.corto) return { id: "corto", label: "Corto", nivel: "facil" };
-  if (distancia <= rango.medio) return { id: "medio", label: "Medio", nivel: "moderada" };
-  return { id: "largo", label: "Largo", nivel: "dificil" };
+  if (distancia > rango.largo) return { id: "fuera", label: tr("swd6redux.UI.FueraDeAlcance"), nivel: "" };
+  if (distancia < rango.min) return { id: "quemarropa", label: tr("swd6redux.UI.Quemarropa"), nivel: "muyfacil" };
+  if (distancia <= rango.corto) return { id: "corto", label: tr("swd6redux.UI.Corto"), nivel: "facil" };
+  if (distancia <= rango.medio) return { id: "medio", label: tr("swd6redux.UI.Medio"), nivel: "moderada" };
+  return { id: "largo", label: tr("swd6redux.UI.Largo"), nivel: "dificil" };
 }
 export const ALCANCES = {
   quemarropa: { label: "Quemarropa", nivel: "muyfacil" }, corto: { label: "Corto", nivel: "facil" },
@@ -149,27 +150,27 @@ export const PERDIDA_MOVIMIENTO = ["", "sin velocidad al máximo", "solo hasta c
 
 /** Tabla por sistema (1D) según gravedad. Devuelve texto y cambios sobre el vehículo. */
 export function sistemaDanado(esNave, nivel, d, sinManiobra, sinEscudos) {
-  const mani = n => (sinManiobra ? { texto: `-${n} Movimiento (ya no quedaba maniobrabilidad)`, movimiento: n } : { texto: `-${n}D de maniobrabilidad`, maniobra: n * 3 });
+  const mani = n => (sinManiobra ? { texto: tr("swd6redux.UI.NMovimientoYaNoQuedabaManiobrabilidad", { n }), movimiento: n } : { texto: tr("swd6redux.UI.NDDeManiobrabilidad", { n }), maniobra: n * 3 });
   const mov = n => ({ texto: `-${n} Movimiento`, movimiento: n });
-  const esc = n => (sinEscudos ? { texto: `${n} control${n > 1 ? "es" : ""} ionizado${n > 1 ? "s" : ""} (no quedaban escudos)`, ionizados: n } : { texto: `-${n}D de escudos`, escudos: n * 3 });
+  const esc = n => (sinEscudos ? { texto: tr("swd6redux.UI.NControlPIonizadoP2No", { n, p: n > 1 ? tr("swd6redux.UI.Es") : "", p2: n > 1 ? "s" : "" }), ionizados: n } : { texto: tr("swd6redux.UI.NDDeEscudos", { n }), escudos: n * 3 });
   if (nivel === 1) {
-    if (!esNave) return d <= 3 ? mani(1) : d === 4 ? { texto: "Un arma al azar queda destruida y su artillero recibe daño" } : mov(1);
-    return [mani(1), { texto: "Un arma al azar queda destruida y sus artilleros reciben daño" }, { texto: "Un arma al azar queda inoperativa" },
-      { texto: "Hiperimpulsor dañado: el doble de tiempo de cálculo" }, esc(1), mov(1)][d - 1];
+    if (!esNave) return d <= 3 ? mani(1) : d === 4 ? { texto: tr("swd6redux.UI.UnArmaAlAzarQuedaDestruida") } : mov(1);
+    return [mani(1), { texto: tr("swd6redux.UI.UnArmaAlAzarQuedaDestruida2") }, { texto: tr("swd6redux.UI.UnArmaAlAzarQuedaInoperativa") },
+      { texto: tr("swd6redux.UI.HiperimpulsorDanadoElDobleDeTiempo") }, esc(1), mov(1)][d - 1];
   }
   if (nivel === 2) {
     if (!esNave) return d <= 3 ? mani(2) : mov(2);
-    return [mani(2), { texto: "Un tipo de arma de un ángulo queda inoperativo" }, { texto: "Un tipo de arma de un ángulo queda destruido; los artilleros reciben daño" },
-      { texto: "Hiperimpulsor dañado: +10 a astrogración" }, esc(2), mov(2)][d - 1];
+    return [mani(2), { texto: tr("swd6redux.UI.UnTipoDeArmaDeUn") }, { texto: tr("swd6redux.UI.UnTipoDeArmaDeUn2") },
+      { texto: tr("swd6redux.UI.HiperimpulsorDanado10AAstrogracion") }, esc(2), mov(2)][d - 1];
   }
   if (nivel === 3) {
     return (esNave
-      ? ["Inerte en el espacio", "Sobrecarga del generador: explota en 1 turno si no se desconecta", "Hiperimpulsores deshabilitados",
-        "Armas deshabilitadas (1D: 1-4 reparables, 5-6 destruidas)", "Daño estructural: 1D turnos para evacuar", "Destruida"]
-      : ["Generador de energía destruido", "Generador de energía destruido", "Sobrecarga del generador: explota en 1D turnos", "Armas deshabilitadas",
-        "Daño estructural: 1D turnos para eyectarse o aterrizar", "Destruido"]).map((texto, i) => ({ texto, destruido: i === 5 }))[d - 1];
+      ? [tr("swd6redux.UI.InerteEnElEspacio"), tr("swd6redux.UI.SobrecargaDelGeneradorExplotaEn1"), tr("swd6redux.UI.HiperimpulsoresDeshabilitados"),
+        tr("swd6redux.UI.ArmasDeshabilitadas1d14Reparables"), tr("swd6redux.UI.DanoEstructural1dTurnosParaEvacuar"), tr("swd6redux.UI.Destruida")]
+      : [tr("swd6redux.UI.GeneradorDeEnergiaDestruido"), tr("swd6redux.UI.GeneradorDeEnergiaDestruido"), tr("swd6redux.UI.SobrecargaDelGeneradorExplotaEn1d"), tr("swd6redux.UI.ArmasDeshabilitadas"),
+        tr("swd6redux.UI.DanoEstructural1dTurnosParaEyectarse"), tr("swd6redux.UI.Destruido")]).map((texto, i) => ({ texto, destruido: i === 5 }))[d - 1];
   }
-  return { texto: "Destruido" };
+  return { texto: tr("swd6redux.UI.Destruido") };
 }
 
 /* ---------------- Movimiento ---------------- */
@@ -188,16 +189,16 @@ export function terreno(nivel, velocidad) {
 export function falloMovimiento(margen, vehiculo) {
   const i = margen <= 3 ? 0 : margen <= 6 ? 1 : margen <= 10 ? 2 : margen <= 15 ? 3 : margen <= 20 ? 4 : 5;
   const t = vehiculo
-    ? [["Pequeño derrape", "Completa el movimiento, pero el piloto sufre -1D el resto del turno.", null],
-      ["Derrape", "Solo hace la mitad del movimiento. -3D el resto del turno y -1D el siguiente.", null],
-      ["Trompo descontrolado", "Completa 1/4 del movimiento. No puede moverse este turno ni el siguiente.", null],
-      ["Colisión menor", "Se roza con un obstáculo. No puede moverse este turno ni el siguiente.", -9],
-      ["Colisión", "Choca y recibe el daño normal por colisión.", 0], ["Colisión importante", "Choque de lleno contra un obstáculo.", 12]]
-    : [["Pequeño resbalón", "Completa el movimiento, pero sufre -1D el resto del turno.", null],
-      ["Resbalón", "Solo hace la mitad del movimiento. -3D el resto del turno y -1D el siguiente.", null],
-      ["Caída", "Cae a mitad del movimiento. Sin más acciones este turno y -2D el siguiente.", null],
-      ["Desplome menor", "Cae a 1/4 del movimiento. Sin acciones este turno ni el siguiente.", -9],
-      ["Desplome", "Cae y recibe el daño normal por colisión.", 0], ["Desplome grave", "Cae en mala postura y sufre una lesión seria.", 6]];
+    ? [[tr("swd6redux.UI.PequenoDerrape"), tr("swd6redux.UI.CompletaElMovimientoPeroElPiloto"), null],
+      ["Derrape", tr("swd6redux.UI.SoloHaceLaMitadDelMovimiento"), null],
+      [tr("swd6redux.UI.TrompoDescontrolado"), tr("swd6redux.UI.Completa14DelMovimientoNo"), null],
+      [tr("swd6redux.UI.ColisionMenor"), tr("swd6redux.UI.SeRozaConUnObstaculoNo"), -9],
+      [tr("swd6redux.UI.Colision"), tr("swd6redux.UI.ChocaYRecibeElDanoNormal"), 0], [tr("swd6redux.UI.ColisionImportante"), tr("swd6redux.UI.ChoqueDeLlenoContraUnObstaculo"), 12]]
+    : [[tr("swd6redux.UI.PequenoResbalon"), tr("swd6redux.UI.CompletaElMovimientoPeroSufre1d"), null],
+      [tr("swd6redux.UI.Resbalon"), tr("swd6redux.UI.SoloHaceLaMitadDelMovimiento"), null],
+      [tr("swd6redux.UI.Caida"), tr("swd6redux.UI.CaeAMitadDelMovimientoSin"), null],
+      [tr("swd6redux.UI.DesplomeMenor"), tr("swd6redux.UI.CaeA14DelMovimiento"), -9],
+      ["Desplome", tr("swd6redux.UI.CaeYRecibeElDanoNormal"), 0], [tr("swd6redux.UI.DesplomeGrave"), tr("swd6redux.UI.CaeEnMalaPosturaYSufre"), 6]];
   const [titulo, texto, mod] = t[i];
   return { titulo, texto, mod };
 }
@@ -222,7 +223,7 @@ export function costeMejora(tipo, p, conMaestro = true) {
 /** Entrenamiento en texto. Las habilidades normales no lo necesitan si se usaron en la última aventura. */
 export function entrenamiento(tipo, coste, conMaestro) {
   const n = coste * (conMaestro ? 1 : 2);
-  if (tipo === "habilidad" || tipo === "especializacion" || tipo === "fuerza") return `${n} día${n === 1 ? "" : "s"}`;
+  if (tipo === "habilidad" || tipo === "especializacion" || tipo === "fuerza") return tr("swd6redux.UI.NDiaP", { n, p: n === 1 ? "" : "s" });
   return `${n} semana${n === 1 ? "" : "s"}`;
 }
 
@@ -242,3 +243,5 @@ export function total(dados, salvaje, plano, resolucion = "normal") {
   if (salvaje[0] === 1 && resolucion === "restar") return s - 1 - (dados.length ? Math.max(...dados) : 0);
   return s;
 }
+
+registraDatos({ ATRIBUTOS, FUERZA, DIFICULTADES, ESCALAS, ALCANCES, COBERTURA, VISIBILIDAD, SITUACION, LOCALIZACION, HERIDAS, DESCANSO, TIEMPO_BACTA, TIEMPO_CIRUGIA, DANO_VEHICULO, PERDIDA_MOVIMIENTO, VELOCIDADES, REACCION5 });

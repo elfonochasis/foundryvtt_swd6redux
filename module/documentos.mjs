@@ -2,6 +2,7 @@ import * as R from "./reglas.mjs";
 import { RUTA, soyArbitro, ajuste } from "./util.mjs";
 import { vestir, cambiosDe, lamina } from "./laminas.mjs";
 import { anunciar, lanzar, publicar } from "./tiradas.mjs";
+import { t as tr, registraDatos } from "./i18n.mjs";
 
 const IMG = {
   personaje: "person", pnj: "helmet", criatura: "beast-eye", vehiculo: "aero-bike", nave: "spaceship",
@@ -33,11 +34,11 @@ export class ActorSW extends Actor {
 
   async #danoPersona(margen, { aturdir }) {
     const s = this.system.salud, res = R.resultadoDano(margen), up = {}, l = [];
-    if (res === "nada") return ["Resiste sin consecuencias."];
+    if (res === "nada") return [tr("swd6redux.UI.ResisteSinConsecuencias")];
     const aturdido = () => {
       const n = s.aturdidos + 1, dados = Math.floor(this.system.atributo("for") / 3);
       Object.assign(up, { "system.salud.aturdidos": n, "system.salud.aturdidoTurnos": 2 });
-      l.push("Aturdido: -1D el resto del turno y el siguiente.");
+      l.push(tr("swd6redux.UI.Aturdido1dElRestoDelTurno"));
       return n >= Math.max(1, dados);
     };
     let inconsciente = false;
@@ -47,15 +48,15 @@ export class ActorSW extends Actor {
       const n = R.acumularHerida(s.nivel, res);
       up["system.salud.nivel"] = n;
       l.push(`${R.HERIDAS[n]}.`);
-      if (n === 1) l.push("Cae al suelo y no puede actuar el resto del turno. -1D hasta curarse.");
-      if (n === 2) l.push("Cae al suelo y no puede actuar este turno. -2D hasta curarse.");
-      if (n === 3) l.push(`Inconsciente ${(await new Roll("10d6").evaluate()).total} minutos.`);
-      if (n === 4) { Object.assign(up, { "system.salud.mortalTurnos": 0, "system.salud.estable": false }); l.push("Inconsciente. Al final de cada turno tira 2D: si sale menos que los turnos que lleva así, muere."); }
+      if (n === 1) l.push(tr("swd6redux.UI.CaeAlSueloYNoPuede"));
+      if (n === 2) l.push(tr("swd6redux.UI.CaeAlSueloYNoPuede2"));
+      if (n === 3) l.push(tr("swd6redux.UI.InconscienteTotalMinutos", { total: (await new Roll("10d6").evaluate()).total }));
+      if (n === 4) { Object.assign(up, { "system.salud.mortalTurnos": 0, "system.salud.estable": false }); l.push(tr("swd6redux.UI.InconscienteAlFinalDeCadaTurno")); }
       await this.#danarArmadura(n, l);
     }
-    if (inconsciente) { up["system.salud.inconsciente"] = true; l.push(`Inconsciente ${(await new Roll("2d6").evaluate()).total} minutos.`); }
+    if (inconsciente) { up["system.salud.inconsciente"] = true; l.push(tr("swd6redux.UI.InconscienteTotalMinutos", { total: (await new Roll("2d6").evaluate()).total })); }
     const activos = this.items.filter(i => i.type === "poder" && i.system.activo);
-    if (activos.length) { await this.updateEmbeddedDocuments("Item", activos.map(i => ({ _id: i.id, "system.activo": false }))); l.push("Cesan los poderes activos."); }
+    if (activos.length) { await this.updateEmbeddedDocuments("Item", activos.map(i => ({ _id: i.id, "system.activo": false }))); l.push(tr("swd6redux.UI.CesanLosPoderesActivos")); }
     await this.update(up);
     return l;
   }
@@ -66,40 +67,40 @@ export class ActorSW extends Actor {
     const ps = this.items.filter(i => i.type === "armadura" && i.system.equipada && i.system.dano < d);
     if (!ps.length) return;
     await this.updateEmbeddedDocuments("Item", ps.map(i => ({ _id: i.id, "system.dano": d })));
-    l.push(`Armadura ${["", "ligeramente dañada (-1)", "moderadamente dañada (-1D)", "gravemente dañada, inutilizable", "destruida"][d]}.`);
+    l.push(tr("swd6redux.UI.ArmaduraD", { d: ["", tr("swd6redux.UI.LigeramenteDanada1"), tr("swd6redux.UI.ModeradamenteDanada1d"), tr("swd6redux.UI.GravementeDanadaInutilizable"), "destruida"][d] }));
   }
 
   async #danoVehiculo(margen, { ionico }) {
     const s = this.system, d = s.dano, up = {}, l = [];
-    if (margen < 0) return ["Sin daños."];
+    if (margen < 0) return [tr("swd6redux.UI.SinDanos")];
     let ion = 0, nivel = d.nivel, res = R.resultadoVehiculo(margen);
     let movimiento = d.movimiento, maniobra = d.maniobra, perdidos = s.escudos.perdidos;
     if (ionico) {
       ion = R.ionizacion(margen);
-      if (ion === 99) { up["system.dano.congelado"] = 2; l.push("Controles muertos."); }
+      if (ion === 99) { up["system.dano.congelado"] = 2; l.push(tr("swd6redux.UI.ControlesMuertos")); }
     } else if (res === "ionizado") {
-      if (R.puntos(s.escudos.total) - perdidos >= 3) { perdidos += 3; l.push("Escudos disipados: -1D."); } else ion = 1;
+      if (R.puntos(s.escudos.total) - perdidos >= 3) { perdidos += 3; l.push(tr("swd6redux.UI.EscudosDisipados1d")); } else ion = 1;
     } else {
       nivel = R.acumularDanoVehiculo(d.nivel, res);
       l.push(`${R.DANO_VEHICULO[nivel]}.`);
       if (nivel < 4) {
         const t = (await new Roll("1d6").evaluate()).total;
         const sis = R.sistemaDanado(this.type === "nave", nivel, t, R.puntos(s.maniobrabilidad) - maniobra <= 0, R.puntos(s.escudos.total) - perdidos <= 0);
-        l.push(`Sistema (${t}): ${sis.texto}.`);
+        l.push(tr("swd6redux.UI.SistemaTTexto", { t, texto: sis.texto }));
         maniobra += sis.maniobra ?? 0; perdidos += sis.escudos ?? 0; ion += sis.ionizados ?? 0; movimiento += sis.movimiento ?? 0;
         if (sis.destruido) nivel = 4;
         if (!sis.maniobra && !sis.movimiento && !sis.escudos) up["system.dano.averias"] = [d.averias, sis.texto].filter(Boolean).join("; ");
       }
-      l.push(`Los pasajeros afectados sufren ${R.DANO_PASAJEROS[nivel]} a escala personaje.`);
+      l.push(tr("swd6redux.UI.LosPasajerosAfectadosSufrenNivelA", { nivel: R.DANO_PASAJEROS[nivel] }));
     }
     if (movimiento >= 5) nivel = 4;
-    if (movimiento !== d.movimiento) l.push(`Movimiento: ${R.PERDIDA_MOVIMIENTO[Math.min(5, movimiento)]}.`);
+    if (movimiento !== d.movimiento) l.push(tr("swd6redux.UI.MovimientoP", { p: R.PERDIDA_MOVIMIENTO[Math.min(5, movimiento)] }));
     if (ion && ion < 99) {
       const n = d.ionizados + ion;
       Object.assign(up, { "system.dano.ionizados": n, "system.dano.ionTurnos": 2 });
-      l.push(`${ion} control${ion > 1 ? "es" : ""} ionizado${ion > 1 ? "s" : ""}: -${ion}D a maniobrabilidad, control de disparo y escudos.`);
+      l.push(tr("swd6redux.UI.IonControlPIonizadoP2Ion2", { ion, p: ion > 1 ? tr("swd6redux.UI.Es") : "", p2: ion > 1 ? "s" : "", ion2: ion }));
       const m = Math.floor(R.puntos(s.maniobrabilidad) / 3);
-      if (n >= Math.max(1, m)) { up["system.dano.congelado"] = 2; l.push("Controles congelados durante dos turnos."); }
+      if (n >= Math.max(1, m)) { up["system.dano.congelado"] = 2; l.push(tr("swd6redux.UI.ControlesCongeladosDuranteDosTurnos")); }
     }
     Object.assign(up, { "system.dano.nivel": nivel, "system.dano.movimiento": Math.min(5, movimiento), "system.dano.maniobra": maniobra, "system.escudos.perdidos": perdidos });
     await this.update(up);
@@ -121,26 +122,26 @@ export class ActorSW extends Actor {
 
   async gastarFuerza() {
     const s = this.system;
-    if (s.turno.fuerza) return ui.notifications.info("El Punto de Fuerza de este turno ya está activo.");
-    if (s.turno.pp) return ui.notifications.warn("No se puede gastar un Punto de Fuerza en el mismo turno que Puntos de Personaje.");
-    if (!s.fuerza.puntos) return ui.notifications.warn(`${this.name} no tiene Puntos de Fuerza.`);
+    if (s.turno.fuerza) return ui.notifications.info(tr("swd6redux.UI.ElPuntoDeFuerzaDeEste"));
+    if (s.turno.pp) return ui.notifications.warn(tr("swd6redux.UI.NoSePuedeGastarUnPunto"));
+    if (!s.fuerza.puntos) return ui.notifications.warn(tr("swd6redux.UI.NameNoTienePuntosDeFuerza", { name: this.name }));
     await this.update({ "system.fuerza.puntos": s.fuerza.puntos - 1, "system.turno.fuerza": true });
-    await anunciar(this, "Punto de Fuerza", "Sus códigos de dados se doblan hasta el final del turno.", { tono: "luz" });
+    await anunciar(this, tr("swd6redux.UI.PuntoDeFuerza"), tr("swd6redux.UI.SusCodigosDeDadosSeDoblan"), { tono: "luz" });
   }
 
   /** Suma Puntos del Lado Oscuro y tira 1D: si sale menos que el total, cae (pág. 90). */
   async ganarOscuro(n = 1, motivo = "") {
-    const total = this.system.fuerza.oscuros + n, l = [`${motivo ? `${motivo}. ` : ""}Tiene ${total} Punto${total === 1 ? "" : "s"} del Lado Oscuro.`];
+    const total = this.system.fuerza.oscuros + n, l = [tr("swd6redux.UI.PTieneTotalPuntoP2Del", { p: motivo ? `${motivo}. ` : "", total, p2: total === 1 ? "" : "s" })];
     const up = { "system.fuerza.oscuros": total };
     let roll;
     if (!this.system.fuerza.consumido) {
       roll = await new Roll("1d6").evaluate();
       const cae = roll.total < total;
-      l.push(`Tirada de tentación: ${roll.total}. ${cae ? "Se ha pasado al Lado Oscuro." : "Resiste."}`);
+      l.push(tr("swd6redux.UI.TiradaDeTentacionTotalP", { total: roll.total, p: cae ? tr("swd6redux.UI.SeHaPasadoAlLadoOscuro") : "Resiste." }));
       if (cae) up["system.fuerza.consumido"] = true;
     }
     await this.update(up);
-    return anunciar(this, "Lado Oscuro", l, { tono: "oscuro", rolls: [roll] });
+    return anunciar(this, tr("swd6redux.UI.LadoOscuro"), l, { tono: "oscuro", rolls: [roll] });
   }
 
   /** Aplica una especie: atributos mínimos no se tocan; se anotan nombre, movimiento y capacidades. */
@@ -165,10 +166,10 @@ export class ItemSW extends Item {
   async publicar() {
     const s = this.system;
     const datos = {
-      arma: [["Daño", s.danoTexto || s.dano], ["Alcance", s.alcanceTexto], ["Dificultad", s.dificultad], ["Radio", s.radio]],
-      armadura: [["Físico", s.fisico], ["Energía", s.energia], ["Destreza", s.destreza && s.destreza !== "0D" ? `-${s.destreza}` : ""]],
+      arma: [[tr("swd6redux.UI.Dano"), s.danoTexto || s.dano], ["Alcance", s.alcanceTexto], ["Dificultad", s.dificultad], ["Radio", s.radio]],
+      armadura: [[tr("swd6redux.UI.Fisico"), s.fisico], [tr("swd6redux.UI.Energia"), s.energia], ["Destreza", s.destreza && s.destreza !== "0D" ? `-${s.destreza}` : ""]],
       poder: [["Habilidades", s.habilidades?.map(h => R.FUERZA[h]).join(", ")], ["Tiempo", s.tiempo], ["Requiere", s.requeridos]],
-      habilidad: [["Atributo", R.ATRIBUTOS[s.atributo]], ["Tiempo", s.tiempo]], rasgo: [["Dados iniciales", s.dados !== "0D" ? s.dados : ""]]
+      habilidad: [["Atributo", R.ATRIBUTOS[s.atributo]], ["Tiempo", s.tiempo]], rasgo: [[tr("swd6redux.UI.DadosIniciales"), s.dados !== "0D" ? s.dados : ""]]
     }[this.type] ?? [["Precio", s.precio], ["Disponibilidad", s.disponibilidad]];
     return publicar(this.actor, { tipo: "texto", titulo: this.name, img: this.img, lamina: lamina(this)?.lamina ?? "", datos: datos.filter(d => d[1]).map(([k, v]) => ({ k, v })), html: s.notas ?? s.capacidades ?? "" });
   }
@@ -189,7 +190,7 @@ const percepcion = a => {
 export class CombateSW extends Combat {
   /** Iniciativa por bandos: tira la mayor Percepción de cada uno (pág. 81). */
   async rollInitiative() {
-    if (!game.user.isGM) { ui.notifications.info("La iniciativa se tira por bandos: la lanza el director."); return this; }
+    if (!game.user.isGM) { ui.notifications.info(tr("swd6redux.UI.LaIniciativaSeTiraPorBandos")); return this; }
     const bandos = new Map();
     for (const c of this.combatants) { const b = bandoDe(c); bandos.set(b, [...(bandos.get(b) ?? []), c]); }
     let filas = [], usados = new Set();
@@ -204,7 +205,7 @@ export class CombateSW extends Combat {
     await this.updateEmbeddedDocuments("Combatant", filas.flatMap(x => x.cs.map(c => ({ _id: c.id, initiative: x.total + percepcion(c.actor) / 100 }))));
     filas.sort((a, b) => b.total - a.total);
     if (filas.length) await publicar(null, {
-      tipo: "texto", titulo: `Iniciativa, turno ${Math.max(1, this.round)}`, lineas: filas.map(x => ({ texto: `${BANDOS[x.b]}: tira ${x.lider}`, valor: x.total })),
+      tipo: "texto", titulo: tr("swd6redux.UI.IniciativaTurnoRound", { round: Math.max(1, this.round) }), lineas: filas.map(x => ({ texto: `${BANDOS[x.b]}: tira ${x.lider}`, valor: x.total })),
       iniciativa: filas.length > 1 ? { combate: this.id, bando: filas[0].b, nombre: BANDOS[filas[0].b] } : null
     }, { rolls });
     if (this.started) await this.update({ turn: 0 });
@@ -236,7 +237,7 @@ export async function nuevoTurno(combate, cambios, opciones) {
     if (s?.nivel === 4 && !s.estable) {
       const n = s.mortalTurnos + 1, roll = await new Roll("2d6").evaluate(), muere = roll.total < n;
       await a.update({ "system.salud.mortalTurnos": n, ...(muere ? { "system.salud.nivel": 5 } : {}) });
-      await anunciar(a, "Mortalmente herido", `Turno ${n}: saca ${roll.total}. ${muere ? "Muere." : "Sigue con vida."}`, { tono: "oscuro", rolls: [roll] });
+      await anunciar(a, tr("swd6redux.UI.MortalmenteHerido"), tr("swd6redux.UI.TurnoNSacaTotalP", { n, total: roll.total, p: muere ? "Muere." : tr("swd6redux.UI.SigueConVida") }), { tono: "oscuro", rolls: [roll] });
     }
   }
   if (ajuste("iniciativaCadaTurno")) await combate.rollInitiative();
@@ -263,3 +264,5 @@ export async function sincronizarEstados(actor, cambios) {
     for (const c of game.combat?.combatants ?? []) if (c.actor === actor && !!c.defeated !== q.dead) await c.update({ defeated: q.dead });
   } finally { ocupados.delete(actor.uuid); }
 }
+
+registraDatos({ BANDOS, ESTADOS });
