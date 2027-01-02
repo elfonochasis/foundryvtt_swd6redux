@@ -37,7 +37,7 @@ export function aplicarModo(datos, modo) {
   }
   // v13:
   const m = modo ? (A_V13[modo] ?? modo) : modoActual();
-  ChatMessage.applyRollMode(datos, m);
+  ChatMessage.applyRollMode(datos, m); // v13:
   return datos;
 }
 
